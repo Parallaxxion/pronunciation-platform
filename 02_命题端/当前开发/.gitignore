@@ -5,5 +5,10 @@ __pycache__/
 venv/
 node_modules/
 *.db
+*.db-wal
+*.db-shm
 *.sqlite
 .DS_Store
+.test_tmp/
+.pipeline_levels_*/
+local-data/

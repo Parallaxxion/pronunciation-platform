@@ -5,11 +5,24 @@
 reports/levelN/manual_review.json，并确认所有 P0 问题均已解决。
 """
 import json
+import hashlib
 from pathlib import Path
 
 
 def review_path(root: Path, level: int) -> Path:
     return root / "reports" / f"level{level}" / "manual_review.json"
+
+
+def bank_path(root: Path, level: int) -> Path:
+    return root / "banks" / f"level{level}" / "final.json"
+
+
+def bank_sha256(root: Path, level: int) -> str | None:
+    path = bank_path(root, level)
+    try:
+        return hashlib.sha256(path.read_bytes()).hexdigest()
+    except OSError:
+        return None
 
 
 def load_review(root: Path, level: int) -> dict:
@@ -54,6 +67,25 @@ def manual_review_gate(root: Path, level: int) -> dict:
             "review": review,
             "blocking_p0": [],
         }
+    if review.get("status") in {"pending", "draft"}:
+        return {
+            "ok": False,
+            "reason": "review_pending",
+            "review": review,
+            "blocking_p0": [],
+        }
+    expected = review.get("bank_sha256")
+    if expected:
+        actual = bank_sha256(root, level)
+        if actual and actual != expected:
+            return {
+                "ok": False,
+                "reason": "stale_review",
+                "review": review,
+                "blocking_p0": [],
+                "bank_sha256_expected": expected,
+                "bank_sha256_actual": actual,
+            }
     blocking = blocking_p0(review)
     return {
         "ok": not blocking,

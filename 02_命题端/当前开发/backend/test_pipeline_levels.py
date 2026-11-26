@@ -82,9 +82,11 @@ def main():
     parser.add_argument("--skip-server", action="store_true")
     args = parser.parse_args()
 
-    # Windows 沙箱中的系统临时目录可能对子进程不可见，测试文件放在仓库内的临时目录。
-    temp_dir = Path(tempfile.mkdtemp(prefix=".pipeline_levels_", dir=str(ROOT)))
-    test_db = temp_dir / "pipeline_levels.db"
+    # Windows 沙箱中的系统临时目录/新建子目录可能被 ACL 拒绝；测试文件直接放仓库内 .test_tmp。
+    stamp = f"{os.getpid()}_{int(time.time())}"
+    temp_dir = ROOT / ".test_tmp"
+    temp_dir.mkdir(parents=True, exist_ok=True)
+    test_db = temp_dir / f"pipeline_levels_{stamp}.db"
     server = None
 
     if not args.skip_server:
@@ -94,7 +96,7 @@ def main():
             "--level", "1", "--db", str(test_db),
         ])
         for level in range(2, 10):
-            bank = temp_dir / f"level{level}.json"
+            bank = temp_dir / f"level{level}_{stamp}.json"
             write_fixture(bank, level)
             run_command([
                 sys.executable, "backend/import_bank.py", "--bank", str(bank),
@@ -170,7 +172,16 @@ def main():
                 server.wait(timeout=10)
             except subprocess.TimeoutExpired:
                 server.kill()
-        shutil.rmtree(temp_dir, ignore_errors=True)
+        for suffix in ("", "-wal", "-shm"):
+            try:
+                Path(str(test_db) + suffix).unlink(missing_ok=True)
+            except OSError:
+                pass
+        for level in range(2, 10):
+            try:
+                (temp_dir / f"level{level}_{stamp}.json").unlink(missing_ok=True)
+            except OSError:
+                pass
 
     total = len(PASS) + len(FAIL)
     print(f"\n结果：通过 {len(PASS)}/{total}")

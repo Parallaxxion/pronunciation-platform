@@ -145,45 +145,79 @@ def main():
         if note:
             poly_notes.append(f"{it['id']} {note}")
 
-        question_version = str(it.get("question_version") or "1")
         revision_tokens = [{"c": t["c"], "py": db.tone3(t.get("py", ""))} for t in tokens]
         content_revision = db.content_revision(text, revision_tokens)
+        grammar = json.dumps(it.get("grammar") or [], ensure_ascii=False)
+        now = db.now_iso()
 
-        exists = conn.execute("SELECT id FROM questions WHERE id=?", (it["id"],)).fetchone()
-        if exists and not args.force:
-            updated += 1
-            continue  # 保留已入库题的运行字段，避免覆盖 rec_count 等
-        row = (
-            it["id"], level, text,
-            json.dumps(tokens, ensure_ascii=False),
-            json.dumps(it.get("grammar") or [], ensure_ascii=False),
-            it.get("status", "ready") if args.force else "ready",
-            0 if args.force else (exists and _keep(conn, it["id"])[0] or 0),
-            None if args.force else (exists and _keep(conn, it["id"])[1] or None),
-            question_version,
-            content_revision,
-        )
+        existing = conn.execute("SELECT * FROM questions WHERE id=?", (it["id"],)).fetchone()
+        if existing is None:
+            question_version = str(it.get("question_version") or "1")
+            target = it.get("target_recordings")
+            conn.execute(
+                "INSERT INTO questions (id, level, text, tokens, grammar, status, rec_count, last_selected_at, "
+                "question_version, content_revision, version, deleted, target_recordings, source, created_at, updated_at) "
+                "VALUES (?,?,?,?,?,'ready',0,NULL,?,?,1,0,?,'bank',?,?)",
+                (it["id"], level, text, json.dumps(tokens, ensure_ascii=False), grammar,
+                 question_version, content_revision, target, now, now),
+            )
+            after = db.row_to_item(conn.execute(
+                "SELECT * FROM questions WHERE id=?", (it["id"],)).fetchone())
+            db.add_history(conn, it["id"], 1, after, "cli-import")
+            db.add_action(conn, "cli-import", "import", it["id"], None, after)
+            imported += 1
+            continue
+
+        current = db.row_to_item(existing)
+        # 默认更新模式：内容相同则保留运行字段；内容变化则写新版本、保留录音计数。
+        # 已软删除的题默认不复活；确需恢复请先通过 /restore 或显式 --force。
+        if not args.force:
+            if current["deleted"]:
+                skipped += 1
+                continue
+            if current["content_revision"] == content_revision:
+                skipped += 1
+                continue
+
+        new_version = int(current["version"]) + 1
+        question_version = str(current.get("question_version") or "1")
+        if question_version.isdigit():
+            question_version = str(int(question_version) + 1)
+        status = it.get("status", "ready") if args.force else current["status"]
+        if not args.force and current["status"] == "published" and current[
+                "content_revision"] != content_revision:
+            # 已发布题内容变了，必须重新校验/统计/发布，不能继续以旧门禁对外提供。
+            status = "ready"
+        target = it["target_recordings"] if "target_recordings" in it else current["target_recordings"]
         conn.execute(
-            "INSERT INTO questions (id, level, text, tokens, grammar, status, rec_count, last_selected_at, "
-            "question_version, content_revision) VALUES (?,?,?,?,?,?,?,?,?,?) "
-            "ON CONFLICT(id) DO UPDATE SET level=excluded.level, text=excluded.text, "
-            "tokens=excluded.tokens, grammar=excluded.grammar, status=excluded.status, "
-            "rec_count=excluded.rec_count, last_selected_at=excluded.last_selected_at, "
-            "question_version=excluded.question_version, content_revision=excluded.content_revision",
-            row)
-        imported += 1
+            "UPDATE questions SET level=?, text=?, tokens=?, grammar=?, status=?, rec_count=?, "
+            "last_selected_at=?, question_version=?, content_revision=?, version=?, deleted=0, "
+            "target_recordings=?, source='bank', updated_at=? WHERE id=?",
+            (level, text, json.dumps(tokens, ensure_ascii=False), grammar, status,
+             0 if args.force else current["rec_count"],
+             None if args.force else current["last_selected_at"],
+             question_version, content_revision, new_version, target, now, it["id"]),
+        )
+        after = db.row_to_item(conn.execute(
+            "SELECT * FROM questions WHERE id=?", (it["id"],)).fetchone())
+        db.add_history(conn, it["id"], int(current["version"]), current, "cli-import")
+        db.add_history(conn, it["id"], new_version, after, "cli-import")
+        db.add_action(conn, "cli-import", "import", it["id"], current, after)
+        updated += 1
     conn.commit()
 
-    total = conn.execute("SELECT COUNT(*) FROM questions").fetchone()[0]
+    total = conn.execute("SELECT COUNT(*) FROM questions WHERE deleted=0").fetchone()[0]
     level_counts = {r["level"]: r["n"] for r in
-                    conn.execute("SELECT level, COUNT(*) AS n FROM questions GROUP BY level")}
+                    conn.execute("SELECT level, COUNT(*) AS n FROM questions WHERE deleted=0 GROUP BY level")}
     db.add_run(conn, "import", args.level,
                {"bank": str(args.bank), "source_items": len(items),
-                "imported": imported, "updated_kept": updated,
+                "imported": imported, "updated": updated,
                 "skipped": skipped, "bad_items": bad_items})
 
     print(f"[import] 源题库：{args.bank}，共 {len(items)} 题")
-    print(f"[import] 新导入 {imported} 题，已存在且保留运行字段 {updated} 题，跳过 {skipped} 题")
+    print(f"[import] 新导入 {imported} 题，更新 {updated} 题，跳过 {skipped} 题（内容未变/已删除/不合法）")
+    if args.force:
+        print("[import] --force：已重置已存在题目的 rec_count、last_selected_at 和状态，请重新发布。")
     if bad_items:
         print("[import] 跳过明细：")
         for b in bad_items:
@@ -198,7 +232,7 @@ def main():
             print(f"  … 其余 {len(poly_notes) - 20} 题略")
     else:
         print("[import] 无多音字差异提示")
-    if skipped:
+    if bad_items:
         sys.exit(1)
 
 

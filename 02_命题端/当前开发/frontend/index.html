@@ -335,6 +335,22 @@
   <!-- 命题子系统：教师端新增入口 -->
   <section id="view-pipeline">
     <h2 class="sec">命题流水线 <span class="role-tag">命题子系统</span></h2>
+    <div class="card" style="margin-bottom:16px; border-color:#f59e0b;">
+      <div class="bd" style="color:#92400e;">
+        <b>看不到题库时先检查三件事：</b>
+        ① 后端已在 8001 启动（<code>.\run.ps1</code>）；
+        ② 数据库已导入（<code>python scripts/bootstrap_db.py</code>）；
+        ③ 页面通过 <code>python -m http.server 8080 --directory frontend</code> 打开。
+        可用 <code>python scripts/check_env.py</code> 一次检查数据库、后端和接口。
+      </div>
+    </div>
+    <div class="card" style="margin-bottom:16px">
+      <div class="bd">
+        <b>真实题目管理工作台</b>：题目新增/编辑/删除、软删除恢复、历史版本、录音快照、覆盖统计与题库 ZIP 导出已接后端。
+        <a class="btn sm" href="manage.html">打开管理工作台</a>
+        <span class="mut">写操作需要服务令牌；本页只做只读展示与流水线操作。</span>
+      </div>
+    </div>
     <div class="card" style="margin-bottom:16px">
       <div class="hd">等级与抽题参数</div>
       <div class="bd" style="display:flex; gap:12px; align-items:center; flex-wrap:wrap;">
@@ -367,6 +383,10 @@
     <h2 class="sec">题目管理（增删改查） <span class="role-tag">教师端</span>
       <button class="btn sm" style="float:right; margin-top:-4px;" onclick="openQuesModal()">＋ 新增题目</button>
     </h2>
+    <div class="card" style="margin-bottom:12px"><div class="bd" style="color:#92400e;">
+      本页题目使用演示数据，刷新会重置。真实增删改查请使用
+      <a class="btn sm" href="manage.html">题目管理工作台</a>。
+    </div></div>
     <div class="card">
       <div class="hd">学生测评题目库<button class="btn ghost sm" onclick="renderQues()">刷新</button></div>
       <div class="bd" style="padding:0;">

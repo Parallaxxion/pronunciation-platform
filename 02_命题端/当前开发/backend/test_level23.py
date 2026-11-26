@@ -91,8 +91,10 @@ def main():
     BASE = args.base
 
     srv = None
-    tmpdir = Path(tempfile.mkdtemp(prefix="level23_"))
-    test_db = tmpdir / "test_level23.db"
+    stamp = f"{os.getpid()}_{int(time.time())}"
+    tmpdir = ROOT / ".test_tmp"
+    tmpdir.mkdir(parents=True, exist_ok=True)
+    test_db = tmpdir / f"test_level23_{stamp}.db"
 
     def run(cmd):
         p = subprocess.run(cmd, cwd=str(ROOT), capture_output=True)
@@ -106,7 +108,7 @@ def main():
         run([sys.executable, "backend/import_bank.py",
              "--bank", "banks/level1/final.json", "--level", "1", "--db", str(test_db)])
         for lv in (2, 3):
-            bp = tmpdir / f"level{lv}.json"
+            bp = tmpdir / f"level{lv}_{stamp}.json"
             write_bank(bp, lv)
             run([sys.executable, "backend/import_bank.py",
                  "--bank", str(bp), "--level", str(lv), "--db", str(test_db)])
@@ -207,6 +209,16 @@ def main():
                 srv.wait(timeout=10)
             except subprocess.TimeoutExpired:
                 srv.kill()
+        for suffix in ("", "-wal", "-shm"):
+            try:
+                Path(str(test_db) + suffix).unlink(missing_ok=True)
+            except OSError:
+                pass
+        for lv in (2, 3):
+            try:
+                (tmpdir / f"level{lv}_{stamp}.json").unlink(missing_ok=True)
+            except OSError:
+                pass
 
     print(f"\n== 结果：通过 {len(PASS)} / {len(PASS) + len(FAIL)} ==")
     if FAIL:
