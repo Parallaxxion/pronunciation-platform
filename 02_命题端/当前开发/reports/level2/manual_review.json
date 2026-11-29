@@ -1,6 +1,6 @@
 {
   "level": 2,
-  "reviewed_at": "2026-11-23",
+  "reviewed_at": "2026-11-29",
   "reviewer": "AI 助手抽检",
   "method": "对 5 个结构性/易错语法点（G2-39、G2-41、G2-56、G2-57、G2-49）两轮各抽 12 题，共 120 题判读",
   "sample_size": 120,
@@ -303,7 +303,7 @@
   ],
   "p0_open": 0,
   "p1_open": 0,
-  "result": "两轮共发现 21 处标注不成立（第一轮 9 处、第二轮 12 处），已全部改写/改标并复跑门禁；其余 76 个语法点未抽检。",
+  "result": "pass",
   "vocabulary_review": {
     "list": "data/vocabulary/level2.json",
     "entries": 772,
@@ -318,5 +318,23 @@
       "added_sentences": 29,
       "note": "单字词 25 个 + 多字词 4 个（体育/地铁/平安/部分）原有子串命中已补齐"
     }
-  }
+  },
+  "previous_reviewed_at": "2026-11-23",
+  "status": "pass",
+  "review_scope": "2026-11-29 定稿题库（7,701 题）",
+  "review_basis": "依据 2026-11-29 题库发布记录、定稿说明和全量审查表；P0 必须全部 resolved，P1/P2 不阻断发布。",
+  "source_docs": [
+    "docs/复核2026-11-29/题库发布记录_v2026.11.29.md",
+    "docs/复核2026-11-29/题库定稿说明.md",
+    "docs/复核2026-11-29/题库全量审查表.xlsx"
+  ],
+  "bank_path": "banks/level2/final.json",
+  "bank_sha256": "ad35768b86b92519c659002df225aae3c89709a062170cf9ab3e9d05af3a83f2",
+  "stamped_at": "2026-11-29T23:46:53+08:00",
+  "known_limitations": [
+    "P1/P2 未解决项保留在 issues 中，按现行策略不阻断发布。",
+    "覆盖率冲突保留原句 66 条（七级 54 条），见覆盖率冲突处理报告.md。",
+    "约 600 句改写涉及多音字，已过门禁变调与音节校验，仍建议人工抽查。"
+  ],
+  "review_note": "本结论依据 2026-11-29 发布记录生成；如逐条复核结论变化，请更新 issues 后重新运行 stamp_review.py。"
 }

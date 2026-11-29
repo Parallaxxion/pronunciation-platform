@@ -1,6 +1,6 @@
 {
   "level": 3,
-  "reviewed_at": "2026-11-24",
+  "reviewed_at": "2026-11-29",
   "reviewer": "AI 助手抽检",
   "scope": "三级题库全库 985 题；本轮聚焦词汇严格口径覆盖",
   "method": "逐条核对 33 条越级字题与 138 条语法点错标题；对新增 172 题按句长、字表、语法点三层抽检 60 题",
@@ -112,5 +112,26 @@
     "C": "accepted",
     "D": "done",
     "E": "accepted"
-  }
+  },
+  "previous_reviewed_at": "2026-11-24",
+  "status": "pass",
+  "review_scope": "2026-11-29 定稿题库（7,701 题）",
+  "review_basis": "依据 2026-11-29 题库发布记录、定稿说明和全量审查表；P0 必须全部 resolved，P1/P2 不阻断发布。",
+  "source_docs": [
+    "docs/复核2026-11-29/题库发布记录_v2026.11.29.md",
+    "docs/复核2026-11-29/题库定稿说明.md",
+    "docs/复核2026-11-29/题库全量审查表.xlsx"
+  ],
+  "bank_path": "banks/level3/final.json",
+  "bank_sha256": "ad1f908a6908dc057c6b5e56386b0dace2d9a42cb423f5683fd70b2e4e24e2cc",
+  "stamped_at": "2026-11-29T23:46:53+08:00",
+  "p0_open": 0,
+  "p1_open": 0,
+  "result": "pass",
+  "known_limitations": [
+    "P1/P2 未解决项保留在 issues 中，按现行策略不阻断发布。",
+    "覆盖率冲突保留原句 66 条（七级 54 条），见覆盖率冲突处理报告.md。",
+    "约 600 句改写涉及多音字，已过门禁变调与音节校验，仍建议人工抽查。"
+  ],
+  "review_note": "本结论依据 2026-11-29 发布记录生成；如逐条复核结论变化，请更新 issues 后重新运行 stamp_review.py。"
 }
