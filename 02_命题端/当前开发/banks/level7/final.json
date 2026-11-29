@@ -4,8 +4,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-001",
-   "text": "父亲的身体需休养一段时间。",
-   "pinyin": "fù qīn de shēn tǐ xū xiū yǎng yí duàn shí jiān。",
+   "text": "父亲身体需休养，我们轮流照顾。",
+   "pinyin": "fù qīn shēn tǐ xū xiū yǎng， wǒ men lún liú zhào gù。",
    "grammar": [
     "G7-001"
    ]
@@ -14,8 +14,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-002",
-   "text": "我们仍需耐心等待。",
-   "pinyin": "wǒ men réng xū nài xīn děng dài。",
+   "text": "我们仍需耐心等待，结果会来的。",
+   "pinyin": "wǒ men réng xū nài xīn děng dài， jié guǒ huì lái de。",
    "grammar": [
     "G7-001"
    ]
@@ -144,8 +144,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-015",
-   "text": "我对这部电影的印象颇深。",
-   "pinyin": "wǒ duì zhè bù diàn yǐng de yìn xiàng pǒ shēn。",
+   "text": "我对这部电影印象颇深，看了两遍。",
+   "pinyin": "wǒ duì zhè bù diàn yǐng yìn xiàng pǒ shēn， kàn le liǎng biàn。",
    "grammar": [
     "G7-008"
    ]
@@ -154,8 +154,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-016",
-   "text": "他对导游这份工作颇有兴趣。",
-   "pinyin": "tā duì dǎo yóu zhè fèn gōng zuò pǒ yǒu xìng qù。",
+   "text": "他对导游工作颇有兴趣，还考了证。",
+   "pinyin": "tā duì dǎo yóu gōng zuò pǒ yǒu xìng qù， hái kǎo le zhèng。",
    "grammar": [
     "G7-008"
    ]
@@ -194,8 +194,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-020",
-   "text": "他对自己的要求尤为严格。",
-   "pinyin": "tā duì zì jǐ de yāo qiú yóu wèi yán gé。",
+   "text": "他对自己的要求尤为严格，从不放松。",
+   "pinyin": "tā duì zì jǐ de yào qiú yóu wèi yán gé， cóng bú fàng sōng。",
    "grammar": [
     "G7-010"
    ]
@@ -224,10 +224,12 @@
    "level": 7,
    "round": 1,
    "id": "L7-023",
-   "text": "凡事自己努力去做就好。",
-   "pinyin": "fán shì zì jǐ nǔ lì qù zuò jiù hǎo。",
+   "text": "凡事自己努力去做就好，别指望别人。",
+   "pinyin": "fán shì zì jǐ nǔ lì qù zuò jiù hǎo， bié zhǐ wàng bié rén。",
    "grammar": [
-    "G7-012"
+    "G7-012",
+    "G7-127",
+    "G7-050"
    ]
   },
   {
@@ -244,8 +246,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-025",
-   "text": "这已是人人皆知的事实。",
-   "pinyin": "zhè yǐ shì rén rén jiē zhī de shì shí。",
+   "text": "这已是人人皆知的事实，不用再解释。",
+   "pinyin": "zhè yǐ shì rén rén jiē zhī de shì shí， bú yòng zài jiě shì。",
    "grammar": [
     "G7-013"
    ]
@@ -414,8 +416,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-042",
-   "text": "两位好友三十年后再度相遇。",
-   "pinyin": "liǎng wèi hǎo yǒu sān shí nián hòu zài dù xiāng yù。",
+   "text": "两位好友三十年后再度相遇，都哭了。",
+   "pinyin": "liǎng wèi hǎo yǒu sān shí nián hòu zài dù xiāng yù， dōu kū le。",
    "grammar": [
     "G7-021"
    ]
@@ -444,8 +446,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-045",
-   "text": "他至今还未和我联系。",
-   "pinyin": "tā zhì jīn hái wèi hé wǒ lián xì。",
+   "text": "他至今还未和我联系，不知怎么样了。",
+   "pinyin": "tā zhì jīn hái wèi hé wǒ lián xì， bù zhī zěn me yàng le。",
    "grammar": [
     "G7-023"
    ]
@@ -457,15 +459,16 @@
    "text": "虽然他四十未到，但已经是很成熟的经理了。",
    "pinyin": "suī rán tā sì shí wèi dào，dàn yǐ jīng shì hěn chéng shú de jīng lǐ le。",
    "grammar": [
-    "G7-023"
+    "G7-023",
+    "G7-145"
    ]
   },
   {
    "level": 7,
    "round": 1,
    "id": "L7-047",
-   "text": "希望各位勿忘十年后的约定。",
-   "pinyin": "xī wàng gè wèi wù wàng shí nián hòu de yuē dìng。",
+   "text": "希望各位勿忘十年后的约定，到时再聚。",
+   "pinyin": "xī wàng gè wèi wù wàng shí nián hòu de yuē dìng， dào shí zài jù。",
    "grammar": [
     "G7-024"
    ]
@@ -824,8 +827,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-083",
-   "text": "万万不能开着煤气出门。",
-   "pinyin": "wàn wàn bù néng kāi zhe méi qì chū mén。",
+   "text": "万万不能开着煤气出门，太危险了。",
+   "pinyin": "wàn wàn bù néng kāi zhe méi qì chū mén， tài wēi xiǎn le。",
    "grammar": [
     "G7-042"
    ]
@@ -844,10 +847,12 @@
    "level": 7,
    "round": 1,
    "id": "L7-085",
-   "text": "这道题未免也太难了吧。",
-   "pinyin": "zhè dào tí wèi miǎn yě tài nán le ba。",
+   "text": "这道题未免也太难了吧，我一点不会。",
+   "pinyin": "zhè dào tí wèi miǎn yě tài nán le ba， wǒ yì diǎn bú huì。",
    "grammar": [
-    "G7-043"
+    "G7-043",
+    "G7-023",
+    "G7-147"
    ]
   },
   {
@@ -944,10 +949,11 @@
    "level": 7,
    "round": 1,
    "id": "L7-095",
-   "text": "雨水顺着我的头发滴了下来。",
-   "pinyin": "yǔ shuǐ shùn zhe wǒ de tóu fà dī le xià lái。",
+   "text": "雨水顺着我的头发滴下来，衣服也湿了。",
+   "pinyin": "yǔ shuǐ shùn zhe wǒ de tóu fā dī xià lái， yī fú yě shī le。",
    "grammar": [
-    "G7-048"
+    "G7-048",
+    "G7-147"
    ]
   },
   {
@@ -984,9 +990,10 @@
    "level": 7,
    "round": 1,
    "id": "L7-099",
-   "text": "他已就这个问题做了检讨。",
-   "pinyin": "tā yǐ jiù zhè ge wèn tí zuò le jiǎn tǎo。",
+   "text": "他已就这个问题做了检讨，承认错误。",
+   "pinyin": "tā yǐ jiù zhè gè wèn tí zuò le jiǎn tǎo， chéng rèn cuò wù。",
    "grammar": [
+    "G7-126",
     "G7-050"
    ]
   },
@@ -1037,7 +1044,8 @@
    "text": "你的结论都基于假设，所以不可信。",
    "pinyin": "nǐ de jié lùn dōu jī yú jiǎ shè，suǒ yǐ bù kě xìn。",
    "grammar": [
-    "G7-052"
+    "G7-052",
+    "G7-145"
    ]
   },
   {
@@ -1054,10 +1062,11 @@
    "level": 7,
    "round": 1,
    "id": "L7-106",
-   "text": "这件事就依你的方案做吧。",
-   "pinyin": "zhè jiàn shì jiù yī nǐ de fāng àn zuò ba。",
+   "text": "这件事就依你的方案做，我不反对。",
+   "pinyin": "zhè jiàn shì jiù yī nǐ de fāng àn zuò， wǒ bù fǎn duì。",
    "grammar": [
-    "G7-053"
+    "G7-053",
+    "G7-050"
    ]
   },
   {
@@ -1227,6 +1236,7 @@
    "text": "她买东西就喜欢东挑西选，从不轻易下单。",
    "pinyin": "tā mǎi dōng xī jiù xǐ huān dōng tiāo xī xuǎn，cóng bù qīng yì xià dān。",
    "grammar": [
+    "G7-050",
     "G7-062"
    ]
   },
@@ -1237,6 +1247,8 @@
    "text": "为了买到一张火车票，我东奔西跑，累得一身汗。",
    "pinyin": "wèi le mǎi dào yì zhāng huǒ chē piào，wǒ dōng bēn xī pǎo，lèi dé yì shēn hàn。",
    "grammar": [
+    "G7-059",
+    "G7-148",
     "G7-062"
    ]
   },
@@ -1247,6 +1259,7 @@
    "text": "这场悲剧的制造者非你非我，另有他人。",
    "pinyin": "zhè chǎng bēi jù de zhì zào zhě fēi nǐ fēi wǒ，lìng yǒu tā rén。",
    "grammar": [
+    "G7-003",
     "G7-063"
    ]
   },
@@ -1257,6 +1270,8 @@
    "text": "我们非敌非友，只是那天见过一面而已。",
    "pinyin": "wǒ men fēi dí fēi yǒu，zhǐ shì nà tiān jiàn guò yí miàn ér yǐ。",
    "grammar": [
+    "G7-057",
+    "G7-082",
     "G7-063"
    ]
   },
@@ -1284,8 +1299,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-129",
-   "text": "几个小孩儿吓得连哭带叫。",
-   "pinyin": "jǐ gè xiǎo hái r xià dé lián kū dài jiào。",
+   "text": "几个小孩吓得连哭带叫，大人赶紧过去。",
+   "pinyin": "jǐ gè xiǎo hái xià de lián kū dài jiào， dà rén gǎn jǐn guo qù。",
    "grammar": [
     "G7-065"
    ]
@@ -1304,8 +1319,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-131",
-   "text": "小鸟发出的声音时长时短。",
-   "pinyin": "xiǎo niǎo fā chū de shēng yīn shí cháng shí duǎn。",
+   "text": "小鸟的声音时长时短，听着很有趣。",
+   "pinyin": "xiǎo niǎo de shēng yīn shí zhǎng shí duǎn， tīng zhe hěn yǒu qù。",
    "grammar": [
     "G7-066"
    ]
@@ -1317,6 +1332,7 @@
    "text": "他的成绩时好时坏，老师也拿他没办法。",
    "pinyin": "tā de chéng jì shí hǎo shí huài，lǎo shī yě ná tā méi bàn fǎ。",
    "grammar": [
+    "G7-147",
     "G7-066"
    ]
   },
@@ -1327,6 +1343,7 @@
    "text": "他自说自话，完全不顾别人的感受。",
    "pinyin": "tā zì shuō zì huà，wán quán bú gù bié rén de gǎn shòu。",
    "grammar": [
+    "G7-127",
     "G7-067"
    ]
   },
@@ -1424,11 +1441,12 @@
    "level": 7,
    "round": 1,
    "id": "L7-143",
-   "text": "甲：什么？我们家出事了？",
-   "pinyin": "jiǎ：shén me？wǒ men jiā chū shì le？",
+   "text": "甲：什么？我们家出事了？乙：可不是！",
+   "pinyin": "jiǎ： shén me？ wǒ men jiā chū shì le？ yǐ： kě bú shì！",
    "grammar": [
     "G7-072"
-   ]
+   ],
+   "kind": "dialogue"
   },
   {
    "level": 7,
@@ -1577,7 +1595,7 @@
    "text": "她的专业能力很不错，工作态度总的来说也很端正，是个很好的合作伙伴。",
    "pinyin": "tā de zhuān yè néng lì hěn bú cuò，gōng zuò tài dù zǒng de lái shuō yě hěn duān zhèng，shì gè hěn hǎo de hé zuò huǒ bàn。",
    "grammar": [
-    "G7-079"
+    "G7-147"
    ]
   },
   {
@@ -1694,8 +1712,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-170",
-   "text": "为了节省时间，这封信还是寄航空吧。",
-   "pinyin": "wèi le jié shěng shí jiān，zhè fēng xìn hái shì jì háng kōng ba。",
+   "text": "为了节省时间，这封信还是寄航空邮件吧。",
+   "pinyin": "wèi le jié shěng shí jiān， zhè fēng xìn hái shì jì háng kōng yóu jiàn ba。",
    "grammar": [
     "G7-085"
    ]
@@ -1734,10 +1752,11 @@
    "level": 7,
    "round": 1,
    "id": "L7-174",
-   "text": "他在我们面前说个没完。",
-   "pinyin": "tā zài wǒ men miàn qián shuō gè méi wán。",
+   "text": "他在我们面前说个没完，谁也不好打断。",
+   "pinyin": "tā zài wǒ men miàn qián shuō gè méi wán， shuí yě bù hǎo dǎ duàn。",
    "grammar": [
-    "G7-087"
+    "G7-087",
+    "G7-147"
    ]
   },
   {
@@ -1754,10 +1773,10 @@
    "level": 7,
    "round": 1,
    "id": "L7-176",
-   "text": "去年她把丈夫死了，后来父母也去世了。",
-   "pinyin": "qù nián tā bǎ zhàng fū sǐ le，hòu lái fù mǔ yě qù shì le。",
+   "text": "去年丈夫去世了，后来父母也走了。",
+   "pinyin": "qù nián zhàng fū qù shì le， hòu lái fù mǔ yě zǒu le。",
    "grammar": [
-    "G7-088"
+    "G7-147"
    ]
   },
   {
@@ -1844,8 +1863,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-185",
-   "text": "他起初没明白，后来才理解了游戏的规则。",
-   "pinyin": "tā qǐ chū méi míng bái，hòu lái cái lǐ jiě le yóu xì de guī zé。",
+   "text": "他起初不同意，后来才答应。",
+   "pinyin": "tā qǐ chū bù tóng yì， hòu lái cái dā ying。",
    "grammar": [
     "G7-093"
    ]
@@ -1857,7 +1876,8 @@
    "text": "我们起初不想参加的，只是不好意思拒绝，才去了那里。",
    "pinyin": "wǒ men qǐ chū bù xiǎng cān jiā de，zhǐ shì bù hǎo yì sī jù jué，cái qù le nà lǐ。",
    "grammar": [
-    "G7-093"
+    "G7-128",
+    "G7-146"
    ]
   },
   {
@@ -1887,7 +1907,8 @@
    "text": "我不道歉，何况根本不是我的错！",
    "pinyin": "wǒ bú dào qiàn，hé kuàng gēn běn bú shì wǒ de cuò！",
    "grammar": [
-    "G7-095"
+    "G7-100",
+    "G7-002"
    ]
   },
   {
@@ -1897,7 +1918,8 @@
    "text": "这道菜做起来很花时间的，何况今天顾客那么多。",
    "pinyin": "zhè dào cài zuò qǐ lái hěn huā shí jiān de，hé kuàng jīn tiān gù kè nà me duō。",
    "grammar": [
-    "G7-095"
+    "G7-100",
+    "G7-002"
    ]
   },
   {
@@ -1907,7 +1929,7 @@
    "text": "只有在这样的国家里，教师才能充分发展，进而保护他自己和公共利益。",
    "pinyin": "zhǐ yǒu zài zhè yàng de guó jiā lǐ，jiào shī cái néng chōng fèn fā zhǎn，jìn ér bǎo hù tā zì jǐ hé gōng gòng lì yì。",
    "grammar": [
-    "G7-096"
+    "G7-101"
    ]
   },
   {
@@ -1917,7 +1939,7 @@
    "text": "遇到困难不要回避，挺起身来向它挑战，进而战胜它。",
    "pinyin": "yù dào kùn nán bú yào huí bì，tǐng qǐ shēn lái xiàng tā tiǎo zhàn，jìn ér zhàn shèng tā。",
    "grammar": [
-    "G7-096"
+    "G7-101"
    ]
   },
   {
@@ -1927,7 +1949,9 @@
    "text": "北京这么大，况且你又是第一次来，怎么能一下子就找到我家呢？",
    "pinyin": "běi jīng zhè me dà，kuàng qiě nǐ yòu shì dì yī cì lái，zěn me néng yí xià zi jiù zhǎo dào wǒ jiā ne？",
    "grammar": [
-    "G7-097"
+    "G7-095",
+    "G7-098",
+    "G7-050"
    ]
   },
   {
@@ -1937,7 +1961,9 @@
    "text": "那时天已经黑了，况且人又坐在车上，肯定看不清楚。",
    "pinyin": "nà shí tiān yǐ jīng hēi le，kuàng qiě rén yòu zuò zài chē shàng，kěn dìng kàn bù qīng chǔ。",
    "grammar": [
-    "G7-097"
+    "G7-095",
+    "G7-098",
+    "G7-147"
    ]
   },
   {
@@ -1947,7 +1973,8 @@
    "text": "连他都不会，更不用说我了。",
    "pinyin": "lián tā dōu bú huì，gèng bú yòng shuō wǒ le。",
    "grammar": [
-    "G7-098"
+    "G7-096",
+    "G7-094"
    ]
   },
   {
@@ -1957,7 +1984,8 @@
    "text": "我连上次的考试都没通过，更不用说这次的了。",
    "pinyin": "wǒ lián shàng cì de kǎo shì dōu méi tōng guò，gèng bú yòng shuō zhè cì de le。",
    "grammar": [
-    "G7-098"
+    "G7-096",
+    "G7-094"
    ]
   },
   {
@@ -1967,7 +1995,9 @@
    "text": "他的脸色、眼神，乃至一举一动，都被别人看得清清楚楚。",
    "pinyin": "tā de liǎn sè、yǎn shén，nǎi zhì yì jǔ yí dòng，dōu bèi bié rén kàn de qīng qīng chǔ chǔ。",
    "grammar": [
-    "G7-099"
+    "G7-097",
+    "G7-038",
+    "G7-127"
    ]
   },
   {
@@ -1977,7 +2007,9 @@
    "text": "他熟悉北京，也熟悉巴黎，乃至全世界。",
    "pinyin": "tā shú xī běi jīng，yě shú xī bā lí，nǎi zhì quán shì jiè。",
    "grammar": [
-    "G7-099"
+    "G7-097",
+    "G7-038",
+    "G7-147"
    ]
   },
   {
@@ -1987,7 +2019,7 @@
    "text": "他办事严谨而认真，且十分负责，获得了领导的信任。",
    "pinyin": "tā bàn shì yán jǐn ér rèn zhēn，qiě shí fēn fù zé，huò dé le lǐng dǎo de xìn rèn。",
    "grammar": [
-    "G7-100"
+    "G7-098"
    ]
   },
   {
@@ -1997,7 +2029,8 @@
    "text": "这一条街又脏又乱，总是很潮湿，且一年四季总不免有种古怪气味。",
    "pinyin": "zhè yì tiáo jiē yòu zàng yòu luàn，zǒng shì hěn cháo shī，qiě yì nián sì jì zǒng bù miǎn yǒu zhǒng gǔ guài qì wèi。",
    "grammar": [
-    "G7-100"
+    "G7-098",
+    "G7-147"
    ]
   },
   {
@@ -2007,7 +2040,8 @@
    "text": "她不能忍受这种想法，甚至于一秒钟也受不了。",
    "pinyin": "tā bù néng rěn shòu zhè zhǒng xiǎng fǎ，shèn zhì yú yì miǎo zhōng yě shòu bù liǎo。",
    "grammar": [
-    "G7-101"
+    "G7-099",
+    "G7-147"
    ]
   },
   {
@@ -2017,7 +2051,8 @@
    "text": "这个小姑娘始终都是那副模样，甚至于一点儿也没长高。",
    "pinyin": "zhè ge xiǎo gū niáng shǐ zhōng dōu shì nà fù mú yàng，shèn zhì yú yì diǎn r yě méi zhǎng gāo。",
    "grammar": [
-    "G7-101"
+    "G7-099",
+    "G7-147"
    ]
   },
   {
@@ -2244,10 +2279,11 @@
    "level": 7,
    "round": 1,
    "id": "L7-225",
-   "text": "因不是体面的事情，故不敢说出来。",
-   "pinyin": "yīn bú shì tǐ miàn de shì qíng，gù bù gǎn shuō chū lái。",
+   "text": "因为不是体面的事，所以他不敢说出来。",
+   "pinyin": "yīn wèi bú shì tǐ miàn de shì， suǒ yǐ tā bù gǎn shuō chū lái。",
    "grammar": [
-    "G7-113"
+    "G7-145",
+    "G7-148"
    ]
   },
   {
@@ -2557,7 +2593,9 @@
    "text": "大家既要看管好行李，也要照看好老人和孩子，以免发生意外。",
    "pinyin": "dà jiā jì yào kān guǎn hǎo xíng lǐ，yě yào zhào kàn hǎo lǎo rén hé hái zi，yǐ miǎn fā shēng yì wài。",
    "grammar": [
-    "G7-128"
+    "G7-124",
+    "G7-123",
+    "G7-147"
    ]
   },
   {
@@ -2604,8 +2642,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-261",
-   "text": "走不是，不走也不是，弄得我们不知道怎么办才好。",
-   "pinyin": "zǒu bú shì，bù zǒu yě bú shì，nòng dé wǒ men bù zhī dào zěn me bàn cái hǎo。",
+   "text": "走也不是，不走也不是。",
+   "pinyin": "zǒu yě bú shì， bù zǒu yě bú shì。",
    "grammar": [
     "G7-131"
    ]
@@ -2724,8 +2762,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-273",
-   "text": "话是这么说，不过她还是不习惯。",
-   "pinyin": "huà shì zhè me shuō，bú guò tā hái shì bù xí guàn。",
+   "text": "话是这么说，不过我还是不放心。",
+   "pinyin": "huà shì zhè me shuō， bú guò wǒ hái shì bú fàng xīn。",
    "grammar": [
     "G7-137"
    ]
@@ -2737,7 +2775,7 @@
    "text": "说是这么说，可对方要是真这么干，那我们也做不了什么。",
    "pinyin": "shuō shì zhè me shuō，kě duì fāng yào shì zhēn zhè me gàn，nà wǒ men yě zuò bù liǎo shén me。",
    "grammar": [
-    "G7-137"
+    "G7-147"
    ]
   },
   {
@@ -2777,6 +2815,7 @@
    "text": "三位客人看在老人的面子上又坐下了。",
    "pinyin": "sān wèi kè rén kàn zài lǎo rén de miàn zi shàng yòu zuò xià le。",
    "grammar": [
+    "G7-147",
     "G7-139"
    ]
   },
@@ -2837,6 +2876,7 @@
    "text": "你想到哪儿去了！我肯定不会跟别人说的。",
    "pinyin": "nǐ xiǎng dào nǎ r qù le！wǒ kěn dìng bú huì gēn bié rén shuō de。",
    "grammar": [
+    "G7-127",
     "G7-142"
    ]
   },
@@ -2847,6 +2887,7 @@
    "text": "无所谓好看不好看，我满意就行。",
    "pinyin": "wú suǒ wèi hǎo kàn bù hǎo kàn，wǒ mǎn yì jiù xíng。",
    "grammar": [
+    "G7-050",
     "G7-143"
    ]
   },
@@ -2857,6 +2898,7 @@
    "text": "无所谓贵不贵，质量好就可以。",
    "pinyin": "wú suǒ wèi guì bú guì，zhì liàng hǎo jiù kě yǐ。",
    "grammar": [
+    "G7-050",
     "G7-143"
    ]
   },
@@ -2887,7 +2929,7 @@
    "text": "除了记忆能力差之外，我还有其他的缺点，这些缺点在很大程度上使我变得无知。",
    "pinyin": "chú le jì yì néng lì chà zhī wài，wǒ hái yǒu qí tā de quē diǎn，zhè xiē quē diǎn zài hěn dà chéng dù shàng shǐ wǒ biàn dé wú zhī。",
    "grammar": [
-    "G7-145"
+    "G7-056"
    ]
   },
   {
@@ -2897,7 +2939,7 @@
    "text": "因为准备充分，所以会议进展顺利；因此，大家对结果十分满意。",
    "pinyin": "yīn wèi zhǔn bèi chōng fèn，suǒ yǐ huì yì jìn zhǎn shùn lì；yīn cǐ，dà jiā duì jié guǒ shí fēn mǎn yì。",
    "grammar": [
-    "G7-145"
+    "G7-148"
    ]
   },
   {
@@ -2944,8 +2986,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-295",
-   "text": "他们俩正是这样有思想的一对青年，在当时的青年中十分突出。",
-   "pinyin": "tā men liǎ zhèng shì zhè yàng yǒu sī xiǎng de yí duì qīng nián，zài dāng shí de qīng nián zhōng shí fēn tū chū。",
+   "text": "他们俩正是这样有思想的青年，因此在当时十分突出。",
+   "pinyin": "tā men liǎ zhèng shì zhè yàng yǒu sī xiǎng de qīng nián， yīn cǐ zài dāng shí shí fēn tū chū。",
    "grammar": [
     "G7-148"
    ]
@@ -3057,7 +3099,7 @@
    "text": "山路固然陡，木桥又早已腐朽，众人鸦雀无声，警惕地绕开陷阱。",
    "pinyin": "shān lù gù rán dǒu，mù qiáo yòu zǎo yǐ fǔ xiǔ，zhòng rén yā què wú shēng，jǐng tì dì rào kāi xiàn jǐng。",
    "grammar": [
-    "G7-118"
+    "G7-147"
    ]
   },
   {
@@ -3164,10 +3206,10 @@
    "level": 7,
    "round": 1,
    "id": "L7-317",
-   "text": "孕妇夜里起身不便，她的配偶抱着孩子去尿，女婿顺便在厨房烧水。",
-   "pinyin": "yùn fù yè lǐ qǐ shēn bú biàn，tā de pèi ǒu bào zhe hái zi qù niào，nǚ xù shùn biàn zài chú fáng shāo shuǐ。",
+   "text": "孕妇夜里起身不便，配偶抱着孩子，女婿去倒尿盆。",
+   "pinyin": "yùn fù yè lǐ qǐ shēn bú biàn， pèi ǒu bào zhe hái zi， nǚ xù qù dào niào pén。",
    "grammar": [
-    "G7-027"
+    "G7-107"
    ]
   },
   {
@@ -3194,10 +3236,12 @@
    "level": 7,
    "round": 1,
    "id": "L7-320",
-   "text": "医生疏导家属的情绪，叮嘱按时监护，这种炎症极为罕见。",
-   "pinyin": "yī shēng shū dǎo jiā shǔ de qíng xù，dīng zhǔ àn shí jiān hù，zhè zhǒng yán zhèng jí wéi hǎn jiàn。",
+   "text": "这种炎症极为罕见，医生疏导家属的情绪，叮嘱按时监护。",
+   "pinyin": "zhè zhǒng yán zhèng jí wéi hǎn jiàn， yī shēng shū dǎo jiā shǔ de qíng xù， dīng zhǔ àn shí jiān hù。",
    "grammar": [
-    "G7-005"
+    "G7-005",
+    "G7-128",
+    "G7-146"
    ]
   },
   {
@@ -3287,7 +3331,7 @@
    "text": "清早落了霜，他把鱼钩抛进河里，继而撒了些诱饵。",
    "pinyin": "qīng zǎo là le shuāng，tā bǎ yú gōu pāo jìn hé lǐ，jì ér sā le xiē yòu ěr。",
    "grammar": [
-    "G7-088"
+    "G7-055"
    ]
   },
   {
@@ -3445,8 +3489,9 @@
    "round": 1,
    "id": "L7-345",
    "text": "他踹开牛栏救出孩子，疯牛危及全村，情况危急，村民索性把它枪毙。",
-   "pinyin": "tā chuài kāi niú lán jiù chū hái zi，fēng niú wēi jí quán cūn，qíng kuàng wēi jí，cūn mín suǒ xìng bǎ tā qiāng bì。",
+   "pinyin": "tā chuài kāi niú lán jiù chū hái zi， fēng niú wēi jí quán cūn， qíng kuàng wēi jí， cūn mín suǒ xìng bǎ tā qiāng bì。",
    "grammar": [
+    "G7-054",
     "G7-041"
    ]
   },
@@ -3485,7 +3530,7 @@
    "round": 1,
    "id": "L7-349",
    "text": "爷爷颇为怀旧，一直珍藏旧电报和几卷胶片，闲时拿出来翻看。",
-   "pinyin": "yé yé pǒ wèi huái jiù，yì zhí zhēn cáng jiù diàn bào hé jǐ juǎn jiāo piàn，xián shí ná chū lái fān kàn。",
+   "pinyin": "yé ye pō wéi huái jiù， yì zhí zhēn cáng jiù diàn bào hé jǐ juàn jiāo piàn， xián shí ná chū lái fān kàn。",
    "grammar": [
     "G7-008"
    ]
@@ -3624,8 +3669,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-363",
-   "text": "他郑重地递上请柬，顺便向老人鞠躬致意，语气里带点讽刺。",
-   "pinyin": "tā zhèng zhòng dì dì shàng qǐng jiǎn，shùn biàn xiàng lǎo rén jū gōng zhì yì，yǔ qì lǐ dài diǎn fěng cì。",
+   "text": "他郑重地递上请柬，顺便向老人鞠躬致意，语气却带着几分讽刺。",
+   "pinyin": "tā zhèng zhòng de dì shàng qǐng jiǎn， shùn biàn xiàng lǎo rén jū gōng zhì yì， yǔ qì què dài zhe jǐ fēn fěng cì。",
    "grammar": [
     "G7-027"
    ]
@@ -3744,10 +3789,11 @@
    "level": 7,
    "round": 1,
    "id": "L7-375",
-   "text": "贵重资料一旦泄出去，邻国商家亦会获知，只好亡羊补牢。",
-   "pinyin": "guì zhòng zī liào yí dàn xiè chū qù，lín guó shāng jiā yì huì huò zhī，zhǐ hǎo wáng yáng bǔ láo。",
+   "text": "贵重资料一旦泄露出去，邻国商家便会获知，我们只好亡羊补牢。",
+   "pinyin": "guì zhòng zī liào yí dàn xiè lù chū qù， lín guó shāng jiā biàn huì huò zhī， wǒ men zhǐ hǎo wáng yáng bǔ láo。",
    "grammar": [
-    "G7-022"
+    "G7-128",
+    "G7-146"
    ]
   },
   {
@@ -3774,8 +3820,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-378",
-   "text": "销量反弹能削弱顾虑，亦使竞争加剧的矛盾凸显。",
-   "pinyin": "xiāo liàng fǎn tán néng xuē ruò gù lǜ，yì shǐ jìng zhēng jiā jù de máo dùn tū xiǎn。",
+   "text": "销量反弹能削弱顾虑，亦能使竞争加剧的矛盾凸显。",
+   "pinyin": "xiāo liàng fǎn tán néng xuē ruò gù lǜ， yì néng shǐ jìng zhēng jiā jù de máo dùn tū xiǎn。",
    "grammar": [
     "G7-022"
    ]
@@ -3814,8 +3860,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-382",
-   "text": "爷爷索性在山冈上铲土，我在旁边吹笛子，妹妹的辫子随风飘着。",
-   "pinyin": "yé yé suǒ xìng zài shān gāng shàng chǎn tǔ，wǒ zài páng biān chuī dí zi，mèi mèi de biàn zi suí fēng piāo zhe。",
+   "text": "爷爷索性在山冈上铲土，我索性在旁边吹笛子，妹妹的辫子随风飘着。",
+   "pinyin": "yé yé suǒ xìng zài shān gāng shàng chǎn tǔ， wǒ suǒ xìng zài páng biān chuī dí zi， mèi mèi de biàn zi suí fēng piāo zhe。",
    "grammar": [
     "G7-041"
    ]
@@ -3854,8 +3900,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-386",
-   "text": "帖子里晒出崭新的大棚与极为奢侈的排场，回帖寥寥无几。",
-   "pinyin": "tiě zi lǐ shài chū zhǎn xīn de dà péng yǔ jí wéi shē chǐ de pái chǎng，huí tiē liáo liáo wú jǐ。",
+   "text": "帖子里晒出崭新的大棚与极为奢侈的排场，回帖却寥寥无几。",
+   "pinyin": "tiě zi lǐ shài chū zhǎn xīn de dà péng yǔ jí wèi shē chǐ de pái chǎng， huí tiě què liáo liáo wú jǐ。",
    "grammar": [
     "G7-005"
    ]
@@ -3887,7 +3933,8 @@
    "text": "他晋升后遭遇挫折，虽说未曾擅自改规矩，终究没能杜绝浪费。",
    "pinyin": "tā jìn shēng hòu zāo yù cuò zhé，suī shuō wèi céng shàn zì gǎi guī jǔ，zhōng jiū méi néng dù jué làng fèi。",
    "grammar": [
-    "G7-121"
+    "G7-023",
+    "G7-047"
    ]
   },
   {
@@ -3994,9 +4041,10 @@
    "level": 7,
    "round": 1,
    "id": "L7-400",
-   "text": "他的先进事迹登了报，自尊心强的他反倒有些抑郁。",
-   "pinyin": "tā de xiān jìn shì jì dēng le bào，zì zūn xīn qiáng de tā fǎn dào yǒu xiē yì yù。",
+   "text": "他的先进事迹登了报，自尊心很强的他反倒觉得有些不安。",
+   "pinyin": "tā de xiān jìn shì jì dēng le bào， zì zūn xīn hěn qiáng de tā fǎn dào jué de yǒu xiē bù ān。",
    "grammar": [
+    "G7-034",
     "G7-107"
    ]
   },
@@ -4027,7 +4075,7 @@
    "text": "幸亏营救的人来得快，一瞬间撕开车门，把他磕破的膝盖包好了。",
    "pinyin": "xìng kuī yíng jiù de rén lái de kuài，yí shùn jiān sī kāi chē mén，bǎ tā kē pò de xī gài bāo hǎo le。",
    "grammar": [
-    "G7-088"
+    "G7-046"
    ]
   },
   {
@@ -4037,7 +4085,7 @@
    "text": "他怀抱理想来山里教书，那点变化固然不宏伟，却是愚公移山式的好兆头。",
    "pinyin": "tā huái bào lǐ xiǎng lái shān lǐ jiāo shū，nà diǎn biàn huà gù rán bù hóng wěi，què shì yú gōng yí shān shì de hǎo zhào tou。",
    "grammar": [
-    "G7-118"
+    "G7-106"
    ]
   },
   {
@@ -4264,10 +4312,11 @@
    "level": 7,
    "round": 1,
    "id": "L7-427",
-   "text": "废油需炼过才能当燃油，他写稿投稿，文章被人盗用，分明已侵权。",
-   "pinyin": "fèi yóu xū liàn guò cái néng dāng rán yóu，tā xiě gǎo tóu gǎo，wén zhāng bèi rén dào yòng，fēn míng yǐ qīn quán。",
+   "text": "废油炼过才能当燃油，他投稿的文章被人盗用，已经侵权。",
+   "pinyin": "fèi yóu liàn guò cái néng dāng rán yóu， tā tóu gǎo de wén zhāng bèi rén dào yòng， yǐ jīng qīn quán。",
    "grammar": [
-    "G7-035"
+    "G7-128",
+    "G7-146"
    ]
   },
   {
@@ -4364,8 +4413,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-437",
-   "text": "他举锤砸开木箱，幸好找到竖在墙边的绳子，箱底只破了个小窟窿。",
-   "pinyin": "tā jǔ chuí zá kāi mù xiāng，xìng hǎo zhǎo dào shù zài qiáng biān de shéng zi，xiāng dǐ zhǐ pò le gè xiǎo kū lóng。",
+   "text": "他举锤砸开木箱，幸好箱底只破了个小窟窿，还找到了靠在墙边的绳子。",
+   "pinyin": "tā jǔ chuí zá kāi mù xiāng， xìng hǎo xiāng dǐ zhǐ pò le gè xiǎo kū lóng， hái zhǎo dào le kào zài qiáng biān de shéng zi。",
    "grammar": [
     "G7-045"
    ]
@@ -4514,9 +4563,10 @@
    "level": 7,
    "round": 1,
    "id": "L7-452",
-   "text": "媒体披露此案牵涉多宗交易，公众皆一片哗然。",
-   "pinyin": "méi tǐ pī lù cǐ àn qiān shè duō zōng jiāo yì，gōng zhòng jiē yí piàn huá rán。",
+   "text": "媒体披露此案牵涉多宗交易，公众皆为之哗然。",
+   "pinyin": "méi tǐ pī lù cǐ àn qiān shè duō zōng jiāo yì， gōng zhòng jiē wèi zhī huá rán。",
    "grammar": [
+    "G7-056",
     "G7-013"
    ]
   },
@@ -4524,10 +4574,11 @@
    "level": 7,
    "round": 1,
    "id": "L7-453",
-   "text": "元宵节在农历里是个热闹的日子，街上有人表演魔术，孩子亦举着火炬。",
-   "pinyin": "yuán xiāo jié zài nóng lì lǐ shì gè rè nào de rì zi，jiē shàng yǒu rén biǎo yǎn mó shù，hái zi yì jǔ zháo huǒ jù。",
+   "text": "农历的元宵节很热闹，街上有魔术表演，孩子举着火炬。",
+   "pinyin": "nóng lì de yuán xiāo jié hěn rè nao， jiē shàng yǒu mó shù biǎo yǎn， hái zi jǔ zhe huǒ jù。",
    "grammar": [
-    "G7-022"
+    "G7-128",
+    "G7-146"
    ]
   },
   {
@@ -4927,7 +4978,7 @@
    "text": "他把狗拴在树旁，顺便往窝里添了些干草，那棵树已秃得厉害。",
    "pinyin": "tā bǎ gǒu shuān zài shù páng，shùn biàn wǎng wō lǐ tiān le xiē gān cǎo，nà kē shù yǐ tū dé lì hài。",
    "grammar": [
-    "G7-088"
+    "G7-027"
    ]
   },
   {
@@ -5177,7 +5228,8 @@
    "text": "牧场主人细心呵护那群鹅，把饲料倒进筐里，它们就围了过来。",
    "pinyin": "mù chǎng zhǔ rén xì xīn hē hù nà qún é，bǎ sì liào dào jìn kuāng lǐ，tā men jiù wéi le guò lái。",
    "grammar": [
-    "G7-088"
+    "G7-107",
+    "G7-050"
    ]
   },
   {
@@ -5237,7 +5289,7 @@
    "text": "旧机型贬值快，譬如说，与其闲置，不如用积分换取话费。",
    "pinyin": "jiù jī xíng biǎn zhí kuài，pì rú shuō，yǔ qí xián zhì，bù rú yòng jī fēn huàn qǔ huà fèi。",
    "grammar": [
-    "G7-105"
+    "G7-104"
    ]
   },
   {
@@ -5327,7 +5379,7 @@
    "text": "老院子的风貌颇为清静，她一边侍候老人，一边擦着藤椅。",
    "pinyin": "lǎo yuàn zi de fēng mào pǒ wèi qīng jìng，tā yì biān shì hòu lǎo rén，yì biān cā zhe téng yǐ。",
    "grammar": [
-    "G7-091"
+    "G7-008"
    ]
   },
   {
@@ -5424,8 +5476,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-543",
-   "text": "社区为病童募捐，他心善，众人皆愿回馈社会，没人袖手旁观。",
-   "pinyin": "shè qū wèi bìng tóng mù juān，tā xīn shàn，zhòng rén jiē yuàn huí kuì shè huì，méi rén xiù shǒu páng guān。",
+   "text": "社区为病童募捐，大家心善，众人皆愿回馈社会，没人袖手旁观。",
+   "pinyin": "shè qū wèi bìng tóng mù juān， dà jiā xīn shàn， zhòng rén jiē yuàn huí kuì shè huì， méi rén xiù shǒu páng guān。",
    "grammar": [
     "G7-013"
    ]
@@ -5717,7 +5769,7 @@
    "text": "她委婉地吩咐下去，勿再刁难或吓唬新来的人。",
    "pinyin": "tā wěi wǎn dì fēn fù xià qù，wù zài diāo nàn huò xià hǔ xīn lái de rén。",
    "grammar": [
-    "G7-102"
+    "G7-024"
    ]
   },
   {
@@ -6577,7 +6629,8 @@
    "text": "他虽说不是亲生，对老人却极孝顺，忙得瘫在椅上，脸被晒得火辣辣。",
    "pinyin": "tā suī shuō bú shì qīn shēng，duì lǎo rén què jí xiào shùn，máng dé tān zài yǐ shàng，liǎn bèi shài dé huǒ là là。",
    "grammar": [
-    "G7-121"
+    "G7-128",
+    "G7-146"
    ]
   },
   {
@@ -6694,10 +6747,12 @@
    "level": 7,
    "round": 1,
    "id": "L7-670",
-   "text": "他须尽早去城里求医，医生会诊后皆排除霍乱。",
-   "pinyin": "tā xū jǐn zǎo qù chéng lǐ qiú yī，yī shēng huì zhěn hòu jiē pái chú huò luàn。",
+   "text": "他须尽早进城求医，乡村医生会诊之后，皆已排除霍乱的可能。",
+   "pinyin": "tā xū jǐn zǎo jìn chéng qiú yī， xiāng cūn yī shēng huì zhěn zhī hòu， jiē yǐ pái chú huò luàn de kě néng。",
    "grammar": [
-    "G7-006"
+    "G7-006",
+    "G7-056",
+    "G7-013"
    ]
   },
   {
@@ -6847,17 +6902,18 @@
    "text": "他精通木工，即便屡遭失败，仍然十分执着，反复琢磨要领。",
    "pinyin": "tā jīng tōng mù gōng，jí biàn lǚ zāo shī bài，réng rán shí fēn zhí zhuó，fǎn fù zhuó mó yào lǐng。",
    "grammar": [
-    "G7-120"
+    "G7-016"
    ]
   },
   {
    "level": 7,
    "round": 1,
    "id": "L7-686",
-   "text": "这起虐待案件曝光后，外人便没了可乘之机，裁决终究让受害者安心。",
-   "pinyin": "zhè qǐ nüè dài àn jiàn bào guāng hòu，wài rén biàn méi le kě chéng zhī jī，cái jué zhōng jiū ràng shòu hài zhě ān xīn。",
+   "text": "这起虐待案件曝光后，坏人便没了可乘之机，裁决终究让受害者安心。",
+   "pinyin": "zhè qǐ nüè dài àn jiàn bào guāng hòu， huài rén biàn méi le kě chéng zhī jī， cái jué zhōng jiū ràng shòu hài zhě ān xīn。",
    "grammar": [
-    "G7-056"
+    "G7-056",
+    "G7-047"
    ]
   },
   {
@@ -6917,7 +6973,7 @@
    "text": "新靶子刚成型，他打枪时手不停摇摆，夺魁的把握越发小了。",
    "pinyin": "xīn bǎ zi gāng chéng xíng，tā dǎ qiāng shí shǒu bù tíng yáo bǎi，duó kuí de bǎ wò yuè fā xiǎo le。",
    "grammar": [
-    "G7-088"
+    "G7-011"
    ]
   },
   {
@@ -7094,10 +7150,11 @@
    "level": 7,
    "round": 1,
    "id": "L7-710",
-   "text": "游客一一缴费，景区的门票需提前预定。",
-   "pinyin": "yóu kè yì yì jiǎo fèi，jǐng qū de mén piào xū tí qián yù dìng。",
+   "text": "景区的门票需提前预定，于是游客一一缴费。",
+   "pinyin": "jǐng qū de mén piào xū tí qián yù dìng， yú shì yóu kè yí yì jiǎo fèi。",
    "grammar": [
-    "G7-001"
+    "G7-001",
+    "G7-147"
    ]
   },
   {
@@ -7267,17 +7324,17 @@
    "text": "有人倒卖车票，甚至盗取货物、霸占摊位，把好端端的市场瓜分了。",
    "pinyin": "yǒu rén dǎo mài chē piào，shèn zhì dào qǔ huò wù、bà zhàn tān wèi，bǎ hǎo duān duān de shì chǎng guā fēn le。",
    "grammar": [
-    "G7-088"
+    "G7-107"
    ]
   },
   {
    "level": 7,
    "round": 1,
    "id": "L7-728",
-   "text": "现成的橡胶垫做工比不上手工的，螺丝松了自行拧紧就好，何必废掉。",
-   "pinyin": "xiàn chéng de xiàng jiāo diàn zuò gōng bǐ bú shàng shǒu gōng de，luó sī sōng le zì xíng nǐng jǐn jiù hǎo，hé bì fèi diào。",
+   "text": "现成的橡胶垫比不上手工的，螺丝松了自行拧紧就好。",
+   "pinyin": "xiàn chéng de xiàng jiāo diàn bǐ bú shàng shǒu gōng de， luó sī sōng le zì xíng nǐng jǐn jiù hǎo。",
    "grammar": [
-    "G7-129"
+    "G7-050"
    ]
   },
   {
@@ -8834,8 +8891,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-884",
-   "text": "他满怀歉意拜见老师，举止颇为合乎礼仪，却不提那个外号。",
-   "pinyin": "tā mǎn huái qiàn yì bài jiàn lǎo shī，jǔ zhǐ pǒ wèi hé hū lǐ yí，què bù tí nà ge wài hào。",
+   "text": "他满怀歉意拜见老师，举止颇为合乎礼仪，绝口不提那个外号。",
+   "pinyin": "tā mǎn huái qiàn yì bài jiàn lǎo shī， jǔ zhǐ pǒ wèi hé hū lǐ yí， jué kǒu bù tí nà gè wài hào。",
    "grammar": [
     "G7-008"
    ]
@@ -8857,7 +8914,7 @@
    "text": "他凭借灵活的手腕把厂子做大，终究成了行业巨人，行事却很稳妥。",
    "pinyin": "tā píng jiè líng huó de shǒu wàn bǎ chǎng zi zuò dà，zhōng jiū chéng le háng yè jù rén，xíng shì què hěn wěn tuǒ。",
    "grammar": [
-    "G7-088"
+    "G7-047"
    ]
   },
   {
@@ -8964,10 +9021,10 @@
    "level": 7,
    "round": 1,
    "id": "L7-897",
-   "text": "她外貌清秀，却在异性面前颇为自卑，家人越发宠爱她。",
-   "pinyin": "tā wài mào qīng xiù，què zài yì xìng miàn qián pǒ wèi zì bēi，jiā rén yuè fā chǒng ài tā。",
+   "text": "她外貌清秀，家人颇为宠爱她，但却在异性面前颇为自卑。",
+   "pinyin": "tā wài mào qīng xiù， jiā rén pǒ wèi chǒng ài tā， dàn què zài yì xìng miàn qián pǒ wèi zì bēi。",
    "grammar": [
-    "G7-011"
+    "G7-008"
    ]
   },
   {
@@ -9084,8 +9141,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-909",
-   "text": "村里养的牲畜皆由老人照看。",
-   "pinyin": "cūn lǐ yǎng de shēng chù jiē yóu lǎo rén zhào kàn。",
+   "text": "村里的牲畜皆由老人照看，年轻人外出务工。",
+   "pinyin": "cūn lǐ de shēng chù jiē yóu lǎo rén zhào kàn， nián qīng rén wài chū wù gōng。",
    "grammar": [
     "G7-013"
    ]
@@ -9194,10 +9251,11 @@
    "level": 7,
    "round": 1,
    "id": "L7-920",
-   "text": "义工亦帮忙搬来梯子，他雇人修好屋顶的口子，这份情意比金子还重。",
-   "pinyin": "yì gōng yì bāng máng bān lái tī zi，tā gù rén xiū hǎo wū dǐng de kǒu zi，zhè fèn qíng yì bǐ jīn zi hái zhòng。",
+   "text": "义工亦帮忙搬来梯子，他又雇人修补屋顶的破洞，众人这份情意比金子还重。",
+   "pinyin": "yì gōng yì bāng máng bān lái tī zi， tā yòu gù rén xiū bǔ wū dǐng de pò dòng， zhòng rén zhè fèn qíng yì bǐ jīn zi hái zhòng。",
    "grammar": [
-    "G7-022"
+    "G7-022",
+    "G7-147"
    ]
   },
   {
@@ -9214,10 +9272,11 @@
    "level": 7,
    "round": 1,
    "id": "L7-922",
-   "text": "他成天在街边修鞋谋生，日子虽说平淡缓慢，他说话的腔却透着满足。",
-   "pinyin": "tā chéng tiān zài jiē biān xiū xié móu shēng，rì zi suī shuō píng dàn huǎn màn，tā shuō huà de qiāng què tòu zhe mǎn zú。",
+   "text": "他成天在街边修鞋谋生，日子虽说平淡，话语间却透着满足。",
+   "pinyin": "tā chéng tiān zài jiē biān xiū xié móu shēng， rì zi suī shuō píng dàn， huà yǔ jiān què tòu zhe mǎn zú。",
    "grammar": [
-    "G7-121"
+    "G7-128",
+    "G7-146"
    ]
   },
   {
@@ -9234,10 +9293,12 @@
    "level": 7,
    "round": 1,
    "id": "L7-924",
-   "text": "他尝到甜头后，一时的大意加重了损失，以致董事会通过决议让他离职。",
-   "pinyin": "tā cháng dào tián tóu hòu，yì shí de dà yì jiā zhòng le sǔn shī，yǐ zhì dǒng shì huì tōng guò jué yì ràng tā lí zhí。",
+   "text": "他尝到甜头之后渐渐松懈，一时大意造成重大损失，以致董事会决议让他离职。",
+   "pinyin": "tā cháng dào tián tóu zhī hòu jiàn jiàn sōng xiè， yì shí dà yì zào chéng zhòng dà sǔn shī， yǐ zhì dǒng shì huì jué yì ràng tā lí zhí。",
    "grammar": [
-    "G7-115"
+    "G7-115",
+    "G7-123",
+    "G7-056"
    ]
   },
   {
@@ -9264,8 +9325,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-927",
-   "text": "投身这个行业多年，他资历不浅，仍需接受突击审核。",
-   "pinyin": "tóu shēn zhè ge háng yè duō nián，tā zī lì bù qiǎn，réng xū jiē shòu tū jī shěn hé。",
+   "text": "他投身这个行业多年，资历不浅，可按规定仍需接受突击审核。",
+   "pinyin": "tā tóu shēn zhè gè xíng yè duō nián， zī lì bù qiǎn， kě àn guī dìng réng xū jiē shòu tū jī shěn hé。",
    "grammar": [
     "G7-001"
    ]
@@ -9274,10 +9335,12 @@
    "level": 7,
    "round": 1,
    "id": "L7-928",
-   "text": "往常他身体硬朗，如今有了伤残，幸亏救护车到得快，家人照料也周到。",
-   "pinyin": "wǎng cháng tā shēn tǐ yìng lǎng，rú jīn yǒu le shāng cán，xìng kuī jiù hù chē dào dé kuài，jiā rén zhào liào yě zhōu dào。",
+   "text": "往常他身体硬朗，不料意外落下伤残；幸亏救护车赶到及时，家人照料也十分周到。",
+   "pinyin": "wǎng cháng tā shēn tǐ yìng lǎng， bú liào yì wài luò xià shāng cán； xìng kuī jiù hù chē gǎn dào jí shí， jiā rén zhào liào yě shí fēn zhōu dào。",
    "grammar": [
-    "G7-046"
+    "G7-046",
+    "G7-054",
+    "G7-147"
    ]
   },
   {
@@ -9314,9 +9377,10 @@
    "level": 7,
    "round": 1,
    "id": "L7-932",
-   "text": "测绘的基准倘若偏差过大，桥身便难以对称，桥面倒还坚实。",
-   "pinyin": "cè huì de jī zhǔn tǎng ruò piān chā guò dà，qiáo shēn biàn nán yǐ duì chèn，qiáo miàn dào hái jiān shí。",
+   "text": "测绘的基准倘若偏差过大，桥身便难以对称，好在桥面还算坚实。",
+   "pinyin": "cè huì de jī zhǔn tǎng ruò piān chà guo dà， qiáo shēn biàn nán yǐ duì chēng， hǎo zài qiáo miàn hái suàn jiān shí。",
    "grammar": [
+    "G7-037",
     "G7-108"
    ]
   },
@@ -9404,10 +9468,11 @@
    "level": 7,
    "round": 1,
    "id": "L7-941",
-   "text": "那位巨星一出场，旋律极为动人，观众纷纷助威，乐队伴奏反倒轻了。",
-   "pinyin": "nà wèi jù xīng yì chū chǎng，xuán lǜ jí wéi dòng rén，guān zhòng fēn fēn zhù wēi，yuè duì bàn zòu fǎn dào qīng le。",
+   "text": "那位巨星一登场，旋律十分动人，观众纷纷欢呼助威，乐队的伴奏声反倒显得微弱了。",
+   "pinyin": "nà wèi jù xīng yì dēng chǎng， xuán lǜ shí fēn dòng rén， guān zhòng fēn fēn huān hū zhù wēi， lè duì de bàn zòu shēng fǎn dào xiǎn de wēi ruò le。",
    "grammar": [
-    "G7-034"
+    "G7-034",
+    "G7-107"
    ]
   },
   {
@@ -9424,8 +9489,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-943",
-   "text": "继母当面认错，他自尊受了伤，终究还是宽恕了她，想把这份情分挽回。",
-   "pinyin": "jì mǔ dāng miàn rèn cuò，tā zì zūn shòu le shāng，zhōng jiū hái shì kuān shù le tā，xiǎng bǎ zhè fèn qíng fēn wǎn huí。",
+   "text": "继母当面认错，他自尊受了伤，但终究还是宽恕了她，想把这份情分挽回。",
+   "pinyin": "jì mǔ dāng miàn rèn cuò， tā zì zūn shòu le shāng， dàn zhōng jiū hái shì kuān shù le tā， xiǎng bǎ zhè fèn qíng fēn wǎn huí。",
    "grammar": [
     "G7-047"
    ]
@@ -9434,8 +9499,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-944",
-   "text": "说白了，世上没有无敌的本事，承认自己无能，透过苦练必定有长进。",
-   "pinyin": "shuō bái le，shì shàng méi yǒu wú dí de běn shì，chéng rèn zì jǐ wú néng，tòu guò kǔ liàn bì dìng yǒu zhǎng jìn。",
+   "text": "说白了，世上没有无敌的本事，承认自己无能，通过苦练必定有长进。",
+   "pinyin": "shuō bái le， shì shàng méi yǒu wú dí de běn shì， chéng rèn zì jǐ wú néng， tōng guo kǔ liàn bì dìng yǒu zhǎng jìn。",
    "grammar": [
     "G7-029"
    ]
@@ -9484,8 +9549,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-949",
-   "text": "橡皮掉进桌面的槽里，他索性拿笔去蹭，人却一动不动。",
-   "pinyin": "xiàng pí diào jìn zhuō miàn de cáo lǐ，tā suǒ xìng ná bǐ qù cèng，rén què yí dòng bú dòng。",
+   "text": "橡皮掉进桌面的槽里，他索性拿笔去拨弄，自己却坐在原地一动不动。",
+   "pinyin": "xiàng pí diào jìn zhuō miàn de cáo lǐ， tā suǒ xìng ná bǐ qù bō nòng， zì jǐ què zuò zài yuán de yí dòng bú dòng。",
    "grammar": [
     "G7-041"
    ]
@@ -9544,18 +9609,20 @@
    "level": 7,
    "round": 1,
    "id": "L7-955",
-   "text": "即便是普通人，被微弱的响动惊得抬头后，也想找人说几句宣泄。",
-   "pinyin": "jí biàn shì pǔ tōng rén，bèi wēi ruò de xiǎng dòng jīng dé tái tóu hòu，yě xiǎng zhǎo rén shuō jǐ jù xuān xiè。",
+   "text": "即便是普通人，被细微的声响惊动、抬头查看之后，心里不安，也想找人说几句宣泄情绪。",
+   "pinyin": "jí biàn shì pǔ tōng rén， bèi xì wēi de shēng xiǎng jīng dòng、 tái tóu chá kàn zhī hòu， xīn lǐ bù ān， yě xiǎng zhǎo rén shuō jǐ jù xuān xiè qíng xù。",
    "grammar": [
-    "G7-120"
+    "G7-016",
+    "G7-056",
+    "G7-147"
    ]
   },
   {
    "level": 7,
    "round": 1,
    "id": "L7-956",
-   "text": "读科普书需慢些，照明和功率的道理不难懂，也能改变认知。",
-   "pinyin": "dú kē pǔ shū xū màn xiē，zhào míng hé gōng lǜ de dào lǐ bù nán dǒng，yě néng gǎi biàn rèn zhī。",
+   "text": "读科普书需慢慢读，照明和功率的道理不难懂，也能更新认知。",
+   "pinyin": "dú kē pǔ shū xū màn màn dú， zhào míng hé gōng lǜ de dào lǐ bù nán dǒng， yě néng gèng xīn rèn zhī。",
    "grammar": [
     "G7-001"
    ]
@@ -9564,8 +9631,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-957",
-   "text": "起草方案前，他必定把要点钉在墙上，请老同事把关。",
-   "pinyin": "qǐ cǎo fāng àn qián，tā bì dìng bǎ yào diǎn dīng zài qiáng shàng，qǐng lǎo tóng shì bǎ guān。",
+   "text": "起草方案前，他必定把要点整理在纸上，请老同事把关。",
+   "pinyin": "qǐ cǎo fāng àn qián， tā bì dìng bǎ yào diǎn zhěng lǐ zài zhǐ shàng， qǐng lǎo tóng shì bǎ guān。",
    "grammar": [
     "G7-029"
    ]
@@ -9694,10 +9761,11 @@
    "level": 7,
    "round": 1,
    "id": "L7-970",
-   "text": "纪录片力求朴实，导向极为明确，主题曲由他谱成，他却从不张扬。",
-   "pinyin": "jì lù piàn lì qiú pǔ shí，dǎo xiàng jí wéi míng què，zhǔ tí qū yóu tā pǔ chéng，tā què cóng bù zhāng yáng。",
+   "text": "这部纪录片力求风格朴实、导向鲜明，主题曲正是由他谱写，可他本人却从不张扬。",
+   "pinyin": "zhè bù jì lù piàn lì qiú fēng gé piáo shí、 dǎo xiàng xiān míng， zhǔ tí qū zhèng shì yóu tā pǔ xiě， kě tā běn rén què cóng bù zhāng yáng。",
    "grammar": [
-    "G7-005"
+    "G7-128",
+    "G7-146"
    ]
   },
   {
@@ -9754,10 +9822,12 @@
    "level": 7,
    "round": 1,
    "id": "L7-976",
-   "text": "他实事求是地梳理这套学说，纲领颇为清楚，命题也不算新奇。",
-   "pinyin": "tā shí shì qiú shì dì shū lǐ zhè tào xué shuō，gāng lǐng pǒ wèi qīng chǔ，mìng tí yě bú suàn xīn qí。",
+   "text": "他实事求是地梳理这套学说，纲领颇为清楚，但命题倒也不算新奇。",
+   "pinyin": "tā shí shì qiú shì de shū lǐ zhè tào xué shuō， gāng lǐng pǒ wèi qīng chǔ， dàn mìng tí dào yě bú suàn xīn qí。",
    "grammar": [
-    "G7-008"
+    "G7-107",
+    "G7-008",
+    "G7-147"
    ]
   },
   {
@@ -9784,10 +9854,11 @@
    "level": 7,
    "round": 1,
    "id": "L7-979",
-   "text": "这个乐园档次不低，管理反倒宽松，游客乱扔杂物司空见惯。",
-   "pinyin": "zhè ge lè yuán dàng cì bù dī，guǎn lǐ fǎn dào kuān sōng，yóu kè luàn rēng zá wù sī kōng jiàn guàn。",
+   "text": "这个乐园档次不低，管理反倒宽松，游客随手乱扔杂物的现象司空见惯。",
+   "pinyin": "zhè gè lè yuán dàng cì bù dī， guǎn lǐ fǎn dào kuān sōng， yóu kè suí shǒu luàn rēng zá wù de xiàn xiàng sī kōng jiàn guàn。",
    "grammar": [
-    "G7-034"
+    "G7-034",
+    "G7-107"
    ]
   },
   {
@@ -9937,7 +10008,8 @@
    "text": "他凭巧妙的招数与对手周旋，虽说车速不占优，名次却没垫底。",
    "pinyin": "tā píng qiǎo miào de zhāo shù yǔ duì shǒu zhōu xuán，suī shuō chē sù bú zhàn yōu，míng cì què méi diàn dǐ。",
    "grammar": [
-    "G7-121"
+    "G7-128",
+    "G7-146"
    ]
   },
   {
@@ -9974,10 +10046,12 @@
    "level": 7,
    "round": 1,
    "id": "L7-998",
-   "text": "他转学后，学校聘了一位老师着重辅导，成绩反倒不如从前，难以相提并论。",
-   "pinyin": "tā zhuǎn xué hòu，xué xiào pìn le yí wèi lǎo shī zhuó zhòng fǔ dǎo，chéng jì fǎn dào bù rú cóng qián，nán yǐ xiāng tí bìng lùn。",
+   "text": "他转学后，学校聘了一位老师着重辅导，成绩反倒不如从前，难以和之前相提并论。",
+   "pinyin": "tā zhuǎn xué hòu， xué xiào pìn le yí wèi lǎo shī zhe zhòng fǔ dǎo， chéng jì fǎn dào bù rú cóng qián， nán yǐ hé zhī qián xiāng tí bìng lùn。",
    "grammar": [
-    "G7-034"
+    "G7-034",
+    "G7-107",
+    "G7-056"
    ]
   },
   {
@@ -10567,7 +10641,7 @@
    "text": "这段文字与其说在评判作品，不如说在解读每个段落背后的用意。",
    "pinyin": "zhè duàn wén zì yǔ qí shuō zài píng pàn zuò pǐn，bù rú shuō zài jiě dú měi gè duàn luò bèi hòu de yòng yì。",
    "grammar": [
-    "G7-105"
+    "G7-104"
    ]
   },
   {
@@ -10757,7 +10831,8 @@
    "text": "导师向来以身作则，给几位精英演示操作步骤。",
    "pinyin": "dǎo shī xiàng lái yǐ shēn zuò zé，gěi jǐ wèi jīng yīng yǎn shì cāo zuò bù zhòu。",
    "grammar": [
-    "G7-106"
+    "G7-004",
+    "G7-019"
    ]
   },
   {
@@ -10894,10 +10969,12 @@
    "level": 7,
    "round": 1,
    "id": "L7-1090",
-   "text": "那位上司当着大家命他重做报表，又使唤他倒水，他颇为难堪。",
-   "pinyin": "nà wèi shàng sī dāng zhe dà jiā mìng tā zhòng zuò bào biǎo，yòu shǐ huàn tā dào shuǐ，tā pǒ wéi nán kān。",
+   "text": "那位上司当着大家命令他重做报表，又使唤他倒水，他颇为难堪。",
+   "pinyin": "nà wèi shàng sī dāng zhe dà jiā mìng lìng tā zhòng zuò bào biǎo， yòu shǐ huàn tā dào shuǐ， tā pǒ wèi nán kān。",
    "grammar": [
-    "G7-049"
+    "G7-049",
+    "G7-107",
+    "G7-008"
    ]
   },
   {
@@ -11207,7 +11284,7 @@
    "text": "虽说这两个贵族家庭有不少共性，后来终究分化解体。",
    "pinyin": "suī shuō zhè liǎng gè guì zú jiā tíng yǒu bù shǎo gòng xìng，hòu lái zhōng jiū fēn huà jiě tǐ。",
    "grammar": [
-    "G7-121"
+    "G7-047"
    ]
   },
   {
@@ -11227,7 +11304,8 @@
    "text": "他索性捧起茶杯，扶着门上的把手迈出几步，又绕了一圈。",
    "pinyin": "tā suǒ xìng pěng qǐ chá bēi，fú zhe mén shàng de bǎ shǒu mài chū jǐ bù，yòu rào le yì quān。",
    "grammar": [
-    "G7-088"
+    "G7-041",
+    "G7-147"
    ]
   },
   {
@@ -11277,7 +11355,7 @@
    "text": "他性子固然固执，遇上难处却从不畏缩，终究对得起大家的信任。",
    "pinyin": "tā xìng zi gù rán gù zhí，yù shàng nán chǔ què cóng bú wèi suō，zhōng jiū duì de qǐ dà jiā de xìn rèn。",
    "grammar": [
-    "G7-118"
+    "G7-047"
    ]
   },
   {
@@ -11437,7 +11515,8 @@
    "text": "按惯例，违约的行为皆须查处，这是行业内的准则。",
    "pinyin": "àn guàn lì，wéi yuē de xíng wéi jiē xū chá chǔ，zhè shì háng yè nèi de zhǔn zé。",
    "grammar": [
-    "G7-106"
+    "G7-004",
+    "G7-013"
    ]
   },
   {
@@ -11747,7 +11826,7 @@
    "text": "父亲留下的遗愿是开一家小店，他索性豁出去，把全部财力投了进去。",
    "pinyin": "fù qīn liú xià de yí yuàn shì kāi yì jiā xiǎo diàn，tā suǒ xìng huō chū qù，bǎ quán bù cái lì tóu le jìn qù。",
    "grammar": [
-    "G7-088"
+    "G7-041"
    ]
   },
   {
@@ -11767,7 +11846,9 @@
    "text": "桥基不稳固就该填补裂缝，何必硬跟风雨作对？",
    "pinyin": "qiáo jī bù wěn gù jiù gāi tián bǔ liè fèng，hé bì yìng gēn fēng yǔ zuò duì？",
    "grammar": [
-    "G7-129"
+    "G7-031",
+    "G7-002",
+    "G7-003"
    ]
   },
   {
@@ -11784,10 +11865,11 @@
    "level": 7,
    "round": 1,
    "id": "L7-1179",
-   "text": "这篇小说的构思颇巧，字迹工整，好在编辑舍不得删一个字。",
-   "pinyin": "zhè piān xiǎo shuō de gòu sī pǒ qiǎo，zì jì gōng zhěng，hǎo zài biān jí shě bù dé shān yí gè zì。",
+   "text": "这篇小说构思颇为巧妙，只是篇幅偏长，好在文稿字迹工整，编辑舍不得删改一字。",
+   "pinyin": "zhè piān xiǎo shuō gòu sī pǒ wèi qiǎo miào， zhǐ shì piān fú piān zhǎng， hǎo zài wén gǎo zì jì gōng zhěng， biān jí shě bù de shān gǎi yí zì。",
    "grammar": [
-    "G7-037"
+    "G7-037",
+    "G7-008"
    ]
   },
   {
@@ -12199,10 +12281,11 @@
    "level": 7,
    "round": 1,
    "id": "L7-1221",
-   "text": "他所属的球队发了戒指，折合市价不低，他频频用手势劝队友戒烟。",
-   "pinyin": "tā suǒ shǔ de qiú duì fā le jiè zhǐ，zhé hé shì jià bù dī，tā pín pín yòng shǒu shì quàn duì yǒu jiè yān。",
+   "text": "他所属的球队发了戒指，折合市价不低，他用手势劝队友戒烟。",
+   "pinyin": "tā suǒ shǔ de qiú duì fā le jiè zhǐ， zhé hé shì jià bù dī， tā yòng shǒu shì quàn duì yǒu jiè yān。",
    "grammar": [
-    "G7-020"
+    "G7-128",
+    "G7-146"
    ]
   },
   {
@@ -12232,7 +12315,7 @@
    "text": "虽说木匠把木偶排成曲线，摆得杂乱无章，他讲得却有声有色。",
    "pinyin": "suī shuō mù jiàng bǎ mù ǒu pái chéng qū xiàn，bǎi dé zá luàn wú zhāng，tā jiǎng dé què yǒu shēng yǒu sè。",
    "grammar": [
-    "G7-121"
+    "G7-088"
    ]
   },
   {
@@ -12242,7 +12325,8 @@
    "text": "本着助人的本意，他做事本分，固然有意帮忙，方法却有待改进。",
    "pinyin": "běn zhe zhù rén de běn yì，tā zuò shì běn fèn，gù rán yǒu yì bāng máng，fāng fǎ què yǒu dài gǎi jìn。",
    "grammar": [
-    "G7-118"
+    "G7-128",
+    "G7-146"
    ]
   },
   {
@@ -12332,7 +12416,7 @@
    "text": "评论员说，这家公司虽说已荣获许可证，评审却仍未评定。",
    "pinyin": "píng lùn yuán shuō，zhè jiā gōng sī suī shuō yǐ róng huò xǔ kě zhèng，píng shěn què réng wèi píng dìng。",
    "grammar": [
-    "G7-121"
+    "G7-023"
    ]
   },
   {
@@ -12452,7 +12536,8 @@
    "text": "纵然风向不顺，他驾船逆流而上，逢着浪便减速，按时赴了约。",
    "pinyin": "zòng rán fēng xiàng bú shùn，tā jià chuán nì liú ér shàng，féng zhe làng biàn jiǎn sù，àn shí fù le yuē。",
    "grammar": [
-    "G7-122"
+    "G7-128",
+    "G7-146"
    ]
   },
   {
@@ -12752,7 +12837,8 @@
    "text": "人工智能已能模仿人体，却终究无法真正催眠或令其休眠。",
    "pinyin": "rén gōng zhì néng yǐ néng mó fǎng rén tǐ，què zhōng jiū wú fǎ zhēn zhèng cuī mián huò lìng qí xiū mián。",
    "grammar": [
-    "G7-102"
+    "G7-106",
+    "G7-047"
    ]
   },
   {
@@ -12762,7 +12848,8 @@
    "text": "虽说外敌侵略，众人却众志成城，元首还派出使者交涉。",
    "pinyin": "suī shuō wài dí qīn lüè，zhòng rén què zhòng zhì chéng chéng，yuán shǒu hái pài chū shǐ zhě jiāo shè。",
    "grammar": [
-    "G7-121"
+    "G7-128",
+    "G7-146"
    ]
   },
   {
@@ -12999,10 +13086,10 @@
    "level": 7,
    "round": 1,
    "id": "L7-1301",
-   "text": "即便那个半岛挤满千军万马，景色千变万化，仍是散心的去处。",
-   "pinyin": "jí biàn nà ge bàn dǎo jǐ mǎn qiān jūn wàn mǎ，jǐng sè qiān biàn wàn huà，réng shì sàn xīn de qù chù。",
+   "text": "即便那个半岛曾经驻扎着千军万马，景色千变万化，如今仍是散心的好去处。",
+   "pinyin": "jí biàn nà gè bàn dǎo céng jīng zhù zhā zhe qiān jūn wàn mǎ， jǐng sè qiān biàn wàn huà， rú jīn réng shì sàn xīn de hǎo qù chù。",
    "grammar": [
-    "G7-120"
+    "G7-016"
    ]
   },
   {
@@ -13082,7 +13169,8 @@
    "text": "他口才固然好，口令却喊错，整天吃喝玩乐，迟早会吃亏。",
    "pinyin": "tā kǒu cái gù rán hǎo，kǒu lìng què hǎn cuò，zhěng tiān chī hē wán lè，chí zǎo huì chī kuī。",
    "grammar": [
-    "G7-118"
+    "G7-128",
+    "G7-146"
    ]
   },
   {
@@ -13099,10 +13187,11 @@
    "level": 7,
    "round": 1,
    "id": "L7-1311",
-   "text": "基于大家的同舟共济，士气高涨，外援到位，公司实现增收。",
-   "pinyin": "jī yú dà jiā de tóng zhōu gòng jì，shì qì gāo zhǎng，wài yuán dào wèi，gōng sī shí xiàn zēng shōu。",
+   "text": "基于大家同舟共济的努力，团队士气高涨，又有外援到位支持，公司实现增收。",
+   "pinyin": "jī yú dà jiā tóng zhōu gòng jì de nǔ lì， tuán duì shì qì gāo zhǎng， yòu yǒu wài yuán dào wèi zhī chí， gōng sī shí xiàn zēng shōu。",
    "grammar": [
-    "G7-052"
+    "G7-052",
+    "G7-147"
    ]
   },
   {
@@ -13182,17 +13271,17 @@
    "text": "这笔大宗买卖必定要签契约，还得动用一大笔钱，他把存折都取空了。",
    "pinyin": "zhè bǐ dà zōng mǎi mài bì dìng yào qiān qì yuē，hái dé dòng yòng yí dà bǐ qián，tā bǎ cún zhé dōu qǔ kōng le。",
    "grammar": [
-    "G7-088"
+    "G7-029"
    ]
   },
   {
    "level": 7,
    "round": 1,
    "id": "L7-1320",
-   "text": "球队虽说失利，队员们仍奋力拼到终场，奖杯和奖牌终究没拿到。",
-   "pinyin": "qiú duì suī shuō shī lì，duì yuán men réng fèn lì pīn dào zhōng chǎng，jiǎng bēi hé jiǎng pái zhōng jiū méi ná dào。",
+   "text": "球队虽说失利，队员们仍奋力拼到终场，但奖杯和奖牌终究没拿到。",
+   "pinyin": "qiú duì suī shuō shī lì， duì yuán men réng fèn lì pīn dào zhōng chǎng， dàn jiǎng bēi hé jiǎng pái zhōng jiū méi ná dào。",
    "grammar": [
-    "G7-121"
+    "G7-047"
    ]
   },
   {
@@ -13459,10 +13548,12 @@
    "level": 7,
    "round": 1,
    "id": "L7-1347",
-   "text": "幸好庄园地势得天独厚，才在暴雨中幸免，雨后的幻影也散了。",
-   "pinyin": "xìng hǎo zhuāng yuán dì shì dé tiān dú hòu，cái zài bào yǔ zhōng xìng miǎn，yǔ hòu de huàn yǐng yě sàn le。",
+   "text": "幸好庄园地势得天独厚，才在暴雨中幸免于涝，雨后那层水雾幻影也随之消散了。",
+   "pinyin": "xìng hǎo zhuāng yuán de shì de tiān dú hòu， cái zài bào yǔ zhōng xìng miǎn yú lào， yǔ hòu nà céng shuǐ wù huàn yǐng yě suí zhī xiāo sàn le。",
    "grammar": [
-    "G7-045"
+    "G7-045",
+    "G7-056",
+    "G7-147"
    ]
   },
   {
@@ -13479,8 +13570,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-1349",
-   "text": "他向来把勤俭当作座右铭，废寝忘食地分拣废品，从不说废话。",
-   "pinyin": "tā xiàng lái bǎ qín jiǎn dàng zuò zuò yòu míng，fèi qǐn wàng shí dì fēn jiǎn fèi pǐn，cóng bù shuō fèi huà。",
+   "text": "他向来把勤俭当作座右铭，为整理回收物资废寝忘食，埋头分拣废品，从不说废话。",
+   "pinyin": "tā xiàng lái bǎ qín jiǎn dāng zuò zuò yòu míng， wèi zhěng lǐ huí shōu wù zī fèi qǐn wàng shí， mái tóu fēn jiǎn fèi pǐn， cóng bù shuō fèi huà。",
    "grammar": [
     "G7-019"
    ]
@@ -13599,10 +13690,11 @@
    "level": 7,
    "round": 1,
    "id": "L7-1361",
-   "text": "孩子对恐龙的恐惧皆已散去，恐吓他的同学也放下了旧日恩怨。",
-   "pinyin": "hái zi duì kǒng lóng de kǒng jù jiē yǐ sàn qù，kǒng hè tā de tóng xué yě fàng xià le jiù rì ēn yuàn。",
+   "text": "孩子对恐龙的恐惧早已消散，之前恐吓过他的同学，也和他放下了旧日恩怨。",
+   "pinyin": "hái zi duì kǒng lóng de kǒng jù zǎo yǐ xiāo sàn， zhī qián kǒng xià guo tā de tóng xué， yě hé tā fàng xià le jiù rì ēn yuàn。",
    "grammar": [
-    "G7-013"
+    "G7-056",
+    "G7-147"
    ]
   },
   {
@@ -13629,8 +13721,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-1364",
-   "text": "这对情侣情愿在小城开家茶馆，基于共同的怀旧情结与雅致情调。",
-   "pinyin": "zhè duì qíng lǚ qíng yuàn zài xiǎo chéng kāi jiā chá guǎn，jī yú gòng tóng de huái jiù qíng jié yǔ yǎ zhì qíng diào。",
+   "text": "基于共同的怀旧情结与雅致情调，这对情侣情愿在小城开家茶馆。",
+   "pinyin": "jī yú gòng tóng de huái jiù qíng jié yǔ yǎ zhì qíng diào， zhè duì qíng lǚ qíng yuàn zài xiǎo chéng kāi jiā chá guǎn。",
    "grammar": [
     "G7-052"
    ]
@@ -13682,7 +13774,7 @@
    "text": "年轻人成群结队去城里学艺，固然盼着成才成家，但对陌生人仍存戒备。",
    "pinyin": "nián qīng rén chéng qún jié duì qù chéng lǐ xué yì，gù rán pàn zhe chéng cái chéng jiā，dàn duì mò shēng rén réng cún jiè bèi。",
    "grammar": [
-    "G7-118"
+    "G7-119"
    ]
   },
   {
@@ -13869,9 +13961,10 @@
    "level": 7,
    "round": 1,
    "id": "L7-1388",
-   "text": "他反复揣摩案情，靠推理查明真相，却不愿插手，计划终究搁浅。",
-   "pinyin": "tā fǎn fù chuǎi mó àn qíng，kào tuī lǐ chá míng zhēn xiàng，què bú yuàn chā shǒu，jì huà zhōng jiū gē qiǎn。",
+   "text": "他反复揣摩案情，靠着推理查明了真相，却不愿出面插手，这个调查计划终究搁浅。",
+   "pinyin": "tā fǎn fù chuǎi mó àn qíng， kào zhe tuī lǐ chá míng le zhēn xiāng， què bú yuàn chū miàn chā shǒu， zhè gè diào chá jì huà zhōng jiū gē qiǎn。",
    "grammar": [
+    "G7-106",
     "G7-047"
    ]
   },
@@ -13902,7 +13995,7 @@
    "text": "他向来有教养，讲话不带教条味，敢情是把教科书读透了。",
    "pinyin": "tā xiàng lái yǒu jiào yǎng，jiǎng huà bú dài jiào tiáo wèi，gǎn qíng shì bǎ jiào kē shū dú tòu le。",
    "grammar": [
-    "G7-088"
+    "G7-019"
    ]
   },
   {
@@ -14019,10 +14112,12 @@
    "level": 7,
    "round": 1,
    "id": "L7-1403",
-   "text": "他们朝夕相处，机舱外忽遇暴风骤雨，即便时速再快也让人心慌。",
-   "pinyin": "tā men zhāo xī xiāng chǔ，jī cāng wài hū yù bào fēng zhòu yǔ，jí biàn shí sù zài kuài yě ràng rén xīn huāng。",
+   "text": "他们朝夕相处，一同搭乘航班，机舱外忽然遇上暴风骤雨，飞机即便时速很快，也让人心慌。",
+   "pinyin": "tā men cháo xī xiāng chù， yì tóng dā chéng háng bān， jī cāng wài hū rán yù shàng bào fēng zhòu yǔ， fēi jī jí biàn shí sù hěn kuài， yě ràng rén xīn huāng。",
    "grammar": [
-    "G7-016"
+    "G7-120",
+    "G7-016",
+    "G7-147"
    ]
   },
   {
@@ -14082,7 +14177,7 @@
    "text": "他固然标榜自己正直，却歪曲事实，不肯正视错误。",
    "pinyin": "tā gù rán biāo bǎng zì jǐ zhèng zhí，què wāi qū shì shí，bù kěn zhèng shì cuò wù。",
    "grammar": [
-    "G7-118"
+    "G7-106"
    ]
   },
   {
@@ -14109,10 +14204,11 @@
    "level": 7,
    "round": 1,
    "id": "L7-1412",
-   "text": "液晶和温度计都坏了，湿度也测不出，说明书极为深奥。",
-   "pinyin": "yè jīng hé wēn dù jì dōu huài le，shī dù yě cè bù chū，shuō míng shū jí wéi shēn ào。",
+   "text": "液晶和温度计都坏了，湿度也测不出，说明书还极为深奥。",
+   "pinyin": "yè jīng hé wēn dù jì dōu huài le， shī dù yě cè bù chū， shuō míng shū hái jí wèi shēn ào。",
    "grammar": [
-    "G7-005"
+    "G7-005",
+    "G7-147"
    ]
   },
   {
@@ -14192,7 +14288,7 @@
    "text": "他把特制的架子烘干，顺便点评了几句，还提出几个点子。",
    "pinyin": "tā bǎ tè zhì de jià zi hōng gān，shùn biàn diǎn píng le jǐ jù，hái tí chū jǐ gè diǎn zi。",
    "grammar": [
-    "G7-088"
+    "G7-027"
    ]
   },
   {
@@ -14262,7 +14358,9 @@
    "text": "即便现任教练是王牌，现行规则也不允许他随意环球旅行。",
    "pinyin": "jí biàn xiàn rèn jiào liàn shì wáng pái，xiàn xíng guī zé yě bù yǔn xǔ tā suí yì huán qiú lǚ xíng。",
    "grammar": [
-    "G7-106"
+    "G7-112",
+    "G7-004",
+    "G7-120"
    ]
   },
   {
@@ -14282,7 +14380,7 @@
    "text": "他理事多年，固然能理性看待争议，理直气壮地讲理也理所当然。",
    "pinyin": "tā lǐ shì duō nián，gù rán néng lǐ xìng kàn dài zhēng yì，lǐ zhí qì zhuàng dì jiǎng lǐ yě lǐ suǒ dāng rán。",
    "grammar": [
-    "G7-118"
+    "G7-147"
    ]
   },
   {
@@ -14762,7 +14860,7 @@
    "text": "他在访谈中诚心诚意地表白看法，话语虽说简短，却打动了听众。",
    "pinyin": "tā zài fǎng tán zhōng chéng xīn chéng yì dì biǎo bái kàn fǎ，huà yǔ suī shuō jiǎn duǎn，què dǎ dòng le tīng zhòng。",
    "grammar": [
-    "G7-121"
+    "G7-106"
    ]
   },
   {
@@ -15209,10 +15307,11 @@
    "level": 7,
    "round": 1,
    "id": "L7-1522",
-   "text": "其他材料皆算陈旧，这份陈述除外，内容仍在限度之内。",
-   "pinyin": "qí tā cái liào jiē suàn chén jiù，zhè fèn chén shù chú wài，nèi róng réng zài xiàn dù zhī nèi。",
+   "text": "其他材料皆算陈旧，这份陈述除外，其内容仍在限度之内。",
+   "pinyin": "qí tā cái liào jiē suàn chén jiù， zhè fèn chén shù chú wài， qí nèi róng réng zài xiàn dù zhī nèi。",
    "grammar": [
-    "G7-056"
+    "G7-056",
+    "G7-013"
    ]
   },
   {
@@ -15269,10 +15368,11 @@
    "level": 7,
    "round": 1,
    "id": "L7-1528",
-   "text": "虽说工厂包食宿，饭菜麻辣，饭碗稳当，饮水也方便。",
-   "pinyin": "suī shuō gōng chǎng bāo shí sù，fàn cài má là，fàn wǎn wěn dāng，yǐn shuǐ yě fāng biàn。",
+   "text": "虽说工厂包食宿，饭碗稳当，只是饭菜偏麻辣，好在饮水也方便。",
+   "pinyin": "suī shuō gōng chǎng bāo shí sù， fàn wǎn wěn dāng， zhǐ shì fàn cài piān má là， hǎo zài yǐn shuǐ yě fāng biàn。",
    "grammar": [
-    "G7-121"
+    "G7-037",
+    "G7-147"
    ]
   },
   {
@@ -15352,7 +15452,8 @@
    "text": "结局出乎所有人的意料，他虽说只在一旁旁观，却把大局看得很清楚。",
    "pinyin": "jié jú chū hū suǒ yǒu rén de yì liào，tā suī shuō zhǐ zài yì páng páng guān，què bǎ dà jú kàn dé hěn qīng chǔ。",
    "grammar": [
-    "G7-121"
+    "G7-088",
+    "G7-106"
    ]
   },
   {
@@ -15532,7 +15633,7 @@
    "text": "他性格内向，固然不擅应酬，却兼任两份工作，技术上是十足的内行。",
    "pinyin": "tā xìng gé nèi xiàng，gù rán bú shàn yìng chóu，què jiān rèn liǎng fèn gōng zuò，jì shù shàng shì shí zú de nèi háng。",
    "grammar": [
-    "G7-118"
+    "G7-106"
    ]
   },
   {
@@ -15659,9 +15760,10 @@
    "level": 7,
    "round": 1,
    "id": "L7-1567",
-   "text": "孩子向来听话，从不理会别人的嘲笑，楼下的噪声却让他睡不好。",
-   "pinyin": "hái zi xiàng lái tīng huà，cóng bù lǐ huì bié rén de cháo xiào，lóu xià de zào shēng què ràng tā shuì bù hǎo。",
+   "text": "孩子向来听话，不在意旁人的嘲笑，可楼下持续的噪声，却让他难以安睡。",
+   "pinyin": "hái zi xiàng lái tīng huà， bú zài yì páng rén de cháo xiào， kě lóu xià chí xù de zào shēng， què ràng tā nán yǐ ān shuì。",
    "grammar": [
+    "G7-106",
     "G7-019"
    ]
   },
@@ -15772,7 +15874,7 @@
    "text": "影片之所以扣人心弦，是因主角被扣留，设法讨回被扣除的工钱。",
    "pinyin": "yǐng piàn zhī suǒ yǐ kòu rén xīn xián，shì yīn zhǔ jué bèi kòu liú，shè fǎ tǎo huí bèi kòu chú de gōng qián。",
    "grammar": [
-    "G7-117"
+    "G7-056"
    ]
   },
   {
@@ -15869,10 +15971,12 @@
    "level": 7,
    "round": 1,
    "id": "L7-1588",
-   "text": "新陈代谢涉及方方面面，由此可见连方言也受影响。",
-   "pinyin": "xīn chén dài xiè shè jí fāng fāng miàn miàn，yóu cǐ kě jiàn lián fāng yán yě shòu yǐng xiǎng。",
+   "text": "社会的新陈代谢涉及方方面面，由此可见，就连方言也会受到影响。",
+   "pinyin": "shè huì de xīn chén dài xiè shè jí fāng fāng miàn miàn， yóu cǐ kě jiàn， jiù lián fāng yán yě huì shòu dào yǐng xiǎng。",
    "grammar": [
-    "G7-075"
+    "G7-075",
+    "G7-094",
+    "G7-054"
    ]
   },
   {
@@ -15982,7 +16086,8 @@
    "text": "虽说他读得津津有味，我还是给他泼冷水，说文字不够流畅。",
    "pinyin": "suī shuō tā dú dé jīn jīn yǒu wèi，wǒ hái shì gěi tā pō lěng shuǐ，shuō wén zì bú gòu liú chàng。",
    "grammar": [
-    "G7-121"
+    "G7-128",
+    "G7-146"
    ]
   },
   {
@@ -15992,7 +16097,8 @@
    "text": "淘气的弟弟必定又把淀粉撒了一地，奶奶深信他只是好奇。",
    "pinyin": "táo qì de dì di bì dìng yòu bǎ diàn fěn sā le yí dì，nǎi nǎi shēn xìn tā zhǐ shì hào qí。",
    "grammar": [
-    "G7-088"
+    "G7-029",
+    "G7-147"
    ]
   },
   {
@@ -16062,7 +16168,8 @@
    "text": "纵然从老远赶来，老伴儿脸上虽有倦意，笑容却仍旧纯朴。",
    "pinyin": "zòng rán cóng lǎo yuǎn gǎn lái，lǎo bàn ér liǎn shàng suī yǒu juàn yì，xiào róng què réng jiù chún piáo。",
    "grammar": [
-    "G7-122"
+    "G7-128",
+    "G7-146"
    ]
   },
   {
@@ -16082,7 +16189,7 @@
    "text": "总的来说，城市美化后的变化翻天覆地，旧观念也不再统治人心。",
    "pinyin": "zǒng de lái shuō，chéng shì měi huà hòu de biàn huà fān tiān fù dì，jiù guān niàn yě bú zài tǒng zhì rén xīn。",
    "grammar": [
-    "G7-079"
+    "G7-147"
    ]
   },
   {
@@ -16139,8 +16246,8 @@
    "level": 7,
    "round": 1,
    "id": "L7-1615",
-   "text": "订婚仪式上，亲友见证他们交换戒指，他言行得体，未曾失礼。",
-   "pinyin": "dìng hūn yí shì shàng，qīn yǒu jiàn zhèng tā men jiāo huàn jiè zhǐ，tā yán xíng dé tǐ，wèi céng shī lǐ。",
+   "text": "订婚仪式上，亲友见证他们交换戒指，他言行得体，并未失礼。",
+   "pinyin": "dìng hūn yí shì shàng， qīn yǒu jiàn zhèng tā men jiāo huàn jiè zhǐ， tā yán xíng de tǐ， bìng wèi shī lǐ。",
    "grammar": [
     "G7-023"
    ]
@@ -16152,7 +16259,8 @@
    "text": "这篇论述固然详细，论证却不足，观点谁对谁错，见仁见智。",
    "pinyin": "zhè piān lùn shù gù rán xiáng xì，lùn zhèng què bù zú，guān diǎn shuí duì shuí cuò，jiàn rén jiàn zhì。",
    "grammar": [
-    "G7-118"
+    "G7-128",
+    "G7-146"
    ]
   },
   {
@@ -16212,7 +16320,8 @@
    "text": "他长相固然普通，从不刻意迎合别人，气质并不逊色。",
    "pinyin": "tā zhǎng xiàng gù rán pǔ tōng，cóng bú kè yì yíng hé bié rén，qì zhì bìng bú xùn sè。",
    "grammar": [
-    "G7-118"
+    "G7-128",
+    "G7-146"
    ]
   },
   {
@@ -16592,7 +16701,8 @@
    "text": "一边吃瓜子，一边说笑，气氛十分甜蜜。",
    "pinyin": "yì biān chī guā zi，yì biān shuō xiào，qì fēn shí fēn tián mì。",
    "grammar": [
-    "G7-091"
+    "G7-128",
+    "G7-146"
    ]
   },
   {
@@ -16743,6 +16853,37 @@
    "pinyin": "tā bǎ mǐ mó chéng fěn，jì ér yòng chǎn zi chǎn jìn wǎ guàn。",
    "grammar": [
     "G7-055"
+   ]
+  },
+  {
+   "id": "L7-1676",
+   "level": 7,
+   "round": 9,
+   "text": "可不是，我早就说过了。",
+   "pinyin": "kě bú shì， wǒ zǎo jiù shuō guo le。",
+   "grammar": [
+    "G7-072",
+    "G7-050"
+   ]
+  },
+  {
+   "id": "L7-1677",
+   "level": 7,
+   "round": 9,
+   "text": "起初他不肯，后来才同意。",
+   "pinyin": "qǐ chū tā bù kěn， hòu lái cái tóng yì。",
+   "grammar": [
+    "G7-093"
+   ]
+  },
+  {
+   "id": "L7-1678",
+   "level": 7,
+   "round": 9,
+   "text": "话是这么说，做起来却难。",
+   "pinyin": "huà shì zhè me shuō， zuò qǐ lái què nán。",
+   "grammar": [
+    "G7-137"
    ]
   }
  ]

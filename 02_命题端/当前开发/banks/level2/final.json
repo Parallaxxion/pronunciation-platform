@@ -16,10 +16,11 @@
    "id": "L2-002",
    "level": 2,
    "round": 1,
-   "text": "你可以坐船去湖那边。",
-   "pinyin": "nǐ kě yǐ zuò chuán qù hú nà biān。",
+   "text": "你可以坐船去湖那边，比走路快。",
+   "pinyin": "nǐ kě yǐ zuò chuán qù hú nà biān， bǐ zǒu lù kuài。",
    "grammar": [
     "G2-01",
+    "G2-58",
     "G2-08"
    ]
   },
@@ -39,8 +40,8 @@
    "id": "L2-004",
    "level": 2,
    "round": 1,
-   "text": "我们应该爱护公物。",
-   "pinyin": "wǒ men yīng gāi ài hù gōng wù。",
+   "text": "我们应该爱护公物，做个好学生。",
+   "pinyin": "wǒ men yīng gāi ài hù gōng wù， zuò gè hǎo xué shēng。",
    "grammar": [
     "G2-02",
     "G2-08"
@@ -50,24 +51,24 @@
    "id": "L2-005",
    "level": 2,
    "round": 1,
-   "text": "他愿意参加我们的晚会。",
-   "pinyin": "tā yuàn yì cān jiā wǒ men de wǎn huì。",
+   "text": "他愿意参加晚会，还说要带朋友。",
+   "pinyin": "tā yuàn yì cān jiā wǎn huì， hái shuō yào dài péng yǒu。",
    "grammar": [
     "G2-03",
-    "G2-34",
-    "G2-08"
+    "G2-63",
+    "G2-81"
    ]
   },
   {
    "id": "L2-006",
    "level": 2,
    "round": 1,
-   "text": "我不愿意离开这个班。",
-   "pinyin": "wǒ bú yuàn yì lí kāi zhè ge bān。",
+   "text": "我不愿意离开这班，同学都好。",
+   "pinyin": "wǒ bú yuàn yì lí kāi zhè bān， tóng xué dōu hǎo。",
    "grammar": [
     "G2-03",
     "G2-27",
-    "G2-08"
+    "G2-20"
    ]
   },
   {
@@ -75,7 +76,7 @@
    "level": 2,
    "round": 1,
    "text": "你看看这篇作文，写得不错。",
-   "pinyin": "nǐ kàn kàn zhè piān zuò wén， xiě dé bú cuò。",
+   "pinyin": "nǐ kàn kàn zhè piān zuò wén， xiě de bú cuò。",
    "grammar": [
     "G2-51",
     "G2-31",
@@ -86,23 +87,24 @@
    "id": "L2-008",
    "level": 2,
    "round": 1,
-   "text": "我们休息休息再走吧。",
-   "pinyin": "wǒ men xiū xi xiū xi zài zǒu ba。",
+   "text": "我们休息一下再走，还有一半路。",
+   "pinyin": "wǒ men xiū xī yí xià zài zǒu， hái yǒu yí bàn lù。",
    "grammar": [
-    "G2-34",
-    "G2-08"
+    "G2-63",
+    "G2-52",
+    "G2-15"
    ]
   },
   {
    "id": "L2-009",
    "level": 2,
    "round": 1,
-   "text": "你等了多久了？",
-   "pinyin": "nǐ děng le duō jiǔ le？",
+   "text": "你等了多久？快进来吧。",
+   "pinyin": "nǐ děng le duō jiǔ？ kuài jìn lái ba。",
    "grammar": [
     "G2-05",
     "G2-35",
-    "G2-13"
+    "G2-50"
    ]
   },
   {
@@ -121,24 +123,24 @@
    "id": "L2-011",
    "level": 2,
    "round": 1,
-   "text": "别人的意见也要听一听。",
-   "pinyin": "bié rén de yì jiàn yě yào tīng yì tīng。",
+   "text": "别人的意见也要听，别只顾自己。",
+   "pinyin": "bié rén de yì jiàn yě yào tīng， bié zhǐ gù zì jǐ。",
    "grammar": [
-    "G2-06",
     "G2-81",
-    "G2-34"
+    "G2-06",
+    "G2-14"
    ]
   },
   {
    "id": "L2-012",
    "level": 2,
    "round": 1,
-   "text": "它们都是我们的好朋友。",
-   "pinyin": "tā men dōu shì wǒ men de hǎo péng you。",
+   "text": "它们都是好朋友，天天一起玩。",
+   "pinyin": "tā men dōu shì hǎo péng yǒu， tiān tiān yì qǐ wán。",
    "grammar": [
     "G2-06",
-    "G2-20",
-    "G2-13"
+    "G2-12",
+    "G2-20"
    ]
   },
   {
@@ -181,8 +183,8 @@
    "id": "L2-016",
    "level": 2,
    "round": 1,
-   "text": "孩子们高高兴兴地回家了。",
-   "pinyin": "hái zi men gāo gāo xìng xìng dì huí jiā le。",
+   "text": "孩子们高兴地回家，一路唱歌。",
+   "pinyin": "hái zi men gāo xìng dì huí jiā， yí lù chàng gē。",
    "grammar": [
     "G2-11",
     "G2-04",
@@ -193,8 +195,8 @@
    "id": "L2-017",
    "level": 2,
    "round": 1,
-   "text": "这个地方有一千多万人。",
-   "pinyin": "zhè ge dì fang yǒu yì qiān duō wàn rén。",
+   "text": "这里有一千多万人，街上人很多。",
+   "pinyin": "zhè lǐ yǒu yì qiān duō wàn rén， jiē shàng rén hěn duō。",
    "grammar": [
     "G2-09",
     "G2-73",
@@ -205,56 +207,56 @@
    "id": "L2-018",
    "level": 2,
    "round": 1,
-   "text": "那条河有三千米长。",
-   "pinyin": "nà tiáo hé yǒu sān qiān mǐ zhǎng。",
+   "text": "那条河三千米长，游不过去。",
+   "pinyin": "nà tiáo hé sān qiān mǐ zhǎng， yóu bú guò qù。",
    "grammar": [
     "G2-09",
-    "G2-10",
-    "G2-55"
+    "G2-65",
+    "G2-30"
    ]
   },
   {
    "id": "L2-019",
    "level": 2,
    "round": 1,
-   "text": "我住在这层楼的第三间。",
-   "pinyin": "wǒ zhù zài zhè céng lóu de dì sān jiān。",
+   "text": "我住这层第三间，很好找。",
+   "pinyin": "wǒ zhù zhè céng dì sān jiān， hěn hǎo zhǎo。",
    "grammar": [
     "G2-72",
     "G2-10",
-    "G2-34"
+    "G2-13"
    ]
   },
   {
    "id": "L2-020",
    "level": 2,
    "round": 1,
-   "text": "我给他写了一封信。",
-   "pinyin": "wǒ gěi tā xiě le yì fēng xìn。",
+   "text": "我给他写了封信，他还没回。",
+   "pinyin": "wǒ gěi tā xiě le fēng xìn， tā hái méi huí。",
    "grammar": [
-    "G2-61",
     "G2-26",
-    "G2-10"
+    "G2-63",
+    "G2-15"
    ]
   },
   {
    "id": "L2-021",
    "level": 2,
    "round": 1,
-   "text": "这本小说我看了两遍。",
-   "pinyin": "zhè běn xiǎo shuō wǒ kàn le liǎng biàn。",
+   "text": "这本小说我看了两遍，还想看。",
+   "pinyin": "zhè běn xiǎo shuō wǒ kàn le liǎng biàn， hái xiǎng kàn。",
    "grammar": [
-    "G2-11",
-    "G2-04",
-    "G2-08"
+    "G2-63",
+    "G2-15",
+    "G2-11"
    ]
   },
   {
    "id": "L2-022",
    "level": 2,
    "round": 1,
-   "text": "我们去过一次公园。",
-   "pinyin": "wǒ men qù guò yí cì gōng yuán。",
+   "text": "我们去过一次公园，很好玩。",
+   "pinyin": "wǒ men qù guo yí cì gōng yuán， hěn hǎo wán。",
    "grammar": [
     "G2-52",
     "G2-32",
@@ -277,20 +279,20 @@
    "id": "L2-024",
    "level": 2,
    "round": 1,
-   "text": "他学了三年中文。",
-   "pinyin": "tā xué le sān nián zhōng wén。",
+   "text": "他学了三年中文，说得不错。",
+   "pinyin": "tā xué le sān nián zhōng wén， shuō de bú cuò。",
    "grammar": [
-    "G2-12",
-    "G2-04",
-    "G2-08"
+    "G2-51",
+    "G2-31",
+    "G2-12"
    ]
   },
   {
    "id": "L2-025",
    "level": 2,
    "round": 1,
-   "text": "这个水果特别好吃。",
-   "pinyin": "zhè ge shuǐ guǒ tè bié hǎo chī。",
+   "text": "这个水果特别好吃，你多吃点。",
+   "pinyin": "zhè gè shuǐ guǒ tè bié hǎo chī， nǐ duō chī diǎn。",
    "grammar": [
     "G2-41",
     "G2-13",
@@ -313,8 +315,8 @@
    "id": "L2-027",
    "level": 2,
    "round": 1,
-   "text": "同学们全来了。",
-   "pinyin": "tóng xué men quán lái le。",
+   "text": "同学们全来了，一个也没少。",
+   "pinyin": "tóng xué men quán lái le， yí gè yě méi shǎo。",
    "grammar": [
     "G2-14",
     "G2-04",
@@ -325,12 +327,12 @@
    "id": "L2-028",
    "level": 2,
    "round": 1,
-   "text": "我们班一共有二十人。",
-   "pinyin": "wǒ men bān yí gòng yǒu èr shí rén。",
+   "text": "我们班一共有二十人，不多。",
+   "pinyin": "wǒ men bān yí gòng yǒu èr shí rén， bù duō。",
    "grammar": [
     "G2-14",
     "G2-55",
-    "G2-04"
+    "G2-13"
    ]
   },
   {
@@ -407,22 +409,23 @@
    "id": "L2-035",
    "level": 2,
    "round": 1,
-   "text": "他不是故意弄坏你的笔。",
-   "pinyin": "tā bú shì gù yì nòng huài nǐ de bǐ。",
+   "text": "他不是故意弄坏，你别生气。",
+   "pinyin": "tā bú shì gù yì nòng huài， nǐ bié shēng qì。",
    "grammar": [
     "G2-18",
     "G2-49",
-    "G2-34"
+    "G2-08"
    ]
   },
   {
    "id": "L2-036",
    "level": 2,
    "round": 1,
-   "text": "她故意大声唱歌。",
-   "pinyin": "tā gù yì dà shēng chàng gē。",
+   "text": "她故意大声唱，想让人听见。",
+   "pinyin": "tā gù yì dà shēng chàng， xiǎng ràng rén tīng jiàn。",
    "grammar": [
     "G2-18",
+    "G2-49",
     "G2-08"
    ]
   },
@@ -430,8 +433,8 @@
    "id": "L2-037",
    "level": 2,
    "round": 1,
-   "text": "你必须准时交作业。",
-   "pinyin": "nǐ bì xū zhǔn shí jiāo zuò yè。",
+   "text": "你必须准时交作业，不能晚。",
+   "pinyin": "nǐ bì xū zhǔn shí jiāo zuò yè， bù néng wǎn。",
    "grammar": [
     "G2-19",
     "G2-08"
@@ -441,8 +444,8 @@
    "id": "L2-038",
    "level": 2,
    "round": 1,
-   "text": "他好像不太舒服。",
-   "pinyin": "tā hǎo xiàng bú tài shū fu。",
+   "text": "他好像不太舒服，脸很红。",
+   "pinyin": "tā hǎo xiàng bú tài shū fú， liǎn hěn hóng。",
    "grammar": [
     "G2-19",
     "G2-13",
@@ -453,8 +456,8 @@
    "id": "L2-039",
    "level": 2,
    "round": 1,
-   "text": "我八点才起床。",
-   "pinyin": "wǒ bā diǎn cái qǐ chuáng。",
+   "text": "我八点才起床，上课晚了。",
+   "pinyin": "wǒ bā diǎn cái qǐ chuáng， shàng kè wǎn le。",
    "grammar": [
     "G2-54",
     "G2-20",
@@ -513,8 +516,8 @@
    "id": "L2-044",
    "level": 2,
    "round": 1,
-   "text": "车往东边开走了。",
-   "pinyin": "chē wǎng dōng bian kāi zǒu le。",
+   "text": "车往东开走了，越走越远。",
+   "pinyin": "chē wǎng dōng kāi zǒu le， yuè zǒu yuè yuǎn。",
    "grammar": [
     "G2-22",
     "G2-04",
@@ -525,8 +528,8 @@
    "id": "L2-045",
    "level": 2,
    "round": 1,
-   "text": "他向我点了点头。",
-   "pinyin": "tā xiàng wǒ diǎn le diǎn tóu。",
+   "text": "他向我点了点头，没说话。",
+   "pinyin": "tā xiàng wǒ diǎn le diǎn tóu， méi shuō huà。",
    "grammar": [
     "G2-23",
     "G2-04",
@@ -549,8 +552,8 @@
    "id": "L2-047",
    "level": 2,
    "round": 1,
-   "text": "我从学校走到车站。",
-   "pinyin": "wǒ cóng xué xiào zǒu dào chē zhàn。",
+   "text": "我从学校走到车站，很累。",
+   "pinyin": "wǒ cóng xué xiào zǒu dào chē zhàn， hěn lèi。",
    "grammar": [
     "G2-24",
     "G2-49",
@@ -573,11 +576,12 @@
    "id": "L2-049",
    "level": 2,
    "round": 1,
-   "text": "他对客人很热情。",
-   "pinyin": "tā duì kè rén hěn rè qíng。",
+   "text": "他对客人很热情，还倒茶。",
+   "pinyin": "tā duì kè rén hěn rè qíng， hái dào chá。",
    "grammar": [
     "G2-25",
-    "G2-08"
+    "G2-63",
+    "G2-15"
    ]
   },
   {
@@ -596,12 +600,12 @@
    "id": "L2-051",
    "level": 2,
    "round": 1,
-   "text": "我给妈妈买了一件礼物。",
-   "pinyin": "wǒ gěi mā ma mǎi le yí jiàn lǐ wù。",
+   "text": "我给妈妈买了礼物，她很喜欢。",
+   "pinyin": "wǒ gěi mā mā mǎi le lǐ wù， tā hěn xǐ huān。",
    "grammar": [
-    "G2-61",
     "G2-26",
-    "G2-10"
+    "G2-04",
+    "G2-08"
    ]
   },
   {
@@ -620,11 +624,12 @@
    "id": "L2-053",
    "level": 2,
    "round": 1,
-   "text": "我家离公司很近。",
-   "pinyin": "wǒ jiā lí gōng sī hěn jìn。",
+   "text": "我家离公司近，走路十分钟。",
+   "pinyin": "wǒ jiā lí gōng sī jìn， zǒu lù shí fēn zhōng。",
    "grammar": [
     "G2-27",
-    "G2-08"
+    "G2-12",
+    "G2-13"
    ]
   },
   {
@@ -643,20 +648,20 @@
    "id": "L2-055",
    "level": 2,
    "round": 1,
-   "text": "我为你准备了一份礼物。",
-   "pinyin": "wǒ wèi nǐ zhǔn bèi le yí fèn lǐ wù。",
+   "text": "我为你准备了礼物，你收下吧。",
+   "pinyin": "wǒ wèi nǐ zhǔn bèi le lǐ wù， nǐ shōu xià ba。",
    "grammar": [
     "G2-28",
-    "G2-04",
-    "G2-08"
+    "G2-11",
+    "G2-34"
    ]
   },
   {
    "id": "L2-056",
    "level": 2,
    "round": 1,
-   "text": "大家都为你的成绩高兴。",
-   "pinyin": "dà jiā dōu wèi nǐ de chéng jì gāo xìng。",
+   "text": "大家都为你高兴，我也一样。",
+   "pinyin": "dà jiā dōu wèi nǐ gāo xìng， wǒ yě yí yàng。",
    "grammar": [
     "G2-28",
     "G2-06",
@@ -679,12 +684,12 @@
    "id": "L2-058",
    "level": 2,
    "round": 1,
-   "text": "你可以坐车或走路去。",
-   "pinyin": "nǐ kě yǐ zuò chē huò zǒu lù qù。",
+   "text": "你可以坐车或走路去，都不远。",
+   "pinyin": "nǐ kě yǐ zuò chē huò zǒu lù qù， dōu bù yuǎn。",
    "grammar": [
     "G2-29",
     "G2-01",
-    "G2-08"
+    "G2-20"
    ]
   },
   {
@@ -715,32 +720,32 @@
    "id": "L2-061",
    "level": 2,
    "round": 2,
-   "text": "他跑得太快了。",
-   "pinyin": "tā pǎo de tài kuài le。",
+   "text": "他跑得太快，我跟不上。",
+   "pinyin": "tā pǎo de tài kuài， wǒ gēn bú shàng。",
    "grammar": [
     "G2-51",
     "G2-31",
-    "G2-08"
+    "G2-37"
    ]
   },
   {
    "id": "L2-062",
    "level": 2,
    "round": 2,
-   "text": "她说中文说得不错。",
-   "pinyin": "tā shuō zhōng wén shuō dé bú cuò。",
+   "text": "她中文说得好，我都听懂了。",
+   "pinyin": "tā zhōng wén shuō de hǎo， wǒ dōu tīng dǒng le。",
    "grammar": [
     "G2-51",
     "G2-31",
-    "G2-08"
+    "G2-49"
    ]
   },
   {
    "id": "L2-063",
    "level": 2,
    "round": 2,
-   "text": "我去过一次上海。",
-   "pinyin": "wǒ qù guò yí cì shàng hǎi。",
+   "text": "我去过一次上海，很喜欢那里。",
+   "pinyin": "wǒ qù guo yí cì shàng hǎi， hěn xǐ huān nà lǐ。",
    "grammar": [
     "G2-52",
     "G2-32",
@@ -751,8 +756,8 @@
    "id": "L2-064",
    "level": 2,
    "round": 2,
-   "text": "他学过一年中文。",
-   "pinyin": "tā xué guò yì nián zhōng wén。",
+   "text": "他学过一年中文，现在会说。",
+   "pinyin": "tā xué guo yì nián zhōng wén， xiàn zài huì shuō。",
    "grammar": [
     "G2-32",
     "G2-71",
@@ -775,8 +780,8 @@
    "id": "L2-066",
    "level": 2,
    "round": 2,
-   "text": "她穿着一件红衣服。",
-   "pinyin": "tā chuān zhe yí jiàn hóng yī fu。",
+   "text": "她穿着一件红衣服，很好看。",
+   "pinyin": "tā chuān zhe yí jiàn hóng yī fú， hěn hǎo kàn。",
    "grammar": [
     "G2-33",
     "G2-70",
@@ -787,11 +792,11 @@
    "id": "L2-067",
    "level": 2,
    "round": 2,
-   "text": "今天真冷啊！",
-   "pinyin": "jīn tiān zhēn lěng a！",
+   "text": "今天真冷，你多穿衣服。",
+   "pinyin": "jīn tiān zhēn lěng， nǐ duō chuān yī fú。",
    "grammar": [
     "G2-12",
-    "G2-34",
+    "G2-13",
     "G2-08"
    ]
   },
@@ -871,8 +876,8 @@
    "id": "L2-074",
    "level": 2,
    "round": 2,
-   "text": "认真学习很重要。",
-   "pinyin": "rèn zhēn xué xí hěn zhòng yào。",
+   "text": "认真学习很重要，我知道。",
+   "pinyin": "rèn zhēn xué xí hěn zhòng yào， wǒ zhī dào。",
    "grammar": [
     "G2-81",
     "G2-08"
@@ -906,12 +911,12 @@
    "id": "L2-077",
    "level": 2,
    "round": 2,
-   "text": "那本新书是我的。",
-   "pinyin": "nà běn xīn shū shì wǒ de。",
+   "text": "那本新书是我的，你别拿。",
+   "pinyin": "nà běn xīn shū shì wǒ de， nǐ bié ná。",
    "grammar": [
-    "G2-60",
     "G2-39",
-    "G2-34"
+    "G2-34",
+    "G2-08"
    ]
   },
   {
@@ -943,7 +948,7 @@
    "level": 2,
    "round": 2,
    "text": "他常常休息得太晚。",
-   "pinyin": "tā cháng cháng xiū xi dé tài wǎn。",
+   "pinyin": "tā cháng cháng xiū xi de tài wǎn。",
    "grammar": [
     "G2-51",
     "G2-31",
@@ -1026,20 +1031,20 @@
    "id": "L2-087",
    "level": 2,
    "round": 2,
-   "text": "天气越来越热了。",
-   "pinyin": "tiān qì yuè lái yuè rè le。",
+   "text": "天气越来越热，我想喝凉水。",
+   "pinyin": "tiān qì yuè lái yuè rè， wǒ xiǎng hē liáng shuǐ。",
    "grammar": [
     "G2-44",
     "G2-12",
-    "G2-04"
+    "G2-08"
    ]
   },
   {
    "id": "L2-088",
    "level": 2,
    "round": 2,
-   "text": "他的中文越来越好。",
-   "pinyin": "tā de zhōng wén yuè lái yuè hǎo。",
+   "text": "他的中文越来越好，能看报了。",
+   "pinyin": "tā de zhōng wén yuè lái yuè hǎo， néng kàn bào le。",
    "grammar": [
     "G2-44",
     "G2-13",
@@ -1122,12 +1127,12 @@
    "id": "L2-095",
    "level": 2,
    "round": 2,
-   "text": "今天晴天。",
-   "pinyin": "jīn tiān qíng tiān。",
+   "text": "今天晴天，我们出去玩吧。",
+   "pinyin": "jīn tiān qíng tiān， wǒ men chū qù wán ba。",
    "grammar": [
     "G2-48",
     "G2-54",
-    "G2-12"
+    "G2-50"
    ]
   },
   {
@@ -1146,23 +1151,24 @@
    "id": "L2-097",
    "level": 2,
    "round": 2,
-   "text": "你写错两个汉字。",
-   "pinyin": "nǐ xiě cuò liǎng ge hàn zì。",
+   "text": "你写错两个汉字，改一改吧。",
+   "pinyin": "nǐ xiě cuò liǎng gè hàn zì， gǎi yì gǎi ba。",
    "grammar": [
     "G2-49",
-    "G2-08"
+    "G2-34",
+    "G2-04"
    ]
   },
   {
    "id": "L2-098",
    "level": 2,
    "round": 2,
-   "text": "衣服我洗干净了。",
-   "pinyin": "yī fu wǒ xǐ gān jìng le。",
+   "text": "衣服我洗干净了，可以穿了。",
+   "pinyin": "yī fú wǒ xǐ gàn jìng le， kě yǐ chuān le。",
    "grammar": [
+    "G2-01",
     "G2-49",
-    "G2-04",
-    "G2-08"
+    "G2-04"
    ]
   },
   {
@@ -1181,36 +1187,36 @@
    "id": "L2-100",
    "level": 2,
    "round": 2,
-   "text": "你快过去看看吧。",
-   "pinyin": "nǐ kuài guò qù kàn kàn ba。",
+   "text": "你快过去看看，好像出事了。",
+   "pinyin": "nǐ kuài guo qù kàn kàn， hǎo xiàng chū shì le。",
    "grammar": [
+    "G2-19",
     "G2-50",
-    "G2-32",
-    "G2-71"
+    "G2-32"
    ]
   },
   {
    "id": "L2-101",
    "level": 2,
    "round": 2,
-   "text": "她跑得很累。",
-   "pinyin": "tā pǎo dé hěn lèi。",
+   "text": "她跑得很累，坐下就不动。",
+   "pinyin": "tā pǎo de hěn lèi， zuò xià jiù bú dòng。",
    "grammar": [
     "G2-51",
     "G2-31",
-    "G2-08"
+    "G2-69"
    ]
   },
   {
    "id": "L2-102",
    "level": 2,
    "round": 2,
-   "text": "我们玩儿得很高兴。",
-   "pinyin": "wǒ men wán ér dé hěn gāo xìng。",
+   "text": "我们玩得很高兴，都不想回家。",
+   "pinyin": "wǒ men wán de hěn gāo xìng， dōu bù xiǎng huí jiā。",
    "grammar": [
     "G2-51",
     "G2-31",
-    "G2-08"
+    "G2-11"
    ]
   },
   {
@@ -1229,24 +1235,24 @@
    "id": "L2-104",
    "level": 2,
    "round": 2,
-   "text": "我们休息一下吧。",
-   "pinyin": "wǒ men xiū xi yí xià ba。",
+   "text": "我们休息一下，走了一个上午。",
+   "pinyin": "wǒ men xiū xī yí xià， zǒu le yí gè shàng wǔ。",
    "grammar": [
     "G2-52",
     "G2-11",
-    "G2-34"
+    "G2-04"
    ]
   },
   {
    "id": "L2-105",
    "level": 2,
    "round": 2,
-   "text": "我比弟弟大两岁。",
-   "pinyin": "wǒ bǐ dì di dà liǎng suì。",
+   "text": "我比弟弟大两岁，常照顾他。",
+   "pinyin": "wǒ bǐ dì dì dà liǎng suì， cháng zhào gù tā。",
    "grammar": [
     "G2-53",
     "G2-58",
-    "G2-48"
+    "G2-08"
    ]
   },
   {
@@ -1265,12 +1271,12 @@
    "id": "L2-107",
    "level": 2,
    "round": 2,
-   "text": "明天阴天。",
-   "pinyin": "míng tiān yīn tiān。",
+   "text": "明天阴天，可能下雨。",
+   "pinyin": "míng tiān yīn tiān， kě néng xià yǔ。",
    "grammar": [
     "G2-48",
-    "G2-54",
-    "G2-12"
+    "G2-01",
+    "G2-54"
    ]
   },
   {
@@ -1289,20 +1295,20 @@
    "id": "L2-109",
    "level": 2,
    "round": 2,
-   "text": "他有一米八高。",
-   "pinyin": "tā yǒu yì mǐ bā gāo。",
+   "text": "他一米八高，跑得也快。",
+   "pinyin": "tā yì mǐ bā gāo， pǎo de yě kuài。",
    "grammar": [
-    "G2-55",
-    "G2-04",
-    "G2-08"
+    "G2-51",
+    "G2-31",
+    "G2-04"
    ]
   },
   {
    "id": "L2-110",
    "level": 2,
    "round": 2,
-   "text": "这个包里有二十本书。",
-   "pinyin": "zhè ge bāo lǐ yǒu èr shí běn shū。",
+   "text": "包里有二十本书，很重。",
+   "pinyin": "bāo lǐ yǒu èr shí běn shū， hěn zhòng。",
    "grammar": [
     "G2-56",
     "G2-55",
@@ -1337,8 +1343,8 @@
    "id": "L2-113",
    "level": 2,
    "round": 2,
-   "text": "他开门出去了。",
-   "pinyin": "tā kāi mén chū qù le。",
+   "text": "他开门出去了，没穿外衣。",
+   "pinyin": "tā kāi mén chū qù le， méi chuān wài yī。",
    "grammar": [
     "G2-50",
     "G2-04",
@@ -1361,12 +1367,12 @@
    "id": "L2-115",
    "level": 2,
    "round": 2,
-   "text": "姐姐比我大两岁。",
-   "pinyin": "jiě jie bǐ wǒ dà liǎng suì。",
+   "text": "姐姐比我大两岁，已经工作。",
+   "pinyin": "jiě jiě bǐ wǒ dà liǎng suì， yǐ jīng gōng zuò。",
    "grammar": [
     "G2-53",
     "G2-58",
-    "G2-48"
+    "G2-15"
    ]
   },
   {
@@ -1385,12 +1391,12 @@
    "id": "L2-117",
    "level": 2,
    "round": 2,
-   "text": "我的爱好跟姐姐一样。",
-   "pinyin": "wǒ de ài hào gēn jiě jie yí yàng。",
+   "text": "我的爱好跟姐姐一样，都爱画画。",
+   "pinyin": "wǒ de ài hǎo gēn jiě jiě yí yàng， dōu ài huà huà。",
    "grammar": [
     "G2-59",
     "G2-37",
-    "G2-13"
+    "G2-20"
    ]
   },
   {
@@ -1409,20 +1415,20 @@
    "id": "L2-119",
    "level": 2,
    "round": 2,
-   "text": "我是昨天到北京的。",
-   "pinyin": "wǒ shì zuó tiān dào běi jīng de。",
+   "text": "我昨天到北京，坐的飞机。",
+   "pinyin": "wǒ zuó tiān dào běi jīng， zuò de fēi jī。",
    "grammar": [
-    "G2-60",
     "G2-12",
-    "G2-34"
+    "G2-34",
+    "G2-08"
    ]
   },
   {
    "id": "L2-120",
    "level": 2,
    "round": 2,
-   "text": "他是在网上买的手机。",
-   "pinyin": "tā shì zài wǎng shàng mǎi de shǒu jī。",
+   "text": "他在网上买的手机，很便宜。",
+   "pinyin": "tā zài wǎng shàng mǎi de shǒu jī， hěn biàn yi。",
    "grammar": [
     "G2-34",
     "G2-08"
@@ -1432,24 +1438,24 @@
    "id": "L2-121",
    "level": 2,
    "round": 3,
-   "text": "我送给妹妹一本书。",
-   "pinyin": "wǒ sòng gěi mèi mei yì běn shū。",
+   "text": "我送妹妹一本书，她很高兴。",
+   "pinyin": "wǒ sòng mèi mèi yì běn shū， tā hěn gāo xìng。",
    "grammar": [
     "G2-61",
-    "G2-26",
-    "G2-04"
+    "G2-04",
+    "G2-08"
    ]
   },
   {
    "id": "L2-122",
    "level": 2,
    "round": 3,
-   "text": "朋友借给我一千块钱。",
-   "pinyin": "péng you jiè gěi wǒ yì qiān kuài qián。",
+   "text": "朋友借我一千块，我下月还。",
+   "pinyin": "péng yǒu jiè wǒ yì qiān kuài， wǒ xià yuè hái。",
    "grammar": [
     "G2-09",
     "G2-61",
-    "G2-26"
+    "G2-63"
    ]
   },
   {
@@ -1481,7 +1487,7 @@
    "level": 2,
    "round": 3,
    "text": "他不但会中文，而且说得好。",
-   "pinyin": "tā bú dàn huì zhōng wén，ér qiě shuō dé hǎo。",
+   "pinyin": "tā bú dàn huì zhōng wén，ér qiě shuō de hǎo。",
    "grammar": [
     "G2-30",
     "G2-63",
@@ -1623,8 +1629,8 @@
    "id": "L2-137",
    "level": 2,
    "round": 3,
-   "text": "他一上床就睡着了。",
-   "pinyin": "tā yí shàng chuáng jiù shuì zhe le。",
+   "text": "他一上床就睡着，睡了很久。",
+   "pinyin": "tā yí shàng chuáng jiù shuì zhe， shuì le hěn jiǔ。",
    "grammar": [
     "G2-69",
     "G2-17",
@@ -1635,8 +1641,8 @@
    "id": "L2-138",
    "level": 2,
    "round": 3,
-   "text": "我一喝酒就脸红。",
-   "pinyin": "wǒ yì hē jiǔ jiù liǎn hóng。",
+   "text": "我一喝酒就脸红，所以少喝。",
+   "pinyin": "wǒ yì hē jiǔ jiù liǎn hóng， suǒ yǐ shǎo hē。",
    "grammar": [
     "G2-69",
     "G2-17",
@@ -1647,12 +1653,12 @@
    "id": "L2-139",
    "level": 2,
    "round": 3,
-   "text": "外边下着雪呢。",
-   "pinyin": "wài bian xià zhe xuě ne。",
+   "text": "外边下着雪，别出去。",
+   "pinyin": "wài biān xià zhe xuě， bié chū qù。",
    "grammar": [
+    "G2-50",
     "G2-33",
-    "G2-70",
-    "G2-11"
+    "G2-70"
    ]
   },
   {
@@ -1695,12 +1701,12 @@
    "id": "L2-143",
    "level": 2,
    "round": 3,
-   "text": "第一课的生词很多。",
-   "pinyin": "dì yī kè de shēng cí hěn duō。",
+   "text": "第一课生词很多，我记不住。",
+   "pinyin": "dì yī kè shēng cí hěn duō， wǒ jì bú zhù。",
    "grammar": [
     "G2-72",
     "G2-13",
-    "G2-34"
+    "G2-04"
    ]
   },
   {
@@ -1718,24 +1724,24 @@
    "id": "L2-145",
    "level": 2,
    "round": 3,
-   "text": "这个包三十多块钱。",
-   "pinyin": "zhè ge bāo sān shí duō kuài qián。",
+   "text": "这个包三十多块，我买了。",
+   "pinyin": "zhè gè bāo sān shí duō kuài， wǒ mǎi le。",
    "grammar": [
     "G2-73",
     "G2-13",
-    "G2-08"
+    "G2-04"
    ]
   },
   {
    "id": "L2-146",
    "level": 2,
    "round": 3,
-   "text": "我买了三斤多水果。",
-   "pinyin": "wǒ mǎi le sān jīn duō shuǐ guǒ。",
+   "text": "我买了三斤多水果，够吃几天。",
+   "pinyin": "wǒ mǎi le sān jīn duō shuǐ guǒ， gòu chī jǐ tiān。",
    "grammar": [
-    "G2-13",
-    "G2-04",
-    "G2-08"
+    "G2-73",
+    "G2-12",
+    "G2-13"
    ]
   },
   {
@@ -1883,7 +1889,7 @@
    "level": 2,
    "round": 3,
    "text": "十一点了，该睡觉了。",
-   "pinyin": "shí yì diǎn le，gāi shuì jué le。",
+   "pinyin": "shí yì diǎn le，gāi shuì jiào le。",
    "grammar": [
     "G2-80",
     "G2-02",
@@ -2049,7 +2055,7 @@
    "level": 2,
    "round": 3,
    "text": "大风吹得很大。",
-   "pinyin": "dà fēng chuī dé hěn dà。",
+   "pinyin": "dà fēng chuī de hěn dà。",
    "grammar": [
     "G2-51",
     "G2-31",
@@ -2118,10 +2124,9 @@
    "id": "L2-179",
    "level": 2,
    "round": 3,
-   "text": "办公室往二层走。",
-   "pinyin": "bàn gōng shì wǎng èr céng zǒu。",
+   "text": "办公室在二层。",
+   "pinyin": "bàn gōng shì zài èr céng。",
    "grammar": [
-    "G2-22",
     "G2-10",
     "G2-08"
    ]
@@ -2130,8 +2135,8 @@
    "id": "L2-180",
    "level": 2,
    "round": 3,
-   "text": "我送给老师一本书了。",
-   "pinyin": "wǒ sòng gěi lǎo shī yì běn shū le。",
+   "text": "我送给老师一本书。",
+   "pinyin": "wǒ sòng gěi lǎo shī yì běn shū。",
    "grammar": [
     "G2-61",
     "G2-26",
@@ -2154,12 +2159,12 @@
    "id": "L2-182",
    "level": 2,
    "round": 1,
-   "text": "他照顾得很好。",
-   "pinyin": "tā zhào gù dé hěn hǎo。",
+   "text": "他照顾得很好，老人很满意。",
+   "pinyin": "tā zhào gù de hěn hǎo， lǎo rén hěn mǎn yì。",
    "grammar": [
     "G2-51",
     "G2-31",
-    "G2-13"
+    "G2-16"
    ]
   },
   {
@@ -2178,8 +2183,8 @@
    "id": "L2-184",
    "level": 2,
    "round": 1,
-   "text": "这里的广场很大。",
-   "pinyin": "zhè lǐ de guǎng chǎng hěn dà。",
+   "text": "这里的广场很大，晚上人很多。",
+   "pinyin": "zhè lǐ de guǎng chǎng hěn dà， wǎn shàng rén hěn duō。",
    "grammar": [
     "G2-11",
     "G2-34",
@@ -2214,11 +2219,12 @@
    "id": "L2-187",
    "level": 2,
    "round": 1,
-   "text": "他划船去了湖那边。",
-   "pinyin": "tā huà chuán qù le hú nà biān。",
+   "text": "他划船去了湖那边，一会儿回来。",
+   "pinyin": "tā huà chuán qù le hú nà biān， yí huì ér huí lái。",
    "grammar": [
-    "G2-04",
-    "G2-08"
+    "G2-50",
+    "G2-11",
+    "G2-04"
    ]
   },
   {
@@ -2249,10 +2255,11 @@
    "id": "L2-190",
    "level": 2,
    "round": 1,
-   "text": "他今年三年级。",
-   "pinyin": "tā jīn nián sān nián jí。",
+   "text": "他今年三年级，学习很好。",
+   "pinyin": "tā jīn nián sān nián jí， xué xí hěn hǎo。",
    "grammar": [
     "G2-12",
+    "G2-13",
     "G2-08"
    ]
   },
@@ -2260,12 +2267,12 @@
    "id": "L2-191",
    "level": 2,
    "round": 1,
-   "text": "他一定很着急。",
-   "pinyin": "tā yí dìng hěn zhe jí。",
+   "text": "他一定很着急，一直看表。",
+   "pinyin": "tā yí dìng hěn zhe jí， yì zhí kàn biǎo。",
    "grammar": [
     "G2-19",
-    "G2-33",
-    "G2-70"
+    "G2-15",
+    "G2-33"
    ]
   },
   {
@@ -2296,11 +2303,10 @@
    "id": "L2-194",
    "level": 2,
    "round": 1,
-   "text": "这次考试的成绩不错。",
-   "pinyin": "zhè cì kǎo shì de chéng jì bú cuò。",
+   "text": "这次考试成绩不错，他很高兴。",
+   "pinyin": "zhè cì kǎo shì chéng jì bú cuò， tā hěn gāo xìng。",
    "grammar": [
     "G2-11",
-    "G2-34",
     "G2-08"
    ]
   },
@@ -2308,8 +2314,8 @@
    "id": "L2-195",
    "level": 2,
    "round": 1,
-   "text": "他的身体健康。",
-   "pinyin": "tā de shēn tǐ jiàn kāng。",
+   "text": "他的身体健康，常常运动。",
+   "pinyin": "tā de shēn tǐ jiàn kāng， cháng cháng yùn dòng。",
    "grammar": [
     "G2-34",
     "G2-08"
@@ -2330,8 +2336,8 @@
    "id": "L2-197",
    "level": 2,
    "round": 1,
-   "text": "我们接过了他的礼物。",
-   "pinyin": "wǒ men jiē guò le tā de lǐ wù。",
+   "text": "我们接过他的礼物，说了谢谢。",
+   "pinyin": "wǒ men jiē guo tā de lǐ wù， shuō le xiè xiè。",
    "grammar": [
     "G2-32",
     "G2-71",
@@ -2342,22 +2348,23 @@
    "id": "L2-198",
    "level": 2,
    "round": 1,
-   "text": "街上的人非常多。",
-   "pinyin": "jiē shàng de rén fēi cháng duō。",
+   "text": "街上人非常多，我们慢慢走。",
+   "pinyin": "jiē shàng rén fēi cháng duō， wǒ men màn màn zǒu。",
    "grammar": [
     "G2-41",
-    "G2-38",
-    "G2-13"
+    "G2-13",
+    "G2-08"
    ]
   },
   {
    "id": "L2-199",
    "level": 2,
    "round": 1,
-   "text": "春节以前我们放假。",
-   "pinyin": "chūn jié yǐ qián wǒ men fàng jià。",
+   "text": "春节前我们放假，我回家。",
+   "pinyin": "chūn jié qián wǒ men fàng jiǎ， wǒ huí jiā。",
    "grammar": [
     "G2-47",
+    "G2-11",
     "G2-08"
    ]
   },
@@ -2377,8 +2384,8 @@
    "id": "L2-201",
    "level": 2,
    "round": 1,
-   "text": "他的眼睛很大。",
-   "pinyin": "tā de yǎn jing hěn dà。",
+   "text": "他的眼睛很大，像妈妈。",
+   "pinyin": "tā de yǎn jīng hěn dà， xiàng mā mā。",
    "grammar": [
     "G2-34",
     "G2-08"
@@ -2400,22 +2407,24 @@
    "id": "L2-203",
    "level": 2,
    "round": 1,
-   "text": "他举手问老师。",
-   "pinyin": "tā jǔ shǒu wèn lǎo shī。",
+   "text": "他举手问老师，问得很清楚。",
+   "pinyin": "tā jǔ shǒu wèn lǎo shī， wèn de hěn qīng chǔ。",
    "grammar": [
-    "G2-16",
-    "G2-08"
+    "G2-51",
+    "G2-31",
+    "G2-16"
    ]
   },
   {
    "id": "L2-204",
    "level": 2,
    "round": 1,
-   "text": "他说了三句话。",
-   "pinyin": "tā shuō le sān jù huà。",
+   "text": "他说了三句话，大家都笑了。",
+   "pinyin": "tā shuō le sān jù huà， dà jiā dōu xiào le。",
    "grammar": [
-    "G2-04",
-    "G2-08"
+    "G2-06",
+    "G2-20",
+    "G2-04"
    ]
   },
   {
@@ -2434,8 +2443,8 @@
    "id": "L2-206",
    "level": 2,
    "round": 1,
-   "text": "他靠门坐着看书。",
-   "pinyin": "tā kào mén zuò zhe kàn shū。",
+   "text": "他靠门坐着看书，忘了时间。",
+   "pinyin": "tā kào mén zuò zhe kàn shū， wàng le shí jiān。",
    "grammar": [
     "G2-33",
     "G2-70",
@@ -2446,8 +2455,8 @@
    "id": "L2-207",
    "level": 2,
    "round": 1,
-   "text": "这道题我做对了。",
-   "pinyin": "zhè dào tí wǒ zuò duì le。",
+   "text": "这道题我做对了，很高兴。",
+   "pinyin": "zhè dào tí wǒ zuò duì le， hěn gāo xìng。",
    "grammar": [
     "G2-25",
     "G2-49",
@@ -2458,8 +2467,8 @@
    "id": "L2-208",
    "level": 2,
    "round": 1,
-   "text": "他刻上了一个名字。",
-   "pinyin": "tā kè shàng le yí ge míng zi。",
+   "text": "他桌上刻上了一个名字。",
+   "pinyin": "tā zhuō shàng kè shàng le yí gè míng zì。",
    "grammar": [
     "G2-04",
     "G2-08"
@@ -2469,19 +2478,20 @@
    "id": "L2-209",
    "level": 2,
    "round": 1,
-   "text": "房间里空空的。",
-   "pinyin": "fáng jiān lǐ kōng kōng de。",
+   "text": "房间里空空的，一个人也没有。",
+   "pinyin": "fáng jiān lǐ kōng kōng de， yí gè rén yě méi yǒu。",
    "grammar": [
+    "G2-55",
     "G2-34",
-    "G2-08"
+    "G2-04"
    ]
   },
   {
    "id": "L2-210",
    "level": 2,
    "round": 1,
-   "text": "他拿着筷子吃饭。",
-   "pinyin": "tā ná zhe kuài zi chī fàn。",
+   "text": "他拿着筷子吃饭，吃得很高兴。",
+   "pinyin": "tā ná zhe kuài zi chī fàn， chī de hěn gāo xìng。",
    "grammar": [
     "G2-33",
     "G2-70",
@@ -2503,11 +2513,11 @@
    "id": "L2-212",
    "level": 2,
    "round": 1,
-   "text": "今天的天空很蓝。",
-   "pinyin": "jīn tiān de tiān kōng hěn lán。",
+   "text": "今天天空很蓝，我们出去走走。",
+   "pinyin": "jīn tiān tiān kōng hěn lán， wǒ men chū qù zǒu zǒu。",
    "grammar": [
+    "G2-50",
     "G2-12",
-    "G2-34",
     "G2-08"
    ]
   },
@@ -2527,11 +2537,12 @@
    "id": "L2-214",
    "level": 2,
    "round": 1,
-   "text": "他今天很快乐。",
-   "pinyin": "tā jīn tiān hěn kuài lè。",
+   "text": "他今天很快乐，一直在笑。",
+   "pinyin": "tā jīn tiān hěn kuài lè， yì zhí zài xiào。",
    "grammar": [
+    "G2-15",
     "G2-12",
-    "G2-08"
+    "G2-04"
    ]
   },
   {
@@ -2549,10 +2560,11 @@
    "id": "L2-216",
    "level": 2,
    "round": 1,
-   "text": "这个例子很合适。",
-   "pinyin": "zhè ge lì zi hěn hé shì。",
+   "text": "这个例子很合适，老师很满意。",
+   "pinyin": "zhè gè lì zi hěn hé shì， lǎo shī hěn mǎn yì。",
    "grammar": [
     "G2-39",
+    "G2-16",
     "G2-08"
    ]
   },
@@ -2560,12 +2572,12 @@
    "id": "L2-217",
    "level": 2,
    "round": 1,
-   "text": "门口停着一辆车。",
-   "pinyin": "mén kǒu tíng zhe yí liàng chē。",
+   "text": "门口停着一辆车，是谁的？",
+   "pinyin": "mén kǒu tíng zhe yí liàng chē， shì shuí de？",
    "grammar": [
+    "G2-60",
     "G2-33",
-    "G2-70",
-    "G2-04"
+    "G2-70"
    ]
   },
   {
@@ -2584,8 +2596,8 @@
    "id": "L2-219",
    "level": 2,
    "round": 1,
-   "text": "他留在家里休息。",
-   "pinyin": "tā liú zài jiā li xiū xi。",
+   "text": "他留在家里休息，没去上班。",
+   "pinyin": "tā liú zài jiā lǐ xiū xī， méi qù shàng bān。",
    "grammar": [
     "G2-08"
    ]
@@ -2594,8 +2606,8 @@
    "id": "L2-220",
    "level": 2,
    "round": 1,
-   "text": "河水流动得很快。",
-   "pinyin": "hé shuǐ liú dòng dé hěn kuài。",
+   "text": "河水流动得很快，别下河。",
+   "pinyin": "hé shuǐ liú dòng de hěn kuài， bié xià hé。",
    "grammar": [
     "G2-51",
     "G2-31",
@@ -2606,8 +2618,8 @@
    "id": "L2-221",
    "level": 2,
    "round": 1,
-   "text": "今天星期天。",
-   "pinyin": "jīn tiān xīng qī tiān。",
+   "text": "今天星期天，我们去看电影。",
+   "pinyin": "jīn tiān xīng qī tiān， wǒ men qù kàn diàn yǐng。",
    "grammar": [
     "G2-48",
     "G2-54",
@@ -2641,8 +2653,8 @@
    "id": "L2-224",
    "level": 2,
    "round": 1,
-   "text": "他满意地笑了。",
-   "pinyin": "tā mǎn yì dì xiào le。",
+   "text": "他满意地笑了，点了点头。",
+   "pinyin": "tā mǎn yì dì xiào le， diǎn le diǎn tóu。",
    "grammar": [
     "G2-04",
     "G2-08"
@@ -2676,12 +2688,12 @@
    "id": "L2-227",
    "level": 2,
    "round": 1,
-   "text": "他的书上放着几本书。",
-   "pinyin": "tā de shū shàng fàng zhe jǐ běn shū。",
+   "text": "他的桌上放着几本书。",
+   "pinyin": "tā de zhuō shàng fàng zhe jǐ běn shū。",
    "grammar": [
     "G2-73",
-    "G2-38",
-    "G2-33"
+    "G2-33",
+    "G2-56"
    ]
   },
   {
@@ -2689,7 +2701,7 @@
    "level": 2,
    "round": 1,
    "text": "树上有只鸟。",
-   "pinyin": "shù shàng yǒu zhǐ niǎo。",
+   "pinyin": "shù shàng yǒu zhī niǎo。",
    "grammar": [
     "G2-14",
     "G2-56",
@@ -2758,7 +2770,7 @@
    "level": 2,
    "round": 1,
    "text": "这篇作文很长。",
-   "pinyin": "zhè piān zuò wén hěn zhǎng。",
+   "pinyin": "zhè piān zuò wén hěn cháng。",
    "grammar": [
     "G2-08"
    ]
@@ -2878,12 +2890,11 @@
    "id": "L2-245",
    "level": 2,
    "round": 2,
-   "text": "他一定确定要来。",
-   "pinyin": "tā yí dìng què dìng yào lái。",
+   "text": "他确定要来。",
+   "pinyin": "tā què dìng yào lái。",
    "grammar": [
-    "G2-19",
     "G2-81",
-    "G2-04"
+    "G2-08"
    ]
   },
   {
@@ -2982,20 +2993,20 @@
    "id": "L2-254",
    "level": 2,
    "round": 2,
-   "text": "这件衣服很合适。",
-   "pinyin": "zhè jiàn yī fu hěn hé shì。",
+   "text": "这件衣服很合适，我买了。",
+   "pinyin": "zhè jiàn yī fú hěn hé shì， wǒ mǎi le。",
    "grammar": [
     "G2-39",
     "G2-10",
-    "G2-08"
+    "G2-04"
    ]
   },
   {
    "id": "L2-255",
    "level": 2,
    "round": 2,
-   "text": "他收到了礼物。",
-   "pinyin": "tā shōu dào le lǐ wù。",
+   "text": "他收到了礼物，很高兴。",
+   "pinyin": "tā shōu dào le lǐ wù， hěn gāo xìng。",
    "grammar": [
     "G2-04",
     "G2-08"
@@ -3005,8 +3016,8 @@
    "id": "L2-256",
    "level": 2,
    "round": 2,
-   "text": "他听到了好话。",
-   "pinyin": "tā tīng dào le hǎo huà。",
+   "text": "他听到好话，笑了笑。",
+   "pinyin": "tā tīng dào hǎo huà， xiào le xiào。",
    "grammar": [
     "G2-49",
     "G2-13",
@@ -3017,32 +3028,34 @@
    "id": "L2-257",
    "level": 2,
    "round": 2,
-   "text": "这条路我很熟。",
-   "pinyin": "zhè tiáo lù wǒ hěn shú。",
+   "text": "这条路我很熟，跟我走。",
+   "pinyin": "zhè tiáo lù wǒ hěn shú， gēn wǒ zǒu。",
    "grammar": [
     "G2-39",
-    "G2-10",
-    "G2-08"
+    "G2-37",
+    "G2-10"
    ]
   },
   {
    "id": "L2-258",
    "level": 2,
    "round": 2,
-   "text": "这个数量不对。",
-   "pinyin": "zhè ge shù liàng bú duì。",
+   "text": "这个数量不对，再数一遍。",
+   "pinyin": "zhè gè shù liàng bú duì， zài shù yí biàn。",
    "grammar": [
+    "G2-62",
     "G2-25",
-    "G2-08"
+    "G2-52"
    ]
   },
   {
    "id": "L2-259",
    "level": 2,
    "round": 2,
-   "text": "事情很顺利。",
-   "pinyin": "shì qing hěn shùn lì。",
+   "text": "事情很顺利，大家放心。",
+   "pinyin": "shì qíng hěn shùn lì， dà jiā fàng xīn。",
    "grammar": [
+    "G2-06",
     "G2-08"
    ]
   },
@@ -3050,9 +3063,10 @@
    "id": "L2-260",
    "level": 2,
    "round": 2,
-   "text": "这段话很短。",
-   "pinyin": "zhè duàn huà hěn duǎn。",
+   "text": "这段话很短，我记住了。",
+   "pinyin": "zhè duàn huà hěn duǎn， wǒ jì zhù le。",
    "grammar": [
+    "G2-04",
     "G2-08"
    ]
   },
@@ -3084,7 +3098,7 @@
    "level": 2,
    "round": 2,
    "text": "冬天白天短，夜里长。",
-   "pinyin": "dōng tiān bái tiān duǎn，yè lǐ zhǎng。",
+   "pinyin": "dōng tiān bái tiān duǎn，yè lǐ cháng。",
    "grammar": [
     "G2-12",
     "G2-08"
@@ -3094,34 +3108,36 @@
    "id": "L2-264",
    "level": 2,
    "round": 2,
-   "text": "那段路很短。",
-   "pinyin": "nà duàn lù hěn duǎn。",
+   "text": "那段路很短，一会儿就到。",
+   "pinyin": "nà duàn lù hěn duǎn， yí huì ér jiù dào。",
    "grammar": [
-    "G2-08"
+    "G2-69",
+    "G2-17",
+    "G2-20"
    ]
   },
   {
    "id": "L2-265",
    "level": 2,
    "round": 2,
-   "text": "我们队一共五个人。",
-   "pinyin": "wǒ men duì yí gòng wǔ gè rén。",
+   "text": "我们队一共五人，都很能跑。",
+   "pinyin": "wǒ men duì yí gòng wǔ rén， dōu hěn néng pǎo。",
    "grammar": [
     "G2-14",
-    "G2-04",
-    "G2-08"
+    "G2-20",
+    "G2-04"
    ]
   },
   {
    "id": "L2-266",
    "level": 2,
    "round": 2,
-   "text": "这个办法要改一下。",
-   "pinyin": "zhè ge bàn fǎ yào gǎi yí xià。",
+   "text": "这个办法要改，结果不好。",
+   "pinyin": "zhè gè bàn fǎ yào gǎi， jié guǒ bù hǎo。",
    "grammar": [
-    "G2-52",
     "G2-81",
-    "G2-11"
+    "G2-08",
+    "G2-13"
    ]
   },
   {
@@ -3129,7 +3145,7 @@
    "level": 2,
    "round": 2,
    "text": "他累病了，头疼得不行。",
-   "pinyin": "tā lèi bìng le， tóu téng dé bù xíng。",
+   "pinyin": "tā lèi bìng le， tóu téng de bù xíng。",
    "grammar": [
     "G2-51",
     "G2-31",
@@ -3140,21 +3156,23 @@
    "id": "L2-268",
    "level": 2,
    "round": 2,
-   "text": "院里养着狗和猫。",
-   "pinyin": "yuàn lǐ yǎng zhe gǒu hé māo。",
+   "text": "院里养着狗和猫，天天要喂。",
+   "pinyin": "yuàn lǐ yǎng zhe gǒu hé māo， tiān tiān yào wèi。",
    "grammar": [
-    "G2-37",
-    "G2-33",
-    "G2-70"
+    "G2-36",
+    "G2-81",
+    "G2-37"
    ]
   },
   {
    "id": "L2-269",
    "level": 2,
    "round": 2,
-   "text": "他去图书馆看书。",
-   "pinyin": "tā qù tú shū guǎn kàn shū。",
+   "text": "他去图书馆看书，一坐一天。",
+   "pinyin": "tā qù tú shū guǎn kàn shū， yí zuò yì tiān。",
    "grammar": [
+    "G2-12",
+    "G2-04",
     "G2-08"
    ]
   },
@@ -3162,20 +3180,20 @@
    "id": "L2-270",
    "level": 2,
    "round": 2,
-   "text": "这件事很实际。",
-   "pinyin": "zhè jiàn shì hěn shí jì。",
+   "text": "这件事很实际，必须办好。",
+   "pinyin": "zhè jiàn shì hěn shí jì， bì xū bàn hǎo。",
    "grammar": [
+    "G2-19",
     "G2-39",
-    "G2-10",
-    "G2-08"
+    "G2-10"
    ]
   },
   {
    "id": "L2-271",
    "level": 2,
    "round": 2,
-   "text": "请检查一下身体。",
-   "pinyin": "qǐng jiǎn chá yí xià shēn tǐ。",
+   "text": "请检查身体，一年一次。",
+   "pinyin": "qǐng jiǎn chá shēn tǐ， yì nián yí cì。",
    "grammar": [
     "G2-52",
     "G2-11",
@@ -3186,8 +3204,8 @@
    "id": "L2-272",
    "level": 2,
    "round": 2,
-   "text": "门边站着一个人。",
-   "pinyin": "mén biān zhàn zhe yí ge rén。",
+   "text": "门边站着一个人，我不认识。",
+   "pinyin": "mén biān zhàn zhe yí gè rén， wǒ bú rèn shí。",
    "grammar": [
     "G2-33",
     "G2-70",
@@ -3198,9 +3216,10 @@
    "id": "L2-273",
    "level": 2,
    "round": 2,
-   "text": "他学的是理科。",
-   "pinyin": "tā xué de shì lǐ kē。",
+   "text": "他学的是理科，数学最好。",
+   "pinyin": "tā xué de shì lǐ kē， shù xué zuì hǎo。",
    "grammar": [
+    "G2-13",
     "G2-34",
     "G2-08"
    ]
@@ -3209,9 +3228,10 @@
    "id": "L2-274",
    "level": 2,
    "round": 2,
-   "text": "他克服了难题。",
-   "pinyin": "tā kè fú le nán tí。",
+   "text": "他克服了难题，很有信心。",
+   "pinyin": "tā kè fú le nán tí， hěn yǒu xìn xīn。",
    "grammar": [
+    "G2-55",
     "G2-04",
     "G2-08"
    ]
@@ -3220,12 +3240,12 @@
    "id": "L2-275",
    "level": 2,
    "round": 2,
-   "text": "这件事你算一下。",
-   "pinyin": "zhè jiàn shì nǐ suàn yí xià。",
+   "text": "这件事你算一下，要多少钱。",
+   "pinyin": "zhè jiàn shì nǐ suàn yí xià， yào duō shǎo qián。",
    "grammar": [
     "G2-52",
-    "G2-10",
-    "G2-11"
+    "G2-81",
+    "G2-10"
    ]
   },
   {
@@ -3256,9 +3276,10 @@
    "id": "L2-278",
    "level": 2,
    "round": 2,
-   "text": "他随便说了一句。",
-   "pinyin": "tā suí biàn shuō le yí jù。",
+   "text": "他随便说了一句，别当真。",
+   "pinyin": "tā suí biàn shuō le yí jù， bié dāng zhēn。",
    "grammar": [
+    "G2-21",
     "G2-04",
     "G2-08"
    ]
@@ -3267,8 +3288,8 @@
    "id": "L2-279",
    "level": 2,
    "round": 2,
-   "text": "他的态度很好。",
-   "pinyin": "tā de tài dù hěn hǎo。",
+   "text": "他的态度很好，客人喜欢。",
+   "pinyin": "tā de tài dù hěn hǎo， kè rén xǐ huān。",
    "grammar": [
     "G2-13",
     "G2-34",
@@ -3291,10 +3312,11 @@
    "id": "L2-281",
    "level": 2,
    "round": 2,
-   "text": "地铁站离庭院很近。",
-   "pinyin": "dì tiě zhàn lí tíng yuàn hěn jìn。",
+   "text": "地铁站离庭院近，走五分钟。",
+   "pinyin": "dì tiě zhàn lí tíng yuàn jìn， zǒu wǔ fēn zhōng。",
    "grammar": [
     "G2-27",
+    "G2-12",
     "G2-08"
    ]
   },
@@ -3302,9 +3324,10 @@
    "id": "L2-282",
    "level": 2,
    "round": 2,
-   "text": "他挺喜欢这份工作。",
-   "pinyin": "tā tǐng xǐ huan zhè fèn gōng zuò。",
+   "text": "他挺喜欢这工作，天天早到。",
+   "pinyin": "tā tǐng xǐ huān zhè gōng zuò， tiān tiān zǎo dào。",
    "grammar": [
+    "G2-12",
     "G2-13",
     "G2-08"
    ]
@@ -3314,7 +3337,7 @@
    "level": 2,
    "round": 2,
    "text": "身体疼得走不了路。",
-   "pinyin": "shēn tǐ téng dé zǒu bù liǎo lù。",
+   "pinyin": "shēn tǐ téng de zǒu bù liǎo lù。",
    "grammar": [
     "G2-51",
     "G2-31",
@@ -3325,8 +3348,8 @@
    "id": "L2-284",
    "level": 2,
    "round": 2,
-   "text": "桌上放着一个碗。",
-   "pinyin": "zhuō shàng fàng zhe yí ge wǎn。",
+   "text": "桌上放着一个碗，里面有菜。",
+   "pinyin": "zhuō shàng fàng zhe yí gè wǎn， lǐ miàn yǒu cài。",
    "grammar": [
     "G2-33",
     "G2-56",
@@ -3337,9 +3360,10 @@
    "id": "L2-285",
    "level": 2,
    "round": 2,
-   "text": "水的味道不错。",
-   "pinyin": "shuǐ de wèi dào bú cuò。",
+   "text": "水的味道不错，我天天喝。",
+   "pinyin": "shuǐ de wèi dào bú cuò， wǒ tiān tiān hē。",
    "grammar": [
+    "G2-12",
     "G2-34",
     "G2-08"
    ]
@@ -3360,12 +3384,12 @@
    "id": "L2-287",
    "level": 2,
    "round": 2,
-   "text": "夏天的服务生很忙。",
-   "pinyin": "xià tiān de fú wù shēng hěn máng。",
+   "text": "夏天服务生特别忙，客人都来了。",
+   "pinyin": "xià tiān fú wù shēng tè bié máng， kè rén dōu lái le。",
    "grammar": [
+    "G2-41",
     "G2-12",
-    "G2-34",
-    "G2-08"
+    "G2-20"
    ]
   },
   {
@@ -3406,8 +3430,8 @@
    "id": "L2-291",
    "level": 2,
    "round": 2,
-   "text": "他说话很直接。",
-   "pinyin": "tā shuō huà hěn zhí jiē。",
+   "text": "他说话很直接，从不客气。",
+   "pinyin": "tā shuō huà hěn zhí jiē， cóng bú kè qì。",
    "grammar": [
     "G2-08"
    ]
@@ -3703,8 +3727,8 @@
    "id": "L2-317",
    "level": 2,
    "round": 3,
-   "text": "我们组一共六个人。",
-   "pinyin": "wǒ men zǔ yí gòng liù gè rén。",
+   "text": "我们组一共六人，分工很清楚。",
+   "pinyin": "wǒ men zǔ yí gòng liù rén， fēn gōng hěn qīng chǔ。",
    "grammar": [
     "G2-14",
     "G2-04",
@@ -3715,11 +3739,12 @@
    "id": "L2-318",
    "level": 2,
    "round": 3,
-   "text": "他开口笑了。",
-   "pinyin": "tā kāi kǒu xiào le。",
+   "text": "他开口笑了，大家都跟着笑。",
+   "pinyin": "tā kāi kǒu xiào le， dà jiā dōu gēn zhe xiào。",
    "grammar": [
-    "G2-04",
-    "G2-08"
+    "G2-06",
+    "G2-37",
+    "G2-33"
    ]
   },
   {
@@ -3750,22 +3775,20 @@
    "id": "L2-321",
    "level": 2,
    "round": 3,
-   "text": "这个银手表很贵。",
-   "pinyin": "zhè ge yín shǒu biǎo hěn guì。",
+   "text": "这银手表很贵，看看就行。",
+   "pinyin": "zhè yín shǒu biǎo hěn guì， kàn kàn jiù xíng。",
    "grammar": [
-    "G2-39",
-    "G2-08"
+    "G2-08",
+    "G2-17"
    ]
   },
   {
    "id": "L2-322",
    "level": 2,
    "round": 3,
-   "text": "进入房间，里面虽小但有人。",
-   "pinyin": "jìn rù fáng jiān， lǐ miàn suī xiǎo dàn yǒu rén。",
+   "text": "我进入房间，里面很小。",
+   "pinyin": "wǒ jìn rù fáng jiān， lǐ miàn hěn xiǎo。",
    "grammar": [
-    "G2-30",
-    "G2-55",
     "G2-08"
    ]
   },
@@ -3796,8 +3819,8 @@
    "id": "L2-325",
    "level": 2,
    "round": 3,
-   "text": "他喝了半杯。",
-   "pinyin": "tā hē le bàn bēi。",
+   "text": "他喝了半杯，就放下了。",
+   "pinyin": "tā hē le bàn bēi， jiù fàng xià le。",
    "grammar": [
     "G2-04",
     "G2-08"
@@ -3807,11 +3830,12 @@
    "id": "L2-326",
    "level": 2,
    "round": 3,
-   "text": "弟弟在商店买了牛奶。",
-   "pinyin": "dì di zài shāng diàn mǎi le niú nǎi。",
+   "text": "弟弟在商店买了牛奶，回家就喝。",
+   "pinyin": "dì dì zài shāng diàn mǎi le niú nǎi， huí jiā jiù hē。",
    "grammar": [
-    "G2-04",
-    "G2-08"
+    "G2-69",
+    "G2-17",
+    "G2-11"
    ]
   },
   {
@@ -3828,8 +3852,8 @@
    "id": "L2-328",
    "level": 2,
    "round": 3,
-   "text": "哥哥告诉我一件事。",
-   "pinyin": "gē ge gào su wǒ yí jiàn shì。",
+   "text": "哥哥告诉我一件事，我记住了。",
+   "pinyin": "gē gē gào sù wǒ yí jiàn shì， wǒ jì zhù le。",
    "grammar": [
     "G2-10",
     "G2-04",
@@ -3862,24 +3886,24 @@
    "id": "L2-331",
    "level": 2,
    "round": 3,
-   "text": "现在是七点。",
-   "pinyin": "xiàn zài shì qī diǎn。",
+   "text": "现在七点，该吃早饭了。",
+   "pinyin": "xiàn zài qī diǎn， gāi chī zǎo fàn le。",
    "grammar": [
-    "G2-48",
-    "G2-54",
-    "G2-08"
+    "G2-80",
+    "G2-02",
+    "G2-48"
    ]
   },
   {
    "id": "L2-332",
    "level": 2,
    "round": 3,
-   "text": "九点以后，零点再休息。",
-   "pinyin": "jiǔ diǎn yǐ hòu， líng diǎn zài xiū xi。",
+   "text": "晚上九点下班，零点才休息。",
+   "pinyin": "wǎn shàng jiǔ diǎn xià bān， líng diǎn cái xiū xī。",
    "grammar": [
-    "G2-62",
-    "G2-47",
-    "G2-08"
+    "G2-54",
+    "G2-11",
+    "G2-20"
    ]
   },
   {
@@ -3897,7 +3921,7 @@
    "level": 2,
    "round": 3,
    "text": "这里的马很慢，毛也很长。",
-   "pinyin": "zhè lǐ de mǎ hěn màn， máo yě hěn zhǎng。",
+   "pinyin": "zhè lǐ de mǎ hěn màn， máo yě hěn cháng。",
    "grammar": [
     "G2-34",
     "G2-08"
@@ -3919,10 +3943,12 @@
    "id": "L2-336",
    "level": 2,
    "round": 3,
-   "text": "票很贵。",
-   "pinyin": "piào hěn guì。",
+   "text": "票很贵，我还是买了。",
+   "pinyin": "piào hěn guì， wǒ hái shì mǎi le。",
    "grammar": [
-    "G2-08"
+    "G2-64",
+    "G2-63",
+    "G2-15"
    ]
   },
   {
@@ -3950,8 +3976,8 @@
    "id": "L2-339",
    "level": 2,
    "round": 3,
-   "text": "四个人都来了。",
-   "pinyin": "sì gè rén dōu lái le。",
+   "text": "四个人都来了，一个不少。",
+   "pinyin": "sì gè rén dōu lái le， yí gè bù shǎo。",
    "grammar": [
     "G2-20",
     "G2-04",
@@ -3962,8 +3988,8 @@
    "id": "L2-340",
    "level": 2,
    "round": 3,
-   "text": "他向老师诉说心事。",
-   "pinyin": "tā xiàng lǎo shī sù shuō xīn shì。",
+   "text": "他向老师诉说心事，老师听着。",
+   "pinyin": "tā xiàng lǎo shī sù shuō xīn shì， lǎo shī tīng zhe。",
    "grammar": [
     "G2-23",
     "G2-16",
@@ -3974,12 +4000,12 @@
    "id": "L2-341",
    "level": 2,
    "round": 3,
-   "text": "请老师回答。",
-   "pinyin": "qǐng lǎo shī huí dá。",
+   "text": "请老师回答，我们等您。",
+   "pinyin": "qǐng lǎo shī huí dá， wǒ men děng nín。",
    "grammar": [
+    "G2-35",
     "G2-16",
-    "G2-11",
-    "G2-08"
+    "G2-11"
    ]
   },
   {
@@ -3998,8 +4024,8 @@
    "id": "L2-343",
    "level": 2,
    "round": 3,
-   "text": "爷爷和奶奶都来了。",
-   "pinyin": "yé ye hé nǎi nai dōu lái le。",
+   "text": "爷爷和奶奶都来了，我们很高兴。",
+   "pinyin": "yé yé hé nǎi nǎi dōu lái le， wǒ men hěn gāo xìng。",
    "grammar": [
     "G2-37",
     "G2-20",
@@ -4010,8 +4036,8 @@
    "id": "L2-344",
    "level": 2,
    "round": 3,
-   "text": "左边和右边都有路。",
-   "pinyin": "zuǒ bian hé yòu bian dōu yǒu lù。",
+   "text": "左边和右边都有路，走哪边都行。",
+   "pinyin": "zuǒ biān hé yòu biān dōu yǒu lù， zǒu nǎ biān dōu xíng。",
    "grammar": [
     "G2-37",
     "G2-55",
@@ -4032,8 +4058,8 @@
    "id": "L2-346",
    "level": 2,
    "round": 3,
-   "text": "我知道最好的办法。",
-   "pinyin": "wǒ zhī dào zuì hǎo de bàn fǎ。",
+   "text": "我知道最好的办法，听我说。",
+   "pinyin": "wǒ zhī dào zuì hǎo de bàn fǎ， tīng wǒ shuō。",
    "grammar": [
     "G2-13",
     "G2-34",
@@ -4055,9 +4081,10 @@
    "id": "L2-348",
    "level": 2,
    "round": 3,
-   "text": "我感到很高兴。",
-   "pinyin": "wǒ gǎn dào hěn gāo xìng。",
+   "text": "我感到很高兴，谢谢大家。",
+   "pinyin": "wǒ gǎn dào hěn gāo xìng， xiè xiè dà jiā。",
    "grammar": [
+    "G2-06",
     "G2-08"
    ]
   },
@@ -4065,9 +4092,10 @@
    "id": "L2-349",
    "level": 2,
    "round": 3,
-   "text": "我观看电视。",
-   "pinyin": "wǒ guān kàn diàn shì。",
+   "text": "我晚上观看电视，看到十点。",
+   "pinyin": "wǒ wǎn shàng guān kàn diàn shì， kàn dào shí diǎn。",
    "grammar": [
+    "G2-49",
     "G2-08"
    ]
   },
@@ -4075,21 +4103,23 @@
    "id": "L2-350",
    "level": 2,
    "round": 3,
-   "text": "墙角有桌子。",
-   "pinyin": "qiáng jiǎo yǒu zhuō zi。",
+   "text": "墙角有桌子，上面放着花。",
+   "pinyin": "qiáng jiǎo yǒu zhuō zi， shàng miàn fàng zhe huā。",
    "grammar": [
-    "G2-55",
-    "G2-08"
+    "G2-33",
+    "G2-56",
+    "G2-70"
    ]
   },
   {
    "id": "L2-351",
    "level": 2,
    "round": 3,
-   "text": "他的脚很疼。",
-   "pinyin": "tā de jiǎo hěn téng。",
+   "text": "他的脚很疼，走不了路。",
+   "pinyin": "tā de jiǎo hěn téng， zǒu bù le lù。",
    "grammar": [
     "G2-34",
+    "G2-04",
     "G2-08"
    ]
   },
@@ -4097,12 +4127,12 @@
    "id": "L2-352",
    "level": 2,
    "round": 3,
-   "text": "这件事有结果。",
-   "pinyin": "zhè jiàn shì yǒu jié guǒ。",
+   "text": "这件事有结果了，他说可以。",
+   "pinyin": "zhè jiàn shì yǒu jié guǒ le， tā shuō kě yǐ。",
    "grammar": [
+    "G2-01",
     "G2-10",
-    "G2-55",
-    "G2-08"
+    "G2-55"
    ]
   },
   {
@@ -4121,21 +4151,23 @@
    "id": "L2-354",
    "level": 2,
    "round": 3,
-   "text": "目的很清楚。",
-   "pinyin": "mù dì hěn qīng chu。",
+   "text": "目的很清楚，就是省钱。",
+   "pinyin": "mù de hěn qīng chǔ， jiù shì shěng qián。",
    "grammar": [
-    "G2-34",
-    "G2-08"
+    "G2-74",
+    "G2-17",
+    "G2-20"
    ]
   },
   {
    "id": "L2-355",
    "level": 2,
    "round": 3,
-   "text": "这些食物很好吃。",
-   "pinyin": "zhè xiē shí wù hěn hǎo chī。",
+   "text": "这些食物很好吃，我吃了很多。",
+   "pinyin": "zhè xiē shí wù hěn hǎo chī， wǒ chī le hěn duō。",
    "grammar": [
     "G2-13",
+    "G2-04",
     "G2-08"
    ]
   },
@@ -4144,7 +4176,7 @@
    "level": 2,
    "round": 3,
    "text": "这件事使大家急得不行。",
-   "pinyin": "zhè jiàn shì shǐ dà jiā jí dé bù xíng。",
+   "pinyin": "zhè jiàn shì shǐ dà jiā jí de bù xíng。",
    "grammar": [
     "G2-06",
     "G2-51",
@@ -4155,8 +4187,8 @@
    "id": "L2-357",
    "level": 2,
    "round": 3,
-   "text": "他受够了这份工作。",
-   "pinyin": "tā shòu gòu le zhè fèn gōng zuò。",
+   "text": "他受够了这工作，想换一份。",
+   "pinyin": "tā shòu gòu le zhè gōng zuò， xiǎng huàn yí fèn。",
    "grammar": [
     "G2-04",
     "G2-08"
@@ -4166,18 +4198,20 @@
    "id": "L2-358",
    "level": 2,
    "round": 3,
-   "text": "椅子很舒服。",
-   "pinyin": "yǐ zi hěn shū fu。",
+   "text": "椅子很舒服，我坐了一下午。",
+   "pinyin": "yǐ zi hěn shū fú， wǒ zuò le yí xià wǔ。",
    "grammar": [
-    "G2-08"
+    "G2-52",
+    "G2-11",
+    "G2-04"
    ]
   },
   {
    "id": "L2-359",
    "level": 2,
    "round": 3,
-   "text": "房间里装着新灯。",
-   "pinyin": "fáng jiān lǐ zhuāng zhe xīn dēng。",
+   "text": "房间里装着新灯，很亮。",
+   "pinyin": "fáng jiān lǐ zhuāng zhe xīn dēng， hěn liàng。",
    "grammar": [
     "G2-33",
     "G2-70",
@@ -4326,8 +4360,8 @@
    "id": "L2-372",
    "level": 2,
    "round": 4,
-   "text": "晚餐我吃方便面，然后看日报。",
-   "pinyin": "wǎn cān wǒ chī fāng biàn miàn，rán hòu kàn rì bào。",
+   "text": "晚餐吃方便面，然后看日报。",
+   "pinyin": "wǎn cān chī fāng biàn miàn， rán hòu kàn rì bào。",
    "grammar": [
     "G2-62",
     "G2-47",
@@ -4467,8 +4501,8 @@
    "id": "L2-384",
    "level": 2,
    "round": 4,
-   "text": "接着他讲话，大家都听。",
-   "pinyin": "jiē zhe tā jiǎng huà，dà jiā dōu tīng。",
+   "text": "他接着讲话，大家都听着。",
+   "pinyin": "tā jiē zhe jiǎng huà， dà jiā dōu tīng zhe。",
    "grammar": [
     "G2-06",
     "G2-33",
@@ -4643,11 +4677,12 @@
    "id": "L2-399",
    "level": 2,
    "round": 4,
-   "text": "这个动物名称很常见。",
-   "pinyin": "zhè ge dòng wù míng chēng hěn cháng jiàn。",
+   "text": "这个动物名称很常见，书上有。",
+   "pinyin": "zhè gè dòng wù míng chēng hěn cháng jiàn， shū shàng yǒu。",
    "grammar": [
     "G2-39",
-    "G2-08"
+    "G2-56",
+    "G2-55"
    ]
   },
   {
@@ -4678,20 +4713,20 @@
    "id": "L2-402",
    "level": 2,
    "round": 4,
-   "text": "班长想商量活动的事。",
-   "pinyin": "bān zhǎng xiǎng shāng liàng huó dòng de shì。",
+   "text": "班长想商量活动的事，下课后开会。",
+   "pinyin": "bān zhǎng xiǎng shāng liàng huó dòng de shì， xià kè hòu kāi huì。",
    "grammar": [
     "G2-38",
-    "G2-34",
-    "G2-08"
+    "G2-47",
+    "G2-11"
    ]
   },
   {
    "id": "L2-403",
    "level": 2,
    "round": 4,
-   "text": "他的方法有不少坏处。",
-   "pinyin": "tā de fāng fǎ yǒu bù shǎo huài chù。",
+   "text": "他的方法有不少坏处，别学他。",
+   "pinyin": "tā de fāng fǎ yǒu bù shǎo huài chù， bié xué tā。",
    "grammar": [
     "G2-55",
     "G2-34",
@@ -4702,8 +4737,8 @@
    "id": "L2-404",
    "level": 2,
    "round": 4,
-   "text": "多数少年喜欢大自然。",
-   "pinyin": "duō shù shào nián xǐ huan dà zì rán。",
+   "text": "多数少年喜欢大自然，常去公园。",
+   "pinyin": "duō shù shǎo nián xǐ huān dà zì rán， cháng qù gōng yuán。",
    "grammar": [
     "G2-73",
     "G2-12",
@@ -4738,12 +4773,12 @@
    "id": "L2-407",
    "level": 2,
    "round": 4,
-   "text": "组长早就完成了工作。",
-   "pinyin": "zǔ zhǎng zǎo jiù wán chéng le gōng zuò。",
+   "text": "组长早就完成工作，先回家了。",
+   "pinyin": "zǔ zhǎng zǎo jiù wán chéng gōng zuò， xiān huí jiā le。",
    "grammar": [
-    "G2-69",
+    "G2-62",
     "G2-17",
-    "G2-20"
+    "G2-11"
    ]
   },
   {
@@ -4774,8 +4809,8 @@
    "id": "L2-410",
    "level": 2,
    "round": 4,
-   "text": "这本书里有许多广告。",
-   "pinyin": "zhè běn shū lǐ yǒu xǔ duō guǎng gào。",
+   "text": "这本书里有许多广告，我不喜欢。",
+   "pinyin": "zhè běn shū lǐ yǒu xǔ duō guǎng gào， wǒ bù xǐ huān。",
    "grammar": [
     "G2-56",
     "G2-55",
@@ -4798,8 +4833,8 @@
    "id": "L2-412",
    "level": 2,
    "round": 4,
-   "text": "怎样去东方公园？",
-   "pinyin": "zěn yàng qù dōng fāng gōng yuán？",
+   "text": "怎样去东方公园？坐几路车？",
+   "pinyin": "zěn yàng qù dōng fāng gōng yuán？ zuò jǐ lù chē？",
    "grammar": [
     "G2-05",
     "G2-08"
@@ -4821,11 +4856,9 @@
    "id": "L2-414",
    "level": 2,
    "round": 4,
-   "text": "他提到了活动的照片。",
-   "pinyin": "tā tí dào le huó dòng de zhào piàn。",
+   "text": "他提到活动照片，很不错。",
+   "pinyin": "tā tí dào huó dòng zhào piàn， hěn bú cuò。",
    "grammar": [
-    "G2-34",
-    "G2-04",
     "G2-08"
    ]
   },
@@ -4857,22 +4890,23 @@
    "id": "L2-417",
    "level": 2,
    "round": 4,
-   "text": "我见过照片里的画家。",
-   "pinyin": "wǒ jiàn guo zhào piàn lǐ de huà jiā。",
+   "text": "我见过照片里的画家，人很和气。",
+   "pinyin": "wǒ jiàn guo zhào piàn lǐ de huà jiā， rén hěn hé qì。",
    "grammar": [
+    "G2-37",
     "G2-32",
-    "G2-71",
-    "G2-34"
+    "G2-71"
    ]
   },
   {
    "id": "L2-418",
    "level": 2,
    "round": 4,
-   "text": "你给我站住！",
-   "pinyin": "nǐ gěi wǒ zhàn zhù！",
+   "text": "你给我站住，我有话说。",
+   "pinyin": "nǐ gěi wǒ zhàn zhù， wǒ yǒu huà shuō。",
    "grammar": [
     "G2-26",
+    "G2-55",
     "G2-08"
    ]
   },
@@ -4892,8 +4926,8 @@
    "id": "L2-420",
    "level": 2,
    "round": 4,
-   "text": "西医的方法很常见。",
-   "pinyin": "xī yī de fāng fǎ hěn cháng jiàn。",
+   "text": "西医的方法很常见，好得也快。",
+   "pinyin": "xī yī de fāng fǎ hěn cháng jiàn， hǎo de yě kuài。",
    "grammar": [
     "G2-34",
     "G2-08"
@@ -4903,9 +4937,10 @@
    "id": "L2-421",
    "level": 2,
    "round": 4,
-   "text": "我坐公共汽车去单位。",
-   "pinyin": "wǒ zuò gōng gòng qì chē qù dān wèi。",
+   "text": "我坐公共汽车去单位，要半小时。",
+   "pinyin": "wǒ zuò gōng gòng qì chē qù dān wèi， yào bàn xiǎo shí。",
    "grammar": [
+    "G2-81",
     "G2-10",
     "G2-08"
    ]
@@ -4914,20 +4949,20 @@
    "id": "L2-422",
    "level": 2,
    "round": 4,
-   "text": "这条道路上有许多车。",
-   "pinyin": "zhè tiáo dào lù shàng yǒu xǔ duō chē。",
+   "text": "这条道路上车很多，走不快。",
+   "pinyin": "zhè tiáo dào lù shàng chē hěn duō， zǒu bú kuài。",
    "grammar": [
-    "G2-56",
+    "G2-39",
     "G2-10",
-    "G2-55"
+    "G2-13"
    ]
   },
   {
    "id": "L2-423",
    "level": 2,
    "round": 4,
-   "text": "我在路边向老人问路。",
-   "pinyin": "wǒ zài lù biān xiàng lǎo rén wèn lù。",
+   "text": "我在路边向老人问路，他很热情。",
+   "pinyin": "wǒ zài lù biān xiàng lǎo rén wèn lù， tā hěn rè qíng。",
    "grammar": [
     "G2-23",
     "G2-16",
@@ -4938,8 +4973,8 @@
    "id": "L2-424",
    "level": 2,
    "round": 4,
-   "text": "这时候班长已经走了。",
-   "pinyin": "zhè shí hou bān zhǎng yǐ jīng zǒu le。",
+   "text": "班长已经走了，我们找不到他。",
+   "pinyin": "bān zhǎng yǐ jīng zǒu le， wǒ men zhǎo bú dào tā。",
    "grammar": [
     "G2-15",
     "G2-04",
@@ -4962,8 +4997,8 @@
    "id": "L2-426",
    "level": 2,
    "round": 4,
-   "text": "难听的话不要重复。",
-   "pinyin": "nán tīng de huà bú yào zhòng fù。",
+   "text": "难听的话不要重复，让人难受。",
+   "pinyin": "nán tīng de huà bú yào zhòng fù， ràng rén nán shòu。",
    "grammar": [
     "G2-66",
     "G2-35",
@@ -4998,8 +5033,8 @@
    "id": "L2-429",
    "level": 2,
    "round": 4,
-   "text": "全国有好多动物园。",
-   "pinyin": "quán guó yǒu hǎo duō dòng wù yuán。",
+   "text": "全国有好多动物园，孩子爱去。",
+   "pinyin": "quán guó yǒu hǎo duō dòng wù yuán， hái zi ài qù。",
    "grammar": [
     "G2-14",
     "G2-55",
@@ -5021,11 +5056,12 @@
    "id": "L2-431",
    "level": 2,
    "round": 4,
-   "text": "全家去动物园照相。",
-   "pinyin": "quán jiā qù dòng wù yuán zhào xiāng。",
+   "text": "全家去动物园照相，玩了一天。",
+   "pinyin": "quán jiā qù dòng wù yuán zhào xiāng， wán le yì tiān。",
    "grammar": [
     "G2-14",
-    "G2-08"
+    "G2-12",
+    "G2-04"
    ]
   },
   {
@@ -5042,22 +5078,23 @@
    "id": "L2-433",
    "level": 2,
    "round": 4,
-   "text": "人们都在排队。",
-   "pinyin": "rén men dōu zài pái duì。",
+   "text": "人们都在排队，等着买票。",
+   "pinyin": "rén men dōu zài pái duì， děng zhe mǎi piào。",
    "grammar": [
-    "G2-20",
-    "G2-08"
+    "G2-35",
+    "G2-33",
+    "G2-70"
    ]
   },
   {
    "id": "L2-434",
    "level": 2,
    "round": 4,
-   "text": "司机刚刚看到信号。",
-   "pinyin": "sī jī gāng gāng kàn dào xìn hào。",
+   "text": "司机刚刚看到信号，马上停车。",
+   "pinyin": "sī jī gāng gāng kàn dào xìn hào， mǎ shàng tíng chē。",
    "grammar": [
-    "G2-15",
     "G2-49",
+    "G2-15",
     "G2-08"
    ]
   },
@@ -5088,8 +5125,8 @@
    "id": "L2-437",
    "level": 2,
    "round": 4,
-   "text": "少数人在药店实习。",
-   "pinyin": "shǎo shù rén zài yào diàn shí xí。",
+   "text": "少数学生在药店实习。",
+   "pinyin": "shǎo shù xué shēng zài yào diàn shí xí。",
    "grammar": [
     "G2-08"
    ]
@@ -5098,35 +5135,36 @@
    "id": "L2-438",
    "level": 2,
    "round": 4,
-   "text": "他后来就回国了。",
-   "pinyin": "tā hòu lái jiù huí guó le。",
+   "text": "他后来就回国了，再没回来。",
+   "pinyin": "tā hòu lái jiù huí guó le， zài méi huí lái。",
    "grammar": [
-    "G2-47",
-    "G2-69",
-    "G2-17"
+    "G2-62",
+    "G2-50",
+    "G2-47"
    ]
   },
   {
    "id": "L2-439",
    "level": 2,
    "round": 4,
-   "text": "他的做法很公平。",
-   "pinyin": "tā de zuò fǎ hěn gōng píng。",
+   "text": "他的做法很公平，大家都同意。",
+   "pinyin": "tā de zuò fǎ hěn gōng píng， dà jiā dōu tóng yì。",
    "grammar": [
-    "G2-34",
-    "G2-08"
+    "G2-06",
+    "G2-20",
+    "G2-34"
    ]
   },
   {
    "id": "L2-440",
    "level": 2,
    "round": 4,
-   "text": "其中有两位明星。",
-   "pinyin": "qí zhōng yǒu liǎng wèi míng xīng。",
+   "text": "其中有两位明星，很多人认识。",
+   "pinyin": "qí zhōng yǒu liǎng wèi míng xīng， hěn duō rén rèn shí。",
    "grammar": [
+    "G2-73",
     "G2-56",
-    "G2-10",
-    "G2-55"
+    "G2-10"
    ]
   },
   {
@@ -5134,7 +5172,7 @@
    "level": 2,
    "round": 4,
    "text": "最近他汉语说得很流利。",
-   "pinyin": "zuì jìn tā hàn yǔ shuō dé hěn liú lì。",
+   "pinyin": "zuì jìn tā hàn yǔ shuō de hěn liú lì。",
    "grammar": [
     "G2-51",
     "G2-31",
@@ -5157,8 +5195,8 @@
    "id": "L2-443",
    "level": 2,
    "round": 4,
-   "text": "请找出正确的词语。",
-   "pinyin": "qǐng zhǎo chū zhèng què de cí yǔ。",
+   "text": "请找出正确的词语，写在纸上。",
+   "pinyin": "qǐng zhǎo chū zhèng què de cí yǔ， xiě zài zhǐ shàng。",
    "grammar": [
     "G2-70",
     "G2-34",
@@ -5179,23 +5217,24 @@
    "id": "L2-445",
    "level": 2,
    "round": 4,
-   "text": "我忽然想到音乐会。",
-   "pinyin": "wǒ hū rán xiǎng dào yīn lè huì。",
+   "text": "我忽然想到音乐会，想去听一场。",
+   "pinyin": "wǒ hū rán xiǎng dào yīn lè huì， xiǎng qù tīng yì chǎng。",
    "grammar": [
     "G2-15",
-    "G2-08"
+    "G2-11",
+    "G2-04"
    ]
   },
   {
    "id": "L2-446",
    "level": 2,
    "round": 4,
-   "text": "她的姓名和头发很特别。",
-   "pinyin": "tā de xìng míng hé tóu fa hěn tè bié。",
+   "text": "她的头发和姓名都很特别。",
+   "pinyin": "tā de tóu fa hé xìng míng dōu hěn tè bié。",
    "grammar": [
     "G2-41",
     "G2-37",
-    "G2-13"
+    "G2-20"
    ]
   },
   {
@@ -5572,7 +5611,7 @@
    "level": 2,
    "round": 4,
    "text": "刚才他说得很准确。",
-   "pinyin": "gāng cái tā shuō dé hěn zhǔn què。",
+   "pinyin": "gāng cái tā shuō de hěn zhǔn què。",
    "grammar": [
     "G2-15",
     "G2-51",
@@ -5595,20 +5634,20 @@
    "id": "L2-481",
    "level": 2,
    "round": 4,
-   "text": "那时候，院子里有花。",
-   "pinyin": "nà shí hou，yuàn zi lǐ yǒu huā。",
+   "text": "那时候院子里有花，开得很好。",
+   "pinyin": "nà shí hòu yuàn zi lǐ yǒu huā， kāi de hěn hǎo。",
    "grammar": [
-    "G2-56",
-    "G2-55",
-    "G2-08"
+    "G2-51",
+    "G2-31",
+    "G2-56"
    ]
   },
   {
    "id": "L2-482",
    "level": 2,
    "round": 4,
-   "text": "月亮和星星都很亮。",
-   "pinyin": "yuè liang hé xīng xing dōu hěn liàng。",
+   "text": "月亮和星星都很亮，我们数星星。",
+   "pinyin": "yuè liàng hé xīng xīng dōu hěn liàng， wǒ men shù xīng xīng。",
    "grammar": [
     "G2-37",
     "G2-20",
@@ -5619,45 +5658,47 @@
    "id": "L2-483",
    "level": 2,
    "round": 4,
-   "text": "咱们好久没见了。",
-   "pinyin": "zán men hǎo jiǔ méi jiàn le。",
+   "text": "咱们好久没见，你最近好吗？",
+   "pinyin": "zán men hǎo jiǔ méi jiàn， nǐ zuì jìn hǎo ma？",
    "grammar": [
+    "G2-75",
     "G2-06",
-    "G2-13",
-    "G2-04"
+    "G2-13"
    ]
   },
   {
    "id": "L2-484",
    "level": 2,
    "round": 4,
-   "text": "他心里实在难过。",
-   "pinyin": "tā xīn lǐ shí zài nán guò。",
+   "text": "他心里实在难过，一句话也不说。",
+   "pinyin": "tā xīn lǐ shí zài nán guo， yí jù huà yě bù shuō。",
    "grammar": [
     "G2-32",
     "G2-71",
-    "G2-08"
+    "G2-04"
    ]
   },
   {
    "id": "L2-485",
    "level": 2,
    "round": 4,
-   "text": "心里有个想法。",
-   "pinyin": "xīn lǐ yǒu gè xiǎng fǎ。",
+   "text": "我心里有个想法，想跟你商量。",
+   "pinyin": "wǒ xīn lǐ yǒu gè xiǎng fǎ， xiǎng gēn nǐ shāng liàng。",
    "grammar": [
+    "G2-37",
     "G2-56",
-    "G2-55",
-    "G2-08"
+    "G2-55"
    ]
   },
   {
    "id": "L2-486",
    "level": 2,
    "round": 4,
-   "text": "这个笑话儿让人开心。",
-   "pinyin": "zhè ge xiào hua ér ràng rén kāi xīn。",
+   "text": "这个笑话让人开心，大家都笑。",
+   "pinyin": "zhè gè xiào huà ràng rén kāi xīn， dà jiā dōu xiào。",
    "grammar": [
+    "G2-06",
+    "G2-20",
     "G2-08"
    ]
   },
@@ -5675,21 +5716,23 @@
    "id": "L2-488",
    "level": 2,
    "round": 4,
-   "text": "外卖还没送到。",
-   "pinyin": "wài mài hái méi sòng dào。",
+   "text": "外卖还没送到，我有点饿。",
+   "pinyin": "wài mài hái méi sòng dào， wǒ yǒu diǎn è。",
    "grammar": [
     "G2-63",
     "G2-15",
-    "G2-08"
+    "G2-55"
    ]
   },
   {
    "id": "L2-489",
    "level": 2,
    "round": 4,
-   "text": "护照送到您手里。",
-   "pinyin": "hù zhào sòng dào nín shǒu lǐ。",
+   "text": "护照已经送到您手里，请收好。",
+   "pinyin": "hù zhào yǐ jīng sòng dào nín shǒu lǐ， qǐng shōu hǎo。",
    "grammar": [
+    "G2-15",
+    "G2-13",
     "G2-08"
    ]
   },
@@ -5697,20 +5740,19 @@
    "id": "L2-490",
    "level": 2,
    "round": 4,
-   "text": "这里有很多国际旅客。",
-   "pinyin": "zhè lǐ yǒu hěn duō guó jì lǚ kè。",
+   "text": "这里国际旅客很多，服务也忙。",
+   "pinyin": "zhè lǐ guó jì lǚ kè hěn duō， fú wù yě máng。",
    "grammar": [
-    "G2-56",
-    "G2-55",
-    "G2-13"
+    "G2-13",
+    "G2-08"
    ]
   },
   {
    "id": "L2-491",
    "level": 2,
    "round": 4,
-   "text": "接下来该你干活儿了。",
-   "pinyin": "jiē xià lái gāi nǐ gàn huó ér le。",
+   "text": "接下来该你干活儿，我累了。",
+   "pinyin": "jiē xià lái gāi nǐ gàn huó ér， wǒ lèi le。",
    "grammar": [
     "G2-80",
     "G2-02",
@@ -5721,8 +5763,8 @@
    "id": "L2-492",
    "level": 2,
    "round": 4,
-   "text": "旅客的火车就要开了。",
-   "pinyin": "lǚ kè de huǒ chē jiù yào kāi le。",
+   "text": "旅客的火车就要开了，快走。",
+   "pinyin": "lǚ kè de huǒ chē jiù yào kāi le， kuài zǒu。",
    "grammar": [
     "G2-81",
     "G2-69",
@@ -5745,10 +5787,11 @@
    "id": "L2-494",
    "level": 2,
    "round": 4,
-   "text": "大部分外卖都不贵。",
-   "pinyin": "dà bù fen wài mài dōu bú guì。",
+   "text": "大部分外卖都不贵，一份二十块。",
+   "pinyin": "dà bù fēn wài mài dōu bú guì， yí fèn èr shí kuài。",
    "grammar": [
     "G2-20",
+    "G2-04",
     "G2-08"
    ]
   },
@@ -5756,21 +5799,22 @@
    "id": "L2-495",
    "level": 2,
    "round": 4,
-   "text": "他唱的歌很流行。",
-   "pinyin": "tā chàng de gē hěn liú xíng。",
+   "text": "他唱的歌很流行，大家都听。",
+   "pinyin": "tā chàng de gē hěn liú xíng， dà jiā dōu tīng。",
    "grammar": [
-    "G2-34",
-    "G2-08"
+    "G2-06",
+    "G2-20",
+    "G2-34"
    ]
   },
   {
    "id": "L2-496",
    "level": 2,
    "round": 4,
-   "text": "西方的音乐很流行。",
-   "pinyin": "xī fāng de yīn lè hěn liú xíng。",
+   "text": "西方音乐很流行，年轻人爱听。",
+   "pinyin": "xī fāng yīn lè hěn liú xíng， nián qīng rén ài tīng。",
    "grammar": [
-    "G2-34",
+    "G2-12",
     "G2-08"
    ]
   },
@@ -5778,12 +5822,12 @@
    "id": "L2-497",
    "level": 2,
    "round": 4,
-   "text": "从这个角度看很好。",
-   "pinyin": "cóng zhè ge jiǎo dù kàn hěn hǎo。",
+   "text": "这个角度看很好，那边就不行。",
+   "pinyin": "zhè gè jiǎo dù kàn hěn hǎo， nà biān jiù bù xíng。",
    "grammar": [
-    "G2-24",
     "G2-39",
-    "G2-13"
+    "G2-69",
+    "G2-17"
    ]
   },
   {
@@ -5810,8 +5854,8 @@
    "id": "L2-500",
    "level": 2,
    "round": 4,
-   "text": "喝了药水就好了。",
-   "pinyin": "hē le yào shuǐ jiù hǎo le。",
+   "text": "喝了药水就好，一天三次。",
+   "pinyin": "hē le yào shuǐ jiù hǎo， yì tiān sān cì。",
    "grammar": [
     "G2-69",
     "G2-17",
@@ -5822,12 +5866,12 @@
    "id": "L2-501",
    "level": 2,
    "round": 4,
-   "text": "报名人数一共三十。",
-   "pinyin": "bào míng rén shù yí gòng sān shí。",
+   "text": "报名人数三十，比去年多。",
+   "pinyin": "bào míng rén shù sān shí， bǐ qù nián duō。",
    "grammar": [
-    "G2-14",
-    "G2-04",
-    "G2-08"
+    "G2-58",
+    "G2-12",
+    "G2-13"
    ]
   },
   {
@@ -5846,12 +5890,11 @@
    "id": "L2-503",
    "level": 2,
    "round": 4,
-   "text": "我早就以为他是作家。",
-   "pinyin": "wǒ zǎo jiù yǐ wéi tā shì zuò jiā。",
+   "text": "我以为他是作家，原来不是。",
+   "pinyin": "wǒ yǐ wèi tā shì zuò jiā， yuán lái bú shì。",
    "grammar": [
     "G2-28",
-    "G2-69",
-    "G2-17"
+    "G2-08"
    ]
   },
   {
@@ -5868,11 +5911,10 @@
    "id": "L2-505",
    "level": 2,
    "round": 4,
-   "text": "我接到了校长的通知。",
-   "pinyin": "wǒ jiē dào le xiào zhǎng de tōng zhī。",
+   "text": "我接到校长通知，明天开会。",
+   "pinyin": "wǒ jiē dào xiào zhǎng tōng zhī， míng tiān kāi huì。",
    "grammar": [
-    "G2-34",
-    "G2-04",
+    "G2-12",
     "G2-08"
    ]
   },
@@ -5880,22 +5922,23 @@
    "id": "L2-506",
    "level": 2,
    "round": 4,
-   "text": "停车场出口往右走。",
-   "pinyin": "tíng chē chǎng chū kǒu wǎng yòu zǒu。",
+   "text": "停车场出口往右走，别走错。",
+   "pinyin": "tíng chē chǎng chū kǒu wǎng yòu zǒu， bié zǒu cuò。",
    "grammar": [
     "G2-22",
-    "G2-11",
-    "G2-08"
+    "G2-49",
+    "G2-11"
    ]
   },
   {
    "id": "L2-507",
    "level": 2,
    "round": 4,
-   "text": "公路边不可以停车。",
-   "pinyin": "gōng lù biān bù kě yǐ tíng chē。",
+   "text": "公路边不可以停车，请找停车场。",
+   "pinyin": "gōng lù biān bù kě yǐ tíng chē， qǐng zhǎo tíng chē chǎng。",
    "grammar": [
     "G2-01",
+    "G2-11",
     "G2-08"
    ]
   },
@@ -5903,8 +5946,8 @@
    "id": "L2-508",
    "level": 2,
    "round": 4,
-   "text": "开车的司机很小心。",
-   "pinyin": "kāi chē de sī jī hěn xiǎo xīn。",
+   "text": "开车的司机很小心，开得很慢。",
+   "pinyin": "kāi chē de sī jī hěn xiǎo xīn， kāi de hěn màn。",
    "grammar": [
     "G2-34",
     "G2-08"
@@ -5914,30 +5957,32 @@
    "id": "L2-509",
    "level": 2,
    "round": 4,
-   "text": "我们开车去外地旅游。",
-   "pinyin": "wǒ men kāi chē qù wài dì lǚ yóu。",
+   "text": "我们开车去外地旅游，三天回来。",
+   "pinyin": "wǒ men kāi chē qù wài dì lǚ yóu， sān tiān huí lái。",
    "grammar": [
-    "G2-08"
+    "G2-50",
+    "G2-11",
+    "G2-12"
    ]
   },
   {
    "id": "L2-510",
    "level": 2,
    "round": 4,
-   "text": "午睡以后全身都舒服。",
-   "pinyin": "wǔ shuì yǐ hòu quán shēn dōu shū fu。",
+   "text": "午睡以后全身舒服，下午很好。",
+   "pinyin": "wǔ shuì yǐ hòu quán shēn shū fú， xià wǔ hěn hǎo。",
    "grammar": [
     "G2-47",
     "G2-14",
-    "G2-20"
+    "G2-08"
    ]
   },
   {
    "id": "L2-511",
    "level": 2,
    "round": 4,
-   "text": "参观的顾客特别多。",
-   "pinyin": "cān guān de gù kè tè bié duō。",
+   "text": "参观的顾客特别多，排了长队。",
+   "pinyin": "cān guān de gù kè tè bié duō， pái le zhǎng duì。",
    "grammar": [
     "G2-41",
     "G2-13",
@@ -5971,12 +6016,12 @@
    "id": "L2-514",
    "level": 2,
    "round": 4,
-   "text": "开机以后先看信息。",
-   "pinyin": "kāi jī yǐ hòu xiān kàn xìn xī。",
+   "text": "开机以后先看信息，别急着回。",
+   "pinyin": "kāi jī yǐ hòu xiān kàn xìn xī， bié jí zhe huí。",
    "grammar": [
     "G2-62",
     "G2-47",
-    "G2-08"
+    "G2-33"
    ]
   },
   {
@@ -6007,7 +6052,7 @@
    "level": 2,
    "round": 4,
    "text": "说明书写得很清楚。",
-   "pinyin": "shuō míng shū xiě dé hěn qīng chu。",
+   "pinyin": "shuō míng shū xiě de hěn qīng chu。",
    "grammar": [
     "G2-51",
     "G2-31",
@@ -6269,8 +6314,8 @@
    "id": "L2-540",
    "level": 2,
    "round": 4,
-   "text": "比如说他喜欢西餐。",
-   "pinyin": "bǐ rú shuō tā xǐ huan xī cān。",
+   "text": "比如说，他喜欢西餐。",
+   "pinyin": "bǐ rú shuō， tā xǐ huan xī cān。",
    "grammar": [
     "G2-08"
    ]
@@ -6430,8 +6475,8 @@
    "id": "L2-554",
    "level": 2,
    "round": 4,
-   "text": "十公里以外有山。",
-   "pinyin": "shí gōng lǐ yǐ wài yǒu shān。",
+   "text": "十公里以外有山，我们去看看。",
+   "pinyin": "shí gōng lǐ yǐ wài yǒu shān， wǒ men qù kàn kàn。",
    "grammar": [
     "G2-56",
     "G2-55",
@@ -6454,8 +6499,8 @@
    "id": "L2-556",
    "level": 2,
    "round": 4,
-   "text": "大门往左是酒店入口。",
-   "pinyin": "dà mén wǎng zuǒ shì jiǔ diàn rù kǒu。",
+   "text": "大门往左是酒店入口，很近。",
+   "pinyin": "dà mén wǎng zuǒ shì jiǔ diàn rù kǒu， hěn jìn。",
    "grammar": [
     "G2-22",
     "G2-08"
@@ -6477,8 +6522,8 @@
    "id": "L2-558",
    "level": 2,
    "round": 4,
-   "text": "家庭对他很重要。",
-   "pinyin": "jiā tíng duì tā hěn zhòng yào。",
+   "text": "家庭对他很重要，他常回家。",
+   "pinyin": "jiā tíng duì tā hěn zhòng yào， tā cháng huí jiā。",
    "grammar": [
     "G2-25",
     "G2-81",
@@ -6489,8 +6534,8 @@
    "id": "L2-559",
    "level": 2,
    "round": 4,
-   "text": "老年人常看晚报。",
-   "pinyin": "lǎo nián rén cháng kàn wǎn bào。",
+   "text": "老年人常看晚报，知道很多事。",
+   "pinyin": "lǎo nián rén cháng kàn wǎn bào， zhī dào hěn duō shì。",
    "grammar": [
     "G2-16",
     "G2-12",
@@ -6501,8 +6546,8 @@
    "id": "L2-560",
    "level": 2,
    "round": 4,
-   "text": "晚报上有一条新闻。",
-   "pinyin": "wǎn bào shàng yǒu yì tiáo xīn wén。",
+   "text": "晚报上有条新闻，大家都看。",
+   "pinyin": "wǎn bào shàng yǒu tiáo xīn wén， dà jiā dōu kàn。",
    "grammar": [
     "G2-56",
     "G2-10",
@@ -6525,11 +6570,12 @@
    "id": "L2-562",
    "level": 2,
    "round": 4,
-   "text": "当时我没拿到票。",
-   "pinyin": "dāng shí wǒ méi ná dào piào。",
+   "text": "当时我没拿到票，只好回去。",
+   "pinyin": "dāng shí wǒ méi ná dào piào， zhǐ hǎo huí qù。",
    "grammar": [
+    "G2-40",
     "G2-21",
-    "G2-08"
+    "G2-50"
    ]
   },
   {
@@ -6558,8 +6604,8 @@
    "id": "L2-565",
    "level": 2,
    "round": 4,
-   "text": "菜单上全是快餐。",
-   "pinyin": "cài dān shàng quán shì kuài cān。",
+   "text": "菜单上全是快餐，我不太喜欢。",
+   "pinyin": "cài dān shàng quán shì kuài cān， wǒ bú tài xǐ huān。",
    "grammar": [
     "G2-14",
     "G2-08"
@@ -6581,12 +6627,12 @@
    "id": "L2-567",
    "level": 2,
    "round": 4,
-   "text": "我认为你可以接受。",
-   "pinyin": "wǒ rèn wéi nǐ kě yǐ jiē shòu。",
+   "text": "我认为你可以接受，先试试。",
+   "pinyin": "wǒ rèn wèi nǐ kě yǐ jiē shòu， xiān shì shì。",
    "grammar": [
-    "G2-01",
     "G2-28",
-    "G2-08"
+    "G2-01",
+    "G2-62"
    ]
   },
   {
@@ -6605,8 +6651,8 @@
    "id": "L2-569",
    "level": 2,
    "round": 4,
-   "text": "市长平时很忙。",
-   "pinyin": "shì zhǎng píng shí hěn máng。",
+   "text": "市长平时很忙，常开会。",
+   "pinyin": "shì zhǎng píng shí hěn máng， cháng kāi huì。",
    "grammar": [
     "G2-08"
    ]
@@ -6615,8 +6661,8 @@
    "id": "L2-570",
    "level": 2,
    "round": 4,
-   "text": "他对游客很友好。",
-   "pinyin": "tā duì yóu kè hěn yǒu hǎo。",
+   "text": "他对游客友好，常帮人拿包。",
+   "pinyin": "tā duì yóu kè yǒu hǎo， cháng bāng rén ná bāo。",
    "grammar": [
     "G2-25",
     "G2-13",
@@ -6638,8 +6684,8 @@
    "id": "L2-572",
    "level": 2,
    "round": 4,
-   "text": "飞机就要起飞了。",
-   "pinyin": "fēi jī jiù yào qǐ fēi le。",
+   "text": "飞机就要起飞，请快些。",
+   "pinyin": "fēi jī jiù yào qǐ fēi， qǐng kuài xiē。",
    "grammar": [
     "G2-81",
     "G2-69",
@@ -6650,21 +6696,22 @@
    "id": "L2-573",
    "level": 2,
    "round": 4,
-   "text": "青少年应该多运动。",
-   "pinyin": "qīng shào nián yīng gāi duō yùn dòng。",
+   "text": "青少年应该多运动，身体才好。",
+   "pinyin": "qīng shǎo nián yīng gāi duō yùn dòng， shēn tǐ cái hǎo。",
    "grammar": [
     "G2-02",
     "G2-12",
-    "G2-13"
+    "G2-20"
    ]
   },
   {
    "id": "L2-574",
    "level": 2,
    "round": 4,
-   "text": "高中时他常打篮球。",
-   "pinyin": "gāo zhōng shí tā cháng dǎ lán qiú。",
+   "text": "高中时他常打篮球，身体很好。",
+   "pinyin": "gāo zhōng shí tā cháng dǎ lán qiú， shēn tǐ hěn hǎo。",
    "grammar": [
+    "G2-13",
     "G2-08"
    ]
   },
@@ -6672,23 +6719,23 @@
    "id": "L2-575",
    "level": 2,
    "round": 4,
-   "text": "这日子过得很慢。",
-   "pinyin": "zhè rì zi guò dé hěn màn。",
+   "text": "这日子过得很慢，他有点急。",
+   "pinyin": "zhè rì zi guo de hěn màn， tā yǒu diǎn jí。",
    "grammar": [
-    "G2-51",
-    "G2-31",
-    "G2-32"
+    "G2-32",
+    "G2-71",
+    "G2-51"
    ]
   },
   {
    "id": "L2-576",
    "level": 2,
    "round": 4,
-   "text": "节日里大家都很高兴。",
-   "pinyin": "jié rì lǐ dà jiā dōu hěn gāo xìng。",
+   "text": "节日里大家很高兴，一起吃饭。",
+   "pinyin": "jié rì lǐ dà jiā hěn gāo xìng， yì qǐ chī fàn。",
    "grammar": [
     "G2-06",
-    "G2-20",
+    "G2-04",
     "G2-08"
    ]
   },
@@ -6696,8 +6743,8 @@
    "id": "L2-577",
    "level": 2,
    "round": 4,
-   "text": "今年学校一百周年了。",
-   "pinyin": "jīn nián xué xiào yì bǎi zhōu nián le。",
+   "text": "今年学校一百周年，办个活动。",
+   "pinyin": "jīn nián xué xiào yì bǎi zhōu nián， bàn gè huó dòng。",
    "grammar": [
     "G2-12",
     "G2-04",
@@ -6708,33 +6755,34 @@
    "id": "L2-578",
    "level": 2,
    "round": 4,
-   "text": "今天气温有点儿低。",
-   "pinyin": "jīn tiān qì wēn yǒu diǎn ér dī。",
+   "text": "今天气温低，多穿点。",
+   "pinyin": "jīn tiān qì wēn dī， duō chuān diǎn。",
    "grammar": [
-    "G2-48",
     "G2-12",
-    "G2-55"
+    "G2-13",
+    "G2-08"
    ]
   },
   {
    "id": "L2-579",
    "level": 2,
    "round": 4,
-   "text": "你有空儿就来吧。",
-   "pinyin": "nǐ yǒu kōng ér jiù lái ba。",
+   "text": "你有空儿就来，我们等你。",
+   "pinyin": "nǐ yǒu kōng ér jiù lái， wǒ men děng nǐ。",
    "grammar": [
+    "G2-35",
     "G2-69",
-    "G2-17",
-    "G2-55"
+    "G2-17"
    ]
   },
   {
    "id": "L2-580",
    "level": 2,
    "round": 4,
-   "text": "打印两份菜单。",
-   "pinyin": "dǎ yìn liǎng fèn cài dān。",
+   "text": "打印两份菜单，一人一份。",
+   "pinyin": "dǎ yìn liǎng fèn cài dān， yì rén yí fèn。",
    "grammar": [
+    "G2-04",
     "G2-08"
    ]
   },
@@ -6765,8 +6813,8 @@
    "id": "L2-583",
    "level": 2,
    "round": 4,
-   "text": "他一点点就学会了。",
-   "pinyin": "tā yì diǎn diǎn jiù xué huì le。",
+   "text": "他一点点就学会了，学得很快。",
+   "pinyin": "tā yì diǎn diǎn jiù xué huì le， xué de hěn kuài。",
    "grammar": [
     "G2-54",
     "G2-49",
@@ -6799,35 +6847,36 @@
    "id": "L2-586",
    "level": 2,
    "round": 4,
-   "text": "这是一部分作业。",
-   "pinyin": "zhè shì yí bù fen zuò yè。",
+   "text": "这是一部分作业，明天再交。",
+   "pinyin": "zhè shì yí bù fēn zuò yè， míng tiān zài jiāo。",
    "grammar": [
-    "G2-04",
-    "G2-08"
+    "G2-62",
+    "G2-12",
+    "G2-04"
    ]
   },
   {
    "id": "L2-587",
    "level": 2,
    "round": 4,
-   "text": "上周他去了北京。",
-   "pinyin": "shàng zhōu tā qù le běi jīng。",
+   "text": "上周他去了北京，今天回来。",
+   "pinyin": "shàng zhōu tā qù le běi jīng， jīn tiān huí lái。",
    "grammar": [
-    "G2-12",
-    "G2-04",
-    "G2-08"
+    "G2-50",
+    "G2-11",
+    "G2-12"
    ]
   },
   {
    "id": "L2-588",
    "level": 2,
    "round": 4,
-   "text": "下周我们考试。",
-   "pinyin": "xià zhōu wǒ men kǎo shì。",
+   "text": "下周我们考试，得复习了。",
+   "pinyin": "xià zhōu wǒ men kǎo shì， de fù xí le。",
    "grammar": [
-    "G2-11",
-    "G2-12",
-    "G2-08"
+    "G2-51",
+    "G2-31",
+    "G2-11"
    ]
   },
   {
@@ -6846,24 +6895,24 @@
    "id": "L2-590",
    "level": 2,
    "round": 4,
-   "text": "他不一定会来。",
-   "pinyin": "tā bù yí dìng huì lái。",
+   "text": "他不一定会来，我们再等等。",
+   "pinyin": "tā bù yí dìng huì lái， wǒ men zài děng děng。",
    "grammar": [
     "G2-19",
-    "G2-04",
-    "G2-08"
+    "G2-62",
+    "G2-35"
    ]
   },
   {
    "id": "L2-591",
    "level": 2,
    "round": 4,
-   "text": "不久他就回来了。",
-   "pinyin": "bù jiǔ tā jiù huí lái le。",
+   "text": "不久他就回来了，我们放心了。",
+   "pinyin": "bù jiǔ tā jiù huí lái le， wǒ men fàng xīn le。",
    "grammar": [
     "G2-50",
-    "G2-69",
-    "G2-17"
+    "G2-17",
+    "G2-11"
    ]
   },
   {
@@ -6893,12 +6942,12 @@
    "id": "L2-594",
    "level": 2,
    "round": 4,
-   "text": "这里的天气不如北京。",
-   "pinyin": "zhè lǐ de tiān qì bù rú běi jīng。",
+   "text": "这里天气不如北京，雨太多。",
+   "pinyin": "zhè lǐ tiān qì bù rú běi jīng， yǔ tài duō。",
    "grammar": [
     "G2-12",
-    "G2-34",
-    "G2-08"
+    "G2-08",
+    "G2-13"
    ]
   },
   {
@@ -7183,7 +7232,7 @@
    "level": 2,
    "round": 4,
    "text": "夜越来越长了。",
-   "pinyin": "yè yuè lái yuè zhǎng le。",
+   "pinyin": "yè yuè lái yuè cháng le。",
    "grammar": [
     "G2-44",
     "G2-04",
@@ -7217,34 +7266,35 @@
    "id": "L2-623",
    "level": 2,
    "round": 4,
-   "text": "他成了老师。",
-   "pinyin": "tā chéng le lǎo shī。",
+   "text": "他成了老师，教了十年书。",
+   "pinyin": "tā chéng le lǎo shī， jiào le shí nián shū。",
    "grammar": [
+    "G2-53",
     "G2-16",
-    "G2-04",
-    "G2-08"
+    "G2-12"
    ]
   },
   {
    "id": "L2-624",
    "level": 2,
    "round": 4,
-   "text": "他提着一个包。",
-   "pinyin": "tā tí zhe yí ge bāo。",
+   "text": "他提着一个包，走得很急。",
+   "pinyin": "tā tí zhe yí gè bāo， zǒu de hěn jí。",
    "grammar": [
-    "G2-33",
-    "G2-70",
-    "G2-04"
+    "G2-51",
+    "G2-31",
+    "G2-33"
    ]
   },
   {
    "id": "L2-625",
    "level": 2,
    "round": 4,
-   "text": "请收下这本书。",
-   "pinyin": "qǐng shōu xià zhè běn shū。",
+   "text": "请收下这本书，算我的礼物。",
+   "pinyin": "qǐng shōu xià zhè běn shū， suàn wǒ de lǐ wù。",
    "grammar": [
     "G2-11",
+    "G2-34",
     "G2-08"
    ]
   },
@@ -7252,9 +7302,10 @@
    "id": "L2-626",
    "level": 2,
    "round": 4,
-   "text": "杯子满了。",
-   "pinyin": "bēi zi mǎn le。",
+   "text": "杯子满了，别再倒了。",
+   "pinyin": "bēi zi mǎn le， bié zài dào le。",
    "grammar": [
+    "G2-62",
     "G2-04",
     "G2-08"
    ]
@@ -7263,20 +7314,20 @@
    "id": "L2-627",
    "level": 2,
    "round": 4,
-   "text": "瓶里有水。",
-   "pinyin": "píng lǐ yǒu shuǐ。",
+   "text": "瓶里有水，够喝一天。",
+   "pinyin": "píng lǐ yǒu shuǐ， gòu hē yì tiān。",
    "grammar": [
     "G2-56",
     "G2-55",
-    "G2-08"
+    "G2-12"
    ]
   },
   {
    "id": "L2-628",
    "level": 2,
    "round": 4,
-   "text": "他一眼就看见了。",
-   "pinyin": "tā yì yǎn jiù kàn jiàn le。",
+   "text": "他一眼就看见，马上叫我。",
+   "pinyin": "tā yì yǎn jiù kàn jiàn， mǎ shàng jiào wǒ。",
    "grammar": [
     "G2-49",
     "G2-69",
@@ -7287,8 +7338,8 @@
    "id": "L2-629",
    "level": 2,
    "round": 4,
-   "text": "他碰了一下杯子。",
-   "pinyin": "tā pèng le yí xià bēi zi。",
+   "text": "他碰了一下杯子，差点掉了。",
+   "pinyin": "tā pèng le yí xià bēi zi， chà diǎn diào le。",
    "grammar": [
     "G2-52",
     "G2-11",
@@ -7299,35 +7350,35 @@
    "id": "L2-630",
    "level": 2,
    "round": 4,
-   "text": "他的级别比我高。",
-   "pinyin": "tā de jí bié bǐ wǒ gāo。",
+   "text": "他级别比我高，要听他的。",
+   "pinyin": "tā jí bié bǐ wǒ gāo， yào tīng tā de。",
    "grammar": [
     "G2-58",
-    "G2-34",
-    "G2-08"
+    "G2-81",
+    "G2-34"
    ]
   },
   {
    "id": "L2-631",
    "level": 2,
    "round": 4,
-   "text": "树都绿了。",
-   "pinyin": "shù dōu lǜ le。",
+   "text": "树都绿了，春天到了。",
+   "pinyin": "shù dōu lǜ le， chūn tiān dào le。",
    "grammar": [
+    "G2-12",
     "G2-20",
-    "G2-04",
-    "G2-08"
+    "G2-04"
    ]
   },
   {
    "id": "L2-632",
    "level": 2,
    "round": 4,
-   "text": "今天有四节课。",
-   "pinyin": "jīn tiān yǒu sì jié kè。",
+   "text": "今天四节课，我累坏了。",
+   "pinyin": "jīn tiān sì jié kè， wǒ lèi huài le。",
    "grammar": [
     "G2-12",
-    "G2-55",
+    "G2-04",
     "G2-08"
    ]
   },
@@ -7345,8 +7396,8 @@
    "id": "L2-634",
    "level": 2,
    "round": 4,
-   "text": "他越过那条河。",
-   "pinyin": "tā yuè guò nà tiáo hé。",
+   "text": "他越过那条河，到了那边。",
+   "pinyin": "tā yuè guo nà tiáo hé， dào le nà biān。",
    "grammar": [
     "G2-32",
     "G2-71",
@@ -7357,8 +7408,8 @@
    "id": "L2-635",
    "level": 2,
    "round": 4,
-   "text": "这个包比那个轻。",
-   "pinyin": "zhè ge bāo bǐ nà ge qīng。",
+   "text": "这个包比那个轻，我拿这个。",
+   "pinyin": "zhè gè bāo bǐ nà gè qīng， wǒ ná zhè gè。",
    "grammar": [
     "G2-08"
    ]
@@ -7367,20 +7418,22 @@
    "id": "L2-636",
    "level": 2,
    "round": 4,
-   "text": "这条路通到海边。",
-   "pinyin": "zhè tiáo lù tōng dào hǎi biān。",
+   "text": "这条路通海边，走二十分钟。",
+   "pinyin": "zhè tiáo lù tōng hǎi biān， zǒu èr shí fēn zhōng。",
    "grammar": [
     "G2-10",
-    "G2-08"
+    "G2-12",
+    "G2-13"
    ]
   },
   {
    "id": "L2-637",
    "level": 2,
    "round": 4,
-   "text": "他骑马去草原。",
-   "pinyin": "tā qí mǎ qù cǎo yuán。",
+   "text": "他骑马去草原，一路很快。",
+   "pinyin": "tā qí mǎ qù cǎo yuán， yí lù hěn kuài。",
    "grammar": [
+    "G2-04",
     "G2-08"
    ]
   },
@@ -7388,10 +7441,11 @@
    "id": "L2-638",
    "level": 2,
    "round": 4,
-   "text": "体育课比英文课难。",
-   "pinyin": "tǐ yù kè bǐ yīng wén kè nán。",
+   "text": "体育课比英文课难，我学不好。",
+   "pinyin": "tǐ yù kè bǐ yīng wén kè nán， wǒ xué bù hǎo。",
    "grammar": [
     "G2-58",
+    "G2-13",
     "G2-08"
    ]
   },
@@ -7399,8 +7453,8 @@
    "id": "L2-639",
    "level": 2,
    "round": 4,
-   "text": "他坐地铁去上班。",
-   "pinyin": "tā zuò dì tiě qù shàng bān。",
+   "text": "他坐地铁上班，时间很长。",
+   "pinyin": "tā zuò dì tiě shàng bān， shí jiān hěn zhǎng。",
    "grammar": [
     "G2-08"
    ]
@@ -7409,20 +7463,20 @@
    "id": "L2-640",
    "level": 2,
    "round": 4,
-   "text": "全家人平安就好。",
-   "pinyin": "quán jiā rén píng ān jiù hǎo。",
+   "text": "全家人平安就好，别的不重要。",
+   "pinyin": "quán jiā rén píng ān jiù hǎo， bié de bú zhòng yào。",
    "grammar": [
+    "G2-81",
     "G2-14",
-    "G2-69",
-    "G2-17"
+    "G2-69"
    ]
   },
   {
    "id": "L2-641",
    "level": 2,
    "round": 4,
-   "text": "这部分比那部分好。",
-   "pinyin": "zhè bù fen bǐ nà bù fen hǎo。",
+   "text": "这部分比那部分好，做这个。",
+   "pinyin": "zhè bù fēn bǐ nà bù fēn hǎo， zuò zhè gè。",
    "grammar": [
     "G2-58",
     "G2-13",
@@ -7433,12 +7487,11 @@
    "id": "L2-642",
    "level": 2,
    "round": 9,
-   "text": "老师让我重新写一遍。",
-   "pinyin": "lǎo shī ràng wǒ chóng xīn xiě yí biàn。",
+   "text": "老师让我重写，说不清。",
+   "pinyin": "lǎo shī ràng wǒ zhòng xiě， shuō bù qīng。",
    "grammar": [
-    "G2-52",
     "G2-16",
-    "G2-11"
+    "G2-08"
    ]
   },
   {
@@ -7466,8 +7519,8 @@
    "id": "L2-645",
    "level": 2,
    "round": 9,
-   "text": "弟弟会数数了。",
-   "pinyin": "dì di huì shǔ shù le。",
+   "text": "弟弟会数数了，能数到十。",
+   "pinyin": "dì dì huì shù shù le， néng shù dào shí。",
    "grammar": [
     "G2-04",
     "G2-08"
