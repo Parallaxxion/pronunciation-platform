@@ -78,7 +78,9 @@ export class ManagementClient {
     const response=await this.fetcher(path,{method,headers,credentials:'same-origin',body:body===undefined?undefined:JSON.stringify(body)});
     if (!response.ok) {
       let data; try {data=await response.json();} catch {data={};}
-      throw new Error(response.status===401?'登录已过期，请重新登录':response.status===403?'当前身份无此权限':data.error??data.detail??`请求失败 ${response.status}`);
+      const error=new Error(response.status===401?'登录已过期，请重新登录':response.status===403?'当前身份无此权限':data.error??data.detail??`请求失败 ${response.status}`);
+      error.status=response.status;
+      throw error;
     }
     return response;
   }

@@ -7,6 +7,10 @@ export function clearStudentCapture(state, revoke = url => URL.revokeObjectURL(u
   state.take = null;
   state.queueRows = [];
   state.serverRows = [];
+  state.lastReceipt = null;
+  state.catalogRows = [];
+  state.catalogOffset = 0;
+  state.catalogQuery = '';
 }
 
 export function questionItems(payload) {

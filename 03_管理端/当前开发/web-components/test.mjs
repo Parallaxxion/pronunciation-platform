@@ -66,6 +66,19 @@ test('权限错误必须显式处理',async()=>{
  await assert.rejects(()=>client.list('recordings'),/登录已过期/);
  await assert.rejects(()=>client.exportData(),/登录已过期/);
 });
+for (const [status,detail,message] of [
+ [401,'upstream message','登录已过期，请重新登录'],
+ [404,'录音尚未同步','录音尚未同步'],
+ [409,'版本冲突，请刷新后重试','版本冲突，请刷新后重试']
+]) test(`管理请求保留 ${status} 状态和原错误提示`,async()=>{
+ const client=new ManagementClient(async()=>new Response(JSON.stringify({detail}),{status}));
+ await assert.rejects(()=>client.request('/api/v1/admin/recordings/R1'),error=>{
+  assert.ok(error instanceof Error);
+  assert.equal(error.status,status);
+  assert.equal(error.message,message);
+  return true;
+ });
+});
 test('默认 fetch 必须保留浏览器 Window 接收者',async()=>{
  const original=globalThis.fetch;
  globalThis.fetch=function(){assert.equal(this,globalThis);return Promise.resolve(new Response('{"items":[],"total":0}'))};
