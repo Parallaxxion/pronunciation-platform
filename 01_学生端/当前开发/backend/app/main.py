@@ -13,6 +13,7 @@ from .routes.auth import router as auth_router
 
 # 录音上传接口
 from .routes.recordings import router as recordings_router
+from .routes.integration import router as integration_router, statistics_router
 
 
 BASE_DIR = Path(__file__).resolve().parents[2]
@@ -32,6 +33,18 @@ app.include_router(auth_router)
 
 # 注册录音上传接口
 app.include_router(recordings_router)
+app.include_router(integration_router)
+app.include_router(statistics_router)
+
+
+@app.on_event('startup')
+def integration_tables():
+    from .database import Base, engine
+    from .services.integration import data_source
+    data_source()
+    Base.metadata.create_all(engine)
+    from .routes.recordings import recover_interrupted_diagnoses
+    recover_interrupted_diagnoses()
 
 
 # 静态网页目录

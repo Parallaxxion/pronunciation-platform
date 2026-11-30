@@ -1,0 +1,84 @@
+{
+  "schema": "proposition-bank-release-v1",
+  "release_date": "2026-11-29",
+  "generated_at": "2026-11-29T23:33:08+08:00",
+  "source_repo": "S-0611/chinese-proposition-subsystem",
+  "source_commits": [
+    "48d4c14",
+    "6bdff1b"
+  ],
+  "total_questions": 7701,
+  "levels": {
+    "1": {
+      "count": 425,
+      "sha256": "9911076d9036ddaa41b5af8a5a84dc1430a767343bad930c2b7dad68306146be",
+      "file": "banks/level1/final.json"
+    },
+    "2": {
+      "count": 645,
+      "sha256": "ad35768b86b92519c659002df225aae3c89709a062170cf9ab3e9d05af3a83f2",
+      "file": "banks/level2/final.json"
+    },
+    "3": {
+      "count": 986,
+      "sha256": "ad1f908a6908dc057c6b5e56386b0dace2d9a42cb423f5683fd70b2e4e24e2cc",
+      "file": "banks/level3/final.json"
+    },
+    "4": {
+      "count": 1341,
+      "sha256": "a607d9fd021052f5fccdb54965608ac7ec277406da631aefc0ec42c30a0f10b5",
+      "file": "banks/level4/final.json"
+    },
+    "5": {
+      "count": 967,
+      "sha256": "9e4d09cb4a164b975ceb5adf0a362ae1b9244b34ac6f087c878bba19220fbe35",
+      "file": "banks/level5/final.json"
+    },
+    "6": {
+      "count": 1659,
+      "sha256": "6afc34b5e96471229588909121f34ac244b6835bc0002f282ef22dc06b50a675",
+      "file": "banks/level6/final.json"
+    },
+    "7": {
+      "count": 1678,
+      "sha256": "6682f6fcf142d88165ee746ab5ca572f57d251159b316a447cb9c3c0a5a55531",
+      "file": "banks/level7/final.json"
+    }
+  },
+  "data_levels": {
+    "1": {
+      "sha256": "5c1337ac6a2a7d0ff3e5947147b8804ad7f444cd12701d151fc1c897965de33a",
+      "file": "data/levels/level1.json"
+    },
+    "2": {
+      "sha256": "c9a38bd14a6e680684e466523fb11ae63c207ff37c4318af58673f5f4614757a",
+      "file": "data/levels/level2.json"
+    },
+    "3": {
+      "sha256": "8984d614d0f1f2f0f51536a1a15eccd941edf4a61e70fb4a8dcdc5584fe4cfe9",
+      "file": "data/levels/level3.json"
+    },
+    "4": {
+      "sha256": "ccc52329cb25ba8fca77348380407d9bed92e1d229549fcc52f34f9ca9383e94",
+      "file": "data/levels/level4.json"
+    },
+    "5": {
+      "sha256": "4ceb8821dde250bf9674f5ac7b262ba7aab125eea37ace1af0bc4e908a42aafa",
+      "file": "data/levels/level5.json"
+    },
+    "6": {
+      "sha256": "5eb694573e7486095f86d4b783befe843e52ce1dceb703254d3cd789610c4e39",
+      "file": "data/levels/level6.json"
+    },
+    "7": {
+      "sha256": "66d3606404554c414231cc92f4a99797f1e88ffd4af5716f65fdc10e048d4984",
+      "file": "data/levels/level7.json"
+    }
+  },
+  "notes": [
+    "banks/levelN/final.json 是题目主数据；data/levels/levelN.json 是等级配置。",
+    "JSON 不含 status 字段；导入 SQLite 后为 ready，需通过命题服务发布门禁后才可抽题。",
+    "数据库 bank.db 不随仓库上传；克隆后运行 python scripts/bootstrap_db.py 导入。",
+    "7-9 级按现有规则合并到 level 7。"
+  ]
+}

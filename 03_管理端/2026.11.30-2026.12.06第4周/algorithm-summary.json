@@ -1,0 +1,21 @@
+{
+  "status": "done",
+  "model_version": "whisper:small+weighted-dp-v2;text-proxy;f0-evidence",
+  "evidence_kind": "asr_text_proxy",
+  "source": "existing_lab_test_recording",
+  "duration_seconds": 3.24,
+  "sample_rate": 16000,
+  "channels": 1,
+  "sample_width": 2,
+  "peak_dbfs": -10.93,
+  "elapsed_seconds": 5.1,
+  "recognized_character_count": 5,
+  "error_counts": {
+    "substitution": 0,
+    "tone": 0,
+    "omission": 1,
+    "insertion": 0
+  },
+  "tone_evidence_count": 2,
+  "limits": "One existing recording only; no accuracy or four-error coverage claim; no reference injected into ASR"
+}

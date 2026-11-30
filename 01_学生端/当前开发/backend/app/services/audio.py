@@ -16,7 +16,8 @@ def ffmpeg_exe() -> str:
 
 def to_wav(src: Path, dst: Path) -> None:
     """统一转成 16 kHz / 单声道 / 16 bit PCM WAV。"""
-    proc = subprocess.run(
+    try:
+        proc = subprocess.run(
         [
             ffmpeg_exe(),
             "-y",
@@ -30,8 +31,10 @@ def to_wav(src: Path, dst: Path) -> None:
             "pcm_s16le",
             str(dst),
         ],
-        capture_output=True,
-    )
+            capture_output=True, timeout=60,
+        )
+    except subprocess.TimeoutExpired:
+        raise RuntimeError('音频转码超时') from None
     if proc.returncode != 0:
         detail = proc.stderr.decode("utf-8", "ignore")[-800:]
         raise RuntimeError(f"ffmpeg 转码失败：{detail}")

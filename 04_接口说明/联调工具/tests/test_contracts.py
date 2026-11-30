@@ -3,8 +3,8 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from integration.adapters import *
 ROOT=Path(__file__).resolve().parents[3]
-Q=json.loads((ROOT/'04_接口说明/示例/question-source.json').read_text())
-D=json.loads((ROOT/'04_接口说明/示例/diagnosis-source.json').read_text())
+Q=json.loads((ROOT/'04_接口说明/示例/question-source.json').read_text(encoding='utf-8'))
+D=json.loads((ROOT/'04_接口说明/示例/diagnosis-source.json').read_text(encoding='utf-8'))
 class AdapterTests(unittest.TestCase):
  def test_tone_styles(self):
   for a,b in [('wǒ','wo3'),('WO3','wo3'),('nǚ','nv3'),('nu:3','nv3'),('lüè','lve4'),('ma0','ma5'),('men','men5'),('ḿ','m2')]:
@@ -54,9 +54,41 @@ class AdapterTests(unittest.TestCase):
  def test_unknown_question(self):
   with self.assertRaises(ContractError):coverage([normalize_question(Q)],[{'recording_id':'r','question_id':'wrong','speaker_id':'s'}])
  def test_ui_baseline_bytes(self):
-  for name,digest in json.loads((ROOT/'05_相关材料/统一前端/baseline.sha256.json').read_text()).items():self.assertEqual(hashlib.sha256((ROOT/'05_相关材料/统一前端/baseline'/name).read_bytes()).hexdigest(),digest)
+  for name,digest in json.loads((ROOT/'05_相关材料/统一前端/baseline.sha256.json').read_text(encoding='utf-8')).items():self.assertEqual(hashlib.sha256((ROOT/'05_相关材料/统一前端/baseline'/name).read_bytes()).hexdigest(),digest)
  def test_wav_manifest(self):
-  for line in (ROOT/'05_相关材料/算法交接样例/manifest.jsonl').read_text().splitlines():
+  for line in (ROOT/'05_相关材料/算法交接样例/manifest.jsonl').read_text(encoding='utf-8').splitlines():
    r=json.loads(line);p=ROOT/'05_相关材料/算法交接样例'/r['audio_path'];self.assertIsNone(r['gold_errors']);self.assertEqual(r['dataset_role'],'format_integration_only');self.assertEqual(hashlib.sha256(p.read_bytes()).hexdigest(),r['sha256'])
    with wave.open(str(p),'rb') as w:self.assertEqual((w.getframerate(),w.getnchannels(),w.getsampwidth()),(16000,1,2));self.assertGreater(w.getnframes(),0)
+ def test_algorithm_evidence_is_retained_and_bounded(self):
+  q=normalize_question(Q)
+  d={'recording_id':'r','status':'completed','recognized_text':'我学汉语','model_version':'whisper:small+weighted-dp-v2;text-proxy',
+   'evidence_kind':'asr_text_proxy','limitations':['Repeated syllables may have ambiguous alignment'],
+   'errors':[{'type':'substitution','char_index':0,'actual':'bo3','fine_type':'initial','detail':'w→b','confidence':0.8}],
+   'tone_evidence':[{'char_index':0,'expected':'wo3','detected':'4','confidence':0.9,'reason':'下降','start_ms':10,'end_ms':200,'contour_st':[1.5,0,-1.5]}]}
+  result=normalize_diagnosis(d,q)
+  self.assertEqual(result['recognized_text'],d['recognized_text'])
+  self.assertEqual(result['tone_evidence'],d['tone_evidence'])
+  self.assertEqual(result['limitations'],d['limitations'])
+  self.assertEqual(result['errors'][0]['fine_type'],'initial')
+  self.assertEqual(normalize_diagnosis(result,q),result)
+ def test_algorithm_evidence_drops_raw_secrets_and_paths(self):
+  d={'recording_id':'r','status':'done','errors':[], 'model_version':'/a800data01/private/model',
+   'recognized_text':'https://example.org/?token=private', 'evidence_kind':'https://host/path',
+   'limitations':['TOKEN=secret-value','Bearer private-credential','normal limitation'],
+   'raw':{'env':{'PASSWORD':'very-private'}},'audio_path':'/Users/private/a.wav',
+   'tone_evidence':[{'char_index':0,'detected':None,'reason':'secret=very-private','start_ms':0,'end_ms':10,'raw_url':'https://secret.example'}]}
+  result=normalize_diagnosis(d,normalize_question(Q)); raw=json.dumps(result,ensure_ascii=False)
+  for hidden in ('a800data01','example.org','secret-value','private-credential','very-private','Users/private','secret.example'):
+   self.assertNotIn(hidden,raw)
+  self.assertEqual(result['evidence_kind'],'unknown');self.assertEqual(result['limitations'][-1],'normal limitation')
+ def test_algorithm_evidence_rejects_invalid_geometry(self):
+  q=normalize_question(Q)
+  for patch in ({'char_index':999}, {'confidence':float('nan')}, {'confidence':1.2}, {'start_ms':20,'end_ms':10}, {'contour_st':[999]}, {'detected':'6'}):
+   row={'char_index':0,'detected':'3','confidence':0.5}|patch
+   with self.subTest(patch=patch), self.assertRaises(ContractError):
+    normalize_diagnosis({'recording_id':'r','status':'done','errors':[],'tone_evidence':[row]},q)
+ def test_token_tone_evidence_legacy_shape(self):
+  q=normalize_question(Q);tokens=copy.deepcopy(q['tokens']);tokens[0]['tone_evidence']={'detected':'3','confidence':0.8}
+  result=normalize_diagnosis({'recording_id':'r','status':'done','tokens':tokens},q)
+  self.assertEqual(result['tone_evidence'][0]['char_index'],0)
 if __name__=='__main__':unittest.main()

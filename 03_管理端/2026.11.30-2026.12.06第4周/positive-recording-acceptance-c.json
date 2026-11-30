@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "checked_at": "2026-11-30T06:52:34.861343+00:00",
+  "scope": "isolated_preview_c_user_positive_recording",
+  "release": "20261130c",
+  "business_commit": "df9e9cb",
+  "recording_reference_sha256": "857ebc0d4ddce634dc9b8609e55f4dfa4420adac7ba35dcf2c2a8d7028125a7f",
+  "frozen_reference_sha256": "f17f39871d0b6b31fd833741c1f319d5bc070cc2762c46dc0faabbb33047e169",
+  "question_id": "L1-012",
+  "question_version": "1",
+  "hanzi_count": 9,
+  "data_source": "authorized_test",
+  "checks": {
+    "specific_uploaded_record_present": true,
+    "assigned_text_frozen": true,
+    "stable_question_and_version": true,
+    "token_hanzi_alignment": true,
+    "real_whisper_completed": true,
+    "wav_sha256_matches_management": true,
+    "standard_wav_format": true,
+    "non_silent_audio": true,
+    "range_206_and_bytes_match": true,
+    "original_sha256_matches_management": true,
+    "anonymous_audio_denied": true,
+    "coverage_written_back": true,
+    "current_proposition_text_matches_frozen": true,
+    "upstream_content_revision_matches": true
+  },
+  "audio": {
+    "duration_seconds": 9.12,
+    "sample_rate": 16000,
+    "channels": 1,
+    "sample_width_bytes": 2,
+    "peak_dbfs": -0.04,
+    "wav_sha256": "1d9efcb6f4906c93e676e612fd795dd330f7b36022e64b74f5a22b109558189f",
+    "original_sha256": "e7cd8a963071530d7017ec72169475278a178c8911d4f1d4fb86535c33079274",
+    "audio_copied_outside_lab": false
+  },
+  "diagnosis": {
+    "status": "completed",
+    "model_version": "whisper:small+weighted-dp-v2;text-proxy;f0-evidence",
+    "evidence_kind": "asr_text_proxy",
+    "has_recognized_text": true,
+    "recognized_character_count": 11,
+    "recognized_hanzi_matches_reference": true,
+    "error_counts": {
+      "substitution": 0,
+      "tone": 0,
+      "omission": 0,
+      "insertion": 0
+    },
+    "tone_evidence_count": 9,
+    "limitation_count": 3,
+    "tone_reporting_mode": "off_evidence_only"
+  },
+  "coverage": {
+    "management_recording_count": 1,
+    "management_unique_speaker_count": 1,
+    "proposition_recording_count": 1,
+    "policy": "uploaded_not_deleted_distinct_recording_id"
+  },
+  "actions_during_verification": [
+    "GET requests only",
+    "computed audio digests in server memory"
+  ],
+  "record_modified_or_deleted": false,
+  "record_reuploaded": false,
+  "accuracy_evaluated": false,
+  "limits": [
+    "Single current-question user recording verifies a positive data flow, not diagnostic accuracy or all four error classes.",
+    "ASR text-proxy and tone evidence require human listening and labelled reference examples.",
+    "Tone reporting is disabled; zero reported tone errors does not establish correct tones.",
+    "Browser playback in both themes was observed separately from the 14 read-only API checks."
+  ],
+  "result": "passed_positive_flow",
+  "browser_observation": {
+    "source": "parent_task_ui_verification",
+    "same_recording_in_both_themes": true,
+    "teal_audio_playback_passed": true,
+    "blue_audio_playback_passed": true,
+    "blue_playback_time_display": "0:09/0:09"
+  }
+}

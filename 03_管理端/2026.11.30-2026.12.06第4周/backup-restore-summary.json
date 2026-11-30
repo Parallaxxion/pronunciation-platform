@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "date": "2026-11-30",
+  "scope": "private_backup_and_isolated_offline_restore",
+  "results": {
+    "ok": true,
+    "backup_completed": true,
+    "restore_verified": true,
+    "database_count": 4,
+    "file_count": 16,
+    "total_file_bytes": 52913357,
+    "manifest_sha256": "95e6f156c53f7c0f528ed89c40fe1db922a1bf5f48652fcb5ee65020fce9e2d7",
+    "sqlite_snapshot_lock_seconds": 0.075,
+    "private_permissions_verified": true,
+    "recording_paths_rebased": true,
+    "student_recordings_in_snapshot": 1,
+    "source_cursor_replay_consistent": true,
+    "coverage_pending_deliveries": 0,
+    "running_services_healthy": true,
+    "services_stopped": false,
+    "restored_services_started": false,
+    "credentials_in_report": false,
+    "restoration_overwrote_existing_database": false
+  },
+  "limits": [
+    "Restored services were not started",
+    "Container recreation persistence was not tested",
+    "No private paths, internal addresses or credentials included",
+    "The pre-existing student database was later found empty; mutation origin is unresolved, and this preview backup check does not establish it was unchanged"
+  ]
+}

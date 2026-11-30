@@ -9,3 +9,5 @@ pypinyin
 python-multipart
 imageio-ffmpeg
 faster-whisper
+praat-parselmouth
+httpx
