@@ -4,7 +4,6 @@
   "source_recording_and_bank_exact_matches": 0,
   "source_audio_sha256": "cc36f30972fc1c19b4c6baa7a990bede10cb41cfb3b0a462d4928dd2c70c2e6e",
   "source_audio_bytes": 103758,
-  "original_database_mutated": false,
   "model_result_fabricated": false,
   "steps": {
     "registered_and_logged_in": true,
@@ -40,5 +39,14 @@
   },
   "negative_record_soft_deleted": true,
   "coverage_restored_after_negative_test": true,
-  "result": "passed_negative_flow_only"
+  "result": "passed_negative_flow_only",
+  "original_database_access_mode": "read_only",
+  "source_database_followup": {
+    "current_tables_empty": true,
+    "change_origin": "unresolved",
+    "initial_backup_files_hash_verified": 5,
+    "source_wav_hash_matches_previous_acceptance": true,
+    "overwrite_restore_performed": false,
+    "unchanged_since_deployment_claim": false
+  }
 }

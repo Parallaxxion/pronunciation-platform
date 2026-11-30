@@ -1,0 +1,26 @@
+{
+  "scope": "isolated_preview_c_registration_statistics",
+  "registration_count_increased_once": true,
+  "verified_count_increased_once": true,
+  "student_login_passed": true,
+  "student_logout_passed": true,
+  "before": {
+    "registered_user_total": 0,
+    "verified_user_total": 0,
+    "scope": "current_student_database",
+    "data_source": "authorized_test"
+  },
+  "registered": {
+    "registered_user_total": 1,
+    "verified_user_total": 0,
+    "scope": "current_student_database",
+    "data_source": "authorized_test"
+  },
+  "verified": {
+    "registered_user_total": 1,
+    "verified_user_total": 1,
+    "scope": "current_student_database",
+    "data_source": "authorized_test"
+  },
+  "credentials_in_report": false
+}

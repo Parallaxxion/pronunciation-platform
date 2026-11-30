@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "date": "2026-11-30",
+  "repository": "Parallaxxion/pronunciation-platform",
+  "commit_sha": "df9e9cb0dafeaab60a11f6f4480f57bfb0dd132f",
+  "root_tree_sha": "73ad4d2914f2d2b4f5e83e0221a54c3e7cedc19d",
+  "run_id": 46363355822,
+  "run_url": "https://github.com/Parallaxxion/pronunciation-platform/actions/runs/46363355822",
+  "status": "completed",
+  "conclusion": "success",
+  "completed_at": "2026-11-30T06:02:05Z",
+  "successful_jobs": 9,
+  "total_jobs": 9,
+  "jobs": [
+    {
+      "id": 141663299404,
+      "name": "student (windows-latest)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Parallaxxion/pronunciation-platform/actions/runs/46363355822/job/141663299404"
+    },
+    {
+      "id": 141663299658,
+      "name": "proposition (windows-latest)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Parallaxxion/pronunciation-platform/actions/runs/46363355822/job/141663299658"
+    },
+    {
+      "id": 141663299677,
+      "name": "proposition (ubuntu-latest)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Parallaxxion/pronunciation-platform/actions/runs/46363355822/job/141663299677"
+    },
+    {
+      "id": 141663299706,
+      "name": "management (windows-latest)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Parallaxxion/pronunciation-platform/actions/runs/46363355822/job/141663299706"
+    },
+    {
+      "id": 141663299731,
+      "name": "proposition (macos-latest)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Parallaxxion/pronunciation-platform/actions/runs/46363355822/job/141663299731"
+    },
+    {
+      "id": 141663299771,
+      "name": "management (macos-latest)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Parallaxxion/pronunciation-platform/actions/runs/46363355822/job/141663299771"
+    },
+    {
+      "id": 141663299772,
+      "name": "student (macos-latest)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Parallaxxion/pronunciation-platform/actions/runs/46363355822/job/141663299772"
+    },
+    {
+      "id": 141663299778,
+      "name": "management (ubuntu-latest)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Parallaxxion/pronunciation-platform/actions/runs/46363355822/job/141663299778"
+    },
+    {
+      "id": 141663299779,
+      "name": "student (ubuntu-latest)",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/Parallaxxion/pronunciation-platform/actions/runs/46363355822/job/141663299779"
+    }
+  ],
+  "observed_suite_counts": {
+    "management_ubuntu": {
+      "passed": 176,
+      "subtests_passed": 19,
+      "warnings": 1
+    },
+    "management_windows": {
+      "passed": 175,
+      "skipped": 1,
+      "subtests_passed": 19,
+      "warnings": 1,
+      "skip_reason": "AiStation process lifecycle targets Linux/POSIX"
+    },
+    "student_ubuntu": {
+      "passed": 46,
+      "warnings": 3
+    },
+    "proposition_windows": {
+      "api_checks_passed": 54,
+      "hardening_tests_passed": 8
+    },
+    "node": {
+      "tests": 21,
+      "passed": 21,
+      "failed": 0
+    },
+    "repository": {
+      "original_archive_files": 124,
+      "maintained_documents_at_ci_commit": 48
+    },
+    "algorithm_format_fixtures": {
+      "passed": 4
+    }
+  },
+  "boundaries": [
+    "Hosted Windows CI is not Windows device acceptance",
+    "ASR unit tests use substitutes; real model quality is evaluated separately",
+    "Counts across OS jobs are repeated executions, not independent feature counts",
+    "Final documentation-only updates may have newer commits; this report binds to the exact tested SHA"
+  ]
+}

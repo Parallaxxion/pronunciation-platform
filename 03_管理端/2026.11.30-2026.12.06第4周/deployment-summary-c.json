@@ -1,0 +1,61 @@
+{
+  "release": "20261130c",
+  "business_commit": "df9e9cb",
+  "bundle_sha256": "57330a72ff72fcd0be359dd094fc45a4eab3c63d5947b1930908bfafa1cdaa91",
+  "verified_source_files": 1028,
+  "manifest_matches_deployed_files": true,
+  "local_manifest_match_verified": true,
+  "python": "3.11.18",
+  "listening_scope": "loopback_only",
+  "public_https": false,
+  "seven_level_publish_passed": true,
+  "published_questions": 7701,
+  "student_sync_healthy": true,
+  "coverage_worker_healthy": true,
+  "two_theme_http_passed": true,
+  "registration_summary_http_passed": true,
+  "statistics_token_isolated_from_sync": true,
+  "algorithm_configuration": {
+    "backend": "whisper",
+    "model": "small",
+    "device": "cpu",
+    "compute_type": "int8",
+    "offline": true,
+    "enabled": true
+  },
+  "algorithm_accuracy_evaluated": false,
+  "positive_matching_audio_acceptance": "awaiting_user_recording",
+  "negative_probe_c": {
+    "result": "stopped_before_upload",
+    "reason": "read_only_original_database_has_no_joined_recording_snapshot",
+    "original_connection_mode": "read_only"
+  },
+  "prior_b_data_retained": true,
+  "prior_source_retained": true,
+  "credentials_in_report": false,
+  "private_addresses_in_report": false,
+  "original_database_followup": {
+    "current_tables_empty": true,
+    "change_origin": "unresolved",
+    "initial_backup_files_hash_verified": 5,
+    "source_audio_hash_preserved": true,
+    "overwrite_restore_performed": false
+  },
+  "positive_matching_audio_acceptance_observation_scope": "initial_deployment_check_before_user_recording",
+  "positive_matching_audio_followup": {
+    "checked_at": "2026-11-30T06:52:34.861343+00:00",
+    "result": "passed_positive_flow",
+    "evidence": "positive-recording-acceptance-c.json",
+    "accuracy_evaluated": false,
+    "tone_reporting": "evidence_only_not_automatic_error_reporting"
+  },
+  "positive_backup_restore_followup": {
+    "checked_at": "2026-11-30T07:02:28.063448+00:00",
+    "result": "passed",
+    "checks_passed": 17,
+    "database_count": 4,
+    "file_count": 20,
+    "evidence": "backup-restore-positive-summary-c.json",
+    "restored_services_started": false
+  }
+}

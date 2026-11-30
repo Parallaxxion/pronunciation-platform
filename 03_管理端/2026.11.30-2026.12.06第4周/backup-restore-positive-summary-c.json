@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "checked_at": "2026-11-30T07:02:28.063448+00:00",
+  "scope": "preview_c_positive_online_backup_and_restore_verification",
+  "release": "20261130c",
+  "business_commit": "df9e9cb",
+  "backup_location": "updates/20261130c-positive-01 within the already authorized same-account backup directory",
+  "database_count": 4,
+  "file_count": 20,
+  "manifest_sha256": "760fa4350e81c76ac073c538504cc119ed0374242f9cfb95272621c6a7640525",
+  "sqlite_snapshot_write_lock_seconds": 0.069,
+  "checks": {
+    "backup_and_restore_permissions_600_700": true,
+    "unchanged_management_snapshot": true,
+    "unchanged_proposition_snapshot": true,
+    "unchanged_coverage_journal": true,
+    "positive_record_preserved": true,
+    "completed_diagnosis_and_frozen_version_preserved": true,
+    "restored_positive_management_audio_hashes": true,
+    "student_record_fields_preserved_except_rebased_paths": true,
+    "student_paths_rebased_and_audio_identical": true,
+    "student_entity_counts_preserved": true,
+    "restored_proposition_count_one": true,
+    "recovery_config_paths_rebased": true,
+    "offline_model_configuration_retained": true,
+    "statistics_credential_retained_privately": true,
+    "live_18766_health_after_restore": true,
+    "live_both_themes_after_restore": true,
+    "live_positive_record_unchanged": true
+  },
+  "counts": {
+    "management_active_recordings_including_fixtures": 5,
+    "student_users": 1,
+    "student_recordings": 1,
+    "student_practice_snapshots": 1,
+    "student_diagnosis_payloads": 1,
+    "student_integration_events": 5,
+    "positive_question_recording_count": 1,
+    "live_student_registration_summary": {
+      "registered_user_total": 1,
+      "verified_user_total": 1,
+      "scope": "current_student_database",
+      "data_source": "authorized_test"
+    }
+  },
+  "services_stopped": false,
+  "restored_services_started": false,
+  "source_databases_replaced": false,
+  "existing_b_backup_overwritten": false,
+  "audio_or_credentials_downloaded": false,
+  "credentials_in_report": false,
+  "private_addresses_in_report": false,
+  "result": "passed",
+  "limits": [
+    "Online snapshot and isolated restore were verified; this does not validate long-term persistent storage or a server rebuild.",
+    "Restore replays no jobs and starts no service; restored credentials and real audio remain private within the same laboratory account."
+  ],
+  "payload_bytes": 53725421,
+  "manifest_bytes": 3914,
+  "total_bytes_including_manifest": 53729335
+}
