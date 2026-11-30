@@ -6,6 +6,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from contextlib import closing
 from pathlib import Path
 from unittest.mock import patch
 
@@ -83,7 +84,9 @@ class IntegrationHardeningTests(unittest.TestCase):
         self.assertEqual(old.json()["status"], "ready")
 
     def test_invalid_draft_blocks_bulk_publish(self):
-        with main.db.connect() as conn:
+        # sqlite3.Connection.__exit__ commits but does not close the file handle.
+        # Windows correctly refuses to remove the temporary DB until it closes.
+        with closing(main.db.connect()) as conn, conn:
             conn.execute("UPDATE questions SET text='!!!', tokens='[]' WHERE id=?", (self.qid,))
         response = self.client.post("/api/pipeline/publish", json={"level": 1})
         self.assertEqual(response.status_code, 400, response.text)
