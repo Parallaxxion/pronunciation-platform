@@ -6,9 +6,10 @@ values, credentials or subprocess command lines are printed by this launcher.
 import argparse
 import json
 import os
+import posixpath
 import re
 import sys
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 
 BACKEND = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(BACKEND))
@@ -19,7 +20,7 @@ from pydantic import TypeAdapter
 KEYS = {
     'ADMIN_AUTH_FILE', 'ADMIN_TOKEN', 'ADMIN_ACTOR', 'ADMIN_DATA_DIR',
     'ADMIN_PUBLIC_ORIGIN', 'ADMIN_COOKIE_SECURE', 'ADMIN_BIND_PORT',
-    'STUDENT_BASE_URL', 'PROPOSITION_BASE_URL', 'STUDENT_SERVICE_TOKEN',
+    'STUDENT_BASE_URL', 'PROPOSITION_BASE_URL', 'STUDENT_SERVICE_TOKEN', 'STUDENT_STATS_TOKEN',
     'PROPOSITION_SERVICE_TOKEN', 'STUDENT_SOURCE_ID', 'STUDENT_FEED_PATH',
     'COVERAGE_STATE_FILE',
 }
@@ -27,14 +28,18 @@ KEYS = {
 
 def filesystem_at(path, mountinfo):
     """Return the longest matching Linux mount type, including bind mounts."""
-    target = Path(path).resolve()
+    # mountinfo always contains Linux paths, even when a Windows CI runner is
+    # validating a captured fixture. Resolve real symlinks in the Linux caller.
+    target = PurePosixPath(posixpath.normpath(os.fspath(path)))
+    if not target.is_absolute():
+        return ''
     matches = []
     for line in mountinfo.splitlines():
         before, separator, after = line.partition(' - ')
         fields = before.split()
         if not separator or len(fields) < 5 or not after.split():
             continue
-        mount = Path(re.sub(r'\\([0-7]{3})', lambda m: chr(int(m[1], 8)), fields[4]))
+        mount = PurePosixPath(re.sub(r'\\([0-7]{3})', lambda m: chr(int(m[1], 8)), fields[4]))
         if target == mount or mount in target.parents:
             matches.append((len(mount.parts), after.split()[0]))
     return max(matches, default=(0, ''), key=lambda row: row[0])[1]
@@ -81,8 +86,8 @@ def prepare(config, mode, inherited=None, live=False):
         paths = [env.get('ADMIN_DATA_DIR', '')]
         if mode == 'coverage':
             paths.append(env.get('COVERAGE_STATE_FILE', ''))
-        unsafe = {'nfs', 'nfs4', 'cifs', 'smb3', 'ceph', '9p', 'tmpfs', 'ramfs', 'afs', 'lustre', 'glusterfs'}
-        types = [filesystem_at(path, mountinfo) for path in paths]
+        unsafe = {'nfs', 'nfs4', 'gpfs', 'cifs', 'smb3', 'ceph', '9p', 'tmpfs', 'ramfs', 'afs', 'lustre', 'glusterfs'}
+        types = [filesystem_at(Path(path).resolve().as_posix(), mountinfo) for path in paths]
         record('sqlite_filesystem', all(t and t not in unsafe and not t.startswith('fuse') for t in types),
                'SQLite 不放已知网络/内存文件系统；此检查不证明容器重建后数据仍保留')
     report['not_covered'].append('实际挂载的持久性、容器重建后的数据恢复及平台端口映射')
@@ -118,11 +123,11 @@ def prepare(config, mode, inherited=None, live=False):
                     '--state-file', str(path)]
     elif mode != 'serve':
         raise ValueError('不支持的启动模式')
-    # The HTTP server never needs upstream service credentials. Handoff jobs run
-    # separately with their own process lifetime; tokens are never argv values.
+    # The gateway needs the proposition service token for authorized question
+    # edits. Student synchronization credentials remain outside the HTTP process.
+    # Tokens stay in the environment, never argv or browser configuration.
     if mode == 'serve':
         env.pop('STUDENT_SERVICE_TOKEN', None)
-        env.pop('PROPOSITION_SERVICE_TOKEN', None)
         if env.get('ADMIN_AUTH_FILE'):
             env.pop('ADMIN_TOKEN', None)
     report['ok'] = all(row['result'] == 'pass' for row in report['checks'])

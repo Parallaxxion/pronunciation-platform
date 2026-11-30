@@ -120,6 +120,8 @@ def main():
             results['checks']['coverage_repeat_receipt_not_applied']=not replay['receipt_applied']
             after=proposition.request('GET',f'/api/questions/{qid}').json()
             results['checks']['upstream_rec_count_after_snapshot']=after['rec_count']
+            assert after['rec_count'] == 0, 'synthetic_fixture must not inflate the real proposition count'
+            results['checks']['synthetic_fixture_excluded_from_delivery']=True
             snapshot=json.loads((temporary/'snapshot.json').read_text())
             changed=json.loads(json.dumps(snapshot));changed['items'][0]['recording_count']+=1
             conflict=proposition.client.put('/api/v1/integration/coverage',json=changed)

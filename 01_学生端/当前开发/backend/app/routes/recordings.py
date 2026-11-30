@@ -1,219 +1,236 @@
-"""录音上传：保存原始文件、转 WAV、写录音元数据。"""
-import hashlib
+"""Authorized recording upload/history and immutable-snapshot diagnosis."""
 import json
+import os
 import uuid
 from datetime import datetime, timezone
 from pathlib import Path
+from typing import Literal
 
-from fastapi import (
-    APIRouter,
-    BackgroundTasks,
-    Depends,
-    File,
-    Form,
-    HTTPException,
-    UploadFile,
-)
-from sqlalchemy import func, select
+from fastapi import (APIRouter, BackgroundTasks, Depends, File, Form, HTTPException,
+                     UploadFile, Request, Query)
+from fastapi.responses import FileResponse
+from sqlalchemy import func, select, text
 from sqlalchemy.exc import IntegrityError
-
-from ..database import SessionLocal
-from ..models import Diagnosis, PracticeSession, Question, Recording, User
+from ..database import SessionLocal, DATA_DIR
+from ..models import (Diagnosis, DiagnosisPayload, PracticeSession, PracticeSnapshot,
+                      Recording, User)
 from ..services.audio import to_wav, wav_duration_ms
 from ..services.diagnosis import diagnose
-from .auth import get_current_user
+from ..services.integration import recording_change, file_digest
+from ..services.question_snapshot import recorded_question
+from .auth import get_current_user, check_origin
 
-router = APIRouter(prefix="/api/recordings", tags=["录音"])
+router = APIRouter(prefix='/api/recordings', tags=['录音'])
+AUDIO_DIR = Path(os.getenv('STUDENT_AUDIO_DIR', str(DATA_DIR))).resolve()
+ORIGINAL_DIR, WAV_DIR = AUDIO_DIR/'original', AUDIO_DIR/'wav'
+for path in (ORIGINAL_DIR, WAV_DIR):
+    path.mkdir(parents=True, exist_ok=True, mode=0o700)
+MAX_AUDIO = 20 * 1024 * 1024
 
-BASE_DIR = Path(__file__).resolve().parents[2]
-ORIGINAL_DIR = BASE_DIR / "data" / "original"
-WAV_DIR = BASE_DIR / "data" / "wav"
-ORIGINAL_DIR.mkdir(parents=True, exist_ok=True)
-WAV_DIR.mkdir(parents=True, exist_ok=True)
 
-
-def parse_time(value: str) -> datetime:
+def parse_time(value):
     try:
-        parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        parsed = datetime.fromisoformat(value.replace('Z', '+00:00'))
+        if parsed.tzinfo is None:
+            raise ValueError()
+        return parsed.astimezone(timezone.utc)
     except ValueError:
-        return datetime.now(timezone.utc)
-    if parsed.tzinfo is None:
-        parsed = parsed.replace(tzinfo=timezone.utc)
-    return parsed
+        raise HTTPException(422, '录音时间必须包含时区') from None
 
 
-def parse_device(value: str) -> dict:
+def parse_device(value):
     try:
         data = json.loads(value)
-        return data if isinstance(data, dict) else {"raw": value}
-    except json.JSONDecodeError:
-        return {"raw": value}
+        if not isinstance(data, dict) or len(value) > 8192:
+            raise ValueError()
+        return data
+    except ValueError:
+        raise HTTPException(422, '设备信息必须是有效 JSON 对象') from None
 
 
-@router.post("", status_code=201)
-async def upload_recording(
-    background: BackgroundTasks,
-    audio: UploadFile = File(...),
-    practice_session_id: str = Form(...),
-    client_recording_id: str = Form(...),
-    recorded_at: str = Form(...),
-    duration_ms: int = Form(0),
-    device_info: str = Form("{}"),
-    user: User = Depends(get_current_user),
-):
+def receipt(recording, duplicate=False):
+    return {'recording_id': recording.id, 'take_no': recording.take_no,
+            'duration_ms': recording.duration_ms, 'status': recording.upload_status, 'duplicate': duplicate}
+
+
+def check_practice(db, practice_id, client_id, user_id):
+    practice = db.get(PracticeSession, practice_id)
+    if practice is None or practice.user_id != user_id:
+        raise HTTPException(404, '练习记录不存在')
+    if db.get(PracticeSnapshot, practice_id) is None:
+        raise HTTPException(409, '旧练习缺少不可变题目快照，请重新获取题目后录音')
+    existing = db.scalar(select(Recording).where(Recording.client_recording_id == client_id))
+    if existing is not None and existing.practice_session_id != practice_id:
+        raise HTTPException(409, '客户端录音编号已使用，请为新录音生成新编号')
+    return existing
+
+
+@router.post('', status_code=201)
+async def upload_recording(request: Request, background: BackgroundTasks, audio: UploadFile = File(...),
+    practice_session_id: str = Form(..., min_length=1, max_length=36),
+    client_recording_id: str = Form(..., min_length=1, max_length=36),
+    recorded_at: str = Form(...), duration_ms: int = Form(0), device_info: str = Form('{}'),
+    user: User = Depends(get_current_user)):
+    check_origin(request)
+    stamp, device = parse_time(recorded_at), parse_device(device_info)
     with SessionLocal() as db:
-        session = db.get(PracticeSession, practice_session_id)
-        if session is None or session.user_id != user.id:
-            raise HTTPException(404, "练习记录不存在")
-
-        existed = db.scalar(
-            select(Recording).where(
-                Recording.client_recording_id == client_recording_id
-            )
-        )
-        if existed is not None:
-            return {
-                "recording_id": existed.id,
-                "take_no": existed.take_no,
-                "duration_ms": existed.duration_ms,
-                "status": existed.upload_status,
-                "duplicate": True,
-            }
-
-        max_take = db.scalar(
-            select(func.max(Recording.take_no)).where(
-                Recording.practice_session_id == practice_session_id
-            )
-        )
-        take_no = (max_take or 0) + 1
-
-    recording_id = str(uuid.uuid4())
-    content_type = audio.content_type or ""
-    suffix = (
-        ".webm" if "webm" in content_type
-        else ".mp4" if "mp4" in content_type
-        else ".wav" if "wav" in content_type
-        else ".bin"
-    )
-    original_path = ORIGINAL_DIR / f"{recording_id}{suffix}"
-    wav_path = WAV_DIR / f"{recording_id}.wav"
-
-    digest = hashlib.sha256()
-    with original_path.open("wb") as target:
-        while chunk := await audio.read(1024 * 1024):
-            digest.update(chunk)
-            target.write(chunk)
-
+        existing = check_practice(db, practice_session_id, client_recording_id, user.id)
+        if existing is not None:
+            return receipt(existing, True)
+    rid = str(uuid.uuid4())
+    mime = audio.content_type or ''
+    suffix = '.webm' if 'webm' in mime else '.mp4' if 'mp4' in mime else '.wav' if 'wav' in mime else '.bin'
+    original, wav = ORIGINAL_DIR/(rid+suffix), WAV_DIR/(rid+'.wav')
+    committed = False
     try:
-        to_wav(original_path, wav_path)
-    except RuntimeError as exc:
-        original_path.unlink(missing_ok=True)
-        raise HTTPException(500, str(exc)) from exc
-
-    actual_duration = wav_duration_ms(wav_path)
-    recording = Recording(
-        id=recording_id,
-        client_recording_id=client_recording_id,
-        practice_session_id=practice_session_id,
-        take_no=take_no,
-        recorded_at=parse_time(recorded_at),
-        duration_ms=actual_duration or duration_ms or None,
-        mime_type=content_type or None,
-        device_info=parse_device(device_info),
-        original_path=str(original_path),
-        wav_path=str(wav_path),
-        file_sha256=digest.hexdigest(),
-        upload_status="uploaded",
-    )
-
-    try:
-        with SessionLocal() as db:
-            db.add(recording)
-            db.commit()
-    except IntegrityError as exc:
-        original_path.unlink(missing_ok=True)
-        wav_path.unlink(missing_ok=True)
-        raise HTTPException(409, "该录音已提交过，请刷新后重试") from exc
-
-    # 上传响应先返回，诊断在后台跑，不阻塞学生
-    background.add_task(run_diagnosis, recording_id)
-
-    return {
-        "recording_id": recording_id,
-        "take_no": take_no,
-        "duration_ms": actual_duration,
-        "status": "uploaded",
-    }
-
-
-def run_diagnosis(recording_id: str) -> None:
-    """后台任务：调 C 的 diagnose()，把结果写进 diagnoses 表。"""
-    with SessionLocal() as db:
-        recording = db.get(Recording, recording_id)
-        if recording is None or not recording.wav_path:
-            return
-
-        practice = db.get(PracticeSession, recording.practice_session_id)
-        if practice is None:
-            return
-
-        question = db.get(Question, practice.question_id)
-        if question is None:
-            return
-
-        diagnosis = db.scalar(
-            select(Diagnosis).where(Diagnosis.recording_id == recording_id)
-        )
-        if diagnosis is None:
-            diagnosis = Diagnosis(recording_id=recording_id, status="pending")
-            db.add(diagnosis)
-            db.commit()
-
+        size = 0
+        with original.open('xb') as stream:
+            os.chmod(original, 0o600)
+            while chunk := await audio.read(1024*1024):
+                size += len(chunk)
+                if size > MAX_AUDIO:
+                    raise HTTPException(413, '录音文件不能超过 20 MiB')
+                stream.write(chunk)
+        if size == 0:
+            raise HTTPException(422, '录音不能为空')
         try:
-            result = diagnose(
-                recording.wav_path,
-                question.text,
-                question.tokens or [],
-            )
-            diagnosis.recognized_text = result["recognized_text"]
-            diagnosis.tokens = result["tokens"]
-            diagnosis.gap_errors = result["gap_errors"]
-            diagnosis.model_version = result["model_version"]
-            diagnosis.status = "done"
-            diagnosis.error_message = None
-        except Exception as exc:  # noqa: BLE001 - 后台任务要把失败原因写进库
-            diagnosis.status = "failed"
-            diagnosis.error_message = str(exc)[:2000]
+            to_wav(original, wav)
+            os.chmod(wav, 0o600)
+            duration = wav_duration_ms(wav)
+            if duration <= 0 or wav.stat().st_size > MAX_AUDIO:
+                raise ValueError()
+        except (OSError, ValueError, RuntimeError):
+            raise HTTPException(422, '音频无法转换为有效的标准 WAV，请重新录音') from None
+        with SessionLocal() as db:
+            db.execute(text('BEGIN IMMEDIATE'))
+            existing = check_practice(db, practice_session_id, client_recording_id, user.id)
+            if existing is not None:
+                return receipt(existing, True)
+            last = db.scalar(select(func.max(Recording.take_no)).where(
+                Recording.practice_session_id == practice_session_id)) or 0
+            recording = Recording(id=rid, client_recording_id=client_recording_id,
+                practice_session_id=practice_session_id, take_no=last+1, recorded_at=stamp,
+                duration_ms=duration, mime_type=mime, device_info=device, original_path=str(original),
+                wav_path=str(wav), file_sha256=file_digest(original), upload_status='uploaded')
+            db.add(recording)
+            db.flush()
+            db.add(Diagnosis(recording_id=rid, status='pending'))
+            db.add(DiagnosisPayload(recording_id=rid, result={'status':'pending'}))
+            db.flush()
+            recording_change(db, recording)
+            db.commit()
+            committed = True
+            answer = receipt(recording)
+        background.add_task(run_diagnosis, rid)
+        return answer
+    except IntegrityError:
+        raise HTTPException(409, '录音提交冲突，请保持原录音编号重试') from None
+    finally:
+        if not committed:
+            original.unlink(missing_ok=True)
+            wav.unlink(missing_ok=True)
 
+
+def store_diagnosis(db, recording, result):
+    """Persist result and its event in the caller's transaction."""
+    diagnosis = db.scalar(select(Diagnosis).where(Diagnosis.recording_id == recording.id))
+    if diagnosis is None:
+        diagnosis = Diagnosis(recording_id=recording.id)
+        db.add(diagnosis)
+    diagnosis.status = result['status']
+    diagnosis.recognized_text = result.get('recognized_text')
+    diagnosis.tokens = result.get('tokens', [])
+    diagnosis.gap_errors = result.get('gap_errors', {})
+    diagnosis.model_version = result.get('model_version')
+    diagnosis.error_message = result.get('error_message')
+    stored = db.get(DiagnosisPayload, recording.id)
+    if stored:
+        stored.result = result
+    else:
+        db.add(DiagnosisPayload(recording_id=recording.id, result=result))
+    db.flush()
+    recording_change(db, recording)
+
+
+def update_diagnosis(recording_id, result):
+    with SessionLocal() as db:
+        db.execute(text('BEGIN IMMEDIATE'))
+        recording = db.get(Recording, recording_id)
+        if recording is not None:
+            store_diagnosis(db, recording, result)
+            db.commit()
+
+
+def recover_interrupted_diagnoses():
+    """Single-worker startup: interrupted tasks need an explicit service retry."""
+    with SessionLocal() as db:
+        db.execute(text('BEGIN IMMEDIATE'))
+        interrupted = db.scalars(select(Recording).join(Diagnosis,
+            Diagnosis.recording_id == Recording.id).join(PracticeSnapshot,
+            PracticeSnapshot.practice_id == Recording.practice_session_id)
+            .where(Diagnosis.status.in_(['pending', 'processing']))).all()
+        for recording in interrupted:
+            store_diagnosis(db, recording, {'status':'failed',
+                'error_message':'服务重启中断了诊断；录音已保留，请重新发起诊断'})
         db.commit()
 
 
-@router.get("/{recording_id}/diagnosis")
-def get_diagnosis(
-    recording_id: str,
-    user: User = Depends(get_current_user),
-):
+def run_diagnosis(recording_id):
     with SessionLocal() as db:
         recording = db.get(Recording, recording_id)
         if recording is None:
-            raise HTTPException(404, "录音不存在")
+            return
+        question = recorded_question(db, recording)
+        if question is None:
+            return
+        wav = recording.wav_path
+    if os.getenv('STUDENT_DIAGNOSIS_ENABLED', '0') != '1':
+        update_diagnosis(recording_id, {'status':'failed', 'error_message':'算法尚未启用；录音已保存，可在模型配置完成后重试'})
+        return
+    update_diagnosis(recording_id, {'status':'processing'})
+    try:
+        result = diagnose(wav, question['display_text'], question['tokens'])
+        if result.get('status') not in ('done', 'completed'):
+            raise ValueError('incomplete result')
+    except Exception:
+        result = {'status':'failed', 'error_message':'诊断未完成，请检查模型依赖或资源后重试'}
+    update_diagnosis(recording_id, result)
 
-        practice = db.get(PracticeSession, recording.practice_session_id)
-        if practice is None or practice.user_id != user.id:
-            raise HTTPException(404, "录音不存在")
 
-        diagnosis = db.scalar(
-            select(Diagnosis).where(Diagnosis.recording_id == recording_id)
-        )
-        if diagnosis is None:
-            return {"recording_id": recording_id, "status": "pending"}
+@router.get('')
+def my_recordings(limit: int = Query(50, ge=1, le=100), offset: int = Query(0, ge=0),
+                  user: User = Depends(get_current_user)):
+    with SessionLocal() as db:
+        query = select(Recording, PracticeSession, PracticeSnapshot).join(PracticeSession,
+            PracticeSession.id == Recording.practice_session_id).outerjoin(PracticeSnapshot,
+            PracticeSnapshot.practice_id == PracticeSession.id).where(PracticeSession.user_id == user.id)
+        total = db.scalar(select(func.count()).select_from(query.subquery()))
+        rows = db.execute(query.order_by(Recording.created_at.desc(), Recording.id).limit(limit).offset(offset)).all()
+        items = []
+        for recording, practice, frozen in rows:
+            snapshot = recorded_question(db, recording)
+            items.append(dict(receipt(recording), question_id=practice.question_id,
+                question_text=snapshot['display_text'] if snapshot else '历史题目快照未留存',
+                question_version=snapshot['question_version'] if snapshot else None,
+                recorded_at=recording.recorded_at.replace(tzinfo=timezone.utc).isoformat(),
+                practice_session_id=practice.id))
+        return {'total':total, 'items':items}
 
-        return {
-            "recording_id": recording_id,
-            "status": diagnosis.status,
-            "recognized_text": diagnosis.recognized_text,
-            "tokens": diagnosis.tokens,
-            "gap_errors": diagnosis.gap_errors,
-            "model_version": diagnosis.model_version,
-            "error_message": diagnosis.error_message,
-        }
+
+@router.get('/{recording_id}/audio')
+def my_audio(recording_id: str, variant: Literal['wav','original']='wav', user: User=Depends(get_current_user)):
+    with SessionLocal() as db:
+        row = db.execute(select(Recording).join(PracticeSession,
+            PracticeSession.id == Recording.practice_session_id).where(Recording.id == recording_id,
+            PracticeSession.user_id == user.id)).scalar_one_or_none()
+        if row is None:
+            raise HTTPException(404, '录音不存在')
+        path = Path(getattr(row, variant+'_path') or '').resolve()
+        if not path.is_file() or not path.is_relative_to((AUDIO_DIR/variant).resolve()):
+            raise HTTPException(404, '录音文件不存在')
+        return FileResponse(path, media_type='audio/wav' if variant=='wav' else 'application/octet-stream')
+
+
+@router.get('/{recording_id}/diagnosis')
+def student_diagnosis(recording_id: str, user: User=Depends(get_current_user)):
+    raise HTTPException(403, '本阶段诊断结果仅供管理端核查')

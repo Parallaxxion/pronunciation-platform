@@ -1,0 +1,625 @@
+﻿编号,等级,字段,原值,新值,新拼音,依据
+L1-024,1,text+pinyin,早上七点我就起。,早上七点我就起床。,zǎo shàng qī diǎn wǒ jiù qǐ chuáng。,语义-不成句
+L1-030,1,text+pinyin,天天我学习两小时汉语。,我天天学习两小时汉语。,wǒ tiān tiān xué xí liǎng xiǎo shí hàn yǔ。,语义-不得体
+L1-067,1,text+pinyin,天天我七点起。,我天天七点起。,wǒ tiān tiān qī diǎn qǐ。,语义-不得体
+L1-068,1,text+pinyin,晚上我十点睡觉。,我晚上十点睡觉。,wǒ wǎn shàng shí diǎn shuì jué。,语义-不得体
+L2-007,2,pinyin,nǐ kàn kàn zhè piān zuò wén， xiě dé bú cuò。,nǐ kàn kàn zhè piān zuò wén， xiě de bú cuò。,,拼音-多音字
+L2-018,2,pinyin,nà tiáo hé yǒu sān qiān mǐ zhǎng。,nà tiáo hé yǒu sān qiān mǐ cháng。,,拼音-多音字
+L2-062,2,pinyin,tā shuō zhōng wén shuō dé bú cuò。,tā shuō zhōng wén shuō de bú cuò。,,拼音-多音字
+L2-080,2,pinyin,tā cháng cháng xiū xi dé tài wǎn。,tā cháng cháng xiū xi de tài wǎn。,,拼音-多音字
+L2-101,2,pinyin,tā pǎo dé hěn lèi。,tā pǎo de hěn lèi。,,拼音-多音字
+L2-102,2,pinyin,wǒ men wán ér dé hěn gāo xìng。,wǒ men wán ér de hěn gāo xìng。,,拼音-多音字
+L2-125,2,pinyin,tā bú dàn huì zhōng wén，ér qiě shuō dé hǎo。,tā bú dàn huì zhōng wén，ér qiě shuō de hǎo。,,拼音-多音字
+L2-137,2,pinyin,tā yí shàng chuáng jiù shuì zhe le。,tā yí shàng chuáng jiù shuì zháo le。,,拼音-多音字
+L2-159,2,pinyin,shí yì diǎn le，gāi shuì jué le。,shí yì diǎn le，gāi shuì jiào le。,,拼音-多音字
+L2-173,2,pinyin,dà fēng chuī dé hěn dà。,dà fēng chuī de hěn dà。,,拼音-多音字
+L2-180,2,text+pinyin,我送给老师一本书了。,我送给老师一本书。,wǒ sòng gěi lǎo shī yī běn shū。,语义-不得体
+L2-182,2,pinyin,tā zhào gù dé hěn hǎo。,tā zhào gù de hěn hǎo。,,拼音-多音字
+L2-187,2,pinyin,tā huà chuán qù le hú nà biān。,tā huá chuán qù le hú nà biān。,,拼音-多音字
+L2-208,2,text+pinyin,他刻上了一个名字。,他桌上刻上了一个名字。,tā zhuō shàng kè shàng le yī gè míng zì。,语义-不得体
+L2-220,2,pinyin,hé shuǐ liú dòng dé hěn kuài。,hé shuǐ liú dòng de hěn kuài。,,拼音-轻声变调
+L2-227,2,text+pinyin,他的书上放着几本书。,他的桌上放着几本书。,tā de zhuō shàng fàng zhe jǐ běn shū。,语义-不得体
+L2-228,2,pinyin,shù shàng yǒu zhǐ niǎo。,shù shàng yǒu zhī niǎo。,,拼音-声调
+L2-234,2,pinyin,zhè piān zuò wén hěn zhǎng。,zhè piān zuò wén hěn cháng。,,拼音-多音字
+L2-245,2,text+pinyin,他一定确定要来。,他确定要来。,tā què dìng yào lái。,语义-不成句
+L2-263,2,pinyin,dōng tiān bái tiān duǎn，yè lǐ zhǎng。,dōng tiān bái tiān duǎn，yè lǐ cháng。,,拼音-多音字
+L2-267,2,pinyin,tā lèi bìng le， tóu téng dé bù xíng。,tā lèi bìng le， tóu téng de bù xíng。,,拼音-轻声变调
+L2-283,2,pinyin,shēn tǐ téng dé zǒu bù liǎo lù。,shēn tǐ téng de zǒu bù liǎo lù。,,拼音-轻声变调
+L2-334,2,pinyin,zhè lǐ de mǎ hěn màn， máo yě hěn zhǎng。,zhè lǐ de mǎ hěn màn， máo yě hěn cháng。,,拼音-声调
+L2-356,2,pinyin,zhè jiàn shì shǐ dà jiā jí dé bù xíng。,zhè jiàn shì shǐ dà jiā jí de bù xíng。,,拼音-声调
+L2-441,2,pinyin,zuì jìn tā hàn yǔ shuō dé hěn liú lì。,zuì jìn tā hàn yǔ shuō de hěn liú lì。,,拼音-多音字
+L2-479,2,pinyin,gāng cái tā shuō dé hěn zhǔn què。,gāng cái tā shuō de hěn zhǔn què。,,拼音-多音字
+L2-517,2,pinyin,shuō míng shū xiě dé hěn qīng chu。,shuō míng shū xiě de hěn qīng chu。,,拼音-多音字
+L2-575,2,pinyin,zhè rì zi guò dé hěn màn。,zhè rì zi guò de hěn màn。,,拼音-多音字
+L2-620,2,pinyin,yè yuè lái yuè zhǎng le。,yè yuè lái yuè cháng le。,,拼音-多音字
+L3-011,3,text+pinyin,他打开了箱子。,他打开了包。,tā dǎ kāi le bāo。,等级-超纲词
+L3-045,3,pinyin,mā mā měi tiān wèi wǒ men zuò fàn。,mā ma měi tiān wèi wǒ men zuò fàn。,,拼音-轻声变调
+L3-057,3,text+pinyin,请按时完成作业。,请按时间完成作业。,qǐng àn shí jiān wán chéng zuò yè。,等级-超纲词
+L3-062,3,pinyin,tā hā hā xiào zhe shuō méi guān xì。,tā hā hā xiào zhe shuō méi guān xi。,,拼音-轻声变调
+L3-067,3,text+pinyin,这个箱子不大不小。,这个包不大不小。,zhè gè bāo bù dà bù xiǎo。,等级-超纲词
+L3-114,3,pinyin,mā mā ràng wǒ zǎo diǎn huí jiā。,mā ma ràng wǒ zǎo diǎn huí jiā。,,拼音-轻声变调
+L3-131,3,text+pinyin,他不仅会中文，还会法语。,他不仅会中文，还会外语。,tā bù jǐn huì zhōng wén， hái huì wài yǔ。,等级-超纲词
+L3-165,3,text+pinyin,墙上除了标语，还有画。,墙上除了字，还有画。,qiáng shàng chú le zì， hái yǒu huà。,等级-超纲词
+L3-169,3,text+pinyin,这些木材好极了。,这些木头好极了。,zhè xiē mù tóu hǎo jí le。,等级-超纲词
+L3-174,3,text+pinyin,这个厂从去年起生产产品。,这个厂从去年起生产商品。,zhè gè chǎng cóng qù nián qǐ shēng chǎn shāng pǐn。,等级-超纲词
+L3-176,3,text+pinyin,他穿了一件衬衫，还穿了外套。,她穿了一件衬衫，还穿了裙子。,tā chuān le yī jiàn chèn shān， hái chuān le qún zi。,等级-超纲词
+L3-177,3,text+pinyin,这个工程的过程相当长。,这个工作的过程相当长。,zhè gè gōng zuò de guo chéng xiāng dāng zhǎng。,等级-超纲词
+L3-178,3,text+pinyin,手机需要充电。,手机需要电。,shǒu jī xū yào diàn。,等级-超纲词
+L3-183,3,text+pinyin,此事以后再说。,这件事以后说。,zhè jiàn shì yǐ hòu shuō。,等级-超纲词
+L3-184,3,text+pinyin,农村的风景看起来很美。,农村的景色看起来很美。,nóng cūn de jǐng sè kàn qǐ lái hěn měi。,等级-超纲词
+L3-190,3,text+pinyin,导游带我们参观了古城。,有人带我们参观了古城。,yǒu rén dài wǒ men cān guān le gǔ chéng。,等级-超纲词
+L3-207,3,text+pinyin,他家本来很富有。,他家本来很富。,tā jiā běn lái hěn fù。,等级-超纲词
+L3-210,3,text+pinyin,姑姑终于来了。,姐姐终于来了。,jiě jiě zhōng yú lái le。,等级-超纲词
+L3-219,3,text+pinyin,他积累了三年经验。,他有三年经验。,tā yǒu sān nián jīng yàn。,等级-超纲词
+L3-220,3,text+pinyin,除了基本功，经验也很重要。,除了技术，经验也很重要。,chú le jì shù， jīng yàn yě hěn zhòng yào。,等级-超纲词
+L3-229,3,text+pinyin,他其实将要出国。,他其实马上要出国。,tā qí shí mǎ shàng yào chū guó。,等级-超纲词
+L3-236,3,text+pinyin,风景看起来很美。,景色看起来很美。,jǐng sè kàn qǐ lái hěn měi。,等级-超纲词
+L3-256,3,text+pinyin,他领导了团队就成功了。,他领导了小组就成功了。,tā lǐng dǎo le xiǎo zǔ jiù chéng gōng le。,等级-超纲词
+L3-275,3,text+pinyin,他买了一双皮鞋。,他买了一双鞋。,tā mǎi le yī shuāng xié。,等级-超纲词
+L3-278,3,text+pinyin,他力气很大。,他很有力。,tā hěn yǒu lì。,等级-超纲词
+L3-284,3,text+pinyin,这里恐怕缺少木材。,这里恐怕缺少木头。,zhè lǐ kǒng pà quē shǎo mù tóu。,等级-超纲词
+L3-296,3,text+pinyin,他失业了就回家了。,他没工作了就回家了。,tā méi gōng zuò le jiù huí jiā le。,等级-超纲词
+L3-301,3,text+pinyin,形势看上去很好。,情况看上去很好。,qíng kuàng kàn shàng qù hěn hǎo。,等级-超纲词
+L3-312,3,text+pinyin,这块土地比那块好。,这块地比那块好。,zhè kuài de bǐ nà kuài hǎo。,等级-超纲词
+L3-318,3,text+pinyin,他误会了就生气了。,他弄错了就生气了。,tā nòng cuò le jiù shēng qì le。,等级-超纲词
+L3-320,3,text+pinyin,在线上课相当方便。,在网上上课相当方便。,zài wǎng shàng shàng kè xiāng dāng fāng biàn。,等级-超纲词
+L3-321,3,text+pinyin,大象比牛大。,马比牛大。,mǎ bǐ niú dà。,等级-超纲词
+L3-323,3,text+pinyin,他需要输血。,他需要去医院。,tā xū yào qù yī yuàn。,等级-超纲词
+L3-334,3,text+pinyin,为了这件事，大家议论了很久。,为了这件事，大家讨论了很久。,wèi le zhè jiàn shì， dà jiā tǎo lùn le hěn jiǔ。,等级-超纲词
+L3-363,3,text+pinyin,他转身走了。,他回过头走了。,tā huí guo tóu zǒu le。,等级-超纲词
+L3-370,3,text+pinyin,养猪场被媒体采访了。,工厂被媒体访问了。,gōng chǎng bèi méi tǐ fǎng wèn le。,等级-超纲词
+L3-372,3,text+pinyin,他希望去乡村。,他希望去农村。,tā xī wàng qù nóng cūn。,等级-超纲词
+L3-375,3,text+pinyin,他骑马去草原玩。,他骑马去草地玩。,tā qí mǎ qù cǎo de wán。,等级-超纲词
+L3-407,3,text+pinyin,他交际相当广。,他朋友相当多。,tā péng yǒu xiāng dāng duō。,等级-超纲词
+L3-463,3,text+pinyin,这个箱子相当轻。,这个包相当轻。,zhè gè bāo xiāng dāng qīng。,等级-超纲词
+L3-475,3,text+pinyin,他其实占了两个位子。,他其实占了两个座位。,tā qí shí zhàn le liǎng gè zuò wèi。,等级-超纲词
+L3-478,3,text+pinyin,我们分成三组，每组五个人。,我们分三组，每组五个人。,wǒ men fēn sān zǔ， měi zǔ wǔ gè rén。,等级-超纲词
+L3-481,3,text+pinyin,其实夫人的话很有道理。,其实太太的话很有道理。,qí shí tài tài de huà hěn yǒu dào lǐ。,等级-超纲词
+L3-502,3,text+pinyin,卡片就在桌上。,卡就在桌上。,kǎ jiù zài zhuō shàng。,等级-超纲词
+L3-512,3,text+pinyin,他们讨论过，不过没有结果。,屋子比教室大。,wū zi bǐ jiào shì dà。,等级-超纲词
+L3-517,3,text+pinyin,他不许我说话，我只好走了。,他不让我说话，我只好走了。,tā bù ràng wǒ shuō huà， wǒ zhǐ hǎo zǒu le。,等级-超纲词
+L3-522,3,text+pinyin,他等候了很久。,他等了很久。,tā děng le hěn jiǔ。,等级-超纲词
+L3-527,3,text+pinyin,他喝了汽水就饱了。,他喝了水就饱了。,tā hē le shuǐ jiù bǎo le。,等级-超纲词
+L3-540,3,pinyin,mén pái hào shì duō shǎo？,mén pái hào shì duō shao？,,拼音-轻声变调
+L3-542,3,text+pinyin,他买了一件毛衣，还买了鞋。,他买了一件衣服，还买了鞋。,tā mǎi le yī jiàn yī fú， hái mǎi le xié。,等级-超纲词
+L3-547,3,text+pinyin,他及格了就走了。,他合格了就走了。,tā hé gé le jiù zǒu le。,等级-超纲词
+L3-550,3,text+pinyin,他把上衣放在上面的箱子里。,他把上衣放在上面的包里。,tā bǎ shàng yī fàng zài shàng miàn de bāo lǐ。,等级-超纲词
+L3-551,3,text+pinyin,下面的箱子是空的。,下面的包是空的。,xià miàn de bāo shì kōng de。,等级-超纲词
+L3-572,3,text+pinyin,远处传来的歌声很美。,外面传来的歌声很美。,wài miàn chuán lái de gē shēng hěn měi。,等级-超纲词
+L3-580,3,text+pinyin,保险让人安心。,保险让人放心。,bǎo xiǎn ràng rén fàng xīn。,等级-超纲词
+L3-610,3,text+pinyin,我保证按时回来。,我保证按时间回来。,wǒ bǎo zhèng àn shí jiān huí lái。,等级-超纲词
+L3-615,3,text+pinyin,决赛的场地在北部。,决赛的地点在北部。,jué sài de de diǎn zài běi bù。,等级-超纲词
+L3-625,3,text+pinyin,我们决心创造新产品。,我们决心创造新商品。,wǒ men jué xīn chuàng zào xīn shāng pǐn。,等级-超纲词
+L3-669,3,text+pinyin,只有合格的产品才能卖。,只有合格的商品才能卖。,zhǐ yǒu hé gé de shāng pǐn cái néng mài。,等级-超纲词
+L3-673,3,text+pinyin,听众的笑声很大。,听众笑得很开心。,tīng zhòng xiào de hěn kāi xīn。,等级-超纲词
+L3-690,3,text+pinyin,我学会了划船。,我会划船了。,wǒ huì huà chuán le。,等级-超纲词
+L3-700,3,pinyin,dà fu ràng tā dìng qī jiǎn chá shēn tǐ。,dài fu ràng tā dìng qī jiǎn chá shēn tǐ。,,拼音-多音字
+L3-701,3,pinyin,tā hài pà kàn dà fu。,tā hài pà kàn dài fu。,,拼音-多音字
+L3-703,3,text+pinyin,他头脑清楚，办事很快。,他头脑清楚，做事很快。,tā tóu nǎo qīng chǔ， zuò shì hěn kuài。,等级-超纲词
+L3-717,3,text+pinyin,开发和宣传新产品都很重要。,开发和宣传新商品都很重要。,kāi fā hé xuān chuán xīn shāng pǐn dōu hěn zhòng yào。,等级-超纲词
+L3-729,3,text+pinyin,这台机器属我们车间。,这台机器属我们工厂。,zhè tái jī qì shǔ wǒ men gōng chǎng。,等级-超纲词
+L3-766,3,text+pinyin,这份情感让他很难忘。,这份情感让他记了很久。,zhè fèn qíng gǎn ràng tā jì le hěn jiǔ。,等级-超纲词
+L3-768,3,text+pinyin,团队的成员都很年轻。,小组的成员都很年轻。,xiǎo zǔ de chéng yuán dōu hěn nián qīng。,等级-超纲词
+L3-790,3,text+pinyin,高温持续了整整一周。,整整一周天气都很热。,zhěng zhěng yī zhōu tiān qì dōu hěn rè。,等级-超纲词
+L3-818,3,text+pinyin,这个演员演的角色很成功。,这个演员演得很好。,zhè gè yǎn yuán yǎn de hěn hǎo。,等级-超纲词
+L3-844,3,text+pinyin,现实比想象更难。,他上课很生动。,tā shàng kè hěn shēng dòng。,等级-超纲词
+L3-886,3,pinyin,mā mā bú ràng wǒ guǎn zhè jiàn shì。,mā ma bú ràng wǒ guǎn zhè jiàn shì。,,拼音-轻声变调
+L3-909,3,text+pinyin,他朝我背后看了一眼。,他朝我背后看了一下。,tā cháo wǒ bèi hòu kàn le yī xià。,等级-超纲词
+L3-938,3,text+pinyin,这是他选修的课程。,这是他选的课程。,zhè shì tā xuǎn de kè chéng。,等级-超纲词
+L3-949,3,text+pinyin,公司了解大家的需求。,公司知道大家的需求。,gōng sī zhī dào dà jiā de xū qiú。,等级-超纲词
+L4-001,4,pinyin,wǒ děi mǎ shàng huí jiā，mā mā zài děng wǒ。,wǒ děi mǎ shàng huí jiā，mā ma zài děng wǒ。,,拼音-轻声变调
+L4-002,4,text+pinyin,这活儿得两个人一起干。,这工作得两个人一起干。,zhè gōng zuò de liǎng gè rén yī qǐ gàn。,等级-超纲词
+L4-004,4,text+pinyin,别笑人家，人家也是好心。,别笑人家，人家也是为你好。,bié xiào rén jiā， rén jiā yě shì wèi nǐ hǎo。,等级-超纲词
+L4-045,4,text+pinyin,过节时大家大吃大喝。,节日里大家大吃大喝。,jié rì lǐ dà jiā dà chī dà hē。,等级-超纲词
+L4-059,4,text+pinyin,自开学以来，他很用功。,自开学以来，他很努力。,zì kāi xué yǐ lái， tā hěn nǔ lì。,等级-超纲词
+L4-137,4,text+pinyin,这有什么好笑的？,这有什么好看的？,zhè yǒu shén me hǎo kàn de？,等级-超纲词
+L4-177,4,text+pinyin,他连这字都写错，可见不细心。,他连这字都写错，可见不认真。,tā lián zhè zì dōu xiě cuò， kě jiàn bù rèn zhēn。,等级-超纲词
+L4-197,4,text+pinyin,外婆家养着一只小猫。,奶奶家养着一只小猫。,nǎi nǎi jiā yǎng zhe yī zhǐ xiǎo māo。,等级-超纲词
+L4-199,4,text+pinyin,那位妇女带着两个小孩子。,那位女人带着两个小孩子。,nà wèi nǚ rén dài zhe liǎng gè xiǎo hái zi。,等级-超纲词
+L4-202,4,text+pinyin,新郎迎接两位远方的客人。,新郎迎接两位远道来的客人。,xīn láng yíng jiē liǎng wèi yuǎn dào lái de kè rén。,等级-超纲词
+L4-225,4,text+pinyin,山上有一处温泉。,山上有一处泉水。,shān shàng yǒu yī chù quán shuǐ。,等级-超纲词
+L4-227,4,text+pinyin,公司里出了点财务问题。,公司里出了点钱的问题。,gōng sī lǐ chū le diǎn qián de wèn tí。,等级-超纲词
+L4-229,4,text+pinyin,这批货物已经售完。,这批东西已经卖完。,zhè pī dōng xī yǐ jīng mài wán。,等级-超纲词
+L4-232,4,text+pinyin,政府的新官员要为人民服务。,政府的新领导要为人民服务。,zhèng fǔ de xīn lǐng dǎo yào wèi rén mín fú wù。,等级-超纲词
+L4-233,4,text+pinyin,局长主持了这次重要的会议。,领导主持了这次重要的会议。,lǐng dǎo zhǔ chí le zhè cì zhòng yào de huì yì。,等级-超纲词
+L4-250,4,text+pinyin,这个说法对不对，我有疑问。,这个意见对不对，我有疑问。,zhè gè yì jiàn duì bù duì， wǒ yǒu yí wèn。,等级-超纲词
+L4-252,4,text+pinyin,知识来自不断的刻苦学习。,知识来自不断的努力学习。,zhī shí lái zì bù duàn de nǔ lì xué xí。,等级-超纲词
+L4-253,4,text+pinyin,读书使人受益。,读书使人得到好处。,dú shū shǐ rén de dào hǎo chù。,等级-超纲词
+L4-259,4,text+pinyin,山顶上有一棵树。,山上有一棵树。,shān shàng yǒu yī kē shù。,等级-超纲词
+L4-262,4,text+pinyin,河水变浅，已经被治理了。,河水变浅，已经被处理了。,hé shuǐ biàn qiǎn， yǐ jīng bèi chù lǐ le。,等级-超纲词
+L4-271,4,text+pinyin,他把书递给了我。,他把书给了我。,tā bǎ shū gěi le wǒ。,等级-超纲词
+L4-273,4,text+pinyin,她明明知道，却摇头。,她心里知道，却不同意。,tā xīn lǐ zhī dào， què bù tóng yì。,等级-超纲词
+L4-274,4,text+pinyin,他招手叫我过去。,他挥手叫我过去。,tā huī shǒu jiào wǒ guo qù。,等级-超纲词
+L4-279,4,pinyin,nà tiáo jiē mā mā guàng le yí shàng wǔ。,nà tiáo jiē mā ma guàng le yí shàng wǔ。,,拼音-轻声变调
+L4-281,4,text+pinyin,这新说法说不定符合规定。,这新意见说不定符合规定。,zhè xīn yì jiàn shuō bù dìng fú hé guī dìng。,等级-超纲词
+L4-288,4,text+pinyin,刚才下了一阵大雨。,刚才下了一场大雨。,gāng cái xià le yī chǎng dà yǔ。,等级-超纲词
+L4-298,4,text+pinyin,这条河已经治理好了。,这条河已经处理好了。,zhè tiáo hé yǐ jīng chù lǐ hǎo le。,等级-超纲词
+L4-300,4,text+pinyin,请把物品放在原位。,请把东西放在原位。,qǐng bǎ dōng xī fàng zài yuán wèi。,等级-超纲词
+L4-314,4,text+pinyin,他独自住在城里的老房子。,他独自住在城市的老房子。,tā dú zì zhù zài chéng shì de lǎo fáng zi。,等级-超纲词
+L4-320,4,text+pinyin,他呼喊救命，大家都听见了。,他大声喊，大家都听见了。,tā dà shēng hǎn， dà jiā dōu tīng jiàn le。,等级-超纲词
+L4-321,4,text+pinyin,他放缓了脚步，等她过来。,他走的慢了，等她过来。,tā zǒu de màn le， děng tā guo lái。,等级-超纲词
+L4-322,4,text+pinyin,门口汇合了不少人。,门口集合了不少人。,mén kǒu jí hé le bù shǎo rén。,等级-超纲词
+L4-331,4,text+pinyin,卷子已经交了。,试卷已经交了。,shì juǎn yǐ jīng jiāo le。,等级-超纲词
+L4-345,4,text+pinyin,物价上升的趋势让人担心。,价格上升的趋势让人担心。,jià gé shàng shēng de qū shì ràng rén dān xīn。,等级-超纲词
+L4-347,4,text+pinyin,燃烧的木材被搬走了。,燃烧的木头被搬走了。,rán shāo de mù tóu bèi bān zǒu le。,等级-超纲词
+L4-367,4,text+pinyin,这个新结尾甚至更感人。,这个新结尾甚至更让人感动。,zhè gè xīn jié wěi shèn zhì gèng ràng rén gǎn dòng。,等级-超纲词
+L4-368,4,text+pinyin,他所谓的成功就是坚持。,他说的成功就是坚持。,tā shuō de chéng gōng jiù shì jiān chí。,等级-超纲词
+L4-378,4,text+pinyin,看来这是他留下的遗物。,看来这是他留下的东西。,kàn lái zhè shì tā liú xià de dōng xī。,等级-超纲词
+L4-382,4,text+pinyin,这是一块很值钱的玉。,这是一块很贵的玉。,zhè shì yī kuài hěn guì de yù。,等级-超纲词
+L4-385,4,text+pinyin,这条小河的源头在山上。,这条小河从山上流下来。,zhè tiáo xiǎo hé cóng shān shàng liú xià lái。,等级-超纲词
+L4-403,4,text+pinyin,光线极强，刺得眼睛疼。,光极强，刺得眼睛疼。,guāng jí qiáng， cì de yǎn jīng téng。,等级-超纲词
+L4-406,4,text+pinyin,他终于登上了山顶。,他终于上到了山上。,tā zhōng yú shàng dào le shān shàng。,等级-超纲词
+L4-414,4,text+pinyin,他一再强调要轮流值日。,他一再强调做值日要换人。,tā yī zài qiáng diào zuò zhí rì yào huàn rén。,等级-超纲词
+L4-416,4,text+pinyin,甚至这个夜晚也很安宁。,甚至这个晚上也很安静。,shèn zhì zhè gè wǎn shàng yě hěn ān jìng。,等级-超纲词
+L4-420,4,text+pinyin,她那一手秀气的字很好看。,她的字很秀气，很好看。,tā de zì hěn xiù qì， hěn hǎo kàn。,等级-超纲词
+L4-426,4,text+pinyin,请把物品放回原来的位置。,请把东西放回原来的位置。,qǐng bǎ dōng xī fàng huí yuán lái de wèi zhì。,等级-超纲词
+L4-430,4,text+pinyin,他脑子似乎有点慢。,他似乎反应有点慢。,tā sì hū fǎn yīng yǒu diǎn màn。,等级-超纲词
+L4-463,4,text+pinyin,礼堂里坐满了人。,屋子里坐满了人。,wū zi lǐ zuò mǎn le rén。,等级-超纲词
+L4-481,4,pinyin,mā mā jiào wǒ qù mǎi cài。,mā ma jiào wǒ qù mǎi cài。,,拼音-轻声变调
+L4-492,4,text+pinyin,零钱不够，得换一张。,钱不够，得换一张。,qián bù gòu， de huàn yī zhāng。,等级-超纲词
+L4-536,4,text+pinyin,老师示范了一遍，可见不难。,老师做了一遍，可见不难。,lǎo shī zuò le yī biàn， kě jiàn bù nán。,等级-超纲词
+L4-552,4,text+pinyin,他们兄弟极为相像。,他们兄弟非常相像。,tā men xiōng dì fēi cháng xiāng xiàng。,等级-超纲词
+L4-559,4,text+pinyin,这儿似乎很适宜居住。,这儿似乎很适合居住。,zhè ér sì hū hěn shì hé jū zhù。,等级-超纲词
+L4-567,4,text+pinyin,我愿意帮你，你别客气。,我愿意帮你，你不用谢我。,wǒ yuàn yì bāng nǐ， nǐ bù yòng xiè wǒ。,等级-超纲词
+L4-574,4,text+pinyin,请保重身体，注意卫生。,请注意身体，注意卫生。,qǐng zhù yì shēn tǐ， zhù yì wèi shēng。,等级-超纲词
+L4-575,4,text+pinyin,这不是外币，而是人民币。,这不是别的，而是人民币。,zhè bù shì bié de， ér shì rén mín bì。,等级-超纲词
+L4-576,4,text+pinyin,他把记号标在门上。,他把字写在门上。,tā bǎ zì xiě zài mén shàng。,等级-超纲词
+L4-578,4,text+pinyin,他需要补课。,他需要上课。,tā xū yào shàng kè。,等级-超纲词
+L4-595,4,text+pinyin,今年丰收了，他越来越富。,今年收成好，他越来越富。,jīn nián shōu chéng hǎo， tā yuè lái yuè fù。,等级-超纲词
+L4-602,4,text+pinyin,屋里放着书架、家具和台灯。,屋里放着书架、床和灯。,wū lǐ fàng zhe shū jià、 chuáng hé dēng。,等级-超纲词
+L4-616,4,text+pinyin,他系着领带，穿着皮鞋。,他穿着新衣服和新鞋。,tā chuān zhe xīn yī fú hé xīn xié。,等级-超纲词
+L4-621,4,text+pinyin,他迷路了，很想念姑娘。,他找不到路了，很想那个姑娘。,tā zhǎo bù dào lù le， hěn xiǎng nà gè gū niáng。,等级-超纲词
+L4-630,4,text+pinyin,我们庆祝胜利，群众很团结。,我们庆祝胜利，大家很团结。,wǒ men qìng zhù shèng lì， dà jiā hěn tuán jié。,等级-超纲词
+L4-631,4,text+pinyin,这里常年缺水，用水很紧。,这里经常缺水，用水很紧。,zhè lǐ jīng cháng quē shuǐ， yòng shuǐ hěn jǐn。,等级-超纲词
+L4-644,4,text+pinyin,动物园里有几头大象。,动物园里有几头牛。,dòng wù yuán lǐ yǒu jǐ tóu niú。,等级-超纲词
+L4-645,4,text+pinyin,他流血了，要去医院。,他受伤了，要去医院。,tā shòu shāng le， yào qù yī yuàn。,等级-超纲词
+L4-650,4,text+pinyin,我去邮局预约了。,我去邮局约了。,wǒ qù yóu jú yuē le。,等级-超纲词
+L4-654,4,text+pinyin,中国制造，产量增加了。,中国制造的数量增加了。,zhōng guó zhì zào de shù liàng zēng jiā le。,等级-超纲词
+L4-656,4,text+pinyin,他拿着一支旧毛笔。,他拿着一支旧笔。,tā ná zhe yī zhī jiù bǐ。,等级-超纲词
+L4-673,4,text+pinyin,孩子用纸把糖果裹好。,孩子用纸把糖裹好。,hái zi yòng zhǐ bǎ táng guǒ hǎo。,等级-超纲词
+L4-683,4,text+pinyin,这件事免不了麻烦。,这件事难免麻烦。,zhè jiàn shì nán miǎn má fán。,等级-超纲词
+L4-685,4,text+pinyin,他很知足，也很有福气。,他很满足，也很高兴。,tā hěn mǎn zú， yě hěn gāo xìng。,等级-超纲词
+L4-701,4,text+pinyin,他沉默了很久，才开口。,他沉默了很久，才说话。,tā chén mò le hěn jiǔ， cái shuō huà。,等级-超纲词
+L4-741,4,pinyin,zhè jiàn máo yī shì mā mā mǎi de。,zhè jiàn máo yī shì mā ma mǎi de。,,拼音-轻声变调
+L4-748,4,text+pinyin,放假期间，他读了很多书。,这个房间有二十米长。,zhè gè fáng jiān yǒu èr shí mǐ zhǎng。,等级-超纲词
+L4-771,4,text+pinyin,物价下降了，大家很高兴。,价格下降了，大家很高兴。,jià gé xià jiàng le， dà jiā hěn gāo xìng。,等级-超纲词
+L4-772,4,text+pinyin,这个规定限制了通行。,这个规定不让大家通过。,zhè gè guī dìng bù ràng dà jiā tōng guo。,等级-超纲词
+L4-774,4,text+pinyin,新娘穿了一身红衣服。,新娘穿了一套红衣服。,xīn niáng chuān le yī tào hóng yī fú。,等级-超纲词
+L4-783,4,text+pinyin,孩子上了幼儿园，学会唱歌了。,孩子上了幼儿园，会唱歌了。,hái zi shàng le yòu ér yuán， huì chàng gē le。,等级-超纲词
+L4-788,4,text+pinyin,那座高山被他征服了。,那座山被他征服了。,nà zuò shān bèi tā zhēng fú le。,等级-超纲词
+L4-794,4,text+pinyin,总理的到来让大家很激动。,总理来了，大家很激动。,zǒng lǐ lái le， dà jiā hěn jī dòng。,等级-超纲词
+L4-804,4,text+pinyin,夜深了，他的脚步很沉重。,夜深了，他走得很慢。,yè shēn le， tā zǒu de hěn màn。,等级-超纲词
+L4-807,4,text+pinyin,这是一个古老的传统。,这是一个老传统。,zhè shì yī gè lǎo chuán tǒng。,等级-超纲词
+L4-808,4,text+pinyin,此事很重要，别大意。,这件事很重要，别出错。,zhè jiàn shì hěn zhòng yào， bié chū cuò。,等级-超纲词
+L4-816,4,text+pinyin,他既独立，又很懂事。,他既独立，又很听话。,tā jì dú lì， yòu hěn tīng huà。,等级-超纲词
+L4-818,4,text+pinyin,他买了一部二手车。,他买了一部二手的车。,tā mǎi le yī bù èr shǒu de chē。,等级-超纲词
+L4-819,4,text+pinyin,他走反了方向，只好回头。,他走反了方向，只好转身。,tā zǒu fǎn le fāng xiàng， zhǐ hǎo zhuǎn shēn。,等级-超纲词
+L4-821,4,text+pinyin,他付出很多，却不求回报。,他付出很多，却不求得到什么。,tā fù chū hěn duō， què bù qiú de dào shén me。,等级-超纲词
+L4-846,4,text+pinyin,我梦见妈妈，醒来就哭了。,我梦见妈妈，醒了就哭了。,wǒ mèng jiàn mā mā， xǐng le jiù kū le。,等级-超纲词
+L4-848,4,text+pinyin,第一次上台，难免紧张。,第一次在大家面前说话，难免紧张。,dì yī cì zài dà jiā miàn qián shuō huà， nán miǎn jǐn zhāng。,等级-超纲词
+L4-853,4,text+pinyin,心脏是人体重要的器官。,心是身体重要的器官。,xīn shì shēn tǐ zhòng yào de qì guān。,等级-超纲词
+L4-872,4,text+pinyin,他无话可说，转身走了。,他没话说，转身走了。,tā méi huà shuō， zhuǎn shēn zǒu le。,等级-超纲词
+L4-874,4,text+pinyin,公司推出了一系列新产品。,公司生产了很多新产品。,gōng sī shēng chǎn le hěn duō xīn chǎn pǐn。,等级-超纲词
+L4-876,4,text+pinyin,同事相处得很好，像一家人。,同事相处得很好，像家人。,tóng shì xiāng chù de hěn hǎo， xiàng jiā rén。,等级-超纲词
+L4-877,4,text+pinyin,他做销售，而我只管技术。,他做销售，而我只做技术。,tā zuò xiāo shòu， ér wǒ zhǐ zuò jì shù。,等级-超纲词
+L4-885,4,text+pinyin,公司引进新技术，效益很好。,公司引进新技术，效果很好。,gōng sī yǐn jìn xīn jì shù， xiào guǒ hěn hǎo。,等级-超纲词
+L4-886,4,text+pinyin,苹果品种优良，卖得很好。,苹果的品质优良，卖得很好。,píng guǒ de pǐn zhì yōu liáng， mài de hěn hǎo。,等级-超纲词
+L4-894,4,text+pinyin,山上种植了很多果树。,山上种植了很多树。,shān shàng zhǒng zhí le hěn duō shù。,等级-超纲词
+L4-904,4,text+pinyin,步行上班，既省钱又健康。,步行上班，既便宜又健康。,bù xíng shàng bān， jì biàn yi yòu jiàn kāng。,等级-超纲词
+L4-913,4,text+pinyin,公司大规模招人，场面很热闹。,公司大规模招人，来的人很多。,gōng sī dà guī mó zhāo rén， lái de rén hěn duō。,等级-超纲词
+L4-939,4,pinyin,mā mā ràng wǒ jìn lì bāng máng。,mā ma ràng wǒ jìn lì bāng máng。,,拼音-轻声变调
+L4-943,4,text+pinyin,她老公出差了，她一个人在家。,她老公出门了，她一个人在家。,tā lǎo gōng chū mén le， tā yī gè rén zài jiā。,等级-超纲词
+L4-947,4,text+pinyin,轮船渐渐离开了码头。,轮船渐渐开走了。,lún chuán jiàn jiàn kāi zǒu le。,等级-超纲词
+L4-950,4,text+pinyin,他穿着一身名牌儿衣服。,他穿着一套好衣服。,tā chuān zhe yī tào hǎo yī fú。,等级-超纲词
+L4-959,4,text+pinyin,如今的变化让人惊喜。,如今的变化让人高兴。,rú jīn de biàn huà ràng rén gāo xìng。,等级-超纲词
+L4-977,4,text+pinyin,这个系统必须更新。,这个系统必须换。,zhè gè xì tǒng bì xū huàn。,等级-超纲词
+L4-978,4,text+pinyin,夏季雨水多，出门要带伞。,夏季雨多，出门要带伞。,xià jì yǔ duō， chū mén yào dài sǎn。,等级-超纲词
+L4-982,4,text+pinyin,性质不同，用法也不同。,性质不同，方法也不同。,xìng zhì bù tóng， fāng fǎ yě bù tóng。,等级-超纲词
+L4-983,4,text+pinyin,他的学问是自学来的。,他的学问是自己学来的。,tā de xué wèn shì zì jǐ xué lái de。,等级-超纲词
+L4-984,4,text+pinyin,他的病情极其严重。,他的病极其严重。,tā de bìng jí qí yán zhòng。,等级-超纲词
+L4-990,4,text+pinyin,语音标准是基本功。,语音标准是基础。,yǔ yīn biāo zhǔn shì jī chǔ。,等级-超纲词
+L4-999,4,text+pinyin,伤员被转移到了医院。,受伤的人被转移到了医院。,shòu shāng de rén bèi zhuǎn yí dào le yī yuàn。,等级-超纲词
+L4-1066,4,pinyin,tā shǒu li ná zhe yì běn shū。,tā shǒu lǐ ná zhe yì běn shū。,,拼音-轻声变调
+L4-1099,4,text+pinyin,他的病逐步好转，能上班了。,他的病变好了，能上班了。,tā de bìng biàn hǎo le， néng shàng bān le。,等级-超纲词
+L4-1110,4,text+pinyin,体温已经测过了。,温度已经测过了。,wēn dù yǐ jīng cè guo le。,等级-超纲词
+L4-1151,4,text+pinyin,远处有一片陆地。,外面有一片陆地。,wài miàn yǒu yī piàn lù de。,等级-超纲词
+L4-1164,4,text+pinyin,画面的色彩极其鲜明。,图片的色彩极其鲜明。,tú piàn de sè cǎi jí qí xiān míng。,等级-超纲词
+L4-1165,4,text+pinyin,小区里有很多设施。,院子里有很多东西。,yuàn zi lǐ yǒu hěn duō dōng xī。,等级-超纲词
+L4-1213,4,pinyin,tā bǎ fáng jiān liàng le yí xià。,tā bǎ fáng jiān liáng le yí xià。,,拼音-多音字
+L4-1217,4,text+pinyin,这家小公司处于困难时期。,这家小公司处于困难的时候。,zhè jiā xiǎo gōng sī chù yú kùn nán de shí hòu。,等级-超纲词
+L4-1237,4,text+pinyin,这个新兴行业很有名。,这个新行业很有名。,zhè gè xīn xíng yè hěn yǒu míng。,等级-超纲词
+L4-1238,4,pinyin,mā mā ràng wǒ shōu xià hóng bāo。,mā ma ràng wǒ shōu xià hóng bāo。,,拼音-轻声变调
+L4-1250,4,text+pinyin,公司即将扩展业务。,公司即将扩大生意。,gōng sī jí jiāng kuò dà shēng yì。,等级-超纲词
+L4-1252,4,text+pinyin,发现火情要立即报警。,发现火情要立即打电话。,fā xiàn huǒ qíng yào lì jí dǎ diàn huà。,等级-超纲词
+L4-1261,4,text+pinyin,他身上那种品质很难得。,他身上那种优点很难见到。,tā shēn shàng nà zhǒng yōu diǎn hěn nán jiàn dào。,等级-超纲词
+L4-1292,4,pinyin,tā yǎn li hán zhe lèi。,tā yǎn lǐ hán zhe lèi。,,拼音-轻声变调
+L4-1302,4,text+pinyin,两人争论半天，谁也不服。,两人争论半天，谁也不让谁。,liǎng rén zhēng lùn bàn tiān， shuí yě bù ràng shuí。,等级-超纲词
+L5-004,5,text+pinyin,桌上摆着一朵花。,桌子上摆着一朵花。,zhuō zi shàng bǎi zhe yī duǒ huā。,等级-超纲词
+L5-037,5,text+pinyin,请将书放在桌上。,请将书放在桌子上。,qǐng jiāng shū fàng zài zhuō zi shàng。,等级-超纲词
+L5-071,5,text+pinyin,从长相来看，他们像兄弟。,从照片来看，他们像兄弟。,cóng zhào piàn lái kàn， tā men xiàng xiōng dì。,等级-超纲词
+L5-072,5,text+pinyin,从数据来看，销量在上升。,从数据来看，销售在上升。,cóng shù jù lái kàn， xiāo shòu zài shàng shēng。,等级-超纲词
+L5-086,5,text+pinyin,他每天都认真地练习发音。,他每天都认真地练习读音。,tā měi tiān dōu rèn zhēn de liàn xí dú yīn。,等级-超纲词
+L5-117,5,text+pinyin,除非坐飞机，否则来不及。,除非坐飞机，否则来不及。,chú fēi zuò fēi jī， fǒu zé lái bù jí。,等级-超纲词
+L5-160,5,pinyin,wǒ jué dìng chū guó，shě bù dé lí kāi jiā。,wǒ jué dìng chū guó，shě bu de lí kāi jiā。,,拼音-轻声变调
+L5-162,5,text+pinyin,我们乘车到郊外游览。,我们乘车去郊区旅游。,wǒ men chéng chē qù jiāo qū lǚ yóu。,等级-超纲词
+L5-163,5,text+pinyin,他驾车经过河岸。,他开车经过河边。,tā kāi chē jīng guo hé biān。,等级-超纲词
+L5-165,5,text+pinyin,厨师在厨房烤月饼。,他在厨房做月饼。,tā zài chú fáng zuò yuè bǐng。,等级-超纲词
+L5-177,5,text+pinyin,这种树寿命很长。,这种树能活很久。,zhè zhǒng shù néng huó hěn jiǔ。,等级-超纲词
+L5-198,5,text+pinyin,我安慰他，别太自责。,我安慰他，别太难过。,wǒ ān wèi tā， bié tài nán guo。,等级-超纲词
+L5-202,5,text+pinyin,别胡说，要有根据。,别乱说，要有根据。,bié luàn shuō， yào yǒu gēn jù。,等级-超纲词
+L5-203,5,text+pinyin,水池冻了一层冰。,池子冻了一层冰。,chí zi dòng le yī céng bīng。,等级-超纲词
+L5-205,5,text+pinyin,门口堆着一堆柴。,门口堆着一堆木头。,mén kǒu duī zhe yī duī mù tóu。,等级-超纲词
+L5-208,5,text+pinyin,桌上落了一层灰。,桌子上落了一层土。,zhuō zi shàng luò le yī céng tǔ。,等级-超纲词
+L5-211,5,text+pinyin,猴子在竹林里跳。,猴子在树林里跳。,hóu zi zài shù lín lǐ tiào。,等级-超纲词
+L5-214,5,text+pinyin,羽毛很轻，风一吹就走。,气球很轻，风一吹就走。,qì qiú hěn qīng， fēng yī chuī jiù zǒu。,等级-超纲词
+L5-215,5,text+pinyin,夕阳西下，天边一片紫。,太阳下山了，天边一片紫。,tài yáng xià shān le， tiān biān yī piàn zǐ。,等级-超纲词
+L5-223,5,text+pinyin,他贷了一笔款。,他办了一笔贷款。,tā bàn le yī bǐ dài kuǎn。,等级-超纲词
+L5-225,5,text+pinyin,他因超速被罚了款。,他因为开车太快被罚款了。,tā yīn wèi kāi chē tài kuài bèi fá kuǎn le。,等级-超纲词
+L5-226,5,text+pinyin,这里很繁华。,这里很热闹。,zhè lǐ hěn rè nào。,等级-超纲词
+L5-239,5,text+pinyin,这家店样样俱全。,这家店什么东西都有。,zhè jiā diàn shén me dōng xī dōu yǒu。,等级-超纲词
+L5-241,5,text+pinyin,水库的水很清。,水库的水很干净。,shuǐ kù de shuǐ hěn gàn jìng。,等级-超纲词
+L5-247,5,text+pinyin,别骗人，要说实话。,别骗人，要说真话。,bié piàn rén， yào shuō zhēn huà。,等级-超纲词
+L5-248,5,text+pinyin,他拼命工作。,他拼了几天，终于完成了任务。,tā pīn le jǐ tiān， zhōng yú wán chéng le rèn wù。,等级-超纲词
+L5-255,5,text+pinyin,我很喜欢这首曲子。,我很喜欢这首歌曲。,wǒ hěn xǐ huān zhè shǒu gē qū。,等级-超纲词
+L5-265,5,text+pinyin,这里的气候很湿润。,这里的气候很潮湿。,zhè lǐ de qì hòu hěn cháo shī。,等级-超纲词
+L5-266,5,text+pinyin,农药能杀虫。,这种药能杀死虫子。,zhè zhǒng yào néng shā sǐ chóng zi。,等级-超纲词
+L5-273,5,text+pinyin,柿子熟了。,苹果熟了。,píng guǒ shú le。,等级-超纲词
+L5-278,5,text+pinyin,会场很肃静。,会场很安静。,huì chǎng hěn ān jìng。,等级-超纲词
+L5-283,5,text+pinyin,他坦白了自己的错。,他承认了自己的错误。,tā chéng rèn le zì jǐ de cuò wù。,等级-超纲词
+L5-285,5,text+pinyin,他托我买了票。,他让我帮他买票。,tā ràng wǒ bāng tā mǎi piào。,等级-超纲词
+L5-288,5,text+pinyin,他是班里的委员。,他是班里的班长。,tā shì bān lǐ de bān zhǎng。,等级-超纲词
+L5-296,5,text+pinyin,大家协作完成了任务。,大家一起合作完成了任务。,dà jiā yī qǐ hé zuò wán chéng le rèn wù。,等级-超纲词
+L5-299,5,text+pinyin,他是我们的英雄。,他很勇敢。,tā hěn yǒng gǎn。,等级-超纲词
+L5-304,5,text+pinyin,他央求我别走。,他求我别走。,tā qiú wǒ bié zǒu。,等级-超纲词
+L5-312,5,text+pinyin,这里很幽静。,这里很安静。,zhè lǐ hěn ān jìng。,等级-超纲词
+L5-322,5,text+pinyin,他振作起来了。,他又有了信心。,tā yòu yǒu le xìn xīn。,等级-超纲词
+L5-324,5,text+pinyin,她在织毛衣。,她在打毛衣。,tā zài dǎ máo yī。,等级-超纲词
+L5-345,5,text+pinyin,老师给他辅导功课。,老师给他讲作业。,lǎo shī gěi tā jiǎng zuò yè。,等级-超纲词
+L5-353,5,text+pinyin,这次核对很仔细。,这次检查很仔细。,zhè cì jiǎn chá hěn zǐ xì。,等级-超纲词
+L5-360,5,text+pinyin,他不肯认错。,他不愿意承认错误。,tā bù yuàn yì chéng rèn cuò wù。,等级-超纲词
+L5-363,5,text+pinyin,他很留恋家乡。,他很想念家乡。,tā hěn xiǎng niàn jiā xiāng。,等级-超纲词
+L5-369,5,text+pinyin,他常常失眠。,他常常半夜醒来。,tā cháng cháng bàn yè xǐng lái。,等级-超纲词
+L5-373,5,text+pinyin,这个杯子很耐用。,这个杯子很结实。,zhè gè bēi zi hěn jié shí。,等级-超纲词
+L5-378,5,text+pinyin,他学会了裁剪衣服。,他学会了做衣服。,tā xué huì le zuò yī fú。,等级-超纲词
+L5-389,5,text+pinyin,那座楼里有茶馆，也有饭店。,那座楼里有饭馆，也有商店。,nà zuò lóu lǐ yǒu fàn guǎn， yě yǒu shāng diàn。,等级-超纲词
+L5-393,5,text+pinyin,晚上我想洗个澡，早点休息。,晚上我想洗澡，早点休息。,wǎn shàng wǒ xiǎng xǐ zǎo， zǎo diǎn xiū xī。,等级-超纲词
+L5-412,5,text+pinyin,秋天到了，果园的苹果熟了，摘了满满一篮。,秋天到了，苹果熟了，孩子们在打篮球。,qiū tiān dào le， píng guǒ shú le， hái zi men zài dǎ lán qiú。,等级-超纲词
+L5-432,5,text+pinyin,他喜欢吃甜食，尤其是蛋糕。,他喜欢吃甜的东西，尤其是蛋糕。,tā xǐ huān chī tián de dōng xī， yóu qí shì dàn gāo。,等级-超纲词
+L5-442,5,text+pinyin,他眼睛近视，坐在前排也看不清黑板。,他眼睛不好，坐在前排也看不清楚黑板。,tā yǎn jīng bù hǎo， zuò zài qián pái yě kàn bù qīng chǔ hēi bǎn。,等级-超纲词
+L5-459,5,text+pinyin,他特地来感谢你。,他专门来感谢你。,tā zhuān mén lái gǎn xiè nǐ。,等级-超纲词
+L5-465,5,text+pinyin,这件事须要仔细考虑。,这件事必须仔细考虑。,zhè jiàn shì bì xū zǐ xì kǎo lǜ。,等级-超纲词
+L5-466,5,text+pinyin,他许了一个愿望。,他说出了一个愿望。,tā shuō chū le yī gè yuàn wàng。,等级-超纲词
+L5-469,5,text+pinyin,他迎着风往前走。,他欢迎客人，往前走。,tā huān yíng kè rén， wǎng qián zǒu。,等级-超纲词
+L5-472,5,text+pinyin,他顾着说话，忘了看路。,他说着话，忘了看路。,tā shuō zhe huà， wàng le kàn lù。,等级-超纲词
+L5-477,5,text+pinyin,他护着孩子，自己站在雨里。,他保护着孩子，自己站在雨里。,tā bǎo hù zhe hái zi， zì jǐ zhàn zài yǔ lǐ。,等级-超纲词
+L5-483,5,text+pinyin,他必须按时完成作业，否则不能出去玩。,他必须按时完成作业，否则不能买玩具。,tā bì xū àn shí wán chéng zuò yè， fǒu zé bù néng mǎi wán jù。,等级-超纲词
+L5-484,5,text+pinyin,这个称呼太长，换一个简单点的吧。,这个名字太长，换一个简单点的吧。,zhè gè míng zì tài zhǎng， huàn yī gè jiǎn dān diǎn de ba。,等级-超纲词
+L5-490,5,text+pinyin,他们结伴去旅行，路上有说有笑。,他们和伙伴一起去旅行，路上很高兴。,tā men hé huǒ bàn yī qǐ qù lǚ xíng， lù shàng hěn gāo xìng。,等级-超纲词
+L5-493,5,text+pinyin,这个科目太难，他克服困难，考了两次才过。,这门课太难，他克服困难，考了两次才过。,zhè mén kè tài nán， tā kè fú kùn nán， kǎo le liǎng cì cái guo。,等级-超纲词
+L5-494,5,text+pinyin,老师举了两个例子，示意我们记下来。,老师举了两个例子，让我们记下来。,lǎo shī jǔ le liǎng gè lì zi， ràng wǒ men jì xià lái。,等级-超纲词
+L5-496,5,text+pinyin,他的目光停在窗外，不知道在想什么。,他的目光停在窗户外面，不知道在想什么。,tā de mù guāng tíng zài chuāng hù wài miàn， bù zhī dào zài xiǎng shén me。,等级-超纲词
+L5-503,5,text+pinyin,他挺直了腰，望着窗外阴沉的天气。,他挺直了腰，沉默着，看着外面的阴天。,tā tǐng zhí le yāo， chén mò zhe， kàn zhe wài miàn de yīn tiān。,等级-超纲词
+L5-504,5,text+pinyin,他印了一份材料，发给大家。,他打印了一份材料，发给大家。,tā dǎ yìn le yī fèn cái liào， fā gěi dà jiā。,等级-超纲词
+L5-505,5,text+pinyin,他育有两个孩子，一个上小学，一个上中学。,他有两个孩子，都受了很好的教育。,tā yǒu liǎng gè hái zi， dōu shòu le hěn hǎo de jiào yù。,等级-超纲词
+L5-517,5,text+pinyin,人民币的币值很稳定。,人民币很稳定。,rén mín bì hěn wěn dìng。,等级-超纲词
+L5-518,5,text+pinyin,他标出重点，并补充了几句。,他画出了重点，并补充了几句。,tā huà chū le zhòng diǎn， bìng bǔ chōng le jǐ jù。,等级-超纲词
+L5-519,5,text+pinyin,他播完新闻，又采了一段访问。,他播放完新闻，又做了一段采访。,tā bō fàng wán xīn wén， yòu zuò le yī duàn cǎi fǎng。,等级-超纲词
+L5-529,5,text+pinyin,他达到了目的，代表我们发了言。,他达到了目的，代表我们说了几句话。,tā dá dào le mù de， dài biǎo wǒ men shuō le jǐ jù huà。,等级-超纲词
+L5-531,5,text+pinyin,他调了调音量，订了一份报纸。,他调了调声音，订了一份报纸。,tā diào le diào shēng yīn， dìng le yī fèn bào zhǐ。,等级-超纲词
+L5-532,5,text+pinyin,他顿了一下，翻开范本看了看。,他顿了一下，翻开本子看了看。,tā dùn le yī xià， fān kāi běn zi kàn le kàn。,等级-超纲词
+L5-534,5,text+pinyin,功夫不负有心人，他很幸福。,他丈夫工作很努力，生活很幸福。,tā zhàng fū gōng zuò hěn nǔ lì， shēng huó hěn xìng fú。,等级-超纲词
+L5-537,5,text+pinyin,姑姑性格古怪，常常哈哈大笑。,姑娘性格古怪，常常哈哈大笑。,gū niáng xìng gé gǔ guài， cháng cháng hā hā dà xiào。,等级-超纲词
+L5-538,5,text+pinyin,何时出发？他们结婚了。,他们如何安排婚礼？,tā men rú hé ān pái hūn lǐ？,等级-超纲词
+L5-541,5,text+pinyin,警察调查了这个案子，找到了证据。,警察调查了这件事，找到了答案。,jǐng chá diào chá le zhè jiàn shì， zhǎo dào le dá àn。,等级-超纲词
+L5-542,5,text+pinyin,他闭着眼睛，躺在床上休息。,他躺在床上休息。,tā tǎng zài chuáng shàng xiū xī。,等级-超纲词
+L5-551,5,text+pinyin,这瓶水很纯净，可以放心喝。,这瓶纯净水很干净，可以放心喝。,zhè píng chún jìng shuǐ hěn gàn jìng， kě yǐ fàng xīn hē。,等级-超纲词
+L5-560,5,text+pinyin,他们斗争了很久，终于胜利了。,他们战斗了很久，终于胜利了。,tā men zhàn dòu le hěn jiǔ， zhōng yú shèng lì le。,等级-超纲词
+L5-562,5,text+pinyin,他独自住在山里，很少与人来往。,他独自住在山里，很少参与活动。,tā dú zì zhù zài shān lǐ， hěn shǎo cān yǔ huó dòng。,等级-超纲词
+L5-566,5,text+pinyin,他耳朵不太好，听不清你说话。,他耳朵不太好，听不清楚你说话。,tā ěr duǒ bù tài hǎo， tīng bù qīng chǔ nǐ shuō huà。,等级-超纲词
+L5-573,5,text+pinyin,这个概要和原来的不同。,这个概念和原来的不同。,zhè gè gài niàn hé yuán lái de bù tóng。,等级-超纲词
+L5-576,5,text+pinyin,这里是边界，不能过去。,这里不能过去。,zhè lǐ bù néng guo qù。,等级-超纲词
+L5-580,5,text+pinyin,他喜欢看剧，裤子却破了。,他喜欢看电视剧，一看就是几个小时。,tā xǐ huān kàn diàn shì jù， yī kàn jiù shì jǐ gè xiǎo shí。,等级-超纲词
+L5-582,5,text+pinyin,浪很大，他不敢下水。,风很大，他不敢下水。,fēng hěn dà， tā bù gǎn xià shuǐ。,等级-超纲词
+L5-583,5,text+pinyin,他姓李，经历了很多事。,他拿着行李，经历了很多事。,tā ná zhe xíng lǐ， jīng lì le hěn duō shì。,等级-超纲词
+L5-586,5,text+pinyin,他另有打算，记录了这件事。,他另外有打算，记录了这件事。,tā lìng wài yǒu dǎ suàn， jì lù le zhè jiàn shì。,等级-超纲词
+L5-588,5,text+pinyin,他是媒人，人民都很信任他。,媒体都很信任他。,méi tǐ dōu hěn xìn rèn tā。,等级-超纲词
+L5-590,5,text+pinyin,他很想念家人，娘也很想他。,新娘很想念家人，他也很想她。,xīn niáng hěn xiǎng niàn jiā rén， tā yě hěn xiǎng tā。,等级-超纲词
+L5-595,5,text+pinyin,他的器量很大，人很坚强。,他很大方，人很坚强。,tā hěn dà fāng， rén hěn jiān qiáng。,等级-超纲词
+L5-610,5,text+pinyin,他保卫了家园，握着我的手。,他保卫了国家，我握着他的手感谢他。,tā bǎo wèi le guó jiā， wǒ wò zhe tā de shǒu gǎn xiè tā。,等级-超纲词
+L5-613,5,text+pinyin,他显得很高兴，这里很险。,他显得很高兴，因为这里很安全。,tā xiǎn de hěn gāo xìng， yīn wèi zhè lǐ hěn ān quán。,等级-超纲词
+L5-619,5,text+pinyin,他很讲义气，也喜欢艺术。,他很讲道理，也喜欢艺术。,tā hěn jiǎng dào lǐ， yě xǐ huān yì shù。,等级-超纲词
+L5-621,5,text+pinyin,他成绩很优秀，邮了一封信。,他成绩很优秀，给家里寄了一封邮件。,tā chéng jì hěn yōu xiù， gěi jiā lǐ jì le yī fēng yóu jiàn。,等级-超纲词
+L5-625,5,text+pinyin,他的志向很远大，终于来了。,他的理想很远大，终于实现了。,tā de lǐ xiǎng hěn yuǎn dà， zhōng yú shí xiàn le。,等级-超纲词
+L5-636,5,text+pinyin,他管理公司的财务。,他管理公司的财产。,tā guǎn lǐ gōng sī de cái chǎn。,等级-超纲词
+L5-645,5,text+pinyin,公司设了新部门，还购买了设备。,公司成立了新部门，还购买了设备。,gōng sī chéng lì le xīn bù mén， hái gòu mǎi le shè bèi。,等级-超纲词
+L5-646,5,text+pinyin,阿姨巴不得马上回家。,阿姨很想马上回家。,ā yí hěn xiǎng mǎ shàng huí jiā。,等级-超纲词
+L5-647,5,text+pinyin,那个恶人终于被抓了。,那个恶心的人终于被抓了。,nà gè è xīn de rén zhōng yú bèi zhuā le。,等级-超纲词
+L5-648,5,text+pinyin,妇女和儿童优先。,夫妇和儿童优先。,fū fù hé ér tóng yōu xiān。,等级-超纲词
+L5-649,5,text+pinyin,他把照片附在信里，一起寄走了。,他把照片放在信里，一起寄走了。,tā bǎ zhào piàn fàng zài xìn lǐ， yī qǐ jì zǒu le。,等级-超纲词
+L5-654,5,text+pinyin,他骨折了，住进了医院。,他的骨头受伤了，住进了医院。,tā de gǔ tóu shòu shāng le， zhù jìn le yī yuàn。,等级-超纲词
+L5-658,5,text+pinyin,他把衣服裹紧，快步走了出去。,他把包裹拿好，快步走了出去。,tā bǎ bāo guǒ ná hǎo， kuài bù zǒu le chū qù。,等级-超纲词
+L5-661,5,text+pinyin,船在海上航行，远处有矿山。,远处有航班，飞机上有矿泉水。,yuǎn chù yǒu háng bān， fēi jī shàng yǒu kuàng quán shuǐ。,等级-超纲词
+L5-662,5,text+pinyin,他毫不犹豫，干脆答应了。,他干脆买了五百毫升的水。,tā gàn cuì mǎi le wǔ bǎi háo shēng de shuǐ。,等级-超纲词
+L5-664,5,text+pinyin,他的病缓和了，精神好多了。,他的病缓解了，精神好多了。,tā de bìng huǎn jiě le， jīng shén hǎo duō le。,等级-超纲词
+L5-665,5,text+pinyin,他挥了挥手，转身走了。,他向孩子打招呼，转身走了。,tā xiàng hái zi dǎ zhāo hū， zhuǎn shēn zǒu le。,等级-超纲词
+L5-672,5,text+pinyin,他干活很有劲。,他干活很使劲，很有精神。,tā gàn huó hěn shǐ jìn， hěn yǒu jīng shén。,等级-超纲词
+L5-674,5,text+pinyin,他惊奇地看着我。,他吃惊地看着我。,tā chī jīng de kàn zhe wǒ。,等级-超纲词
+L5-675,5,text+pinyin,他局促地坐在那里。,他紧张地坐在那里。,tā jǐn zhāng de zuò zài nà lǐ。,等级-超纲词
+L5-677,5,text+pinyin,大家聚在一起聊天。,大家聚在一起，觉得很无聊。,dà jiā jù zài yī qǐ， jué de hěn wú liáo。,等级-超纲词
+L5-680,5,text+pinyin,他宽慰了我几句。,他安慰了我几句。,tā ān wèi le wǒ jǐ jù。,等级-超纲词
+L5-684,5,text+pinyin,那位郎中是医生。,那位新郎是医生。,nà wèi xīn láng shì yī shēng。,等级-超纲词
+L5-685,5,text+pinyin,雷声很大，孩子流下了眼泪。,打雷了，孩子流下了眼泪。,dǎ léi le， hái zi liú xià le yǎn lèi。,等级-超纲词
+L5-689,5,text+pinyin,台风临时登陆了。,台风临时在陆地附近。,tái fēng lín shí zài lù de fù jìn。,等级-超纲词
+L5-697,5,text+pinyin,老婆婆把盘子放在桌上。,老婆把盘子放在桌子上。,lǎo pó bǎ pán zi fàng zài zhuō zi shàng。,等级-超纲词
+L5-702,5,text+pinyin,他趋向于同意。,他同意这个趋势。,tā tóng yì zhè gè qū shì。,等级-超纲词
+L5-705,5,text+pinyin,柴火燃烧得很亮。,火烧得很亮。,huǒ shāo de hěn liàng。,等级-超纲词
+L5-709,5,text+pinyin,这种做法很时尚。,这种做法很高尚。,zhè zhǒng zuò fǎ hěn gāo shàng。,等级-超纲词
+L5-712,5,text+pinyin,老师解释后，又授课。,教授解释后，又开始讲课。,jiào shòu jiě shì hòu， yòu kāi shǐ jiǎng kè。,等级-超纲词
+L5-713,5,text+pinyin,叔叔在店里出售文具。,叔叔在店里出售本子和笔。,shū shū zài diàn lǐ chū shòu běn zi hé bǐ。,等级-超纲词
+L5-715,5,text+pinyin,他讲述了刷牙的方法。,他描述了刷牙的方法。,tā miáo shù le shuā yá de fāng fǎ。,等级-超纲词
+L5-717,5,text+pinyin,这种说法很俗。,这种说法不符合风俗。,zhè zhǒng shuō fǎ bù fú hé fēng sú。,等级-超纲词
+L5-720,5,text+pinyin,他缩在楼梯上。,他坐在楼梯上，缩短了休息时间。,tā zuò zài lóu tī shàng， suō duǎn le xiū xī shí jiān。,等级-超纲词
+L5-722,5,text+pinyin,他挑了一个统一的样式。,他挑了一个统一的颜色。,tā tiāo le yī gè tǒng yī de yán sè。,等级-超纲词
+L5-723,5,text+pinyin,他投了一票，走上了归途。,他在途中投了一票。,tā zài tú zhōng tóu le yī piào。,等级-超纲词
+L5-726,5,text+pinyin,他站在队尾。,他摸到了狗的尾巴。,tā mō dào le gǒu de wěi bā。,等级-超纲词
+L5-728,5,text+pinyin,他所谓的成功，他从未在意。,他未必能成功，但他无所谓。,tā wèi bì néng chéng gōng， dàn tā wú suǒ wèi。,等级-超纲词
+L5-729,5,text+pinyin,他坐在席上，吸引了注意。,他出席会议，吸引了注意。,tā chū xí huì yì， xī yǐn le zhù yì。,等级-超纲词
+L5-731,5,text+pinyin,他体型很好。,他身材很好。,tā shēn cái hěn hǎo。,等级-超纲词
+L5-732,5,text+pinyin,他胸口有点疼。,他胸部有点疼。,tā xiōng bù yǒu diǎn téng。,等级-超纲词
+L5-736,5,text+pinyin,老师要求很严，他扬起了头。,老师表扬了他，他抬起了头。,lǎo shī biǎo yáng le tā， tā tái qǐ le tóu。,等级-超纲词
+L5-738,5,text+pinyin,他移民后，遗留了一些问题。,他移民后，留下了一些产业。,tā yí mín hòu， liú xià le yī xiē chǎn yè。,等级-超纲词
+L5-739,5,text+pinyin,这段译文很有益。,他的翻译很好，收益也不错。,tā de fān yì hěn hǎo， shōu yì yě bù cuò。,等级-超纲词
+L5-741,5,text+pinyin,他幼年离家，余下一些钱。,他小时候上幼儿园，其余的事都忘了。,tā xiǎo shí hòu shàng yòu ér yuán， qí yú de shì dōu wàng le。,等级-超纲词
+L5-743,5,text+pinyin,月亮很圆，水源很远。,月亮很圆，水的来源很远。,yuè liàng hěn yuán， shuǐ de lái yuán hěn yuǎn。,等级-超纲词
+L5-745,5,text+pinyin,他载了一车货。,他记载了这件事。,tā jì zài le zhè jiàn shì。,等级-超纲词
+L5-746,5,text+pinyin,他赞美了她，选择了这条路。,他称赞了她，选择了这条路。,tā chēng zàn le tā， xuǎn zé le zhè tiáo lù。,等级-超纲词
+L5-747,5,text+pinyin,他身高一丈，招了招手。,她丈夫个子很高，向大家招手。,tā zhàng fū gè zi hěn gāo， xiàng dà jiā zhāo shǒu。,等级-超纲词
+L5-750,5,text+pinyin,他植树，地址在这里。,他种植物，地址在这里。,tā zhǒng zhí wù， de zhǐ zài zhè lǐ。,等级-超纲词
+L5-756,5,text+pinyin,他碍于面子，饭糊了。,他怕丢面子，饭烧坏了。,tā pà diū miàn zi， fàn shāo huài le。,等级-超纲词
+L5-758,5,text+pinyin,他狂跑，夜幕降临。,他狂跑，天渐渐黑了。,tā kuáng pǎo， tiān jiàn jiàn hēi le。,等级-超纲词
+L5-775,5,text+pinyin,为期三天的活动以休闲为主。,这次活动为期三天，休闲为主。,zhè cì huó dòng wèi qī sān tiān， xiū xián wèi zhǔ。,等级-超纲词
+L5-804,5,text+pinyin,军队到来，包围并占领了城。,部队到来，包围并占领了城。,bù duì dào lái， bāo wéi bìng zhàn lǐng le chéng。,等级-超纲词
+L5-806,5,text+pinyin,卫星与飞船分离后升高。,卫星和飞船分离后升高。,wèi xīng hé fēi chuán fēn lí hòu shēng gāo。,等级-超纲词
+L5-814,5,text+pinyin,团长提出口号，号召受灾众人。,团长提出口号，号召受灾群众。,tuán zhǎng tí chū kǒu hào， hào zhào shòu zāi qún zhòng。,等级-超纲词
+L5-821,5,text+pinyin,向导向前走，看见寻人启事。,向导向前走，看见墙上的启事。,xiàng dǎo xiàng qián zǒu， kàn jiàn qiáng shàng de qǐ shì。,等级-超纲词
+L5-833,5,text+pinyin,宽度与层次对应，并不对立。,宽度和层次对应，并不对立。,kuān dù hé céng cì duì yīng， bìng bù duì lì。,等级-超纲词
+L5-852,5,text+pinyin,慰问时，他思维与意识都清楚。,慰问时，他思维和意识都清楚。,wèi wèn shí， tā sī wéi hé yì shí dōu qīng chǔ。,等级-超纲词
+L5-853,5,text+pinyin,成交成本与支出，数目都记下。,成交成本和支出，数目都记下。,chéng jiāo chéng běn hé zhī chū， shù mù dōu jì xià。,等级-超纲词
+L5-864,5,text+pinyin,他拥有手艺，挣钱报答父母。,他拥有技术，挣钱报答父母。,tā yōng yǒu jì shù， zhèng qián bào dá fù mǔ。,等级-超纲词
+L5-873,5,text+pinyin,检验水产品的水分与比重。,水产品的水分和比重都要检验。,shuǐ chǎn pǐn de shuǐ fēn hé bǐ zhòng dōu yào jiǎn yàn。,等级-超纲词
+L5-901,5,text+pinyin,甲穿皮鞋喝白酒，盒放在桌上。,甲穿着皮鞋，喝着白酒，盒在旁边。,jiǎ chuān zhe pí xié， hē zhe bái jiǔ， hé zài páng biān。,等级-超纲词
+L5-922,5,text+pinyin,他脑子好，脚步快，能量足。,他脑子好，脚步快，能量很大。,tā nǎo zi hǎo， jiǎo bù kuài， néng liàng hěn dà。,等级-超纲词
+L5-942,5,text+pinyin,阅览室配备辞典，供选修课用。,阅览室配备了辞典，选修课可以用。,yuè lǎn shì pèi bèi le cí diǎn， xuǎn xiū kè kě yǐ yòng。,等级-超纲词
+L5-953,5,text+pinyin,他饮食清淡，面貌和风度都好。,他饮食很简单，面貌和风度都好。,tā yǐn shí hěn jiǎn dān， miàn mào hé fēng dù dōu hǎo。,等级-超纲词
+L5-961,5,text+pinyin,高温天吃饼，饮食要清淡。,高温天吃饼，饮食要简单。,gāo wēn tiān chī bǐng， yǐn shí yào jiǎn dān。,等级-超纲词
+L6-021,6,text+pinyin,请你说一声。,我听到一声鸟叫。,wǒ tīng dào yī shēng niǎo jiào。,语义-不得体
+L6-047,6,text+pinyin,至于费用，再讨论。,至于费用，我们再讨论。,zhì yú fèi yòng， wǒ men zài tǎo lùn。,语义-不成句
+L6-055,6,text+pinyin,若你不便，就改天。,若你不方便，我们就改天。,ruò nǐ bù fāng biàn， wǒ men jiù gǎi tiān。,语义-不成句
+L6-059,6,text+pinyin,快说嘛，别急。,慢点说嘛，别着急。,màn diǎn shuō ma， bié zhe jí。,语义-不成句
+L6-060,6,text+pinyin,他走啦。,等等我，我们一起走啦。,děng děng wǒ， wǒ men yī qǐ zǒu la。,语义-难度不符
+L6-063,6,text+pinyin,或大或小都有。,路上的石头或大或小。,lù shàng de shí tóu huò dà huò xiǎo。,语义-不成句
+L6-066,6,text+pinyin,他无法无天。,你简直是无法无天了。,nǐ jiǎn zhí shì wú fǎ wú tiān le。,语义-不成句
+L6-068,6,text+pinyin,他嫌这嫌那。,他老是嫌这嫌那。,tā lǎo shì xián zhè xián nà。,语义-难度不符
+L6-069,6,text+pinyin,他左躲右闪。,人群里，他左躲右闪，终于挤到了最前面。,rén qún lǐ， tā zuǒ duǒ yòu shǎn， zhōng yú jǐ dào le zuì qián miàn。,语义-难度不符
+L6-070,6,text+pinyin,他左思右想。,他左思右想，还是决定找她说清楚。,tā zuǒ sī yòu xiǎng， hái shì jué dìng zhǎo tā shuō qīng chǔ。,语义-难度不符
+L6-074,6,text+pinyin,我好容易找到你。,我好不容易找到你。,wǒ hǎo bù róng yì zhǎo dào nǐ。,语义-不成句
+L6-075,6,text+pinyin,你好容易走到这步。,你好不容易走到这一步，不要轻易放弃。,nǐ hǎo bù róng yì zǒu dào zhè yī bù， bù yào qīng yì fàng qì。,语义-不成句
+L6-077,6,text+pinyin,那倒也是。,你说得有道理，那倒也是。,nǐ shuō de yǒu dào lǐ， nà dào yě shì。,语义-难度不符
+L6-078,6,text+pinyin,就是说，他不来了。,就是说，我们得抓紧时间准备考试。,jiù shì shuō， wǒ men de zhuā jǐn shí jiān zhǔn bèi kǎo shì。,语义-不成句
+L6-085,6,text+pinyin,他说东一句西一句。,他东一句西一句，大家没听懂他想说什么。,tā dōng yī jù xī yī jù， dà jiā méi tīng dǒng tā xiǎng shuō shén me。,语义-不成句
+L6-087,6,text+pinyin,为了健康而锻炼。,我们都在为了能有一个健康得身体而锻炼。,wǒ men dōu zài wèi le néng yǒu yī gè jiàn kāng de shēn tǐ ér duàn liàn。,语义-不成句
+L6-093,6,text+pinyin,孩子把妈妈感动得流泪。,孩子把妈妈感动得泪流不止。,hái zi bǎ mā mā gǎn dòng de lèi liú bù zhǐ。,语义-不成句
+L6-101,6,text+pinyin,他不帮忙，反而添麻烦。,他不但不帮忙，反而添麻烦。,tā bù dàn bù bāng máng， fǎn ér tiān má fán。,语义-不成句
+L6-104,6,text+pinyin,连大人做不到，孩子更难。,连大人都做不到，孩子更难。,lián dà rén dōu zuò bù dào， hái zi gèng nán。,语义-不成句
+L6-117,6,text+pinyin,成功靠奋斗，奋斗才有收获。,只要肯奋斗，就容易成功；只有不断付出，才能有所收获。,zhǐ yào kěn fèn dòu， jiù róng yì chéng gōng； zhǐ yǒu bù duàn fù chū， cái néng yǒu suǒ shōu huò。,语义-难度不符
+L6-118,6,text+pinyin,他忙，所以没来，我们理解。,因为他事情很多，所以没能过来；我们知道他很忙，都很理解他。,yīn wèi tā shì qíng hěn duō， suǒ yǐ méi néng guo lái； wǒ men zhī dào tā hěn máng， dōu hěn lǐ jiě tā。,语义-难度不符
+L6-138,6,text+pinyin,说来说去，就是没意见。,说来说去，就是没结果。,shuō lái shuō qù， jiù shì méi jié guǒ。,语义-不成句
+L6-141,6,text+pinyin,输了就输了，没什么难过。,输了就输了，没什么值得难过的。,shū le jiù shū le， méi shén me zhí de nán guo de。,语义-不成句
+L6-352,6,text+pinyin,他有威信。,他很有威信。,tā hěn yǒu wēi xìn。,语义-不成句
+L6-623,6,text+pinyin,消息传得很快，大家都知道。,消息传得很快，大家都知道了。,xiāo xī chuán de hěn kuài， dà jiā dōu zhī dào le。,语义-不得体
+L6-637,6,text+pinyin,各有各的想法，不必争论。,大家各有各的想法，不用争论。,dà jiā gè yǒu gè de xiǎng fǎ， bù yòng zhēng lùn。,语义-不得体
+L6-638,6,text+pinyin,他姑姑住南方的一个小镇。,他姑姑住在南方的一个小镇。,tā gū gū zhù zài nán fāng de yī gè xiǎo zhèn。,语义-不得体
+L6-666,6,text+pinyin,人民的生命很宝贵。,人类的生命很宝贵。,rén lèi de shēng mìng hěn bǎo guì。,语义-不得体
+L6-714,6,text+pinyin,意义很重大。,这件事对我意义很重大。,zhè jiàn shì duì wǒ yì yì hěn zhòng dà。,语义-不得体
+L6-767,6,text+pinyin,会议已经完毕。,会议已经结束了。,huì yì yǐ jīng jié shù le。,语义-不得体
+L6-1106,6,text+pinyin,他委派我去。,他委派我去完成这次任务。,tā wěi pài wǒ qù wán chéng zhè cì rèn wù。,语义-不得体
+L6-1114,6,text+pinyin,他详细地说明了。,他详细地说明了这次的情况。,tā xiáng xì de shuō míng le zhè cì de qíng kuàng。,语义-不得体
+L6-1193,6,text+pinyin,这项工作中期评估。,这项工作将要进行中期评估。,zhè xiàng gōng zuò jiāng yào jìn xíng zhōng qī píng gū。,语义-不得体
+L6-1226,6,text+pinyin,他入校学习。,他进入学校学习。,tā jìn rù xué xiào xué xí。,语义-不得体
+L6-1236,6,text+pinyin,内地和海外都有市场。,这个产品在内地和海外都有市场。,zhè gè chǎn pǐn zài nèi de hé hǎi wài dōu yǒu shì chǎng。,语义-不得体
+L6-1237,6,text+pinyin,国内外都有市场。,这个演出在国内国外都有市场。,zhè gè yǎn chū zài guó nèi guó wài dōu yǒu shì chǎng。,语义-不得体
+L6-1241,6,text+pinyin,写字楼里有写字台。,写字楼里配备设施齐全，有很多写字台和电脑。,xiě zì lóu lǐ pèi bèi shè shī qí quán， yǒu hěn duō xiě zì tái hé diàn nǎo。,语义-不得体
+L6-1243,6,text+pinyin,这个决策受到冲击。,这个决策受到大家的质疑。,zhè gè jué cè shòu dào dà jiā de zhì yí。,语义-不得体
+L6-1314,6,text+pinyin,圣诞节我们放假。,我们圣诞节会放假。,wǒ men shèng dàn jié huì fàng jiǎ。,语义-不得体
+L6-1315,6,text+pinyin,地下室贴着地名。,地下室墙上贴着这附近的地名。,de xià shì qiáng shàng tiē zhe zhè fù jìn de de míng。,语义-不得体
+L6-1326,6,text+pinyin,外头很热，他外出办事。,外头很热，但他还是得外出办事。,wài tóu hěn rè， dàn tā hái shì de wài chū bàn shì。,语义-不得体
+L6-1331,6,text+pinyin,大使从多方面努力。,大使从多方面努力维护两国关系。,dà shǐ cóng duō fāng miàn nǔ lì wéi hù liǎng guó guān xì。,语义-不得体
+L6-1350,6,text+pinyin,宗教和官司没关系。,宗教和法律没关系。,zōng jiào hé fǎ lǜ méi guān xì。,语义-不得体
+L6-1352,6,text+pinyin,客车定位很准。,客车上的导航定位很准。,kè chē shàng de dǎo háng dìng wèi hěn zhǔn。,语义-不得体
+L6-1356,6,text+pinyin,他富有，对外很大方。,他富有，对外人很大方。,tā fù yǒu， duì wài rén hěn dà fāng。,语义-不得体
+L6-1367,6,text+pinyin,师父和师生都来了。,老师和学生都来了。,lǎo shī hé xué shēng dōu lái le。,语义-不得体
+L6-1369,6,text+pinyin,这是常规，不要干涉。,这是规定，不要干涉。,zhè shì guī dìng， bù yào gàn shè。,语义-不得体
+L6-1375,6,text+pinyin,他康复了，能开开关。,这个开关修好了，现在已经可以正常运作了。,zhè gè kāi guān xiū hǎo le， xiàn zài yǐ jīng kě yǐ zhèng cháng yùn zuò le。,语义-不得体
+L6-1390,6,text+pinyin,水在循环。,大自然界的水一直在循环。,dà zì rán jiè de shuǐ yī zhí zài xún huán。,语义-不得体
+L6-1408,6,text+pinyin,想不到会有意想不到的结果。,我们确实没想到会有意想不到的结果。,wǒ men què shí méi xiǎng dào huì yǒu yì xiǎng bù dào de jié guǒ。,语义-不得体
+L6-1410,6,text+pinyin,戏曲里有很多成分。,戏曲包含很多艺术成分。,xì qū bāo hán hěn duō yì shù chéng fēn。,语义-不得体
+L6-1411,6,text+pinyin,战友在战场搬运成品。,战友在战场搬运战利品。,zhàn yǒu zài zhàn chǎng bān yùn zhàn lì pǐn。,语义-不得体
+L6-1416,6,text+pinyin,手续费不高，工作扎实。,这家机构的手续费不高，办事也扎实可靠。,zhè jiā jī gòu de shǒu xù fèi bù gāo， bàn shì yě zhā shí kě kào。,语义-不得体
+L6-1425,6,text+pinyin,招聘电话请拨打。,招聘电话请拨打广告单上的联系电话。,zhāo pìn diàn huà qǐng bō dǎ guǎng gào dān shàng de lián xì diàn huà。,语义-不得体
+L6-1427,6,text+pinyin,他指头指向指定位置。,他手指头指向指定位置。,tā shǒu zhǐ tóu zhǐ xiàng zhǐ dìng wèi zhì。,语义-不得体
+L6-1436,6,text+pinyin,提交报告，提升效率。,请按时提交报告，以便提升效率。,qǐng àn shí tí jiāo bào gào， yǐ biàn tí shēng xiào lǜ。,语义-不得体
+L6-1439,6,text+pinyin,他收养了孩子，支撑家庭。,他收养了孩子，为了支撑家庭日夜奔波。,tā shōu yǎng le hái zi， wèi le zhī chēng jiā tíng rì yè bēn bō。,语义-不得体
+L6-1440,6,text+pinyin,他收取费用，收藏邮票。,他爱好收藏邮票，他的收藏需要付费参观。,tā ài hǎo shōu cáng yóu piào， tā de shōu cáng xū yào fù fèi cān guān。,语义-不得体
+L6-1441,6,text+pinyin,他改装了车用于攻击。,他改装了车用于攻击敌人。,tā gǎi zhuāng le chē yòng yú gōng jī dí rén。,语义-不得体
+L6-1442,6,text+pinyin,政党争取政权。,多个政党武装夺取政权。,duō gè zhèng dǎng wǔ zhuāng duó qǔ zhèng quán。,语义-不得体
+L6-1446,6,text+pinyin,他们整治并整顿市场。,他们整治无良商家以整顿市场。,tā men zhěng zhì wú liáng shāng jiā yǐ zhěng dùn shì chǎng。,语义-不得体
+L6-1456,6,text+pinyin,他晕车，显出难受的样子。,他晕车，样子显得十分难受。,tā yūn chē， yàng zi xiǎn de shí fēn nán shòu。,语义-不得体
+L6-1459,6,text+pinyin,他更是问有没有人要来。,越是无人搭理，他越是要问有没有人要来。,yuè shì wú rén dā lǐ， tā yuè shì yào wèn yǒu méi yǒu rén yào lái。,语义-不得体
+L6-1460,6,text+pinyin,他望见本土的山水。,他望向本地的山水，陷入沉思。,tā wàng xiàng běn de de shān shuǐ， xiàn rù chén sī。,语义-不得体
+L6-1465,6,text+pinyin,果树上结的果子做果酱。,果树上结的果子可以用来做果酱。,guǒ shù shàng jié de guǒ zi kě yǐ yòng lái zuò guǒ jiàng。,语义-不得体
+L6-1466,6,text+pinyin,他查看后查出了问题。,他仔细查看后查出了问题。,tā zǐ xì chá kàn hòu chá chū le wèn tí。,语义-不得体
+L6-1471,6,text+pinyin,正当他唱歌时，歌词忘了。,正当轮到他唱歌时，他把歌词忘了。,zhèng dāng lún dào tā chàng gē shí， tā bǎ gē cí wàng le。,语义-不得体
+L6-1474,6,text+pinyin,残疾人意外死亡。,这个残疾人意外死亡了。,zhè gè cán jí rén yì wài sǐ wáng le。,语义-不得体
+L6-1476,6,text+pinyin,母鸡带着小鸡，母子很亲。,母鸡带着小鸡，它们十分亲近。,mǔ jī dài zhe xiǎo jī， tā men shí fēn qīn jìn。,语义-不得体
+L6-1477,6,text+pinyin,毒品害人，民主很重要。,民主固然很重要，但毒品害人，在这个问题没法让步。,mín zhǔ gù rán hěn zhòng yào， dàn dú pǐn hài rén， zài zhè gè wèn tí méi fǎ ràng bù。,语义-不得体
+L6-1480,6,text+pinyin,求职时他在搬水泥。,得知求职成功时他还在搬水泥。,de zhī qiú zhí chéng gōng shí tā hái zài bān shuǐ ní。,语义-不得体
+L6-1489,6,text+pinyin,海底照片做成了海报。,海底照片被做成了海报。,hǎi dǐ zhào piàn bèi zuò chéng le hǎi bào。,语义-不得体
+L6-1492,6,text+pinyin,深深理解后深化合作。,两企业深深理解后决定之后深化合作。,liǎng qǐ yè shēn shēn lǐ jiě hòu jué dìng zhī hòu shēn huà hé zuò。,语义-不得体
+L6-1497,6,text+pinyin,游人从各个渠道进园。,游客从各个渠道进园。,yóu kè cóng gè gè qú dào jìn yuán。,语义-不得体
+L6-1498,6,text+pinyin,他游玩时玩游戏机。,他游玩时一直沉迷玩游戏机。,tā yóu wán shí yī zhí chén mí wán yóu xì jī。,语义-不得体
+L6-1499,6,text+pinyin,游行的激情很高。,群众游行的激情很高。,qún zhòng yóu xíng de jī qíng hěn gāo。,语义-不得体
+L6-1500,6,text+pinyin,他炒股被炒作了。,他炒股亏了，这件事还被人拿来炒作。,tā chǎo gǔ kuī le， zhè jiàn shì hái bèi rén ná lái chǎo zuò。,语义-不得体
+L6-1502,6,text+pinyin,烟花落下，热水凉了。,他沉迷看烟花，手里端着的热水都凉了。,tā chén mí kàn yān huā， shǒu lǐ duān zhe de rè shuǐ dōu liáng le。,语义-不得体
+L6-1503,6,text+pinyin,热点话题打进热线。,不出所料，打进热线的电话都围绕最近的热点话题进行讨论。,bù chū suǒ liào， dǎ jìn rè xiàn de diàn huà dōu wéi rào zuì jìn de rè diǎn huà tí jìn xíng tǎo lùn。,语义-不得体
+L6-1504,6,text+pinyin,焦点问题照样存在。,大家讨论过后，这个焦点问题依旧存在。,dà jiā tǎo lùn guo hòu， zhè gè jiāo diǎn wèn tí yī jiù cún zài。,语义-不得体
+L6-1508,6,text+pinyin,父子清点物品。,父子正在清点物品。,fù zi zhèng zài qīng diǎn wù pǐn。,语义-不得体
+L6-1510,6,text+pinyin,他特意说明犯罪经过。,他特意仔细说明犯罪经过，毫无悔改之心。,tā tè yì zǐ xì shuō míng fàn zuì jīng guo， háo wú huǐ gǎi zhī xīn。,语义-不得体
+L6-1511,6,text+pinyin,王后在场边看犯规。,裁判在场边看犯规。,cái pàn zài chǎng biān kàn fàn guī。,语义-不得体
+L6-1512,6,text+pinyin,王子送她珠宝。,王子送给了王后一套珠宝。,wáng zi sòng gěi le wáng hòu yī tào zhū bǎo。,语义-不得体
+L6-1515,6,text+pinyin,桌上布满了纸。,桌上放满了脏纸。,zhuō shàng fàng mǎn le zàng zhǐ。,语义-不得体
+L6-1516,6,text+pinyin,他掌握权力。,他掌握了很多机密，有很高的权力。,tā zhǎng wò le hěn duō jī mì， yǒu hěn gāo de quán lì。,语义-不得体
+L6-1524,6,text+pinyin,用心记住用法。,请用心记住今天讲的用法。,qǐng yòng xīn jì zhù jīn tiān jiǎng de yòng fǎ。,语义-不得体
+L6-1536,6,text+pinyin,他看得起我，帮我看管。,他看得起我，还答应帮我看管我的猫。,tā kàn de qǐ wǒ， hái dá yīng bāng wǒ kàn guǎn wǒ de māo。,语义-不得体
+L6-1552,6,text+pinyin,维生素和绿化都重要。,多吃维生素和多看绿化绿植都对眼睛很重要。,duō chī wéi shēng sù hé duō kàn lǜ huà lǜ zhí dōu duì yǎn jīng hěn zhòng yào。,语义-不得体
+L6-1553,6,text+pinyin,编制不足的缘故。,考编越来越困难是编制不足的缘故。,kǎo biān yuè lái yuè kùn nán shì biān zhì bù zú de yuán gù。,语义-不得体
+L6-1554,6,text+pinyin,网吧有安全缺陷。,网吧有安全隐患。,wǎng ba yǒu ān quán yǐn huàn。,语义-不得体
+L6-1561,6,text+pinyin,他穿背心看股票。,他穿着破烂的背心还在看股票。,tā chuān zhe pò làn de bèi xīn hái zài kàn gǔ piào。,语义-不得体
+L6-1563,6,text+pinyin,脚印留在雪地，他很自在。,脚印留在雪地上，他走得十分自在。,jiǎo yìn liú zài xuě de shàng， tā zǒu de shí fēn zì zài。,语义-不得体
+L6-1570,6,text+pinyin,花生花费了不少钱。,买这些花生花了不少钱。,mǎi zhè xiē huā shēng huā le bù shǎo qián。,语义-不得体
+L6-1575,6,text+pinyin,行程从街头开始。,行程从这条街街头开始。,xíng chéng cóng zhè tiáo jiē jiē tóu kāi shǐ。,语义-不得体
+L6-1576,6,text+pinyin,衡量后他去补习。,衡量后他决定去补习。,héng liàng hòu tā jué dìng qù bǔ xí。,语义-不得体
+L6-1579,6,text+pinyin,袖珍词典属于被告。,法庭上，这本袖珍词典是被告的物品。,fǎ tíng shàng， zhè běn xiù zhēn cí diǎn shì bèi gào de wù pǐn。,语义-不得体
+L6-1581,6,text+pinyin,要好的朋友是成功要素。,有要好的朋友相助，是取得成功的一个要素。,yǒu yào hǎo de péng yǒu xiāng zhù， shì qǔ de chéng gōng de yī gè yào sù。,语义-不得体
+L6-1582,6,text+pinyin,观光后他觉悟了。,参观完这里，他有了新的感悟。,cān guān wán zhè lǐ， tā yǒu le xīn de gǎn wù。,语义-不得体
+L6-1583,6,text+pinyin,解说让他认同了。,听完解说，他表示认同。,tīng wán jiě shuō， tā biǎo shì rèn tóng。,语义-不得体
+L6-1585,6,text+pinyin,设计师来讲课。,设计师要来讲课。,shè jì shī yào lái jiǎng kè。,语义-不得体
+L6-1586,6,text+pinyin,评选前要识字。,评选前要统一制定规则。,píng xuǎn qián yào tǒng yī zhì dìng guī zé。,语义-不得体
+L6-1587,6,text+pinyin,试点工作说实话。,试点工作的结果需要实事求是。,shì diǎn gōng zuò de jié guǒ xū yào shí shì qiú shì。,语义-不得体
+L6-1588,6,text+pinyin,说明书来自调研。,论文中的结果来源于实地调研。,lùn wén zhōng de jié guǒ lái yuán yú shí de diào yán。,语义-不得体
+L6-1589,6,text+pinyin,账户里的钱用于赌博。,他把账户里的钱都用来赌博。,tā bǎ zhàng hù lǐ de qián dōu yòng lái dǔ bó。,语义-不得体
+L6-1594,6,text+pinyin,足以证明他路过。,这串脚印足以证明他来过。,zhè chuàn jiǎo yìn zú yǐ zhèng míng tā lái guo。,语义-不得体
+L6-1596,6,text+pinyin,车展上他记下车号。,车展上他记下车号，方便之后联系。,chē zhǎn shàng tā jì xià chē hào， fāng biàn zhī hòu lián xì。,语义-不得体
+L6-1597,6,text+pinyin,车牌转动了一下。,车牌轻轻转动了一下。,chē pái qīng qīng zhuǎn dòng le yī xià。,语义-不得体
+L6-1598,6,text+pinyin,过后他走到边缘。,在这过后，他走到边缘，查看下面的情况。,zài zhè guo hòu， tā zǒu dào biān yuán， chá kàn xià miàn de qíng kuàng。,语义-不得体
+L6-1599,6,text+pinyin,这种过时说法是过渡。,这种过时说法只是暂时为了过渡。,zhè zhǒng guo shí shuō fǎ zhǐ shì zàn shí wèi le guo dù。,语义-不得体
+L6-1600,6,text+pinyin,公司迎来新的运作方式。,公司即将迎来新的运作方式。,gōng sī jí jiāng yíng lái xīn de yùn zuò fāng shì。,语义-不得体
+L6-1603,6,text+pinyin,远远看去要追究责任。,远远看去，他的神情严肃，这件事肯定要追究责任。,yuǎn yuǎn kàn qù， tā de shén qíng yán sù， zhè jiàn shì kěn dìng yào zhuī jiū zé rèn。,语义-不得体
+L6-1604,6,text+pinyin,退票后他送礼。,为了给朋友送礼，他只能把他心爱的演出票退了。,wèi le gěi péng yǒu sòng lǐ， tā zhǐ néng bǎ tā xīn ài de yǎn chū piào tuì le。,语义-不得体
+L6-1605,6,text+pinyin,送行时说话要适当。,在送行时，一定要注意言行得体。,zài sòng xíng shí， yī dìng yào zhù yì yán xíng de tǐ。,语义-不得体
+L6-1607,6,text+pinyin,他透露了通报内容。,他透露了秘密的通报内容。,tā tòu lù le mì mì de tōng bào nèi róng。,语义-不得体
+L6-1608,6,text+pinyin,脸通红还能通行。,她在通行处找不到出城的通行证了，急得脸涨得通红。,tā zài tōng xíng chù zhǎo bù dào chū chéng de tōng xíng zhèng le， jí de liǎn zhǎng de tōng hóng。,语义-不得体
+L6-1610,6,text+pinyin,通道里遍地是水。,通道里遍地都是水，寸步难行。,tōng dào lǐ biàn de dōu shì shuǐ， cùn bù nán xíng。,语义-不得体
+L6-1612,6,text+pinyin,他在都市遭遇困难。,大都市里，每个人都在拼命努力，克服重重困难。,dà dōu shì lǐ， měi gè rén dōu zài pīn mìng nǔ lì， kè fú zhòng zhòng kùn nán。,语义-不得体
+L6-1613,6,text+pinyin,配置酒水要花钱。,这家店配置酒水要花钱。,zhè jiā diàn pèi zhì jiǔ shuǐ yào huā qián。,语义-不得体
+L6-1615,6,text+pinyin,公司重组后保护野生植物。,公司重组后致力于保护野生植物。,gōng sī zhòng zǔ hòu zhì lì yú bǎo hù yě shēng zhí wù。,语义-不得体
+L6-1616,6,text+pinyin,金融行业看重金钱。,金融行业看重经济效益。,jīn róng xíng yè kàn zhòng jīng jì xiào yì。,语义-不得体
+L6-1617,6,text+pinyin,金额需要鉴定。,光从购买金额的多少还无法确定，是真是假还需要鉴定。,guāng cóng gòu mǎi jīn é de duō shǎo hái wú fǎ què dìng， shì zhēn shì jiǎ hái xū yào jiàn dìng。,语义-不得体
+L6-1618,6,text+pinyin,他等了一个钟头，得了铜牌。,他等这个结果等了一个钟头，最终得了铜牌。,tā děng zhè gè jié guǒ děng le yī gè zhōng tóu， zuì zhōng de le tóng pái。,语义-不得体
+L6-1619,6,text+pinyin,他首次参加高考。,本国首相和各国首脑都到场了。,běn guó shǒu xiāng hé gè guó shǒu nǎo dōu dào chǎng le。,语义-不得体
+L6-1622,6,text+pinyin,高峰时高手很多。,这个游戏的高峰期是晚上，这个时候高手很多。,zhè gè yóu xì de gāo fēng qī shì wǎn shàng， zhè gè shí hòu gāo shǒu hěn duō。,语义-不得体
+L6-1623,6,text+pinyin,高档商品用了高科技。,高档商品高科技含量很高。,gāo dàng shāng pǐn gāo kē jì hán liàng hěn gāo。,语义-不得体
+L6-1625,6,text+pinyin,黑夜很难走路。,很多人都不敢在黑夜独自出行。,hěn duō rén dōu bù gǎn zài hēi yè dú zì chū xíng。,语义-不得体
+L6-1635,6,text+pinyin,这条河很阔。,这条河流很宽阔。,zhè tiáo hé liú hěn kuān kuò。,语义-不得体
+L6-1657,6,text+pinyin,他吃食堂。,他今天中午在食堂吃饭。,tā jīn tiān zhōng wǔ zài shí táng chī fàn。,语义-不得体
+L7-338,7,text+pinyin,宫殿的墙上画着凤凰，宫廷的旗上亦绣着国徽。,宫殿的墙上画着凤凰，宫廷的旗上亦绣着祥云。,gōng diàn de qiáng shàng huà zhe fèng huáng， gōng tíng de qí shàng yì xiù zhe xiáng yún。,语义-不得体
+L7-345,7,text+pinyin,他踹开牛栏救出孩子，疯牛危及全村，情况危急，村民索性把它枪毙。,他踹开牛栏救出孩子，疯牛危及全村，情况危急，村民索性把它枪毙。,tā chuài kāi niú lán jiù chū hái zi， fēng niú wēi jí quán cūn， qíng kuàng wēi jí， cūn mín suǒ xìng bǎ tā qiāng bì。,语义-不成句
+L7-363,7,text+pinyin,他郑重地递上请柬，顺便向老人鞠躬致意，语气里带点讽刺。,他郑重地递上请柬，顺便向老人鞠躬致意，语气却带着几分讽刺。,tā zhèng zhòng de dì shàng qǐng jiǎn， shùn biàn xiàng lǎo rén jū gōng zhì yì， yǔ qì què dài zhe jǐ fēn fěng cì。,语义-不成句
+L7-375,7,text+pinyin,贵重资料一旦泄出去，邻国商家亦会获知，只好亡羊补牢。,贵重资料一旦泄露出去，邻国商家便会获知，我们只好亡羊补牢。,guì zhòng zī liào yī dàn xiè lù chū qù， lín guó shāng jiā biàn huì huò zhī， wǒ men zhǐ hǎo wáng yáng bǔ láo。,语义-不得体
+L7-376,7,text+pinyin,社区倡议居民坚持举重，大家精力旺盛，身心防线亦随之筑起。,社区倡议居民坚持锻炼，大家精力旺盛，健康的防线也随之筑起。,shè qū chàng yì jū mín jiān chí duàn liàn， dà jiā jīng lì wàng shèng， jiàn kāng de fáng xiàn yě suí zhī zhù qǐ。,语义-不得体
+L7-378,7,text+pinyin,销量反弹能削弱顾虑，亦使竞争加剧的矛盾凸显。,销量反弹能削弱顾虑，亦能使竞争加剧的矛盾凸显。,xiāo liàng fǎn tán néng xuē ruò gù lǜ， yì néng shǐ jìng zhēng jiā jù de máo dùn tū xiǎn。,语义-不成句
+L7-380,7,text+pinyin,领队指着前方的悬崖，吩咐大家绕行，免得有人擦伤胳膊。,领队指着前方的悬崖，吩咐大家绕道走，免得被崖边的碎石划伤手臂。,lǐng duì zhǐ zhe qián fāng de xuán yá， fēn fù dà jiā rào dào zǒu， miǎn de bèi yá biān de suì shí huà shāng shǒu bì。,语义-不成句
+L7-382,7,text+pinyin,爷爷索性在山冈上铲土，我在旁边吹笛子，妹妹的辫子随风飘着。,爷爷索性在山冈上铲土，我索性在旁边吹笛子，妹妹的辫子随风飘着。,yé yé suǒ xìng zài shān gāng shàng chǎn tǔ， wǒ suǒ xìng zài páng biān chuī dí zi， mèi mèi de biàn zi suí fēng piāo zhe。,语义-不成句
+L7-384,7,text+pinyin,这位师傅向来机智、诚恳又豁达，从不把新同事当成笨蛋。,这位师傅向来机智、诚恳又豁达，从不会小看新来的同事。,zhè wèi shī fù xiàng lái jī zhì、 chéng kěn yòu huō dá， cóng bù huì xiǎo kàn xīn lái de tóng shì。,语义-不成句
+L7-386,7,text+pinyin,帖子里晒出崭新的大棚与极为奢侈的排场，回帖寥寥无几。,帖子里晒出崭新的大棚与极为奢侈的排场，回帖却寥寥无几。,tiě zi lǐ shài chū zhǎn xīn de dà péng yǔ jí wèi shē chǐ de pái chǎng， huí tiě què liáo liáo wú jǐ。,语义-不成句
+L7-400,7,text+pinyin,他的先进事迹登了报，自尊心强的他反倒有些抑郁。,他的先进事迹登了报，自尊心很强的他反倒觉得有些不安。,tā de xiān jìn shì jì dēng le bào， zì zūn xīn hěn qiáng de tā fǎn dào jué de yǒu xiē bù ān。,语义-不得体
+L7-403,7,text+pinyin,幸亏营救的人来得快，一瞬间撕开车门，把他磕破的膝盖包好了。,幸亏营救人员来得及时，他们迅速破开车门救出他，随后为他包扎磕破的膝盖。,xìng kuī yíng jiù rén yuán lái de jí shí， tā men xùn sù pò kāi chē mén jiù chū tā， suí hòu wèi tā bāo zhā kē pò de xī gài。,语义-不得体
+L7-430,7,text+pinyin,黑客把磁带里的资料通通抹去，屏幕亦只剩荧光。,黑客把磁带里的资料通通抹去，屏幕亦只剩一片微光。,hēi kè bǎ cí dài lǐ de zī liào tōng tōng mǒ qù， píng mù yì zhǐ shèng yī piàn wēi guāng。,语义-不成句
+L7-437,7,text+pinyin,他举锤砸开木箱，幸好找到竖在墙边的绳子，箱底只破了个小窟窿。,他举锤砸开木箱，幸好箱底只破了个小窟窿，还找到了靠在墙边的绳子。,tā jǔ chuí zá kāi mù xiāng， xìng hǎo xiāng dǐ zhǐ pò le gè xiǎo kū lóng， hái zhǎo dào le kào zài qiáng biān de shéng zi。,语义-不成句
+L7-443,7,text+pinyin,她把被单绞干，泥沙亦在石缝里沉淀，觉得替人洗衣并不贱。,她把被单拧干，泥沙亦在石缝里沉淀，觉得替人洗衣并不贱。,tā bǎ bèi dān níng gàn， ní shā yì zài shí fèng lǐ chén diàn， jué de tì rén xǐ yī bìng bù jiàn。,语义-不成句
+L7-452,7,text+pinyin,媒体披露此案牵涉多宗交易，公众皆一片哗然。,媒体披露此案牵涉多宗交易，公众皆为之哗然。,méi tǐ pī lù cǐ àn qiān shè duō zōng jiāo yì， gōng zhòng jiē wèi zhī huá rán。,语义-不成句
+L7-456,7,text+pinyin,救援队需先集结，再连夜赶赴河边，旋涡的声势令人震撼。,救援队需先集结，再连夜赶赴河边，因为那里巨大的旋涡十分危险。,jiù yuán duì xū xiān jí jié， zài lián yè gǎn fù hé biān， yīn wèi nà lǐ jù dà de xuán wō shí fēn wēi xiǎn。,语义-不成句
+L7-515,7,text+pinyin,他反思那幅画的用意，觉得勾画里分明藏着玄机，自己像被旧事挟持。,他细细琢磨这幅画的用意，觉得笔触之间分明藏着玄机，自己仿佛被旧事裹挟。,tā xì xì zhuó mó zhè fú huà de yòng yì， jué de bǐ chù zhī jiān fēn míng cáng zhe xuán jī， zì jǐ fǎng fú bèi jiù shì guǒ xié。,语义-不成句
+L7-520,7,text+pinyin,查文献与观摩国画向来必不可少，收尾那笔更是画龙点睛。,查阅文献、观摩国画都是学习绘画的必要环节，而落笔收尾的那一笔，更是画龙点睛之笔。,chá yuè wén xiàn、 guān mó guó huà dōu shì xué xí huì huà de bì yào huán jié， ér luò bǐ shōu wěi de nà yī bǐ， gèng shì huà lóng diǎn jīng zhī bǐ。,语义-不成句
+L7-543,7,text+pinyin,社区为病童募捐，他心善，众人皆愿回馈社会，没人袖手旁观。,社区为病童募捐，大家心善，众人皆愿回馈社会，没人袖手旁观。,shè qū wèi bìng tóng mù juān， dà jiā xīn shàn， zhòng rén jiē yuàn huí kuì shè huì， méi rén xiù shǒu páng guān。,语义-不成句
+L7-613,7,text+pinyin,观众的权益不是恩赐，比赛放水颇为可耻，也会失去大家的信任。,观众的权益不容随意损害，赛事如果故意放水，不仅有失公平，也会失去大家的信任。,guān zhòng de quán yì bù róng suí yì sǔn hài， sài shì rú guǒ gù yì fàng shuǐ， bù jǐn yǒu shī gōng píng， yě huì shī qù dà jiā de xìn rèn。,语义-不得体
+L7-618,7,text+pinyin,碰巧你要进城，顺便捎两条鱼回来，若太腥，这锅汤就完蛋。,碰巧你要进城，顺便捎两条鱼回来；要是鱼腥味太重，这锅汤就没法做好了。,pèng qiǎo nǐ yào jìn chéng， shùn biàn shāo liǎng tiáo yú huí lái； yào shì yú xīng wèi tài zhòng， zhè guō tāng jiù méi fǎ zuò hǎo le。,语义-不得体
+L7-635,7,text+pinyin,蜂蜜历来富含多种养分，她就餐时总要加一勺，身材一直苗条。,蜂蜜历来富含多种营养，她用餐时总会加一勺，平时也坚持运动，所以体态一直匀称。,fēng mì lì lái fù hán duō zhǒng yíng yǎng， tā yòng cān shí zǒng huì jiā yī sháo， píng shí yě jiān chí yùn dòng， suǒ yǐ tǐ tài yī zhí yún chēng。,语义-不得体
+L7-656,7,text+pinyin,这本传记所用材料皆是第一手，可惜作者刚逝世，未及告诫后人。,这本传记的资料皆是一手素材，可惜作者已经离世，没能把更多心得留给后人。,zhè běn chuán jì de zī liào jiē shì yī shǒu sù cái， kě xī zuò zhě yǐ jīng lí shì， méi néng bǎ gèng duō xīn de liú gěi hòu rén。,语义-不成句
+L7-668,7,text+pinyin,他从来不旷课，家里虽娇惯他，老师终究得给些包容。,他虽从不旷课，可在家被家人宠惯，常有小毛病，老师终究要多包容他。,tā suī cóng bù kuàng kè， kě zài jiā bèi jiā rén chǒng guàn， cháng yǒu xiǎo máo bìng， lǎo shī zhōng jiū yào duō bāo róng tā。,语义-不成句
+L7-670,7,text+pinyin,他须尽早去城里求医，医生会诊后皆排除霍乱。,他须尽早进城求医，乡村医生会诊之后，皆已排除霍乱的可能。,tā xū jǐn zǎo jìn chéng qiú yī， xiāng cūn yī shēng huì zhěn zhī hòu， jiē yǐ pái chú huò luàn de kě néng。,语义-不成句
+L7-684,7,text+pinyin,唾液会传染疾病，日常防护需格外用心，免得招来职业病。,唾液会传染疾病，日常防护需格外用心，免得招来传染病。,tuò yè huì chuán rǎn jí bìng， rì cháng fáng hù xū gé wài yòng xīn， miǎn de zhāo lái chuán rǎn bìng。,语义-不成句
+L7-686,7,text+pinyin,这起虐待案件曝光后，外人便没了可乘之机，裁决终究让受害者安心。,这起虐待案件曝光后，坏人便没了可乘之机，裁决终究让受害者安心。,zhè qǐ nüè dài àn jiàn bào guāng hòu， huài rén biàn méi le kě chéng zhī jī， cái jué zhōng jiū ràng shòu hài zhě ān xīn。,语义-不成句
+L7-693,7,text+pinyin,他冒昧地报了名，反倒入选，同事调侃他未必胜任。,他本来只是试着报了名，没想到反倒入选了，可同事调侃他未必能够胜任。,tā běn lái zhǐ shì shì zhe bào le míng， méi xiǎng dào fǎn dào rù xuǎn le， kě tóng shì diào kǎn tā wèi bì néng gòu shèng rèn。,语义-不成句
+L7-710,7,text+pinyin,游客一一缴费，景区的门票需提前预定。,景区的门票需提前预定，于是游客一一缴费。,jǐng qū de mén piào xū tí qián yù dìng， yú shì yóu kè yī yī jiǎo fèi。,语义-不成句
+L7-883,7,text+pinyin,这两口子过日子向来很抠，顺手关灯成了习惯，从不沾光。,这两口子过日子向来很抠，顺手关灯成了习惯，从不铺张浪费。,zhè liǎng kǒu zi guo rì zi xiàng lái hěn kōu， shùn shǒu guān dēng chéng le xí guàn， cóng bù pù zhāng làng fèi。,语义-不成句
+L7-884,7,text+pinyin,他满怀歉意拜见老师，举止颇为合乎礼仪，却不提那个外号。,他满怀歉意拜见老师，举止颇为合乎礼仪，绝口不提那个外号。,tā mǎn huái qiàn yì bài jiàn lǎo shī， jǔ zhǐ pǒ wèi hé hū lǐ yí， jué kǒu bù tí nà gè wài hào。,语义-不成句
+L7-897,7,text+pinyin,她外貌清秀，却在异性面前颇为自卑，家人越发宠爱她。,她外貌清秀，家人颇为宠爱她，但却在异性面前颇为自卑。,tā wài mào qīng xiù， jiā rén pǒ wèi chǒng ài tā， dàn què zài yì xìng miàn qián pǒ wèi zì bēi。,语义-不成句
+L7-917,7,text+pinyin,哗变中有人开枪，他辞去职务，上司继而责备他，终究受到惩罚。,哗变发生时有人开枪，他因此辞去职务，上司继而责备他，他终究受到了惩处。,huá biàn fā shēng shí yǒu rén kāi qiāng， tā yīn cǐ cí qù zhí wù， shàng sī jì ér zé bèi tā， tā zhōng jiū shòu dào le chéng chù。,语义-不得体
+L7-919,7,text+pinyin,城东的港向来号称最大，铁路贯通各地，网点密集，是老码头的化身。,城东这个港口一向号称规模最大，铁路四通八达、网点密集，是老牌码头发展而来。,chéng dōng zhè gè gǎng kǒu yī xiàng hào chēng guī mó zuì dà， tiě lù sì tōng bā dá、 wǎng diǎn mì jí， shì lǎo pái mǎ tóu fā zhǎn ér lái。,语义-不得体
+L7-920,7,text+pinyin,义工亦帮忙搬来梯子，他雇人修好屋顶的口子，这份情意比金子还重。,义工亦帮忙搬来梯子，他又雇人修补屋顶的破洞，众人这份情意比金子还重。,yì gōng yì bāng máng bān lái tī zi， tā yòu gù rén xiū bǔ wū dǐng de pò dòng， zhòng rén zhè fèn qíng yì bǐ jīn zi hái zhòng。,语义-不得体
+L7-921,7,text+pinyin,老楼供暖不足，各家取暖的办法因人而异，都蛮耗电，开支逐年累积。,老楼供暖不足，各家取暖方式各不相同，这些取暖设备都很耗电，开支也逐年累积。,lǎo lóu gōng nuǎn bù zú， gè jiā qǔ nuǎn fāng shì gè bù xiāng tóng， zhè xiē qǔ nuǎn shè bèi dōu hěn hào diàn， kāi zhī yě zhú nián lèi jī。,语义-不得体
+L7-922,7,text+pinyin,他成天在街边修鞋谋生，日子虽说平淡缓慢，他说话的腔却透着满足。,他成天在街边修鞋谋生，日子虽说平淡，话语间却透着满足。,tā chéng tiān zài jiē biān xiū xié móu shēng， rì zi suī shuō píng dàn， huà yǔ jiān què tòu zhe mǎn zú。,语义-不得体
+L7-923,7,text+pinyin,小城的变迁尤为急剧，新机器亮相时外形朴素，配件都是原装的。,小城的发展变化尤为迅速，新引进的这批机器亮相时外形朴素，配件也都是原装的。,xiǎo chéng de fā zhǎn biàn huà yóu wèi xùn sù， xīn yǐn jìn de zhè pī jī qì liàng xiāng shí wài xíng piáo sù， pèi jiàn yě dōu shì yuán zhuāng de。,语义-不得体
+L7-924,7,text+pinyin,他尝到甜头后，一时的大意加重了损失，以致董事会通过决议让他离职。,他尝到甜头之后渐渐松懈，一时大意造成重大损失，以致董事会决议让他离职。,tā cháng dào tián tóu zhī hòu jiàn jiàn sōng xiè， yī shí dà yì zào chéng zhòng dà sǔn shī， yǐ zhì dǒng shì huì jué yì ràng tā lí zhí。,语义-不得体
+L7-925,7,text+pinyin,那个朝代的文人对帝国主义的侵占极为不满。,那个朝代的文人对外敌入侵极为愤慨。,nà gè cháo dài de wén rén duì wài dí rù qīn jí wèi fèn kǎi。,语义-不得体
+L7-926,7,text+pinyin,形形色色的保健品贴上标签，频频被媒体曝光，老人反倒不敢光顾。,形形色色的保健品被贴上虚假标签，频频遭到媒体曝光，老人们反倒不敢购买了。,xíng xíng sè sè de bǎo jiàn pǐn bèi tiē shàng xū jiǎ biāo qiān， pín pín zāo dào méi tǐ bào guāng， lǎo rén men fǎn dào bù gǎn gòu mǎi le。,语义-不得体
+L7-927,7,text+pinyin,投身这个行业多年，他资历不浅，仍需接受突击审核。,他投身这个行业多年，资历不浅，可按规定仍需接受突击审核。,tā tóu shēn zhè gè xíng yè duō nián， zī lì bù qiǎn， kě àn guī dìng réng xū jiē shòu tū jī shěn hé。,语义-不得体
+L7-928,7,text+pinyin,往常他身体硬朗，如今有了伤残，幸亏救护车到得快，家人照料也周到。,往常他身体硬朗，不料意外落下伤残；幸亏救护车赶到及时，家人照料也十分周到。,wǎng cháng tā shēn tǐ yìng lǎng， bù liào yì wài luò xià shāng cán； xìng kuī jiù hù chē gǎn dào jí shí， jiā rén zhào liào yě shí fēn zhōu dào。,语义-不得体
+L7-929,7,text+pinyin,他的演说颇为含蓄，句句好比暗语，听众几乎难以置信。,他的演说措辞颇为含蓄，句句如同暗语，听众几乎难以领会其中的意思。,tā de yǎn shuō cuò cí pǒ wèi hán xù， jù jù rú tóng àn yǔ， tīng zhòng jǐ hū nán yǐ lǐng huì qí zhōng de yì sī。,语义-不得体
+L7-932,7,text+pinyin,测绘的基准倘若偏差过大，桥身便难以对称，桥面倒还坚实。,测绘的基准倘若偏差过大，桥身便难以对称，好在桥面还算坚实。,cè huì de jī zhǔn tǎng ruò piān chà guo dà， qiáo shēn biàn nán yǐ duì chēng， hǎo zài qiáo miàn hái suàn jiān shí。,语义-不得体
+L7-941,7,text+pinyin,那位巨星一出场，旋律极为动人，观众纷纷助威，乐队伴奏反倒轻了。,那位巨星一登场，旋律十分动人，观众纷纷欢呼助威，乐队的伴奏声反倒显得微弱了。,nà wèi jù xīng yī dēng chǎng， xuán lǜ shí fēn dòng rén， guān zhòng fēn fēn huān hū zhù wēi， lè duì de bàn zòu shēng fǎn dào xiǎn de wēi ruò le。,语义-不得体
+L7-943,7,text+pinyin,继母当面认错，他自尊受了伤，终究还是宽恕了她，想把这份情分挽回。,继母当面认错，他自尊受了伤，但终究还是宽恕了她，想把这份情分挽回。,jì mǔ dāng miàn rèn cuò， tā zì zūn shòu le shāng， dàn zhōng jiū hái shì kuān shù le tā， xiǎng bǎ zhè fèn qíng fēn wǎn huí。,语义-不得体
+L7-944,7,text+pinyin,说白了，世上没有无敌的本事，承认自己无能，透过苦练必定有长进。,说白了，世上没有无敌的本事，承认自己无能，通过苦练必定有长进。,shuō bái le， shì shàng méi yǒu wú dí de běn shì， chéng rèn zì jǐ wú néng， tōng guo kǔ liàn bì dìng yǒu zhǎng jìn。,语义-不得体
+L7-947,7,text+pinyin,他反复审视这件事的得失，推断真相必定会水落石出。,他反复权衡这件事的得失，坚信真相终究会水落石出。,tā fǎn fù quán héng zhè jiàn shì de de shī， jiān xìn zhēn xiāng zhōng jiū huì shuǐ luò shí chū。,语义-不得体
+L7-949,7,text+pinyin,橡皮掉进桌面的槽里，他索性拿笔去蹭，人却一动不动。,橡皮掉进桌面的槽里，他索性拿笔去拨弄，自己却坐在原地一动不动。,xiàng pí diào jìn zhuō miàn de cáo lǐ， tā suǒ xìng ná bǐ qù bō nòng， zì jǐ què zuò zài yuán de yī dòng bù dòng。,语义-不得体
+L7-955,7,text+pinyin,即便是普通人，被微弱的响动惊得抬头后，也想找人说几句宣泄。,即便是普通人，被细微的声响惊动、抬头查看之后，心里不安，也想找人说几句宣泄情绪。,jí biàn shì pǔ tōng rén， bèi xì wēi de shēng xiǎng jīng dòng、 tái tóu chá kàn zhī hòu， xīn lǐ bù ān， yě xiǎng zhǎo rén shuō jǐ jù xuān xiè qíng xù。,语义-不得体
+L7-957,7,text+pinyin,起草方案前，他必定把要点钉在墙上，请老同事把关。,起草方案前，他必定把要点整理在纸上，请老同事把关。,qǐ cǎo fāng àn qián， tā bì dìng bǎ yào diǎn zhěng lǐ zài zhǐ shàng， qǐng lǎo tóng shì bǎ guān。,语义-不得体
+L7-959,7,text+pinyin,天气反常，他还冒充风流，那份过剩的自信未免可笑。,天气反常、众人都无心玩乐，他却故作潇洒，那份过剩的自信未免可笑。,tiān qì fǎn cháng、 zhòng rén dōu wú xīn wán lè， tā què gù zuò xiāo sǎ， nà fèn guo shèng de zì xìn wèi miǎn kě xiào。,语义-不得体
+L7-970,7,text+pinyin,纪录片力求朴实，导向极为明确，主题曲由他谱成，他却从不张扬。,这部纪录片力求风格朴实、导向鲜明，主题曲正是由他谱写，可他本人却从不张扬。,zhè bù jì lù piàn lì qiú fēng gé piáo shí、 dǎo xiàng xiān míng， zhǔ tí qū zhèng shì yóu tā pǔ xiě， kě tā běn rén què cóng bù zhāng yáng。,语义-不得体
+L7-971,7,text+pinyin,他对客人极为冷漠，事后受了冷落，那些旧账遗留多年，也无人补救。,他待客十分冷漠，事后受到客人冷落，之前留下的那些旧问题，终究也无人帮忙补救。,tā dài kè shí fēn lěng mò， shì hòu shòu dào kè rén lěng luò， zhī qián liú xià de nà xiē jiù wèn tí， zhōng jiū yě wú rén bāng máng bǔ jiù。,语义-不得体
+L7-974,7,text+pinyin,即便参军多年，他仍学不会自卫，夜里下山还得唱歌壮胆。,即便参军多年，他仍然怕黑，夜里下山还得唱歌壮胆。,jí biàn cān jūn duō nián， tā réng rán pà hēi， yè lǐ xià shān hái de chàng gē zhuàng dǎn。,语义-不得体
+L7-975,7,text+pinyin,他在书店里转悠，几个人凑过来翻百科全书，纸张颇为光滑。,他们在书店里闲逛，几个人凑在一起翻看百科全书，这本书的纸张颇为光滑。,tā men zài shū diàn lǐ xián guàng， jǐ gè rén còu zài yī qǐ fān kàn bǎi kē quán shū， zhè běn shū de zhǐ zhāng pǒ wèi guāng huá。,语义-不得体
+L7-976,7,text+pinyin,他实事求是地梳理这套学说，纲领颇为清楚，命题也不算新奇。,他实事求是地梳理这套学说，纲领颇为清楚，但命题倒也不算新奇。,tā shí shì qiú shì de shū lǐ zhè tào xué shuō， gāng lǐng pǒ wèi qīng chǔ， dàn mìng tí dào yě bù suàn xīn qí。,语义-不得体
+L7-979,7,text+pinyin,这个乐园档次不低，管理反倒宽松，游客乱扔杂物司空见惯。,这个乐园档次不低，管理反倒宽松，游客随手乱扔杂物的现象司空见惯。,zhè gè lè yuán dàng cì bù dī， guǎn lǐ fǎn dào kuān sōng， yóu kè suí shǒu luàn rēng zá wù de xiàn xiàng sī kōng jiàn guàn。,语义-不得体
+L7-980,7,text+pinyin,展厅能容纳许多观众，与此同时，自发观展的风尚渐渐掀起。,展厅可以容纳大量观众，与此同时，自发前来观展的风气也渐渐兴起。,zhǎn tīng kě yǐ róng nà dà liàng guān zhòng， yǔ cǐ tóng shí， zì fā qián lái guān zhǎn de fēng qì yě jiàn jiàn xìng qǐ。,语义-不得体
+L7-984,7,text+pinyin,这片绿地变化之大难以想象，人们用致敬的字眼称赞种树的人。,这片绿地的变化之大难以想象，人们满怀敬意，纷纷称赞当年种树的人。,zhè piàn lǜ de de biàn huà zhī dà nán yǐ xiǎng xiàng， rén men mǎn huái jìng yì， fēn fēn chēng zàn dāng nián zhǒng shù de rén。,语义-不得体
+L7-985,7,text+pinyin,那本书讲励志故事，写一位厨师凭手艺调味，风味尤为独特，售价公道。,那本书讲述励志故事，书中写一位厨师精心调味，菜品风味尤为独特，定价也十分公道。,nà běn shū jiǎng shù lì zhì gù shì， shū zhōng xiě yī wèi chú shī jīng xīn diào wèi， cài pǐn fēng wèi yóu wèi dú tè， dìng jià yě shí fēn gōng dào。,语义-不得体
+L7-986,7,text+pinyin,他私下收留了那只小狗，成天耍球逗它，觉得颇为荣幸。,他私下收留了那只小狗，成天耍球逗它，觉得颇为幸福。,tā sī xià shōu liú le nà zhǐ xiǎo gǒu， chéng tiān shuǎ qiú dòu tā， jué de pǒ wèi xìng fú。,语义-不得体
+L7-989,7,text+pinyin,他为人世故，说起往事却蛮感性，一激动就脱口而出，话也夸大。,他为人世故，说起往事却蛮感性，一激动就侃侃而谈。,tā wèi rén shì gù， shuō qǐ wǎng shì què mán gǎn xìng， yī jī dòng jiù kǎn kǎn ér tán。,语义-不得体
+L7-998,7,text+pinyin,他转学后，学校聘了一位老师着重辅导，成绩反倒不如从前，难以相提并论。,他转学后，学校聘了一位老师着重辅导，成绩反倒不如从前，难以和之前相提并论。,tā zhuǎn xué hòu， xué xiào pìn le yī wèi lǎo shī zhe zhòng fǔ dǎo， chéng jì fǎn dào bù rú cóng qián， nán yǐ hé zhī qián xiāng tí bìng lùn。,语义-不得体
+L7-1032,7,text+pinyin,展会上的自助设备层出不穷，他把资料统统揽在怀里，去找公关。,展会上新推出不少自助设备，他把资料统统揽在怀里，抓紧去找公关对接。,zhǎn huì shàng xīn tuī chū bù shǎo zì zhù shè bèi， tā bǎ zī liào tǒng tǒng lǎn zài huái lǐ， zhuā jǐn qù zhǎo gōng guān duì jiē。,语义-不得体
+L7-1038,7,text+pinyin,骚乱中幸亏他掩护老人疏散，仓库才没被烧毁。,骚乱中幸亏他掩护老人疏散，老人才得以安全逃出。,sāo luàn zhōng xìng kuī tā yǎn hù lǎo rén shū sàn， lǎo rén cái de yǐ ān quán táo chū。,语义-不得体
+L7-1044,7,text+pinyin,他计划超前，怪不得总走弯路，可埋怨别人终究很蠢。,他的方案想法超前，实操起来屡屡碰壁，可一味埋怨别人，终究并不明智。,tā de fāng àn xiǎng fǎ chāo qián， shí cāo qǐ lái lǚ lǚ pèng bì， kě yī wèi mái yuàn bié rén， zhōng jiū bìng bù míng zhì。,语义-不得体
+L7-1090,7,text+pinyin,那位上司当着大家命他重做报表，又使唤他倒水，他颇为难堪。,那位上司当着大家命令他重做报表，又使唤他倒水，他颇为难堪。,nà wèi shàng sī dāng zhe dà jiā mìng lìng tā zhòng zuò bào biǎo， yòu shǐ huàn tā dào shuǐ， tā pǒ wèi nán kān。,语义-不得体
+L7-1122,7,text+pinyin,趁佳节探亲出游的人很多，敬请旅客提前订票。,趁佳节探亲出游的人很多，请旅客提前订票。,chèn jiā jié tàn qīn chū yóu de rén hěn duō， qǐng lǚ kè tí qián dìng piào。,语义-不得体
+L7-1126,7,text+pinyin,这盘棋他输给了状元，幸好队友及时解围，旁人也就不再眼红。,这盘棋他输给了状元，幸好队友及时出面解围，旁人也就不再心生不满。,zhè pán qí tā shū gěi le zhuàng yuán， xìng hǎo duì yǒu jí shí chū miàn jiě wéi， páng rén yě jiù bù zài xīn shēng bù mǎn。,语义-不得体
+L7-1179,7,text+pinyin,这篇小说的构思颇巧，字迹工整，好在编辑舍不得删一个字。,这篇小说构思颇为巧妙，只是篇幅偏长，好在文稿字迹工整，编辑舍不得删改一字。,zhè piān xiǎo shuō gòu sī pǒ wèi qiǎo miào， zhǐ shì piān fú piān zhǎng， hǎo zài wén gǎo zì jì gōng zhěng， biān jí shě bù de shān gǎi yī zì。,语义-不得体
+L7-1184,7,text+pinyin,他对烟味难以容忍，却抑制着脾气，终究没有当面抗拒。,他对烟味难以容忍，却抑制着脾气，终究没有当面甩脸子。,tā duì yān wèi nán yǐ róng rěn， què yì zhì zhe pí qì， zhōng jiū méi yǒu dāng miàn shuǎi liǎn zi。,语义-不得体
+L7-1211,7,text+pinyin,他读过两版名著，后者名气更大，历来被同人反复回想。,他读过这部名著的两个版本，后者名气更大，历来被读者反复回味。,tā dú guo zhè bù míng zhù de liǎng gè bǎn běn， hòu zhě míng qì gèng dà， lì lái bèi dú zhě fǎn fù huí wèi。,语义-不得体
+L7-1223,7,text+pinyin,他昏迷后被及时救治，邻里纷纷效仿，捐款救济的效应颇好。,他昏迷之后得到及时救治，邻里见状纷纷伸出援手捐款相助，这次募捐救济的效应颇好。,tā hūn mí zhī hòu de dào jí shí jiù zhì， lín lǐ jiàn zhuàng fēn fēn shēn chū yuán shǒu juān kuǎn xiāng zhù， zhè cì mù juān jiù jì de xiào yīng pǒ hǎo。,语义-不得体
+L7-1236,7,text+pinyin,他触摸线路发现衰减，便订购配件，进而用数据衬托这处致命隐患。,他检测线路时发现信号衰减，便订购配件，进而用数据证实这一处致命隐患。,tā jiǎn cè xiàn lù shí fā xiàn xìn hào shuāi jiǎn， biàn dìng gòu pèi jiàn， jìn ér yòng shù jù zhèng shí zhè yī chù zhì mìng yǐn huàn。,语义-不得体
+L7-1301,7,text+pinyin,即便那个半岛挤满千军万马，景色千变万化，仍是散心的去处。,即便那个半岛曾经驻扎着千军万马，景色千变万化，如今仍是散心的好去处。,jí biàn nà gè bàn dǎo céng jīng zhù zhā zhe qiān jūn wàn mǎ， jǐng sè qiān biàn wàn huà， rú jīn réng shì sàn xīn de hǎo qù chù。,语义-不得体
+L7-1305,7,text+pinyin,新发型跟脸型反差太大，他对着镜子发愣，不由得想让帽子取而代之。,新发型和脸型反差太大，他对着镜子发愣，不由得想用帽子把头发遮住。,xīn fā xíng hé liǎn xíng fǎn chà tài dà， tā duì zhe jìng zi fā lèng， bù yóu de xiǎng yòng mào zi bǎ tóu fā zhē zhù。,语义-不得体
+L7-1311,7,text+pinyin,基于大家的同舟共济，士气高涨，外援到位，公司实现增收。,基于大家同舟共济的努力，团队士气高涨，又有外援到位支持，公司实现增收。,jī yú dà jiā tóng zhōu gòng jì de nǔ lì， tuán duì shì qì gāo zhǎng， yòu yǒu wài yuán dào wèi zhī chí， gōng sī shí xiàn zēng shōu。,语义-不得体
+L7-1320,7,text+pinyin,球队虽说失利，队员们仍奋力拼到终场，奖杯和奖牌终究没拿到。,球队虽说失利，队员们仍奋力拼到终场，但奖杯和奖牌终究没拿到。,qiú duì suī shuō shī lì， duì yuán men réng fèn lì pīn dào zhōng chǎng， dàn jiǎng bēi hé jiǎng pái zhōng jiū méi ná dào。,语义-不得体
+L7-1321,7,text+pinyin,宣传再夸张也没用，好坏归根到底自有公论，想得一片好评并非奢望。,宣传再夸张也没用，好坏归根到底自有公论，想要收获一片好评也并非易事。,xuān chuán zài kuā zhāng yě méi yòng， hǎo huài guī gēn dào dǐ zì yǒu gōng lùn， xiǎng yào shōu huò yī piàn hǎo píng yě bìng fēi yì shì。,语义-不得体
+L7-1327,7,text+pinyin,姥爷常说，孝敬长辈是给子孙做榜样，容颜终究会老。,姥爷常说，孝敬长辈是给子孙做榜样，人终究会老。,lǎo yé cháng shuō， xiào jìng zhǎng bèi shì gěi zi sūn zuò bǎng yàng， rén zhōng jiū huì lǎo。,语义-不得体
+L7-1337,7,text+pinyin,见老人发病他心急如焚，幸亏就近送他就医，床位终究有了着落。,见老人突发不适，他心急如焚，幸亏就近送医，折腾许久，床位终究有了着落。,jiàn lǎo rén tū fā bù shì， tā xīn jí rú fén， xìng kuī jiù jìn sòng yī， zhé téng xǔ jiǔ， chuáng wèi zhōng jiū yǒu le zhe luò。,语义-不得体
+L7-1345,7,text+pinyin,年终超市推出平价蔬菜，物价稍稍平和，抢购风也平息了。,年终超市推出平价蔬菜，物价稍稍回落，抢购风波也平息了。,nián zhōng chāo shì tuī chū píng jià shū cài， wù jià shāo shāo huí luò， qiǎng gòu fēng bō yě píng xī le。,语义-不得体
+L7-1347,7,text+pinyin,幸好庄园地势得天独厚，才在暴雨中幸免，雨后的幻影也散了。,幸好庄园地势得天独厚，才在暴雨中幸免于涝，雨后那层水雾幻影也随之消散了。,xìng hǎo zhuāng yuán de shì de tiān dú hòu， cái zài bào yǔ zhōng xìng miǎn yú lào， yǔ hòu nà céng shuǐ wù huàn yǐng yě suí zhī xiāo sàn le。,语义-不得体
+L7-1349,7,text+pinyin,他向来把勤俭当作座右铭，废寝忘食地分拣废品，从不说废话。,他向来把勤俭当作座右铭，为整理回收物资废寝忘食，埋头分拣废品，从不说废话。,tā xiàng lái bǎ qín jiǎn dāng zuò zuò yòu míng， wèi zhěng lǐ huí shōu wù zī fèi qǐn wàng shí， mái tóu fēn jiǎn fèi pǐn， cóng bù shuō fèi huà。,语义-不得体
+L7-1361,7,text+pinyin,孩子对恐龙的恐惧皆已散去，恐吓他的同学也放下了旧日恩怨。,孩子对恐龙的恐惧早已消散，之前恐吓过他的同学，也和他放下了旧日恩怨。,hái zi duì kǒng lóng de kǒng jù zǎo yǐ xiāo sàn， zhī qián kǒng xià guo tā de tóng xué， yě hé tā fàng xià le jiù rì ēn yuàn。,语义-不得体
+L7-1362,7,text+pinyin,悔恨当年的疏忽，他如今虽听着悦耳的琴声极为悠闲，心里仍存悬念。,悔恨当年的疏忽，他如今虽听着悦耳的琴声极为悠闲，心里仍存遗憾。,huǐ hèn dāng nián de shū hū， tā rú jīn suī tīng zhe yuè ěr de qín shēng jí wèi yōu xián， xīn lǐ réng cún yí hàn。,语义-不得体
+L7-1364,7,text+pinyin,这对情侣情愿在小城开家茶馆，基于共同的怀旧情结与雅致情调。,基于共同的怀旧情结与雅致情调，这对情侣情愿在小城开家茶馆。,jī yú gòng tóng de huái jiù qíng jié yǔ yǎ zhì qíng diào， zhè duì qíng lǚ qíng yuàn zài xiǎo chéng kāi jiā chá guǎn。,语义-不得体
+L7-1388,7,text+pinyin,他反复揣摩案情，靠推理查明真相，却不愿插手，计划终究搁浅。,他反复揣摩案情，靠着推理查明了真相，却不愿出面插手，这个调查计划终究搁浅。,tā fǎn fù chuǎi mó àn qíng， kào zhe tuī lǐ chá míng le zhēn xiāng， què bù yuàn chū miàn chā shǒu， zhè gè diào chá jì huà zhōng jiū gē qiǎn。,语义-不得体
+L7-1403,7,text+pinyin,他们朝夕相处，机舱外忽遇暴风骤雨，即便时速再快也让人心慌。,他们朝夕相处，一同搭乘航班，机舱外忽然遇上暴风骤雨，飞机即便时速很快，也让人心慌。,tā men cháo xī xiāng chù， yī tóng dā chéng háng bān， jī cāng wài hū rán yù shàng bào fēng zhòu yǔ， fēi jī jí biàn shí sù hěn kuài， yě ràng rén xīn huāng。,语义-不得体
+L7-1408,7,text+pinyin,他年轻时在外流浪，靠打工求学，终究在求婚那年步入社会。,他年轻时在外流浪，靠打工求学，终究在26岁那年步入婚姻。,tā nián qīng shí zài wài liú làng， kào dǎ gōng qiú xué， zhōng jiū zài suì nà nián bù rù hūn yīn。,语义-不得体
+L7-1412,7,text+pinyin,液晶和温度计都坏了，湿度也测不出，说明书极为深奥。,液晶和温度计都坏了，湿度也测不出，说明书还极为深奥。,yè jīng hé wēn dù jì dōu huài le， shī dù yě cè bù chū， shuō míng shū hái jí wèi shēn ào。,语义-不得体
+L7-1474,7,text+pinyin,茶馆儿和舞厅是老人常去的场所，若干开销皆与衣食住行有关。,茶馆和舞厅是老人常去的场所；他们的若干开销，皆与衣食住行有关。,chá guǎn hé wǔ tīng shì lǎo rén cháng qù de chǎng suǒ； tā men de ruò gàn kāi xiāo， jiē yǔ yī shí zhù xíng yǒu guān。,语义-不得体
+L7-1522,7,text+pinyin,其他材料皆算陈旧，这份陈述除外，内容仍在限度之内。,其他材料皆算陈旧，这份陈述除外，其内容仍在限度之内。,qí tā cái liào jiē suàn chén jiù， zhè fèn chén shù chú wài， qí nèi róng réng zài xiàn dù zhī nèi。,语义-不得体
+L7-1526,7,text+pinyin,预告说雨季要提前，预算里没预见这笔开销，他的预言终究落空。,预告说雨季要提前，预算里没预见这笔开销，他的设想终究落空。,yù gào shuō yǔ jì yào tí qián， yù suàn lǐ méi yù jiàn zhè bǐ kāi xiāo， tā de shè xiǎng zhōng jiū luò kōng。,语义-不得体
+L7-1528,7,text+pinyin,虽说工厂包食宿，饭菜麻辣，饭碗稳当，饮水也方便。,虽说工厂包食宿，饭碗稳当，只是饭菜偏麻辣，好在饮水也方便。,suī shuō gōng chǎng bāo shí sù， fàn wǎn wěn dāng， zhǐ shì fàn cài piān má là， hǎo zài yǐn shuǐ yě fāng biàn。,语义-不得体
+L7-1563,7,text+pinyin,两家和解后办了喜酒，四面八方的亲友皆来道贺。,两家和解后办了喜酒，五湖四海的亲友皆来道贺。,liǎng jiā hé jiě hòu bàn le xǐ jiǔ， wǔ hú sì hǎi de qīn yǒu jiē lái dào hè。,语义-不得体
+L7-1567,7,text+pinyin,孩子向来听话，从不理会别人的嘲笑，楼下的噪声却让他睡不好。,孩子向来听话，不在意旁人的嘲笑，可楼下持续的噪声，却让他难以安睡。,hái zi xiàng lái tīng huà， bù zài yì páng rén de cháo xiào， kě lóu xià chí xù de zào shēng， què ràng tā nán yǐ ān shuì。,语义-不得体
+L7-1588,7,text+pinyin,新陈代谢涉及方方面面，由此可见连方言也受影响。,社会的新陈代谢涉及方方面面，由此可见，就连方言也会受到影响。,shè huì de xīn chén dài xiè shè jí fāng fāng miàn miàn， yóu cǐ kě jiàn， jiù lián fāng yán yě huì shòu dào yǐng xiǎng。,语义-不得体
+L7-1615,7,text+pinyin,订婚仪式上，亲友见证他们交换戒指，他言行得体，未曾失礼。,订婚仪式上，亲友见证他们交换戒指，他言行得体，并未失礼。,dìng hūn yí shì shàng， qīn yǒu jiàn zhèng tā men jiāo huàn jiè zhǐ， tā yán xíng de tǐ， bìng wèi shī lǐ。,语义-不得体

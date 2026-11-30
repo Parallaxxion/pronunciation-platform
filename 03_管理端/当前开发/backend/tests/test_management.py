@@ -209,12 +209,14 @@ def test_coverage_replays_delete_undo_and_unknown_target(client):
     c=client.get(PREFIX+'/coverage',headers=AUTH).json()['items'][0]
     assert c['recording_count']==1 and c['unique_speaker_count']==1 and c['gap'] is None
     a=write(client,'/coverage/snapshots',{}).json()['snapshot']
+    assert a['items'] == []  # UI fixture counts never reach the real proposition bank.
     assert write(client,'/coverage/snapshots',{}).json()['snapshot']==a
     deletion=write(client,'/recordings/R-001',{'expected_version':1},'DELETE').json()
     b=write(client,'/coverage/snapshots',{}).json()['snapshot']
-    assert b['snapshot_version']!=a['snapshot_version'] and b['items'][0]['recording_count']==0
+    assert b['snapshot_version']!=a['snapshot_version'] and b['items']==[]
     write(client,f'/actions/{deletion["action_id"]}/undo')
-    assert write(client,'/coverage/snapshots',{}).json()['snapshot']['items'][0]['recording_count']==1
+    assert write(client,'/coverage/snapshots',{}).json()['snapshot']['items']==[]
+    assert client.get(PREFIX+'/coverage',headers=AUTH).json()['items'][0]['recording_count']==1
 
 
 @pytest.mark.parametrize('status',['pending','processing','failed','completed'])
@@ -281,3 +283,21 @@ def test_missing_diagnosis_is_distinct_from_pending(client):
     result=write(client,'/recordings/R-001/diagnosis',{'expected_version':1,'diagnosis':{'status':'pending'}},'PUT')
     assert result.status_code==200
     assert client.get(PREFIX+'/recordings/R-001/diagnosis',headers=AUTH).json()['available'] is True
+
+
+def test_safe_full_algorithm_evidence_survives_management(client):
+    seed(client)
+    evidence={'status':'completed','recognized_text':'我你','evidence_kind':'asr_text_proxy',
+        'model_version':'whisper:small','limitations':['文本代理可能受同音字影响'],
+        'errors':[{'type':'substitution','char_index':0,'actual':'bo3','fine_type':'initial','detail':'w→b'}],
+        'tone_evidence':[{'char_index':0,'expected':'wo3','detected':'4','confidence':0.9,
+                          'reason':'下降','start_ms':10,'end_ms':200,'contour_st':[1.5,0,-1.5]}],
+        'environment':{'PASSWORD':'private-fixture'},'audio_path':'/private/model.wav'}
+    response=write(client,'/recordings/R-001/diagnosis',{'expected_version':1,'diagnosis':evidence},'PUT')
+    assert response.status_code==200,response.text
+    result=client.get(PREFIX+'/recordings/R-001',headers=AUTH).json()['diagnosis']
+    assert result['recognized_text']=='我你'
+    assert result['tone_evidence']==evidence['tone_evidence']
+    assert result['limitations']==evidence['limitations']
+    assert result['errors'][0]['fine_type']=='initial'
+    assert 'private-fixture' not in json.dumps(result) and 'audio_path' not in result

@@ -249,14 +249,67 @@ class Store:
                           'target_recordings': target, 'gap': None if target is None else max(0, target-len(rows))})
         return {'counting_policy': 'uploaded_not_deleted_distinct_recording_id', 'items': items}
 
+    def proposition_coverage(self, db):
+        """Only deliver known proposition versions and non-fixture recordings.
+
+        The UI intentionally keeps local/demo coverage in ``coverage``. Delivery
+        uses the trusted question imports (including immutable prior versions),
+        so an arbitrary local question or a changed frozen text cannot contaminate
+        the real bank. Diagnosis/review status does not affect upload coverage.
+        """
+        questions = self.list(db, 'questions') + self.list(db, 'questions', True)
+        known = {q['question_id']: q for q in questions
+                 if q.get('source') == 'proposition' and q.get('question_version')}
+        versions = {qid: {} for qid in known}
+
+        def identity(question):
+            if question.get('source') != 'proposition' or not question.get('question_version'):
+                return None
+            return (question['question_version'], question.get('level'), question.get('display_text'),
+                    tuple((token.get('c'), token.get('py')) for token in question.get('tokens', [])))
+
+        for row in db.execute("SELECT entity_id,body FROM history WHERE kind='questions'"):
+            if row['entity_id'] in versions:
+                question = json.loads(row['body'])
+                key = identity(question)
+                if key is not None:
+                    versions[row['entity_id']].setdefault(key, set()).add(question.get('source_content_revision'))
+        for qid, question in known.items():
+            versions[qid].setdefault(identity(question), set()).add(question.get('source_content_revision'))
+
+        counts = {qid: set() for qid in known}
+        speakers = {qid: set() for qid in known}
+        for recording in self.list(db, 'recordings'):
+            qid = recording['question_id']
+            if (qid not in known or recording.get('upload_status') != 'uploaded'
+                    or recording.get('data_source') not in {'authorized_test', 'authorized_collection'}):
+                continue
+            frozen = recording.get('question_snapshot') or {}
+            if frozen.get('question_id') != qid:
+                continue
+            matches = versions[qid].get(identity(frozen))
+            if not matches:
+                continue
+            source_revision = frozen.get('source_content_revision')
+            # Old compatible imports may not have a source hash. In that case the
+            # exact text/tokens + source version still have to match above.
+            if source_revision and any(matches) and source_revision not in matches:
+                continue
+            counts[qid].add(recording['recording_id'])
+            speakers[qid].add(recording['speaker_id'])
+        return {'counting_policy': 'uploaded_not_deleted_distinct_recording_id',
+                'items': [{'question_id': qid, 'recording_count': len(counts[qid]),
+                           'unique_speaker_count': len(speakers[qid])} for qid in sorted(known)]}
+
     def snapshot(self, db):
         action_id = db.execute('SELECT coalesce(max(id),0) FROM actions').fetchone()[0]
         instance = db.execute("SELECT value FROM settings WHERE key='instance'").fetchone()[0]
-        version = f'{instance}:{action_id:012d}'
+        # A new scope must never reuse a previously frozen all-local/demo payload.
+        version = f'{instance}:proposition-v2:{action_id:012d}'
         old = db.execute('SELECT payload FROM coverage_snapshots WHERE version=?', (version,)).fetchone()
         if old:
             return json.loads(old[0])
-        items = [{k: row[k] for k in ('question_id','recording_count','unique_speaker_count')} for row in self.coverage(db)['items']]
+        items = self.proposition_coverage(db)['items']
         payload = {'snapshot_version': version, 'generated_at': now(), 'items': items}
         db.execute('INSERT INTO coverage_snapshots VALUES(?,?,?)', (version, encoded(payload), action_id))
         return payload

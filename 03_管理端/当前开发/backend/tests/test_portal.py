@@ -96,3 +96,126 @@ def test_redirect_is_not_followed(client,monkeypatch):
 
 def test_large_upload_rejected(client):
     assert client.post('/gateway/student/api/recordings',content=b'x'*(22*1024*1024+1)).status_code==413
+
+
+@pytest.mark.parametrize('method,path',[('GET','api/recordings?limit=20&offset=2'),
+    ('GET','api/recordings/R1/audio?variant=original')])
+def test_student_history_only_forwards_student_session(client,monkeypatch,method,path):
+    seen=[]
+    def handler(req):
+        seen.append(req)
+        return httpx.Response(200,json={'items':[],'total':0}) if req.headers.get('cookie') else httpx.Response(401)
+    stub(monkeypatch,handler)
+    assert client.request(method,'/gateway/student/'+path,headers=AUTH).status_code==401
+    client.cookies.set('student_session','student-only-session')
+    assert client.request(method,'/gateway/student/'+path,headers=AUTH).status_code==200
+    assert seen[-1].headers['cookie']=='student_session=student-only-session'
+    assert 'authorization' not in seen[-1].headers
+
+
+@pytest.mark.parametrize('method,path',[
+    ('POST','api/questions'),('PUT','api/questions/Q-1'),('DELETE','api/questions/Q-1'),
+    ('POST','api/questions/Q-1/restore'),('POST','api/questions/import'),
+    ('POST','api/actions/123/undo'),('GET','api/questions/Q-1/history'),
+    ('GET','api/questions/Q-1/snapshot'),('GET','api/export/questions'),
+    ('GET','api/statistics'),('GET','api/actions')])
+def test_proposition_editor_routes_and_service_credentials(client,monkeypatch,method,path):
+    secret='proposition-server-only-token'
+    monkeypatch.setenv('PROPOSITION_SERVICE_TOKEN',secret)
+    seen=[]
+    def handler(req):seen.append(req);return httpx.Response(200,json={'ok':True})
+    stub(monkeypatch,handler)
+    headers=AUTH|{'Idempotency-Key':'edit-key-123456'}
+    response=client.request(method,'/gateway/proposition/'+path,headers=headers,json={})
+    assert response.status_code==200,response.text
+    assert seen[0].headers['authorization']=='Bearer '+secret
+    assert 'cookie' not in seen[0].headers
+    assert secret not in response.text and secret not in str(response.headers)
+    if method!='GET':
+        assert seen[0].headers['idempotency-key']=='edit-key-123456'
+        assert response.headers['idempotency-key']=='edit-key-123456'
+        assert client.request(method,'/gateway/proposition/'+path,headers={'Authorization':'Bearer '+VIEW},json={}).status_code==403
+
+
+def test_gateway_generates_key_and_rejects_invalid_key(client,monkeypatch):
+    seen=[]
+    def handler(req):seen.append(req);return httpx.Response(201,json={'id':'Q1'})
+    stub(monkeypatch,handler)
+    response=client.post('/gateway/proposition/api/questions',headers=AUTH,json={})
+    assert len(response.headers['idempotency-key'])==36
+    assert seen[-1].headers['idempotency-key']==response.headers['idempotency-key']
+    response=client.post('/gateway/proposition/api/questions',headers=AUTH|{'Idempotency-Key':'short'},json={})
+    assert response.status_code==422 and len(seen)==1
+
+
+def test_audio_range_and_export_metadata(client,monkeypatch):
+    seen=[]
+    def handler(req):
+        seen.append(req)
+        if req.url.path.endswith('/audio'):
+            return httpx.Response(206,content=b'RIFF',headers={'content-type':'audio/wav',
+                'content-range':'bytes 0-3/10','accept-ranges':'bytes'})
+        return httpx.Response(200,content=b'PK',headers={'content-type':'application/zip',
+            'content-disposition':'attachment; filename="questions.zip"','x-question-count':'7701'})
+    stub(monkeypatch,handler)
+    response=client.get('/gateway/student/api/recordings/R1/audio',headers={'Range':'bytes=0-3'})
+    assert response.status_code==206 and response.headers['content-range']=='bytes 0-3/10'
+    assert seen[-1].headers['range']=='bytes=0-3'
+    response=client.get('/gateway/proposition/api/export/questions',headers=AUTH)
+    assert response.headers['content-disposition']=='attachment; filename="questions.zip"'
+    assert response.headers['x-question-count']=='7701'
+
+
+@pytest.mark.parametrize('method,path',[('POST','api/v1/integration/coverage'),
+    ('PUT','api/v1/integration/coverage'),('POST','api/questions/Q1/recorded'),
+    ('GET','api/questions/../../admin'),('GET','api/v1/integration/changes')])
+def test_internal_sync_routes_remain_closed(client,method,path):
+    assert not portal.allowed('proposition',method,path)
+    assert not portal.allowed('student',method,path)
+
+
+def test_viewer_cannot_export_full_question_bank(client):
+    response=client.get('/gateway/proposition/api/export/questions',headers={'Authorization':'Bearer '+VIEW})
+    assert response.status_code==403
+
+
+def test_student_aggregate_requires_management_and_dedicated_token(client,monkeypatch):
+    path='/api/portal/student-statistics'
+    assert client.get(path).status_code==401
+    assert client.get(path,headers=AUTH).status_code==503
+    secret='stats-server-only-'+'s'*40
+    monkeypatch.setenv('STUDENT_STATS_TOKEN',secret)
+    seen=[]
+    def handler(req):
+        seen.append(req)
+        return httpx.Response(200,json={'registered_user_total':12,'verified_user_total':9,
+            'scope':'current_student_database','data_source':'authorized_test',
+            'users':[{'email':'must-not-expose@example.invalid'}]})
+    stub(monkeypatch,handler)
+    client.cookies.set('student_session','unrelated-student-cookie')
+    for token in [TOKEN,VIEW]:
+        result=client.get(path,headers={'Authorization':'Bearer '+token})
+        assert result.status_code==200
+        assert result.json()=={'registered_user_total':12,'verified_user_total':9,
+            'scope':'current_student_database','data_source':'authorized_test'}
+    assert seen[0].headers['authorization']=='Bearer '+secret
+    assert 'cookie' not in seen[0].headers
+    assert 'must-not-expose' not in result.text and secret not in result.text
+    assert str(seen[0].url)=='http://student.test/api/v1/integration/statistics'
+
+
+@pytest.mark.parametrize('total,verified',[(True,0),(-1,0),(1,2),('3',1)])
+def test_student_aggregate_rejects_invalid_counts(client,monkeypatch,total,verified):
+    monkeypatch.setenv('STUDENT_STATS_TOKEN','s'*40)
+    stub(monkeypatch,lambda req:httpx.Response(200,json={'registered_user_total':total,
+        'verified_user_total':verified,'scope':'current_student_database','data_source':'authorized_test'}))
+    response=client.get('/api/portal/student-statistics',headers=AUTH)
+    assert response.status_code==502
+    assert 'registered_user_total' not in response.json()
+
+
+def test_student_aggregate_upstream_failure_does_not_report_zero(client,monkeypatch):
+    monkeypatch.setenv('STUDENT_STATS_TOKEN','s'*40)
+    stub(monkeypatch,lambda req:httpx.Response(401,json={'detail':'private upstream detail'}))
+    response=client.get('/api/portal/student-statistics',headers=AUTH)
+    assert response.status_code==502 and 'private upstream detail' not in response.text

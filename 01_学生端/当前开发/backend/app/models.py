@@ -392,3 +392,44 @@ class LoginSession(Base):
     created_at: Mapped[datetime] = mapped_column(
         DateTime
     )
+
+
+# Additive integration tables preserve existing student databases unchanged.
+class PracticeSnapshot(Base):
+    __tablename__ = 'practice_snapshots'
+    practice_id: Mapped[str] = mapped_column(ForeignKey('practice_sessions.id'), primary_key=True)
+    question: Mapped[dict] = mapped_column(JSON)
+
+
+class DiagnosisPayload(Base):
+    __tablename__ = 'diagnosis_payloads'
+    recording_id: Mapped[str] = mapped_column(ForeignKey('recordings.id'), primary_key=True)
+    result: Mapped[dict] = mapped_column(JSON)
+
+
+class IntegrationEntity(Base):
+    __tablename__ = 'integration_entities'
+    key: Mapped[str] = mapped_column(String(250), primary_key=True)
+    version: Mapped[int] = mapped_column(Integer)
+    fingerprint: Mapped[str] = mapped_column(String(64))
+
+
+class IntegrationEvent(Base):
+    __tablename__ = 'integration_events'
+    sequence: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    payload: Mapped[dict] = mapped_column(JSON)
+    audio: Mapped[list] = mapped_column(JSON, default=list)
+
+
+# Compatibility with the server's pre-existing per-recording snapshots.
+# Read these frozen values; never reconstruct a missing old snapshot from today's bank.
+class RecordingSnapshot(Base):
+    __tablename__ = 'recording_snapshots'
+    recording_id: Mapped[str] = mapped_column(ForeignKey('recordings.id'), primary_key=True)
+    question_id: Mapped[str] = mapped_column(String(50), index=True)
+    question_version: Mapped[str] = mapped_column(String(128))
+    text: Mapped[str] = mapped_column(Text)
+    pinyin: Mapped[str | None] = mapped_column(Text, nullable=True)
+    tokens: Mapped[list] = mapped_column(JSON, default=list)
+    grammar: Mapped[list] = mapped_column(JSON, default=list)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utc_now)

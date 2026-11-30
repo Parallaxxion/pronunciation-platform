@@ -133,8 +133,8 @@ def run(output, caddy=None):
                 state['available']=available;pull_student(admin,remote,'fixture-student','/agreed-test-feed')
                 assert admin.request('GET','/api/v1/admin/statistics').json()['recording_count']==count
                 coverage_once(admin,remote,root/'outbox.sqlite3')
-                assert state['coverage_requests'][-1]['items'][0]['recording_count']==count
-            passed('来源删除与恢复后管理统计和发送快照按1→0→1变化')
+                assert state['coverage_requests'][-1]['items']==[]
+            passed('来源删除与恢复后界面统计按1→0→1变化，合成示例始终不写真实命题覆盖')
             archive=admin.request('GET','/api/v1/admin/export',max_bytes=32*1024*1024).content
             with zipfile.ZipFile(io.BytesIO(archive)) as z:
                 checksums=json.loads(z.read('checksums.json'))

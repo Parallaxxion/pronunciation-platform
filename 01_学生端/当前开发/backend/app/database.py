@@ -1,5 +1,7 @@
 
 from pathlib import Path
+import os
+from dotenv import load_dotenv
 
 from sqlalchemy import create_engine, event
 from sqlalchemy.orm import DeclarativeBase, sessionmaker
@@ -7,9 +9,10 @@ from sqlalchemy.orm import DeclarativeBase, sessionmaker
 
 # 1. 找到 backend 文件夹
 BACKEND_DIR = Path(__file__).resolve().parents[1]
+load_dotenv(BACKEND_DIR.parent / '.env')
 
 # 2. 指定数据库存储文件夹
-DATA_DIR = BACKEND_DIR / "data"
+DATA_DIR = Path(os.getenv('STUDENT_DATA_DIR') or os.getenv('DATA_ROOT') or str(BACKEND_DIR / 'data')).expanduser().resolve()
 
 # 如果文件夹不存在，自动创建
 DATA_DIR.mkdir(parents=True, exist_ok=True)

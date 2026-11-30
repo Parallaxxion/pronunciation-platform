@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>命题题目管理工作台</title>
+<link rel="stylesheet" href="manage.css">
+</head>
+<body>
+<header class="topbar">
+  <div>
+    <h1>命题题目管理工作台</h1>
+    <p class="muted">真实接口 · 增删改查、历史、快照、覆盖统计与题库导出</p>
+  </div>
+  <div class="top-actions">
+    <a class="btn ghost" href="index.html">返回命题主页</a>
+    <a class="btn ghost" href="http://127.0.0.1:8001/docs" target="_blank" rel="noopener">接口文档</a>
+  </div>
+</header>
+
+<main>
+  <section class="panel">
+    <div class="row wrap">
+      <label>服务令牌
+        <input id="token" type="password" placeholder="写操作需要；读取公开" autocomplete="off">
+      </label>
+      <button class="btn" id="save-token">保存令牌</button>
+      <span id="auth-state" class="chip">未设置令牌</span>
+      <label>等级
+        <select id="level">
+          <option value="1">一级</option><option value="2">二级</option><option value="3">三级</option>
+          <option value="4">四级</option><option value="5">五级</option><option value="6">六级</option>
+          <option value="7">七—九级（合并）</option>
+        </select>
+      </label>
+      <label>状态
+        <select id="status">
+          <option value="">全部</option>
+          <option value="draft">draft 草稿</option>
+          <option value="validated">validated 已校验</option>
+          <option value="rejected">rejected 退回</option>
+          <option value="ready">ready 待发布</option>
+          <option value="published">published 已发布</option>
+        </select>
+      </label>
+      <label>关键词
+        <input id="keyword" type="search" placeholder="题号 / 文本 / 拼音">
+      </label>
+      <label class="check"><input id="deleted" type="checkbox"> 只看已删除</label>
+      <button class="btn" id="reload">刷新</button>
+      <button class="btn" id="actions">操作记录</button>
+      <button class="btn primary" id="new">＋ 新增题目</button>
+      <button class="btn" id="publish">发布当前等级</button>
+      <button class="btn" id="export">导出本题库 ZIP</button>
+    </div>
+    <p id="notice" class="notice" role="status"></p>
+  </section>
+
+  <section class="stats" id="stats"></section>
+
+  <section class="panel">
+    <div class="row space">
+      <h2>题目列表 <span id="count" class="muted"></span></h2>
+      <span class="muted">写操作会生成操作记录，可按版本撤销</span>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>题号</th><th>等级</th><th>文本</th><th>拼音</th><th>语法点</th>
+            <th>状态</th><th>录音数</th><th>目标</th><th>缺口</th><th>版本</th><th>操作</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"><tr><td colspan="11" class="empty">正在加载…</td></tr></tbody>
+      </table>
+    </div>
+    <div class="pager">
+      <button class="btn ghost" id="prev">上一页</button>
+      <span id="page-info">0 / 0</span>
+      <button class="btn ghost" id="next">下一页</button>
+    </div>
+  </section>
+</main>
+
+<dialog id="editor">
+  <form method="dialog" class="dialog-body" id="editor-form">
+    <h2 id="editor-title">新增题目</h2>
+    <div class="grid2">
+      <label>题号（新增可留空自动生成）
+        <input id="e-id" placeholder="例如 L1-001">
+      </label>
+      <label>等级
+        <select id="e-level">
+          <option value="1">一级</option><option value="2">二级</option><option value="3">三级</option>
+          <option value="4">四级</option><option value="5">五级</option><option value="6">六级</option>
+          <option value="7">七—九级（合并）</option>
+        </select>
+      </label>
+    </div>
+    <label>题文（标点不计入拼音数量）
+      <input id="e-text" placeholder="例如：我学习中文。">
+    </label>
+    <label>逐字拼音（空格分隔，与汉字一一对应）
+      <input id="e-pinyin" placeholder="例如：wo3 xue2 xi2 zhong1 wen2">
+    </label>
+    <label>语法点（逗号分隔，可留空）
+      <input id="e-grammar" placeholder="例如：G1-04, G1-05">
+    </label>
+    <div class="grid2">
+      <label>状态
+        <select id="e-status">
+          <option value="draft">draft 草稿</option>
+          <option value="validated">validated 已校验</option>
+          <option value="rejected">rejected 退回</option>
+          <option value="ready">ready 待发布</option>
+          <option value="published">published 已发布</option>
+        </select>
+      </label>
+      <label>目标录音数（留空=未确认）
+        <input id="e-target" type="number" min="0" step="1" placeholder="留空表示目标未确认">
+      </label>
+    </div>
+    <p id="editor-error" class="error" role="alert"></p>
+    <div class="row end">
+      <button class="btn ghost" type="button" id="cancel">取消</button>
+      <button class="btn primary" type="submit" id="save">保存</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="history">
+  <div class="dialog-body">
+    <div class="row space"><h2 id="history-title">版本历史</h2><button class="btn ghost" id="history-close">关闭</button></div>
+    <div id="history-body" class="history"></div>
+  </div>
+</dialog>
+
+<dialog id="actions-dialog">
+  <div class="dialog-body">
+    <div class="row space"><h2>操作记录</h2><button class="btn ghost" id="actions-close">关闭</button></div>
+    <p class="muted">只有未被后续修改覆盖的操作可以撤销；撤销会生成新的审计记录。</p>
+    <div id="actions-body" class="history"></div>
+  </div>
+</dialog>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="manage.js"></script>
+</body>
+</html>

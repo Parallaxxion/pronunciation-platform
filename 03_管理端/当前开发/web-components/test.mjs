@@ -72,3 +72,18 @@ test('默认 fetch 必须保留浏览器 Window 接收者',async()=>{
  try{assert.equal((await new ManagementClient().list('recordings')).total,0)}
  finally{globalThis.fetch=original}
 });
+
+import {evidenceView} from './management.mjs';
+test('算法证据显式区分ASR代理与声学结论，转义文本且不展示未知原始字段',()=>{
+ const html=evidenceView({evidence_kind:'asr_text_proxy',recognized_text:'<img onerror=alert(1)>',
+  model_version:'whisper-example',limitations:['仅为测试'],secret:'do-not-display',
+  tone_evidence:[{char_index:0,expected:'ni3',detected:null,confidence:.4,start_ms:200,end_ms:650,reason:'证据不足'}]});
+ assert.ok(html.includes('不能单独证明'));
+ assert.ok(html.includes('&lt;img onerror=alert(1)&gt;'));
+ assert.ok(!html.includes('<img'));
+ assert.ok(!html.includes('do-not-display'));
+ assert.ok(html.includes('未判定'));
+ assert.ok(html.includes('0.20–0.65 秒'));
+ assert.ok(html.includes('40%'));
+ assert.equal(evidenceView({status:'pending'}),'');
+});

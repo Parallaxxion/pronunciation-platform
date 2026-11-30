@@ -31,12 +31,18 @@ def save_config(tmp_path, config):
 def test_private_config_and_no_secret_in_report_or_argv(tmp_path):
     config = settings(tmp_path)
     config['STUDENT_SERVICE_TOKEN'] = 'private-student-value'
+    config['STUDENT_STATS_TOKEN'] = 'private-stats-value-'+'s'*40
+    config['PROPOSITION_SERVICE_TOKEN'] = 'private-proposition-value'
     path = save_config(tmp_path, config)
     report, command, env = prepare(read_config(path), 'serve', inherited={})
     assert report['ok']
     assert config['ADMIN_TOKEN'] not in json.dumps(report) + str(command)
     assert config['STUDENT_SERVICE_TOKEN'] not in json.dumps(report) + str(command)
     assert 'STUDENT_SERVICE_TOKEN' not in env
+    assert env['STUDENT_STATS_TOKEN'] == config['STUDENT_STATS_TOKEN']
+    assert config['STUDENT_STATS_TOKEN'] not in json.dumps(report) + str(command)
+    assert env['PROPOSITION_SERVICE_TOKEN'] == config['PROPOSITION_SERVICE_TOKEN']
+    assert config['PROPOSITION_SERVICE_TOKEN'] not in json.dumps(report) + str(command)
     assert not (tmp_path / 'management.sqlite3').exists()
     with pytest.raises(ValueError):
         read_config(Path('relative.json'))
@@ -85,17 +91,27 @@ def test_filesystem_detection_respects_nested_mounts_and_spaces():
     assert filesystem_at('/ipfs/user/data', mounts) == 'nfs4'
     assert filesystem_at('/ipfs/local data/management', mounts) == 'ext4'
     assert filesystem_at('/ipfs-other/data', mounts) == 'overlay'
+    assert filesystem_at('/ipfs/local data/../user/data', mounts) == 'nfs4'
+    assert filesystem_at('relative/path', mounts) == ''
     assert filesystem_at('/somewhere', '') == ''
 
 
-def test_known_network_mount_is_rejected(tmp_path, monkeypatch):
+def test_mountinfo_parser_never_resolves_fixture_paths_on_host(monkeypatch):
+    def unexpected_host_resolution(*args, **kwargs):
+        raise AssertionError('Linux mountinfo fixtures must not use host filesystem semantics')
+    monkeypatch.setattr(Path, 'resolve', unexpected_host_resolution)
+    assert filesystem_at('/ipfs/user/data', '1 0 0:1 / /ipfs rw - nfs4 remote:/ rw') == 'nfs4'
+
+
+@pytest.mark.parametrize('filesystem', ['nfs4', 'gpfs'])
+def test_known_network_mount_is_rejected(tmp_path, monkeypatch, filesystem):
     import deploy.container_entry as entry
     original = Path.read_text
     monkeypatch.setattr(entry.sys, 'platform', 'linux')
 
     def read(path, *args, **kwargs):
         if str(path) == '/proc/self/mountinfo':
-            return '1 0 0:1 / / rw - nfs4 remote:/ rw\n'
+            return f'1 0 0:1 / / rw - {filesystem} remote:/ rw\n'
         return original(path, *args, **kwargs)
 
     monkeypatch.setattr(Path, 'read_text', read)

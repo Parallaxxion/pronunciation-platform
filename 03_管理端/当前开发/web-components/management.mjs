@@ -39,6 +39,26 @@ export function detailView(record) {
   return {state, invalid, message, html:`<p role="status">${escapeHtml(message)}</p><div class="phonetics">${html}</div>`};
 }
 
+export function evidenceView(diagnosis) {
+  if(!diagnosis) return '';
+  const kinds={asr_text_proxy:'ASR 文字代理',acoustic:'声学模型输出',acoustic_model:'声学模型输出',
+    acoustic_f0:'基频轨迹分析',manual_hypothesis:'人工假设',synthetic_fixture:'构造的界面测试数据'};
+  const chunks=[];
+  if(diagnosis.evidence_kind) {
+    chunks.push(`<p>证据来源：${escapeHtml(kinds[diagnosis.evidence_kind]??'来源未说明')}</p>`);
+    if(diagnosis.evidence_kind==='asr_text_proxy') chunks.push('<p class="notice">ASR 文字识别结果可用于辅助定位，不能单独证明声韵母或声调正确。</p>');
+  }
+  if(typeof diagnosis.model_version==='string') chunks.push(`<p class="muted">模型版本：${escapeHtml(diagnosis.model_version)}</p>`);
+  if(typeof diagnosis.recognized_text==='string') chunks.push(`<h3>识别文本</h3><p>${escapeHtml(diagnosis.recognized_text||'未识别出文本')}</p>`);
+  const tones=Array.isArray(diagnosis.tone_evidence)?diagnosis.tone_evidence:[];
+  if(tones.length) chunks.push(`<h3>声调证据</h3><div class="scroll-table"><table><thead><tr><th>汉字位置</th><th>参考 / 检测声调</th><th>置信度</th><th>音频区间</th><th>说明</th></tr></thead><tbody>${tones.map(t=>`<tr><td>${Number.isInteger(t.char_index)?t.char_index+1:'—'}</td><td>${escapeHtml(displayPinyin(t.expected))} / ${['1','2','3','4','5'].includes(String(t.detected))?escapeHtml(t.detected)+' 声':'未判定'}</td><td>${Number.isFinite(t.confidence)?(t.confidence*100).toFixed(0)+'%':'—'}</td><td>${Number.isFinite(t.start_ms)&&Number.isFinite(t.end_ms)?`${(t.start_ms/1000).toFixed(2)}–${(t.end_ms/1000).toFixed(2)} 秒`:'—'}</td><td>${escapeHtml(t.reason??'')}</td></tr>`).join('')}</tbody></table></div><p class="muted">位置按汉字从第 1 个开始显示，标点不计；置信度来自算法输出，不等于整体准确率。</p>`);
+  const details=Array.isArray(diagnosis.errors)?diagnosis.errors.filter(x=>typeof x.detail==='string'||x.fine_type):[];
+  if(details.length) chunks.push(`<h3>偏误说明</h3><ul>${details.map(x=>`<li>${escapeHtml(names[x.type]??'偏误')} · ${escapeHtml(x.fine_type??'')}：${escapeHtml(x.detail??'')}</li>`).join('')}</ul>`);
+  const limitations=Array.isArray(diagnosis.limitations)?diagnosis.limitations.filter(x=>typeof x==='string'):[];
+  if(limitations.length) chunks.push(`<h3>模型适用范围与限制</h3><ul>${limitations.map(x=>`<li>${escapeHtml(x)}</li>`).join('')}</ul>`);
+  return chunks.length?`<details class="evidence"><summary>模型证据与限制</summary>${chunks.join('')}</details>`:'';
+}
+
 export function statisticsView(stats, coverage=stats.coverage) {
   const metrics = [['已导入说话人', stats.known_active_speakers], ['学生注册总数', stats.registered_user_total ?? '待接通'],
     ['有效录音', stats.recording_count], ['采集总缺口', stats.total_gap ?? '目标待确认']];

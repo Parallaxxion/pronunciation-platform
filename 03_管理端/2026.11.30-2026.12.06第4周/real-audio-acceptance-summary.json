@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "scope": "isolated_preview_real_audio",
+  "source_recording_and_bank_exact_matches": 0,
+  "source_audio_sha256": "cc36f30972fc1c19b4c6baa7a990bede10cb41cfb3b0a462d4928dd2c70c2e6e",
+  "source_audio_bytes": 103758,
+  "original_database_mutated": false,
+  "model_result_fabricated": false,
+  "steps": {
+    "registered_and_logged_in": true,
+    "uploaded": true,
+    "automatic_management_sync": true,
+    "real_diagnosis_completed": true,
+    "assigned_snapshot_preserved": true,
+    "management_wav_matches_stored_sha256": true,
+    "student_original_matches_source_sha256": true,
+    "student_history_contains_recording": true,
+    "automatic_coverage_written_back": true,
+    "logout_history_denied": true
+  },
+  "recording_matches_assigned_question": false,
+  "source_snapshot_text_sha256": "104260485470305a52c4633c5348fa917c622c68402d154988e9eec6e06eed01",
+  "assigned_question_text_sha256": "9ea4d64ae525820fd920d4b756a2dbc9d07bcfa29415178bcd4da594e412d138",
+  "semantic_acceptance": "not_evaluated_mismatched_negative_test",
+  "diagnosis": {
+    "status": "completed",
+    "evidence_kind": "asr_text_proxy",
+    "has_recognized_text": true,
+    "error_count": 5,
+    "tone_evidence_count": 0,
+    "limitation_count": 3,
+    "model_identifier_present": true
+  },
+  "elapsed_seconds": 6.26,
+  "data_source": "authorized_test",
+  "coverage": {
+    "before": 0,
+    "after": 1,
+    "meaning": "negative_flow_delivery_only_not_valid_collection"
+  },
+  "negative_record_soft_deleted": true,
+  "coverage_restored_after_negative_test": true,
+  "result": "passed_negative_flow_only"
+}

@@ -1,6 +1,7 @@
 import {
   escapeHtml as e,
   detailView,
+  evidenceView,
   statisticsView,
   ManagementClient
 } from '/components/management.mjs';
@@ -10,8 +11,12 @@ import {
 import {
   queueStore,
   uploadForm,
-  assertReceipt
+  assertReceipt,
+  audioExtension
 } from './queue.mjs';
+import {clearStudentCapture, questionItems, pipelineMessage, MutationKeys, responseError} from './session.mjs';
+import {questionPayload, editableStatuses, importPayload} from './proposition.mjs';
+import {startLevelMeter, recordedLevel} from './audio-level.mjs';
 const $ = s => document.querySelector(s),
   api = new ManagementClient();
 const state = {
@@ -31,6 +36,7 @@ const state = {
   recordingPending: false,
   finalizing: false
 };
+const mutationKeys = new MutationKeys();
 const mediaBusy = () => state.questionPending || state.recordingPending || state.finalizing || state.recorder?.state === 'recording';
 const han = /\p{Unified_Ideograph}/u;
 const names = {
@@ -76,6 +82,11 @@ async function json(path, options = {}) {
   const headers = options.body instanceof FormData ? {} : {
     'Content-Type': 'application/json'
   };
+  let mutation;
+  if (path.startsWith('/gateway/proposition/') && options.method && !['GET', 'HEAD'].includes(options.method)) {
+    mutation=mutationKeys.begin(path,options.method,options.body);
+    headers['Idempotency-Key'] = mutation.key;
+  }
   const r = await fetch(path, {
     credentials: 'same-origin',
     ...options,
@@ -90,8 +101,9 @@ async function json(path, options = {}) {
   } catch {
     throw new Error('服务返回了无法识别的响应')
   }
+  if (mutation) mutationKeys.settle(mutation,r.status);
   if (!r.ok) {
-    const err = new Error(typeof(d.error ?? d.detail) === 'string' ? (d.error ?? d.detail) : `请求失败（${r.status}），请检查输入或登录状态`);
+    const err = new Error(responseError(d,r.status));
     err.status = r.status;
     throw err;
   }
@@ -131,7 +143,7 @@ async function render() {
   $('#title').textContent = names[page];
   $('#nav').innerHTML = Object.entries(names).map(([id, name]) => `<a href="#${id}" ${id===page?'aria-current="page"':''} class="${id===page?'active':''}">${name}</a>`).join('');
   $('#identity').innerHTML = state.admin ? `${e(state.admin.actor)} · ${state.admin.role==='admin'?'管理员':'只读'} ${button('退出管理','logout-admin')}` : button('管理登录', 'login');
-  $('#notice').innerHTML = state.config.mode === 'isolated_demo' ? '<div class="notice">本机独立联调环境 · 示例录音与偏误为构造数据。真实采集与算法效果需另行验收。</div>' : '';
+  $('#notice').innerHTML = state.config.mode === 'isolated_demo' ? '<div class="notice">独立验收环境 · 构造示例已标注；实际上传记录与诊断结果仍须人工核查，请勿用于正式采集。</div>' : '';
   $('#content').innerHTML = '<div class="empty">正在读取…</div>';
   try {
     let html;
@@ -159,8 +171,17 @@ function login() {
 }
 async function overview() {
   const s = await adminJson('statistics' + (state.filter.level ? '?level=' + state.filter.level : ''));
+  let registrationInfo;
+  try {
+    const registration=await json('/api/portal/student-statistics');
+    s.registered_user_total=registration.registered_user_total;
+    registrationInfo=`学生库实际注册 ${registration.registered_user_total} 个账号，其中 ${registration.verified_user_total} 个已验证邮箱。${registration.data_source==='authorized_test'?'当前为独立测试库，包含测试注册账号，不代表正式参与学生人数。':'当前统计为学生服务用户表的账号数；测试账号若未单独清理，也会计入。'} 此人数不随录音等级筛选变化。`;
+  } catch(error) {
+    s.registered_user_total='暂不可用';
+    registrationInfo=error.message+'；未以零替代无法读取的统计。';
+  }
   const v = statisticsView(s);
-  return `<div class="toolbar"><label>等级<select id="overview-level">${levels(state.filter.level)}</select></label>${button('刷新统计','overview-filter')}${button('导出完整数据包','export','primary')}</div><div id="metrics">${v.metrics}</div><div class="grid">${panel(`<h2>等级采集分布</h2>${s.by_level.map(l=>`<div class="row space"><p>${l.level} 级</p><b>${l.recording_count} 条录音 · ${l.unique_speaker_count} 人</b></div><progress max="${Math.max(1,...s.by_level.map(x=>x.recording_count))}" value="${l.recording_count}"></progress>`).join('')}`)}${panel(`<h2>数据与统计口径</h2><p>活动题目 ${s.active_question_count} 道，已有录音覆盖 ${s.covered_active_question_count} 道。</p><p>${s.target_unknown_question_count} 道题目的目标尚未确认。</p><p class="muted">每次重录独立计数，重复请求不重复计数，已删除录音不计入有效数量。</p><p class="receipt">快照 ${e(s.snapshot_version)}</p><h3>诊断状态</h3>${Object.entries(s.by_diagnosis).map(([k,v])=>`<p>${e(sn[k]??(k==='unavailable'?'暂无结果':k))}：${v}</p>`).join('')||'<p>暂无录音</p>'}`)}</div><h2 style="margin-top:28px">题目覆盖与缺口</h2><div class="scroll-table">${v.coverage}</div>`
+  return `<div class="toolbar"><label>等级<select id="overview-level">${levels(state.filter.level)}</select></label>${button('刷新统计','overview-filter')}${button('导出完整数据包','export','primary')}</div><div id="metrics">${v.metrics}</div><p class="muted">${e(registrationInfo)}</p><div class="grid">${panel(`<h2>等级采集分布</h2>${s.by_level.map(l=>`<div class="row space"><p>${l.level} 级</p><b>${l.recording_count} 条录音 · ${l.unique_speaker_count} 人</b></div><progress max="${Math.max(1,...s.by_level.map(x=>x.recording_count))}" value="${l.recording_count}"></progress>`).join('')}`)}${panel(`<h2>数据与统计口径</h2><p>活动题目 ${s.active_question_count} 道，已有录音覆盖 ${s.covered_active_question_count} 道。</p><p>${s.target_unknown_question_count} 道题目的目标尚未确认。</p><p class="muted">每次重录独立计数，重复请求不重复计数，已删除录音不计入有效数量。</p><p class="receipt">快照 ${e(s.snapshot_version)}</p><h3>诊断状态</h3>${Object.entries(s.by_diagnosis).map(([k,v])=>`<p>${e(sn[k]??(k==='unavailable'?'暂无结果':k))}：${v}</p>`).join('')||'<p>暂无录音</p>'}`)}</div><h2 style="margin-top:28px">题目覆盖与缺口</h2><div class="scroll-table">${v.coverage}</div>`
 }
 
 function filters() {
@@ -181,7 +202,7 @@ async function entities(kind) {
 
 function recordDetail(row) {
   const view = detailView(row);
-  return `<h2>录音核查</h2><div class="detail-grid">${[['录音编号',row.recording_id],['说话人',row.speaker_id],['题目 / 版本',row.question_id+' / '+(row.question_snapshot.question_version??'未提供')],['录音次数',row.take_no],['来源',row.data_source],['记录版本',row.version]].map(([k,v])=>`<div><small>${k}</small>${e(v)}</div>`).join('')}</div>${view.html}<p class="legend">橙色：声调 · 红色：声韵母 · 蓝色：漏读 · 紫色：增读</p><div class="audio">标准 WAV<audio controls preload="none" src="/api/v1/admin/recordings/${encodeURIComponent(row.recording_id)}/audio"></audio><a href="/api/v1/admin/recordings/${encodeURIComponent(row.recording_id)}/audio?variant=original" download>下载原始录音</a></div><form data-form="note" class="stack"><label>核查备注<textarea name="note" maxlength="500" rows="3">${e(row.note)}</textarea></label><button class="primary" ${state.admin.role!=='admin'?'disabled':''}>保存核查备注</button></form>`
+  return `<h2>录音核查</h2><div class="detail-grid">${[['录音编号',row.recording_id],['说话人',row.speaker_id],['题目 / 版本',row.question_id+' / '+(row.question_snapshot.question_version??'未提供')],['录音次数',row.take_no],['来源',row.data_source],['记录版本',row.version]].map(([k,v])=>`<div><small>${k}</small>${e(v)}</div>`).join('')}</div>${view.html}${evidenceView(row.diagnosis)}<p class="legend">橙色：声调 · 红色：声韵母 · 蓝色：漏读 · 紫色：增读</p><div class="audio">标准 WAV<audio controls preload="none" src="/api/v1/admin/recordings/${encodeURIComponent(row.recording_id)}/audio"></audio><a href="/api/v1/admin/recordings/${encodeURIComponent(row.recording_id)}/audio?variant=original" download>下载原始录音</a></div><form data-form="note" class="stack"><label>核查备注<textarea name="note" maxlength="500" rows="3">${e(row.note)}</textarea></label><button class="primary" ${state.admin.role!=='admin'?'disabled':''}>保存核查备注</button></form>`
 }
 
 function editor(kind, row) {
@@ -205,15 +226,29 @@ async function history() {
   return panel(`<h2>操作记录</h2><p class="muted">只有未被后续修改覆盖的操作可以撤销。恢复及撤销都会生成新的审计记录。</p><div class="scroll-table"><table><thead><tr><th>时间 / 操作者</th><th>对象</th><th>操作</th><th>处理</th></tr></thead><tbody>${r.items.map(x=>`<tr><td>${e(x.created_at)}<small>${e(x.actor)}</small></td><td>${e(x.entity_id)}</td><td>${e(({create:'创建',update:'修改',delete:'删除',restore:'恢复',undo:'撤销',diagnosis:'更新诊断'})[x.operation]??x.operation??x.kind)}</td><td><button data-action="undo" data-id="${x.id}" ${!x.can_undo||state.admin.role!=='admin'?'disabled':''}>${x.undone?'已撤销':'撤销'}</button></td></tr>`).join('')||'<tr><td colspan="4">暂无操作</td></tr>'}</tbody></table></div><div class="pagination"><button data-action="prev" ${state.offset===0?'disabled':''}>上一页</button><button data-action="next" ${state.offset+20>=r.total?'disabled':''}>下一页</button></div>`)
 }
 async function proposition() {
-  const level = state.filter.level || 1;
-  const r = await json('/gateway/proposition/api/questions?level=' + level);
-  state.propRows = r.items ?? [];
-  return `<div class="panel pad"><div class="row space"><div><h2>分级题库工作流</h2><p class="muted">校验题目、检查覆盖、按缺口补题，达标后发布。</p></div><label>当前等级<select id="prop-level">${levels(level,false)}</select></label>${button('切换等级','prop-filter')}</div><div class="pipeline">${['validate','stats','publish'].map((action,i)=>`<button data-action="pipeline" data-step="${action}" ${state.admin.role!=='admin'?'disabled':''}><b>${['题目校验','覆盖统计与缺口','发布题库'][i]}</b><small>${['检查字表、句长、重复与语法','查看覆盖指标及待补题内容','执行上游发布门禁，供学生抽题'][i]}</small></button>`).join('')}</div><div id="pipeline-result" role="status"></div><p class="muted">七至九级按命题端最新规则合并到第 7 级。题目新增、修改和补题目前由命题组流水线导入，网页编辑接口待该组交付。</p></div><div class="panel" style="margin-top:22px"><div class="toolbar row space"><span>${r.total??state.propRows.length} 道题目</span>${button('抽取已发布题目预览','draw')}${button('导出当前题库 JSON','bank-export')}</div><div class="scroll-table"><table><thead><tr><th>编号</th><th>文本与逐字拼音</th><th>状态</th><th>已录次数</th></tr></thead><tbody>${state.propRows.slice(state.offset,state.offset+20).map(q=>`<tr><td>${e(q.question_id??q.id)}</td><td>${e(q.display_text??q.text)}<small>${e(q.tokens?.map(t=>displayPinyin(t.display_py??t.py)).join(' '))}</small></td><td>${tag(q.status)}</td><td>${q.rec_count??'—'}</td></tr>`).join('')||'<tr><td colspan="4" class="empty">该等级暂无题目，请联系命题组补齐题库</td></tr>'}</tbody></table></div><div class="pagination"><button data-action="prev" ${state.offset===0?'disabled':''}>上一页</button><span>${state.offset+1} / ${r.total??0}</span><button data-action="next" ${state.offset+20>=state.propRows.length?'disabled':''}>下一页</button></div></div>`
+  const level = state.filter.level || 1, deleted=state.filter.deleted==='true';
+  const r = await json('/gateway/proposition/api/questions?level=' + level+'&deleted='+deleted);
+  state.propRows = questionItems(r);
+  const writable=state.admin.role==='admin';
+  return `<div class="panel pad"><div class="row space"><div><h2>分级题库工作流</h2><p class="muted">编写题目、检查逐字拼音和覆盖缺口，经人工复核与发布门禁后供学生采集。</p></div><label>当前等级<select id="prop-level">${levels(level,false)}</select></label><label>题目范围<select id="prop-deleted"><option value="false" ${!deleted?'selected':''}>当前题目</option><option value="true" ${deleted?'selected':''}>已删除题目</option></select></label>${button('应用筛选','prop-filter')}</div><div class="pipeline">${['validate','stats','publish'].map((action,i)=>`<button data-action="pipeline" data-step="${action}" ${!writable?'disabled':''}><b>${['题目校验','覆盖统计与缺口','发布题库'][i]}</b><small>${['检查字表、句长、重复与语法','查看覆盖指标及待补题内容','执行上游发布门禁，供学生抽题'][i]}</small></button>`).join('')}</div><div id="pipeline-result" role="status"></div><p class="muted">七至九级按命题端规则合并到第 7 级。修改使用版本校验。已发布题目的文本、拼音、等级或语法改变后会退回待发布，须重新通过质量与人工复核门禁。</p></div><div class="panel" style="margin-top:22px"><div class="toolbar row space"><span>${state.propRows.length} 道${deleted?'已删除':''}题目</span><div class="row">${writable?button('新增题目','prop-create','primary')+button('批量导入 JSON','prop-import'):''}${button('抽取已发布题目','draw')}${button('导出当前列表 JSON','bank-export')}${writable?button('完整题库 ZIP','prop-export'):''}</div></div><div class="scroll-table"><table><thead><tr><th>编号 / 版本</th><th>文本与逐字拼音</th><th>状态</th><th>已录次数</th><th>操作</th></tr></thead><tbody>${state.propRows.slice(state.offset,state.offset+20).map(q=>`<tr><td>${e(q.question_id??q.id)}<small>v${e(q.version)} · 题面 ${e(q.question_version??'—')}</small></td><td>${e(q.display_text??q.text)}<small>${e(q.tokens?.map(t=>displayPinyin(t.display_py??t.py)).join(' '))}</small></td><td>${tag(q.status)}</td><td>${q.rec_count??'—'}</td><td><button data-action="prop-detail" data-id="${e(q.question_id??q.id)}">${deleted?'查看 / 恢复':'详情 / 编辑'}</button></td></tr>`).join('')||'<tr><td colspan="5" class="empty">当前筛选下没有题目</td></tr>'}</tbody></table></div><div class="pagination"><button data-action="prev" ${state.offset===0?'disabled':''}>上一页</button><span>${state.propRows.length?state.offset+1:0}–${Math.min(state.offset+20,state.propRows.length)} / ${state.propRows.length}</span><button data-action="next" ${state.offset+20>=state.propRows.length?'disabled':''}>下一页</button></div></div>`
+}
+function propositionEditor(row) {
+  const status=row?.status;
+  return `<h2>${row?'编辑题目':'新增题目'}</h2><p class="muted">填写逐字数字声调拼音，标点不占位置。发布须回到题库工作区执行门禁。</p><form data-form="prop-question" class="form-grid">${row?`<p class="wide">${e(row.question_id??row.id)} · 当前版本 v${e(row.version)}</p>`:'<label class="wide">题目编号（留空自动生成）<input name="question_id" maxlength="100"></label>'}<label>等级<select name="level">${levels(row?.level??state.filter.level??1,false)}</select></label><label>状态<select name="status">${editableStatuses(status).map(x=>`<option value="${x}">${e(sn[x]??x)}</option>`).join('')}</select></label><label class="wide">题目文本<textarea name="text" rows="3" required>${e(row?.text??'')}</textarea></label><label class="wide">逐字拼音<textarea name="pinyin" rows="3" placeholder="wo3 xi3 huan1 xue2 xi2 zhong1 wen2" required>${e(row?.tokens?.map(t=>t.py).join(' ')??'')}</textarea></label><label>目标录音数（留空不设目标）<input type="number" name="target_recordings" min="0" step="1" value="${e(row?.target_recordings??'')}"></label><label>语法点（逗号分隔）<input name="grammar" value="${e(row?.grammar?.join(', ')??'')}"></label><button class="primary wide">保存题目</button></form>`;
+}
+function propositionDetail(row) {
+  state.propSelected=row;
+  const writable=state.admin.role==='admin';
+  modal(`<h2>${e(row.question_id??row.id)}</h2><div class="reading">${reading({display_text:row.text,tokens:row.tokens})}</div><p>等级 ${e(row.level)} · ${tag(row.status)} · 版本 ${e(row.version)}</p><p class="muted">题面版本 ${e(row.question_version??'—')} · 已录 ${e(row.rec_count??0)} 次 · 目标 ${e(row.target_recordings??'未设定')}</p><div class="row">${button('历史版本','prop-history')}${writable?(row.deleted?button('恢复题目','prop-restore'):button('编辑题目','prop-edit')+button('删除题目','prop-delete','danger')):''}</div><div id="prop-history"></div>`);
 }
 async function studentIdentity() {
+  const previous = state.student?.anonymous_id;
   try {
-    state.student = await json('/gateway/student/api/auth/me')
+    const next = await json('/gateway/student/api/auth/me');
+    if (previous && previous !== next.anonymous_id) clearStudentCapture(state);
+    state.student = next;
   } catch (err) {
+    clearStudentCapture(state);
     state.student = null;
     if (err.status !== 401) throw err
   }
@@ -225,7 +260,7 @@ function studentLogin() {
 
 function student() {
   const q = state.question;
-  return `<div class="toolbar row space"><span>Student · ${e(state.student.anonymous_id)}</span>${button('退出学生账号','logout-student')}<label>跟读等级 / Level<select id="student-level">${levels(state.student.chinese_level??1,false)}</select></label>${button('获取下一题 / Next','question','primary')}</div><div class="student-grid">${panel(`<h2>跟读练习 / Read aloud</h2><p class="muted">读出下面的内容，结束后试听。每次重录都会独立保留。</p><div class="reading">${q?reading(q):'<span class="muted">点击“获取下一题”开始 / Choose a question to begin</span>'}</div><div class="center"><button class="record-button" data-action="record" ${!q?'disabled':''}>开始录音 / Record</button><p id="record-state" role="status" class="muted">准备就绪 / Ready</p></div><audio id="playback" controls ${state.preview?'':'hidden'} src="${state.preview??''}"></audio><p class="muted">请先试听确认，再上传。没有麦克风时，可以选择自己的已授权录音。</p><label>选择录音文件 / Audio file<input id="audio-file" type="file" accept="audio/*" ${!q?'disabled':''}></label>`)}${panel(`<h2>上传与保存 / Upload</h2><p>录音先保存在当前浏览器，确认上传后进入补传队列。</p><p class="muted">断网后保留待上传录音；重新联网且登录同一账号时自动重试。请勿清除浏览器数据。</p><p>${button('上传本次录音 / Upload','save-take','primary')}</p><a href="#queue">查看我的上传记录 / My uploads</a><div id="take-status" role="status"></div><p class="muted">本期仅采集音频，不向学生展示诊断或评分。</p>`)}</div>`
+  return `<div class="toolbar row space"><span>Student · ${e(state.student.anonymous_id)}</span>${button('退出学生账号','logout-student')}<label>跟读等级 / Level<select id="student-level">${levels(state.studentLevel??state.student.chinese_level??1,false)}</select></label>${button('获取下一题 / Next','question','primary')}</div><div class="student-grid">${panel(`<h2>跟读练习 / Read aloud</h2><p class="muted">读出下面的内容，结束后试听。每次重录都会独立保留。</p><div class="reading">${q?reading(q):'<span class="muted">点击“获取下一题”开始 / Choose a question to begin</span>'}</div><div class="center"><button class="record-button" data-action="record" ${!q?'disabled':''}>开始录音 / Record</button><p id="record-state" role="status" class="muted">准备就绪 / Ready</p><div id="level-meter" hidden><label>麦克风输入电平（非发音评分）<progress id="level-progress" value="0" max="100"></progress></label></div></div><audio id="playback" controls ${state.preview?'':'hidden'} src="${state.preview??''}"></audio><p class="muted">请先试听确认，再上传。没有麦克风时，可以选择自己的已授权录音。</p><label>选择录音文件 / Audio file<input id="audio-file" type="file" accept="audio/*" ${!q?'disabled':''}></label>`)}${panel(`<h2>上传与保存 / Upload</h2><p>录音先保存在当前浏览器，确认上传后进入补传队列。</p><p class="muted">断网后保留待上传录音；重新联网且登录同一账号时自动重试。请勿清除浏览器数据。</p><p>${button('上传本次录音 / Upload','save-take','primary')}</p><a href="#queue">查看我的上传记录 / My uploads</a><div id="take-status" role="status"></div><p class="muted">本期仅采集音频，不向学生展示诊断或评分。</p>`)}</div>`
 }
 
 function reading(q) {
@@ -235,7 +270,18 @@ function reading(q) {
 async function queuePage() {
   const rows = (await queueStore('getAll')).filter(x => x.owner === state.student.anonymous_id);
   state.queueRows = rows;
-  return panel(`<div class="row space"><h2>我的上传 / My uploads</h2>${button('重试待上传录音','retry','primary')}</div><p class="muted">记录属于当前浏览器与当前账号。服务器完整历史列表待学生组提供。</p><div class="scroll-table"><table><thead><tr><th>题目 / 时间</th><th>上传状态</th><th>服务器录音编号</th><th>操作</th></tr></thead><tbody>${rows.sort((a,b)=>b.time.localeCompare(a.time)).map((r,i)=>`<tr><td>${e(r.question)}<small>${e(new Date(r.time).toLocaleString())}</small></td><td>${e({draft:'待确认上传',queued:'等待上传',failed:'上传失败',uploaded:'已上传'}[r.status])}<small>${e(r.error??'')}</small></td><td>${e(r.receipt?.recording_id??'—')}</td><td>${r.blob?`<button data-action="local-audio" data-id="${e(r.id)}">试听 / 保存本地</button>`:''}${r.status==='draft'?`<button data-action="queue-take" data-id="${e(r.id)}">确认上传</button>`:''}</td></tr>`).join('')||'<tr><td colspan="4" class="empty">还没有录音记录</td></tr>'}</tbody></table></div>`)
+  let remote;
+  try {
+    const result = await json('/gateway/student/api/recordings?limit=20&offset=' + state.offset);
+    if (!Array.isArray(result.items) || !Number.isInteger(result.total)) throw new Error('学生历史接口返回结构不符合约定');
+    state.serverRows = result.items;
+    remote = panel(`<h2>已保存到服务器 / Saved recordings</h2><p class="muted">仅显示当前账号的录音，可在不同设备登录后查看。学生端不显示诊断或评分。</p><div class="scroll-table"><table><thead><tr><th>题目 / 版本</th><th>录音时间 / 次数</th><th>录音编号</th><th>操作</th></tr></thead><tbody>${result.items.map(r=>`<tr><td>${e(r.question_text??r.question_id)}<small>${e(r.question_id)} · ${e(r.question_version??'未提供版本')}</small></td><td>${e(new Date(r.recorded_at).toLocaleString())}<small>第 ${e(r.take_no)} 次 · ${e(Math.round((r.duration_ms??0)/100)/10)} 秒</small></td><td>${e(r.recording_id)}</td><td><button data-action="server-audio" data-id="${e(r.recording_id)}">回放 / 下载</button></td></tr>`).join('')||'<tr><td colspan="4" class="empty">还没有上传成功的录音</td></tr>'}</tbody></table></div><div class="pagination"><button data-action="prev" ${state.offset===0?'disabled':''}>上一页</button><span>${result.total?state.offset+1:0}–${Math.min(state.offset+20,result.total)} / ${result.total}</span><button data-action="next" ${state.offset+20>=result.total?'disabled':''}>下一页</button></div>`);
+  } catch (err) {
+    if (err.status === 401) throw err;
+    state.serverRows = [];
+    remote = panel(`<h2>服务器录音历史</h2><div class="error">${e(err.message)}</div><p class="muted">服务器列表暂时不可用，本机草稿和上传回执仍保留。请稍后刷新。</p>`);
+  }
+  return remote + `<div style="margin-top:24px">` + panel(`<div class="row space"><h2>本机上传队列 / Local upload queue</h2>${button('重试待上传录音','retry','primary')}</div><p class="muted">以下是当前浏览器与当前账号的草稿、补传状态和上传回执。</p><div class="scroll-table"><table><thead><tr><th>题目 / 时间</th><th>上传状态</th><th>服务器录音编号</th><th>操作</th></tr></thead><tbody>${rows.sort((a,b)=>b.time.localeCompare(a.time)).map((r,i)=>`<tr><td>${e(r.question)}<small>${e(new Date(r.time).toLocaleString())}</small></td><td>${e({draft:'待确认上传',queued:'等待上传',failed:'上传失败',uploaded:'已上传'}[r.status])}<small>${e(r.error??'')}</small></td><td>${e(r.receipt?.recording_id??'—')}</td><td>${r.blob?`<button data-action="local-audio" data-id="${e(r.id)}">试听 / 保存本地</button>`:''}${r.status==='draft'?`<button data-action="queue-take" data-id="${e(r.id)}">确认上传</button>`:''}</td></tr>`).join('')||'<tr><td colspan="4" class="empty">当前浏览器没有录音草稿或回执</td></tr>'}</tbody></table></div>`) + '</div>';
 }
 async function retain(blob, duration, context = {
   question: state.question,
@@ -255,6 +301,7 @@ async function retain(blob, duration, context = {
       userAgent: navigator.userAgent
     },
     blob,
+    audio_extension: audioExtension(blob),
     status: 'draft'
   };
   await queueStore('put', take);
@@ -264,7 +311,9 @@ async function retain(blob, duration, context = {
   if (!$('#playback')) return;
   $('#playback').src = state.preview;
   $('#playback').hidden = false;
-  $('#record-state').textContent = '已保存在本机，请试听后上传 / Saved locally';
+  $('#record-state').textContent = '已保存在本机，正在测量音量 / Saved locally';
+  const levelMessage=await recordedLevel(blob);
+  if(state.take?.id===take.id && $('#record-state')) $('#record-state').textContent=levelMessage;
 }
 async function record() {
   if (state.recorder?.state === 'recording') {
@@ -280,7 +329,7 @@ async function record() {
     owner: state.student.anonymous_id
   };
   state.recordingPending = true;
-  let stream;
+  let stream, stopMeter=()=>{};
   try {
     stream = await navigator.mediaDevices.getUserMedia({
       audio: true
@@ -291,11 +340,17 @@ async function record() {
       mimeType: type
     } : {});
     state.recorder = rec;
+    stopMeter=startLevelMeter(stream,metrics=>{
+      if($('#level-meter')) $('#level-meter').hidden=false;
+      if($('#level-progress')) $('#level-progress').value=Math.max(0,Math.min(100,(metrics.rmsDb+60)/60*100));
+    });
     const chunks = [],
       started = Date.now();
     let failed = false;
     const release = () => {
       clearInterval(state.timer);
+      stopMeter();
+      if($('#level-meter')) $('#level-meter').hidden=true;
       stream.getTracks().forEach(t => t.stop());
     };
     rec.ondataavailable = x => {
@@ -338,6 +393,7 @@ async function record() {
       }
     }, 500);
   } catch (err) {
+    stopMeter();
     stream?.getTracks().forEach(t => t.stop());
     throw new Error(err.name === 'NotAllowedError' ? '麦克风权限未开启。允许后重试，或选择已授权录音文件。' : err.message)
   } finally {
@@ -346,11 +402,19 @@ async function record() {
 }
 async function flush() {
   if (state.uploading || !state.student || !navigator.onLine) return;
+  const owner = state.student.anonymous_id;
   state.uploading = true;
   let changed=false;
   try {
     const rows = await queueStore('getAll');
-    for (const take of rows.filter(x => x.owner === state.student.anonymous_id && ['queued', 'failed'].includes(x.status))) {
+    for (const take of rows.filter(x => x.owner === owner && ['queued', 'failed'].includes(x.status))) {
+      const identity = await json('/gateway/student/api/auth/me');
+      if (identity.anonymous_id !== owner) {
+        clearStudentCapture(state);
+        state.student = identity;
+        toast('学生账号已切换，原账号录音仍保存在其本机队列中，已停止补传');
+        break;
+      }
       try {
         const r = assertReceipt(await json('/gateway/student/api/recordings', {
           method: 'POST',
@@ -388,6 +452,26 @@ async function submit(form) {
   if($('#dialog-error'))$('#dialog-error').hidden=true;
   const data = Object.fromEntries(new FormData(form)),
     name = form.dataset.form;
+  if (name === 'prop-question') {
+    const row=state.propSelected;
+    const value=questionPayload(data,row);
+    const result=await json('/gateway/proposition/api/questions'+(row?'/'+encodeURIComponent(row.question_id??row.id):''),{method:row?'PUT':'POST',body:JSON.stringify(value)});
+    if (!result.ok || !result.item) throw new Error('命题服务未返回保存回执，请刷新列表核对');
+    $('#detail').close();
+    toast('题目已保存');
+    return render();
+  }
+  if (name === 'prop-import') {
+    const value=importPayload(data.payload);
+    const preview=await json('/gateway/proposition/api/questions/import',{method:'POST',body:JSON.stringify({...value,dry_run:true})});
+    if (!preview.ok) throw new Error('导入预检未通过');
+    if (!confirm(`预检通过，共 ${preview.total} 道题目。确认导入？已有编号可能被更新，最终结果以服务回执为准。`)) return;
+    const result=await json('/gateway/proposition/api/questions/import',{method:'POST',body:JSON.stringify(value)});
+    $('#detail').close();
+    await render();
+    modal(`<h2>题库导入结果</h2><pre>${e(JSON.stringify(result,null,2))}</pre>`);
+    return;
+  }
   if (name === 'admin-login') {
     state.admin = await api.login(data.token);
     form.reset();
@@ -505,8 +589,7 @@ async function action(action, el) {
       method: 'POST'
     });
     state.student = null;
-    state.question = null;
-    state.take = null;
+    clearStudentCapture(state);
     return render()
   }
   if (action === 'prev' || action === 'next') {
@@ -571,8 +654,39 @@ async function action(action, el) {
   }
   if (action === 'prop-filter') {
     state.filter.level = $('#prop-level').value;
+    state.filter.deleted = $('#prop-deleted').value;
     state.offset = 0;
     return render()
+  }
+  if (action === 'prop-create') {
+    state.propSelected=null;
+    return modal(propositionEditor(null));
+  }
+  if (action === 'prop-detail') {
+    const row=state.propRows.find(q=>(q.question_id??q.id)===el.dataset.id);
+    if (!row) throw new Error('题目列表已更新，请刷新后重试');
+    return propositionDetail(row);
+  }
+  if (action === 'prop-edit') return modal(propositionEditor(state.propSelected));
+  if (action === 'prop-history') {
+    const row=state.propSelected;
+    const result=await json('/gateway/proposition/api/questions/'+encodeURIComponent(row.question_id??row.id)+'/history');
+    $('#prop-history').innerHTML=`<h3>历史版本</h3>${result.items.map(x=>`<details><summary>v${e(x.version)} · ${e(x.created_at??'初始导入')} · ${e(x.actor??'')}</summary><pre>${e(JSON.stringify(x.body,null,2))}</pre></details>`).join('')}`;
+    return;
+  }
+  if (['prop-delete','prop-restore'].includes(action)) {
+    const row=state.propSelected, deleting=action==='prop-delete';
+    if (deleting&&!confirm('确认删除该题目？会保留历史，可在“已删除题目”中恢复。')) return;
+    await json('/gateway/proposition/api/questions/'+encodeURIComponent(row.question_id??row.id)+(deleting?'':'/restore'),{method:deleting?'DELETE':'POST',body:JSON.stringify({expected_version:row.version})});
+    $('#detail').close();
+    toast(deleting?'题目已删除，可在已删除列表恢复':'题目已恢复');
+    return render();
+  }
+  if (action === 'prop-import') return modal(`<h2>批量导入题目</h2><p class="muted">粘贴题目数组或含 items 的 JSON 对象；每题需要 question_id、level、text、tokens，status 应为 draft 或 ready。先预检，再确认导入，每批最多 2000 题。</p><form data-form="prop-import" class="stack"><label>JSON 内容<textarea name="payload" rows="12" required spellcheck="false"></textarea></label><button class="primary">预检并导入</button></form>`);
+  if (action === 'prop-export') {
+    const response=await fetch('/gateway/proposition/api/export/questions?level='+($('#prop-level').value),{credentials:'same-origin'});
+    if(!response.ok) throw new Error('题库导出失败（'+response.status+'），请确认权限及服务状态');
+    return download(await response.blob(),'question-bank-level-'+$('#prop-level').value+'.zip');
   }
   if (action === 'pipeline') {
     const step = el.dataset.step,
@@ -586,7 +700,8 @@ async function action(action, el) {
         })
       } : {})
     });
-    $('#pipeline-result').innerHTML = `<div class="notice">${e(r.message??(r.verdict==='pass'?'检查通过':'检查未通过，请查看具体缺口'))}</div><details open><summary>运行报告与缺口</summary><pre>${e(JSON.stringify(r,null,2))}</pre></details>`;
+    await render();
+    if ($('#pipeline-result')) $('#pipeline-result').innerHTML = `<div class="notice">${e(pipelineMessage(step,r))}</div><details open><summary>运行报告与缺口</summary><pre>${e(JSON.stringify(r,null,2))}</pre></details>`;
     return
   }
   if (action === 'draw') {
@@ -600,7 +715,8 @@ async function action(action, el) {
     if (mediaBusy()) throw new Error('请先停止并保存当前录音');
     state.questionPending=true;
     try {
-      const q = await json('/gateway/student/api/questions/next?level=' + $('#student-level').value);
+      state.studentLevel=$('#student-level').value;
+      const q = await json('/gateway/student/api/questions/next?level=' + state.studentLevel);
       if (!q.practice_session_id) throw new Error('上游未返回练习编号，暂不能录音');
       state.question = q; state.take = null;
       if (state.preview) URL.revokeObjectURL(state.preview);
@@ -636,8 +752,15 @@ async function action(action, el) {
     $('#detail').addEventListener('close', () => URL.revokeObjectURL(url), {
       once: true
     });
-    download(take.blob, 'recording-' + take.id + (take.blob.type.includes('mp4') ? '.mp4' : '.webm'));
+    download(take.blob, 'recording-' + take.id + '.' + (take.audio_extension || audioExtension(take.blob)));
     return
+  }
+  if (action === 'server-audio') {
+    const row = state.serverRows?.find(x => x.recording_id === el.dataset.id);
+    if (!row) throw new Error('录音列表已更新，请刷新后重试');
+    const path = '/gateway/student/api/recordings/' + encodeURIComponent(row.recording_id) + '/audio';
+    modal(`<h2>我的录音 / My recording</h2><p>${e(row.question_text??row.question_id)}</p><p class="muted">${e(row.recording_id)} · 第 ${e(row.take_no)} 次</p><audio controls preload="metadata" src="${path}"></audio><p><a href="${path}?variant=original" download>下载原始录音 / Download original</a></p>`);
+    return;
   }
   if (action === 'resend') {
     const f = $('[data-form="student-login"]');
