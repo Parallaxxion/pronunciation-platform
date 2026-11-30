@@ -1,0 +1,22 @@
+{
+  "checked_at_unix": 1796025478.8880534,
+  "result": "passed",
+  "checks": {
+    "sync_pid_changed": true,
+    "sync_restart_count_incremented": true,
+    "other_service_pids_preserved": true,
+    "daemon_pid_preserved": true,
+    "port_18766_healthy": true,
+    "port_18767_healthy": true,
+    "port_18768_healthy": true,
+    "student_sync_healthy": true,
+    "coverage_healthy": true,
+    "cursor_preserved": true,
+    "coverage_unchanged": true
+  },
+  "controlled_action": "SIGTERM to the verified isolated sync worker only",
+  "no_database_initialization": true,
+  "no_recording_modified_or_deleted": true,
+  "original_exit_cause": "unresolved",
+  "current_supervisor_detached": true
+}

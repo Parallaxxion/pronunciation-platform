@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "checked_at": "2026-11-30T08:00:11.230035+00:00",
+  "scope": "preview_c_post_recovery_positive_get_only",
+  "release": "20261130c",
+  "business_commit": "df9e9cb",
+  "reference_summary": "positive-recording-acceptance-c.json",
+  "recording_reference_sha256": "857ebc0d4ddce634dc9b8609e55f4dfa4420adac7ba35dcf2c2a8d7028125a7f",
+  "checks": {
+    "specific_uploaded_record_present": true,
+    "assigned_text_frozen": true,
+    "stable_question_and_version": true,
+    "token_hanzi_alignment": true,
+    "real_whisper_completed": true,
+    "wav_sha256_matches_management": true,
+    "standard_wav_format": true,
+    "non_silent_audio": true,
+    "range_206_and_bytes_match": true,
+    "original_sha256_matches_management": true,
+    "anonymous_audio_denied": true,
+    "coverage_written_back": true,
+    "current_proposition_text_matches_frozen": true,
+    "upstream_content_revision_matches": true
+  },
+  "continuity_checks": {
+    "existing_admin_token_matches_backup": true,
+    "existing_admin_token_matches_local_copy": true,
+    "entire_diagnosis_matches_pre_shutdown_backup": true,
+    "entire_frozen_question_matches_pre_shutdown_backup": true,
+    "record_version_and_deletion_unchanged": true,
+    "registered_user_summary_retained": true,
+    "both_themes_http_200": true,
+    "management_health_http_200": true
+  },
+  "check_count": 14,
+  "continuity_check_count": 8,
+  "audio": {
+    "duration_seconds": 9.12,
+    "sample_rate": 16000,
+    "channels": 1,
+    "sample_width_bytes": 2,
+    "peak_dbfs": -0.04,
+    "wav_sha256": "1d9efcb6f4906c93e676e612fd795dd330f7b36022e64b74f5a22b109558189f",
+    "original_sha256": "e7cd8a963071530d7017ec72169475278a178c8911d4f1d4fb86535c33079274",
+    "audio_copied_outside_lab": false
+  },
+  "diagnosis": {
+    "status": "completed",
+    "model_version": "whisper:small+weighted-dp-v2;text-proxy;f0-evidence",
+    "evidence_kind": "asr_text_proxy",
+    "has_recognized_text": true,
+    "recognized_character_count": 11,
+    "recognized_hanzi_matches_reference": true,
+    "error_counts": {
+      "substitution": 0,
+      "tone": 0,
+      "omission": 0,
+      "insertion": 0
+    },
+    "tone_evidence_count": 9,
+    "limitation_count": 3
+  },
+  "coverage": {
+    "management_recording_count": 1,
+    "management_unique_speaker_count": 1,
+    "proposition_recording_count": 1
+  },
+  "http_methods_used": [
+    "GET"
+  ],
+  "record_modified_or_deleted": false,
+  "record_reuploaded": false,
+  "audio_or_credentials_downloaded": false,
+  "accuracy_evaluated": false,
+  "result": "passed",
+  "limits": [
+    "This repeats the same saved user recording after service recovery; no new recording or diagnosis was created.",
+    "TONE_REPORT remains off; zero reported tone errors do not establish correct tones.",
+    "A saved positive flow and finite restart checks do not establish diagnostic accuracy or long-term uptime."
+  ]
+}
