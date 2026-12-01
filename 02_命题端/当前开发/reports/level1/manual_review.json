@@ -43,29 +43,29 @@
       "id": "L1-024",
       "severity": "P1",
       "field": "text",
-      "status": "open",
-      "resolution": "建议后续改为“起床”"
+      "status": "resolved",
+      "resolution": "2026-12-01 关闭：题库现文已是「早上七点我就起床。」，建议已落地"
     },
     {
       "id": "L1-067",
       "severity": "P1",
       "field": "text",
-      "status": "open",
-      "resolution": "建议后续改为“我每天七点起床”"
+      "status": "resolved",
+      "resolution": "2026-12-01 关闭：题库现文为「我天天七点起床，不晚。」，已含「起床」"
     },
     {
       "id": "L1-042",
       "severity": "P1",
-      "field": "text",
-      "status": "open",
-      "resolution": "建议后续补“是”"
+      "field": "text+pinyin",
+      "status": "resolved",
+      "resolution": "2026-12-01 已改为「这个本子是十块钱。」，覆盖率复跑保持 100%"
     },
     {
       "id": "L1-243",
       "severity": "P1",
-      "field": "text",
-      "status": "open",
-      "resolution": "建议后续补完整宾语"
+      "field": "text+pinyin",
+      "status": "resolved",
+      "resolution": "2026-12-01 已改为「上课了，请听老师说话。」，覆盖率复跑保持 100%"
     }
   ],
   "previous_reviewed_at": "2026-11-19",
@@ -78,9 +78,9 @@
     "docs/复核2026-11-29/题库定稿说明.md",
     "docs/复核2026-11-29/题库全量审查表.xlsx"
   ],
-  "bank_path": "banks/level1/final.json",
-  "bank_sha256": "9911076d9036ddaa41b5af8a5a84dc1430a767343bad930c2b7dad68306146be",
-  "stamped_at": "2026-11-29T23:46:53+08:00",
+  "bank_path": "banks\\level1\\final.json",
+  "bank_sha256": "5123e88761c1105e98dfe2c9f017c8a4d91321fcf1e96767c99fd09ec5c40108",
+  "stamped_at": "2026-12-01T16:27:42+08:00",
   "p0_open": 0,
   "p1_open": 4,
   "result": "pass",
@@ -89,5 +89,18 @@
     "覆盖率冲突保留原句 66 条（七级 54 条），见覆盖率冲突处理报告.md。",
     "约 600 句改写涉及多音字，已过门禁变调与音节校验，仍建议人工抽查。"
   ],
-  "review_note": "本结论依据 2026-11-29 发布记录生成；如逐条复核结论变化，请更新 issues 后重新运行 stamp_review.py。"
+  "review_note": "本结论依据 2026-11-29 发布记录生成；如逐条复核结论变化，请更新 issues 后重新运行 stamp_review.py。",
+  "closure_log": [
+    {
+      "date": "2026-12-01",
+      "closed": [
+        "L1-024",
+        "L1-067",
+        "L1-042",
+        "L1-243"
+      ],
+      "bank_sha256": "5123e88761c1105e98dfe2c9f017c8a4d91321fcf1e96767c99fd09ec5c40108",
+      "note": "P1 台账关闭：2 条早已落地（024/067），2 条按建议改句（042/243）"
+    }
+  ]
 }

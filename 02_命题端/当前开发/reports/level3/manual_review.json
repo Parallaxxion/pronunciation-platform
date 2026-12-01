@@ -122,9 +122,9 @@
     "docs/复核2026-11-29/题库定稿说明.md",
     "docs/复核2026-11-29/题库全量审查表.xlsx"
   ],
-  "bank_path": "banks/level3/final.json",
-  "bank_sha256": "ad1f908a6908dc057c6b5e56386b0dace2d9a42cb423f5683fd70b2e4e24e2cc",
-  "stamped_at": "2026-11-29T23:46:53+08:00",
+  "bank_path": "banks\\level3\\final.json",
+  "bank_sha256": "bd7c2403e3ef18e164bbcfca685d01332152a41ebc23df78576ada064a6222e2",
+  "stamped_at": "2026-12-01T16:27:43+08:00",
   "p0_open": 0,
   "p1_open": 0,
   "result": "pass",

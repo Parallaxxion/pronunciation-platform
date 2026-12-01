@@ -147,9 +147,9 @@
     "docs/复核2026-11-29/题库定稿说明.md",
     "docs/复核2026-11-29/题库全量审查表.xlsx"
   ],
-  "bank_path": "banks/level6/final.json",
-  "bank_sha256": "6afc34b5e96471229588909121f34ac244b6835bc0002f282ef22dc06b50a675",
-  "stamped_at": "2026-11-29T23:46:53+08:00",
+  "bank_path": "banks\\level6\\final.json",
+  "bank_sha256": "74a50fa5f48b9731311591522df88cb1f26eed9ed8f10033b9019afb1df9df39",
+  "stamped_at": "2026-12-01T16:27:45+08:00",
   "result": "pass",
   "known_limitations": [
     "P1/P2 未解决项保留在 issues 中，按现行策略不阻断发布。",
