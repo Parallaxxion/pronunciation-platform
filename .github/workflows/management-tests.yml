@@ -87,3 +87,4 @@ jobs:
       - run: python -X utf8 -m pip install -r requirements-dev.txt
       - run: python backend/test_management.py
       - run: python backend/test_integration_hardening.py
+      - run: python backend/test_statistics.py

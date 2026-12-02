@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-02",
+  "scope": "fresh_local_four_concurrent_users_actual_ASR_synthetic_WAV",
+  "checks": [
+    "fresh_recordings",
+    "fresh_users",
+    "fixture_free",
+    "four_users_upload_idempotency_completion_exclusion",
+    "cross_account_audio_denied_0",
+    "student_diagnosis_hidden_0",
+    "cross_account_audio_denied_1",
+    "student_diagnosis_hidden_1",
+    "cross_account_audio_denied_2",
+    "student_diagnosis_hidden_2",
+    "cross_account_audio_denied_3",
+    "student_diagnosis_hidden_3",
+    "four_actual_diagnoses_complete",
+    "frozen_question_version",
+    "actual_model_version",
+    "protected_audio_readable",
+    "frozen_question_version",
+    "actual_model_version",
+    "protected_audio_readable",
+    "frozen_question_version",
+    "actual_model_version",
+    "protected_audio_readable",
+    "frozen_question_version",
+    "actual_model_version",
+    "protected_audio_readable",
+    "coverage_equals_recordings",
+    "export_audio_metadata_annotations_checksums"
+  ],
+  "passed": 27,
+  "elapsed_s": 13.999,
+  "upload_seconds": [
+    0.181,
+    0.147,
+    0.051,
+    0.18
+  ],
+  "audio_duration_ms": 2599,
+  "audio_sha256": "83f293c3a10ca84616f37061e1fa7167cc522e590e78554755b9af1267942c0b",
+  "recordings": 4,
+  "model": "openai_whisper:small",
+  "excluded": [
+    "human_accuracy",
+    "microphone",
+    "public_https",
+    "long_soak"
+  ]
+}

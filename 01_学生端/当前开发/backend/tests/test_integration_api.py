@@ -215,8 +215,8 @@ def test_upstream_snapshot_and_published_guard(setup,monkeypatch):
         def __enter__(self):return self
         def __exit__(self,*args):pass
         def get(self,path,params,headers):
-            assert path=='http://127.0.0.1:18081/api/questions/recommend'
-            assert params=={'level':1,'n':1}
+            assert path=='http://127.0.0.1:18081/api/questions'
+            assert params=={'level':1,'status':'published'}
             return Response()
     monkeypatch.setattr(questions.httpx,'Client',Upstream)
     response=client.get('/api/questions/next?level=1')
@@ -227,7 +227,7 @@ def test_upstream_snapshot_and_published_guard(setup,monkeypatch):
         assert frozen['display_text']=='你好。'
         assert frozen['source']=='proposition' and frozen['source_content_revision']=='a'*64
     payload['items'][0]['status']='draft'
-    assert client.get('/api/questions/next?level=1').status_code==502
+    assert client.get('/api/questions/next?level=1').status_code==404
 
 
 def test_existing_server_snapshot_is_used_without_reconstructing_text(setup):

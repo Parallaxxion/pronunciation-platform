@@ -18,6 +18,7 @@ from ..services.audio import to_wav, wav_duration_ms
 from ..services.diagnosis import diagnose
 from ..services.integration import recording_change, file_digest
 from ..services.question_snapshot import recorded_question
+from ..services.question_completion import require_unread_question
 from .auth import get_current_user, check_origin
 
 router = APIRouter(prefix='/api/recordings', tags=['录音'])
@@ -57,11 +58,16 @@ def check_practice(db, practice_id, client_id, user_id):
     practice = db.get(PracticeSession, practice_id)
     if practice is None or practice.user_id != user_id:
         raise HTTPException(404, '练习记录不存在')
-    if db.get(PracticeSnapshot, practice_id) is None:
-        raise HTTPException(409, '旧练习缺少不可变题目快照，请重新获取题目后录音')
     existing = db.scalar(select(Recording).where(Recording.client_recording_id == client_id))
     if existing is not None and existing.practice_session_id != practice_id:
         raise HTTPException(409, '客户端录音编号已使用，请为新录音生成新编号')
+    # A retry of an accepted upload returns its original receipt, including old
+    # recordings whose per-practice snapshot was never stored. No new audio is made.
+    if existing is not None and existing.upload_status == 'uploaded':
+        return existing
+    if db.get(PracticeSnapshot, practice_id) is None:
+        raise HTTPException(409, '旧练习缺少不可变题目快照，请重新获取题目后录音')
+    require_unread_question(db, user_id, practice.question_id)
     return existing
 
 
@@ -75,7 +81,7 @@ async def upload_recording(request: Request, background: BackgroundTasks, audio:
     stamp, device = parse_time(recorded_at), parse_device(device_info)
     with SessionLocal() as db:
         existing = check_practice(db, practice_session_id, client_recording_id, user.id)
-        if existing is not None:
+        if existing is not None and existing.upload_status == 'uploaded':
             return receipt(existing, True)
     rid = str(uuid.uuid4())
     mime = audio.content_type or ''
@@ -104,24 +110,28 @@ async def upload_recording(request: Request, background: BackgroundTasks, audio:
         with SessionLocal() as db:
             db.execute(text('BEGIN IMMEDIATE'))
             existing = check_practice(db, practice_session_id, client_recording_id, user.id)
-            if existing is not None:
+            if existing is not None and existing.upload_status == 'uploaded':
                 return receipt(existing, True)
             last = db.scalar(select(func.max(Recording.take_no)).where(
                 Recording.practice_session_id == practice_session_id)) or 0
-            recording = Recording(id=rid, client_recording_id=client_recording_id,
-                practice_session_id=practice_session_id, take_no=last+1, recorded_at=stamp,
-                duration_ms=duration, mime_type=mime, device_info=device, original_path=str(original),
-                wav_path=str(wav), file_sha256=file_digest(original), upload_status='uploaded')
-            db.add(recording)
+            recording = existing
+            if recording is None:
+                recording = Recording(id=rid, client_recording_id=client_recording_id,
+                    practice_session_id=practice_session_id, take_no=last+1)
+                db.add(recording)
+            # Legacy pending/failed uploads can retry the same client identifier.
+            # Only a successful transaction replaces their incomplete metadata;
+            # any prior files remain intact. Accepted uploads never reach here.
+            for key, value in dict(recorded_at=stamp, duration_ms=duration, mime_type=mime,
+                device_info=device, original_path=str(original), wav_path=str(wav),
+                file_sha256=file_digest(original), upload_status='uploaded').items():
+                setattr(recording, key, value)
             db.flush()
-            db.add(Diagnosis(recording_id=rid, status='pending'))
-            db.add(DiagnosisPayload(recording_id=rid, result={'status':'pending'}))
-            db.flush()
-            recording_change(db, recording)
+            store_diagnosis(db, recording, {'status':'pending'})
             db.commit()
             committed = True
             answer = receipt(recording)
-        background.add_task(run_diagnosis, rid)
+        background.add_task(run_diagnosis, answer['recording_id'])
         return answer
     except IntegrityError:
         raise HTTPException(409, '录音提交冲突，请保持原录音编号重试') from None

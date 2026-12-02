@@ -1,0 +1,11 @@
+{
+  "name": "live-acceptance",
+  "http": 200,
+  "registered_users": 4,
+  "recordings": 4,
+  "diagnosis": {
+    "completed": 4
+  },
+  "coverage": 4,
+  "counts_preserved": true
+}

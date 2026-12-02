@@ -18,11 +18,14 @@ import {clearStudentCapture, questionItems, pipelineMessage, MutationKeys, respo
 import {questionPayload, editableStatuses, importPayload} from './proposition.mjs';
 import {startLevelMeter, recordedLevel} from './audio-level.mjs';
 import {applyFixedTheme} from './theme.mjs';
+import {rolePages, rolePage, assertActiveRole, completeUploadedTake} from './roles.mjs';
 const $ = s => document.querySelector(s),
   api = new ManagementClient();
 const state = {
   admin: null,
   student: null,
+  activeRole: null,
+  operationPending: 0,
   config: {},
   page: 'home',
   offset: 0,
@@ -41,8 +44,8 @@ const mutationKeys = new MutationKeys();
 const mediaBusy = () => state.questionPending || state.recordingPending || state.finalizing || state.recorder?.state === 'recording';
 const han = /\p{Unified_Ideograph}/u;
 const names = {
-  home: '项目工作台',
-  student: '跟读采集',
+  home: '登录工作台',
+  student: '选题与录音',
   queue: '我的上传',
   proposition: '命题工作区',
   overview: '采集概览',
@@ -81,6 +84,8 @@ function failure(err) {
   if($('#detail').open && $('#dialog-error')){ $('#dialog-error').textContent=text;$('#dialog-error').hidden=false;}else toast(text);
 }
 async function json(path, options = {}) {
+  if (path.startsWith('/gateway/student/')) assertActiveRole(state.activeRole, 'student');
+  if (path.startsWith('/gateway/proposition/') || path === '/api/me' || path === '/api/portal/student-statistics') assertActiveRole(state.activeRole, 'admin');
   const headers = options.body instanceof FormData ? {} : {
     'Content-Type': 'application/json'
   };
@@ -111,7 +116,11 @@ async function json(path, options = {}) {
   }
   return d;
 }
-const adminJson = async (path, options = {}) => (await api.request('/api/v1/admin/' + path, options)).json();
+const adminJson = async (path, options = {}) => {
+  assertActiveRole(state.activeRole, 'admin');
+  if (!state.admin) throw new Error('请先登录管理端');
+  return (await api.request('/api/v1/admin/' + path, options)).json();
+};
 
 function modal(html) {
   $('#detailContent').innerHTML = `<div class="row space"><span class="muted">声采工作台</span>${button('关闭','close')}</div><div id="dialog-error" class="error" role="alert" hidden></div>${html}`;
@@ -135,37 +144,49 @@ function navigate() {
     toast('请先结束并保存当前录音');
     return;
   }
-  state.page = names[page] ? page : 'home';
+  state.page = rolePage(state.activeRole, page);
+  if (page !== state.page) window.history.replaceState(null, '', location.pathname + location.search + '#' + state.page);
   if (state.page === 'results') state.resultId = new URLSearchParams(location.hash.split('?')[1] || '').get('recording_id') || state.lastReceipt?.recording_id || '';
   state.offset = 0;
   state.filter = {};
   return render();
 }
+function renderChrome() {
+  const authenticated = state.activeRole === 'student' ? Boolean(state.student) : state.activeRole === 'admin' && Boolean(state.admin);
+  document.body.dataset.role = state.activeRole || 'entry';
+  document.body.dataset.authenticated = String(Boolean(authenticated));
+  $('#title').textContent = !state.activeRole ? '选择登录身份' : authenticated ? names[state.page] : state.activeRole === 'student' ? '学生登录' : '管理端登录';
+  $('#nav').innerHTML = rolePages(state.activeRole, authenticated).map(id => `<a href="#${id}" ${id===state.page?'aria-current="page"':''} class="${id===state.page?'active':''}">${names[id]}</a>`).join('');
+  $('.section-label').textContent = state.activeRole === 'student' ? '学生空间' : state.activeRole === 'admin' ? '管理空间' : '欢迎使用';
+  const identity = state.activeRole === 'admin' && state.admin ? `${e(state.admin.actor)} · ${state.admin.role==='admin'?'管理员':'只读'} ${button('退出登录','logout-admin')}` : state.activeRole === 'student' && state.student ? `学生空间 ${button('退出登录','logout-student')}` : '';
+  $('#identity').innerHTML = identity + (state.activeRole ? button('切换身份','switch-role') : '');
+}
 async function render() {
-  const epoch = ++state.epoch,
-    page = state.page;
-  $('#title').textContent = names[page];
-  $('#nav').innerHTML = Object.entries(names).map(([id, name]) => `<a href="#${id}" ${id===page?'aria-current="page"':''} class="${id===page?'active':''}">${name}</a>`).join('');
-  $('#identity').innerHTML = state.admin ? `${e(state.admin.actor)} · ${state.admin.role==='admin'?'管理员':'只读'} ${button('退出管理','logout-admin')}` : button('管理登录', 'login');
+  const epoch = ++state.epoch;
+  state.page = rolePage(state.activeRole, state.page);
+  const page = state.page, role = state.activeRole;
+  renderChrome();
   $('#notice').innerHTML = state.config.mode === 'isolated_demo' ? `<div class="notice">${state.config.fixtures_enabled === false ? '独立演示环境 · 仅展示实际上传记录及处理结果，结果须人工核查，请勿用于正式采集。' : '独立验收环境 · 构造示例已标注；实际上传记录与诊断结果仍须人工核查，请勿用于正式采集。'}</div>` : '';
   $('#content').innerHTML = '<div class="empty">正在读取…</div>';
   try {
     let html;
-    if (page === 'home') html = home();
-    else if (['student', 'queue'].includes(page)) {
-      await studentIdentity();
-      html = state.student ? (page === 'student' ? await student() : await queuePage()) : studentLogin();
+    if (!role) html = roleLanding();
+    else if (role === 'student') {
+      if (!state.forceStudentLogin) await studentIdentity();
+      if (epoch !== state.epoch || role !== state.activeRole) return;
+      html = state.student && !state.forceStudentLogin ? (page === 'queue' ? await queuePage() : await student()) : studentLogin();
     } else if (!state.admin) html = login();
     else if (page === 'proposition') html = await proposition();
     else if (page === 'overview') html = await overview();
     else if (page === 'results') html = await resultPage();
     else if (page === 'history') html = await history();
     else html = await entities(page);
-    if (epoch === state.epoch) {
+    if (epoch === state.epoch && role === state.activeRole) {
+      renderChrome();
       $('#content').innerHTML = html;
-      if (page === 'results' && state.admin && state.resultPending) {
+      if (page === 'results' && state.activeRole === 'admin' && state.admin && state.resultPending) {
         const refreshResult = () => {
-          if (state.page !== 'results' || !state.admin || epoch !== state.epoch) return;
+          if (state.page !== 'results' || state.activeRole !== 'admin' || !state.admin || epoch !== state.epoch) return;
           if (document.activeElement?.closest('[data-form="result-search"]') || [...document.querySelectorAll('#content audio')].some(audio => !audio.paused)) state.resultTimer = setTimeout(refreshResult,2500);
           else render();
         };
@@ -173,17 +194,56 @@ async function render() {
       }
     }
   } catch (err) {
-    if (epoch === state.epoch) $('#content').innerHTML = panel(`<div class="error">${e(err.message)}</div><p>${button('重试','refresh')}</p>`)
+    if (epoch === state.epoch && role === state.activeRole) {
+      if (err.status === 401) {
+        if (role === 'admin') state.admin = null;
+        else { clearStudentCapture(state); state.student = null; }
+        renderChrome();
+        $('#content').innerHTML = role === 'admin' ? login() : studentLogin();
+        toast('登录已过期，请重新登录');
+      } else $('#content').innerHTML = panel(`<div class="error">${e(err.message)}</div><p>${button('重试','refresh')}</p>`);
+    }
   }
 }
 
-function home() {
-  return `<div class="hero"><span class="badge">第一阶段 · 音频数据采集</span><h2>让每一段声音<br>成为可追溯的学习样本。</h2><p>命题、采集、核查在同一个工作台完成。选择你的工作空间，继续今天的任务。</p></div><div class="cards"><a href="#student" class="card"><span class="number">学生空间 / STUDENT</span><h2>开始跟读采集</h2><p>选择等级，查看逐字拼音。录音、试听与重录，上传你的每一次练习。</p><span class="primary">进入采集</span></a><a href="#proposition" class="card"><span class="number">命题空间 / AUTHORING</span><h2>建设分级题库</h2><p>查看题目，运行校验和覆盖统计。根据缺口完善题库，通过检查后发布。</p><span class="primary">进入命题</span></a><a href="#overview" class="card"><span class="number">管理空间 / MANAGEMENT</span><h2>核查采集成果</h2><p>回听录音，核对诊断偏误，掌握覆盖进度。导出规范、完整的数据。</p><span class="primary">进入管理</span></a></div><div class="panel pad" style="margin-top:24px"><h3>本期工作流程</h3><p class="muted">题库校验与发布 → 按等级跟读 → 录音上传 → 后台诊断 → 管理核查 → 统计与导出</p><p class="muted">学生端仅完成采集，不显示诊断或评分。每次录音保留独立记录。</p></div>`
+function roleLanding() {
+  return `<div class="role-welcome"><span class="badge">中文发音数据采集</span><h2>欢迎来到声采</h2><p class="muted">请选择你的身份，登录后继续。</p><div class="role-cards"><button class="card role-card" data-action="choose-student"><span class="number">STUDENT</span><h3>学生端</h3><p>选择题目、朗读录音，查看自己的上传记录。</p><span class="primary">学生登录</span></button><button class="card role-card" data-action="choose-admin"><span class="number">MANAGEMENT</span><h3>管理端</h3><p>管理题库、核查录音，查看采集统计与导出数据。</p><span class="primary">管理登录</span></button></div></div>`;
 }
 
 function login() {
-  return panel(`<h2>管理与命题工作区登录</h2><p class="auth-hint">使用部署维护者分配的访问令牌。登录后按授权范围查看或管理数据。</p><form data-form="admin-login" class="stack"><label>访问令牌<input name="token" type="password" autocomplete="off" minlength="32" required></label><button class="primary">登录工作区</button></form>`, 'login')
+  return panel(`<h2>管理端登录</h2><p class="auth-hint">使用部署维护者分配的访问令牌。登录后按授权范围查看或管理数据。</p><form data-form="admin-login" class="stack"><label>访问令牌<input name="token" type="password" autocomplete="off" minlength="32" required></label><button class="primary">登录管理端</button></form>`, 'login');
 }
+
+async function selectRole(role) {
+  if (mediaBusy() || state.uploading || state.operationPending) throw new Error('请先完成当前操作；录音草稿会保留在本机。');
+  clearTimeout(state.resultTimer);
+  state.resultPending = false;
+  state.epoch++;
+  $('#detail').close();
+  $('#detailContent').innerHTML = '';
+  clearStudentCapture(state);
+  state.student = null;
+  state.admin = null;
+  state.rows = []; state.propRows = []; state.selected = null; state.propSelected = null;
+  state.resultId = ''; state.offset = 0; state.filter = {};
+  state.activeRole = role;
+  state.forceStudentLogin = false;
+  state.page = rolePage(role, 'home');
+  window.history.replaceState(null, '', location.pathname + location.search + '#' + state.page);
+  renderChrome();
+  $('#content').innerHTML = '<div class="empty">正在读取登录状态…</div>';
+  const roleEpoch = state.epoch;
+  if (role === 'admin') {
+    try {
+      const identity = await json('/api/me');
+      if (state.epoch !== roleEpoch || state.activeRole !== role) return;
+      state.admin = identity;
+    } catch (err) { if (state.epoch === roleEpoch && err.status !== 401) toast(err.message); }
+  }
+  if (state.epoch !== roleEpoch || state.activeRole !== role) return;
+  return render();
+}
+
 async function overview() {
   const s = await adminJson('statistics' + (state.filter.level ? '?level=' + state.filter.level : ''));
   let registrationInfo;
@@ -196,7 +256,7 @@ async function overview() {
     registrationInfo=error.message+'；未以零替代无法读取的统计。';
   }
   const v = statisticsView(s);
-  return `<div class="toolbar"><label>等级<select id="overview-level">${levels(state.filter.level)}</select></label>${button('刷新统计','overview-filter')}${button('导出完整数据包','export','primary')}</div><div id="metrics">${v.metrics}</div><p class="muted">${e(registrationInfo)}</p><div class="grid">${panel(`<h2>等级采集分布</h2>${s.by_level.map(l=>`<div class="row space"><p>${l.level} 级</p><b>${l.recording_count} 条录音 · ${l.unique_speaker_count} 人</b></div><progress max="${Math.max(1,...s.by_level.map(x=>x.recording_count))}" value="${l.recording_count}"></progress>`).join('')}`)}${panel(`<h2>数据与统计口径</h2><p>活动题目 ${s.active_question_count} 道，已有录音覆盖 ${s.covered_active_question_count} 道。</p><p>${s.target_unknown_question_count} 道题目的目标尚未确认。</p><p class="muted">每次重录独立计数，重复请求不重复计数，已删除录音不计入有效数量。</p><p class="receipt">快照 ${e(s.snapshot_version)}</p><h3>诊断状态</h3>${Object.entries(s.by_diagnosis).map(([k,v])=>`<p>${e(sn[k]??(k==='unavailable'?'暂无结果':k))}：${v}</p>`).join('')||'<p>暂无录音</p>'}`)}</div><h2 style="margin-top:28px">题目覆盖与缺口</h2><div class="scroll-table">${v.coverage}</div>`
+  return `<div class="toolbar"><label>等级<select id="overview-level">${levels(state.filter.level)}</select></label>${button('刷新统计','overview-filter')}${button('导出完整数据包','export','primary')}</div><div id="metrics">${v.metrics}</div><p class="muted">${e(registrationInfo)}</p><div class="grid">${panel(`<h2>等级采集分布</h2>${s.by_level.map(l=>`<div class="row space"><p>${l.level} 级</p><b>${l.recording_count} 条录音 · ${l.unique_speaker_count} 人</b></div><progress max="${Math.max(1,...s.by_level.map(x=>x.recording_count))}" value="${l.recording_count}"></progress>`).join('')}`)}${panel(`<h2>数据与统计口径</h2><p>活动题目 ${s.active_question_count} 道，已有录音覆盖 ${s.covered_active_question_count} 道。</p><p>${s.target_unknown_question_count} 道题目的目标尚未确认。</p><p class="muted">有效录音按编号计数，重复请求不重复计数，已删除录音不计入有效数量。新采集同账号已完成题目不再出现，历史录音保留。</p><p class="receipt">快照 ${e(s.snapshot_version)}</p><h3>诊断状态</h3>${Object.entries(s.by_diagnosis).map(([k,v])=>`<p>${e(sn[k]??(k==='unavailable'?'暂无结果':k))}：${v}</p>`).join('')||'<p>暂无录音</p>'}`)}</div><h2 style="margin-top:28px">题目覆盖与缺口</h2><div class="scroll-table">${v.coverage}</div>`
 }
 
 async function resultPage() {
@@ -305,7 +365,7 @@ async function studentCatalog() {
     if (!Array.isArray(r.items) || !Number.isInteger(r.total)) throw new Error('题库列表返回格式不正确，请重试');
     state.catalogRows = r.items;
     state.catalogTotal = r.total;
-    return `<section class="panel question-catalog"><div class="pad"><h2>1. 从已发布题库选题</h2><p class="muted">先选题，再按题面朗读。系统会固定本次题目和拼音版本。</p></div>${form}<div class="catalog-list">${r.items.map(q=>`<div class="catalog-item ${state.question?.id===q.id?'chosen':''}"><div><small>${e(q.id)} · 第 ${e(q.level)} 级 · 题面 ${e(q.question_version)}</small><p>${e(q.text)}</p><span class="muted">${e(q.tokens?.map(t=>displayPinyin(t.display_py??t.py)).join(' ')??'')}</span></div><button type="button" data-action="choose-question" data-id="${e(q.id)}" class="${state.question?.id===q.id?'primary':''}">${state.question?.id===q.id?'已选中':'选这道题'}</button></div>`).join('')||'<p class="empty">没有符合条件的已发布题目，请换一个等级或关键词。</p>'}</div><div class="pagination"><button data-action="catalog-prev" ${offset===0?'disabled':''}>上一页</button><span>${r.total?offset+1:0}–${Math.min(offset+8,r.total)} / ${r.total}</span><button data-action="catalog-next" ${offset+8>=r.total?'disabled':''}>下一页</button></div></section>`;
+    return `<section class="panel question-catalog"><div class="pad"><h2>1. 从已发布题库选题</h2><p class="muted">先选题，再按题面朗读。已成功上传的题目不会重复出现。</p></div>${form}<div class="catalog-list">${r.items.map(q=>`<div class="catalog-item ${state.question?.id===q.id?'chosen':''}"><div><small>${e(q.id)} · 第 ${e(q.level)} 级 · 题面 ${e(q.question_version)}</small><p>${e(q.text)}</p><span class="muted">${e(q.tokens?.map(t=>displayPinyin(t.display_py??t.py)).join(' ')??'')}</span></div><button type="button" data-action="choose-question" data-id="${e(q.id)}" class="${state.question?.id===q.id?'primary':''}">${state.question?.id===q.id?'已选中':'选这道题'}</button></div>`).join('')||'<p class="empty">当前没有待录题目，已成功上传的题目不再显示。可以换一个等级或关键词。</p>'}</div><div class="pagination"><button data-action="catalog-prev" ${offset===0?'disabled':''}>上一页</button><span>${r.total?offset+1:0}–${Math.min(offset+8,r.total)} / ${r.total}</span><button data-action="catalog-next" ${offset+8>=r.total?'disabled':''}>下一页</button></div></section>`;
   } catch (err) {
     state.catalogRows = [];
     return panel(`<h2>1. 从已发布题库选题</h2>${form}<p class="error">${e(err.message)}</p>`);
@@ -314,13 +374,13 @@ async function studentCatalog() {
 
 function uploadReceipt(receipt) {
   if (!receipt) return '';
-  return `<p class="success">上传成功，录音已保存。</p><p class="receipt">录音编号：${e(receipt.recording_id)}</p>${state.admin?`<a class="primary" href="#results?recording_id=${encodeURIComponent(receipt.recording_id)}">进入管理端查看本次结果</a><p class="muted">当前同时登录了管理身份，诊断将在管理工作区显示。</p>`:'<p class="muted">诊断由管理人员核查，学生端不显示分数或偏误。</p>'}`;
+  return `<p class="success">上传成功，这道题已完成。</p><p class="receipt">录音编号：${e(receipt.recording_id)}</p><p class="muted">可以继续选择下一道题，或在“我的上传”中试听已保存的录音。</p>`;
 }
 
 async function student() {
   const q = state.question;
   const catalog = await studentCatalog();
-  return `<div class="toolbar row space"><span>Student · ${e(state.student.anonymous_id)}</span>${button('退出学生账号','logout-student')}</div>${catalog}<div class="student-grid" style="margin-top:24px">${panel(`<h2>2. 朗读与试听</h2><p class="muted">${q?`已选 ${e(q.id??q.question_id)} · 题面 ${e(q.question_version??'已固定')}。读完后先试听，再上传。`:'请先从上方题库选一道题。'}</p><div class="reading">${q?reading(q):'<span class="muted">选题后会在这里显示题面与逐字拼音</span>'}</div><div class="center"><button class="record-button" data-action="record" ${!q?'disabled':''}>开始录音 / Record</button><p id="record-state" role="status" class="muted">准备就绪 / Ready</p><div id="level-meter" hidden><label>麦克风输入电平（非发音评分）<progress id="level-progress" value="0" max="100"></progress></label></div></div><audio id="playback" controls ${state.preview?'':'hidden'} src="${state.preview??''}"></audio><p class="muted">请先试听确认，再上传。没有麦克风时，可以选择自己的已授权录音。</p><label>选择录音文件 / Audio file<input id="audio-file" type="file" accept="audio/*" ${!q?'disabled':''}></label>`)}${panel(`<h2>3. 上传录音</h2><p>确认后上传，系统自动进行后台诊断。</p><p class="muted">断网后保留待上传录音；重新联网且登录同一账号时自动重试。请勿清除浏览器数据。</p><p>${button('上传本次录音 / Upload','save-take','primary')}</p><a href="#queue">查看我的上传记录 / My uploads</a><div id="take-status" role="status">${uploadReceipt(state.lastReceipt)}</div><p class="muted">本期学生只完成采集；结果在管理端查看。</p>`)}</div>`;
+  return `<div class="toolbar row space"><span>Student · ${e(state.student.anonymous_id)}</span></div>${catalog}<div class="student-grid" style="margin-top:24px">${panel(`<h2>2. 朗读与试听</h2><p class="muted">${q?`已选 ${e(q.id??q.question_id)} · 题面 ${e(q.question_version??'已固定')}。读完后先试听，再上传。`:'请先从上方题库选一道题。'}</p><div class="reading">${q?reading(q):'<span class="muted">选题后会在这里显示题面与逐字拼音</span>'}</div><div class="center"><button class="record-button" data-action="record" ${!q?'disabled':''}>开始录音 / Record</button><p id="record-state" role="status" class="muted">准备就绪 / Ready</p><div id="level-meter" hidden><label>麦克风输入电平（非发音评分）<progress id="level-progress" value="0" max="100"></progress></label></div></div><audio id="playback" controls ${state.preview?'':'hidden'} src="${state.preview??''}"></audio><p class="muted">请先试听确认，再上传。没有麦克风时，可以选择自己的已授权录音。</p><label>选择录音文件 / Audio file<input id="audio-file" type="file" accept="audio/*" ${!q?'disabled':''}></label>`)}${panel(`<h2>3. 上传录音</h2><p>试听确认后上传。成功后，这道题将从待录题库中移除。</p><p class="muted">断网后保留待上传录音；重新联网且登录同一账号时自动重试。请勿清除浏览器数据。</p><p>${button('上传本次录音 / Upload','save-take','primary')}</p><a href="#queue">查看我的上传记录 / My uploads</a><div id="take-status" role="status">${uploadReceipt(state.lastReceipt)}</div><p class="muted">上传成功的录音可在“我的上传”中查看与回放。</p>`)}</div>`;
 }
 
 function reading(q) {
@@ -335,7 +395,7 @@ async function queuePage() {
     const result = await json('/gateway/student/api/recordings?limit=20&offset=' + state.offset);
     if (!Array.isArray(result.items) || !Number.isInteger(result.total)) throw new Error('学生历史接口返回结构不符合约定');
     state.serverRows = result.items;
-    remote = panel(`<h2>已保存到服务器 / Saved recordings</h2><p class="muted">仅显示当前账号的录音，可在不同设备登录后查看。学生端不显示诊断或评分。</p><div class="scroll-table"><table><thead><tr><th>题目 / 版本</th><th>录音时间 / 次数</th><th>录音编号</th><th>操作</th></tr></thead><tbody>${result.items.map(r=>`<tr><td>${e(r.question_text??r.question_id)}<small>${e(r.question_id)} · ${e(r.question_version??'未提供版本')}</small></td><td>${e(new Date(r.recorded_at).toLocaleString())}<small>第 ${e(r.take_no)} 次 · ${e(Math.round((r.duration_ms??0)/100)/10)} 秒</small></td><td>${e(r.recording_id)}</td><td><button data-action="server-audio" data-id="${e(r.recording_id)}">回放 / 下载</button>${state.admin?` <a href="#results?recording_id=${encodeURIComponent(r.recording_id)}">管理端诊断结果</a>`:''}</td></tr>`).join('')||'<tr><td colspan="4" class="empty">还没有上传成功的录音</td></tr>'}</tbody></table></div><div class="pagination"><button data-action="prev" ${state.offset===0?'disabled':''}>上一页</button><span>${result.total?state.offset+1:0}–${Math.min(state.offset+20,result.total)} / ${result.total}</span><button data-action="next" ${state.offset+20>=result.total?'disabled':''}>下一页</button></div>`);
+    remote = panel(`<h2>已保存到服务器 / Saved recordings</h2><p class="muted">仅显示当前账号的录音，可在不同设备登录后查看。</p><div class="scroll-table"><table><thead><tr><th>题目 / 版本</th><th>录音时间 / 次数</th><th>录音编号</th><th>操作</th></tr></thead><tbody>${result.items.map(r=>`<tr><td>${e(r.question_text??r.question_id)}<small>${e(r.question_id)} · ${e(r.question_version??'未提供版本')}</small></td><td>${e(new Date(r.recorded_at).toLocaleString())}<small>第 ${e(r.take_no)} 次 · ${e(Math.round((r.duration_ms??0)/100)/10)} 秒</small></td><td>${e(r.recording_id)}</td><td><button data-action="server-audio" data-id="${e(r.recording_id)}">回放 / 下载</button></td></tr>`).join('')||'<tr><td colspan="4" class="empty">还没有上传成功的录音</td></tr>'}</tbody></table></div><div class="pagination"><button data-action="prev" ${state.offset===0?'disabled':''}>上一页</button><span>${result.total?state.offset+1:0}–${Math.min(state.offset+20,result.total)} / ${result.total}</span><button data-action="next" ${state.offset+20>=result.total?'disabled':''}>下一页</button></div>`);
   } catch (err) {
     if (err.status === 401) throw err;
     state.serverRows = [];
@@ -388,6 +448,8 @@ async function record() {
     return
   }
   if (mediaBusy()) throw new Error('正在准备或保存录音，请稍候');
+  assertActiveRole(state.activeRole, 'student');
+  if (state.uploading) throw new Error('录音正在上传，请稍候');
   if (!state.question || !state.student) throw new Error('请先登录并获取题目');
   if (!window.isSecureContext || !navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) throw new Error('当前浏览器不支持录音，请使用 HTTPS 或 localhost，并允许麦克风');
   const context = {
@@ -467,7 +529,7 @@ async function record() {
   }
 }
 async function flush() {
-  if (state.uploading || !state.student || !navigator.onLine) return;
+  if (state.activeRole !== 'student' || state.uploading || mediaBusy() || !state.student || !navigator.onLine) return;
   const owner = state.student.anonymous_id;
   state.uploading = true;
   let changed=false;
@@ -495,17 +557,20 @@ async function flush() {
         take.error = err.message;
       }
       await queueStore('put', take);
-      if (state.take?.id === take.id && state.student?.anonymous_id === owner) {
-        state.take = take;
-        state.lastReceipt = take.status === 'uploaded' ? take.receipt : null;
-        if (state.page === 'student' && $('#take-status')) $('#take-status').innerHTML = take.status === 'uploaded' ? uploadReceipt(take.receipt) : `<p class="error">${e(take.error || '暂未上传成功，录音仍保存在本机。')}</p>`;
+      if (state.student?.anonymous_id === owner) {
+        if (take.status === 'uploaded') completeUploadedTake(state, take);
+        else if (state.take?.id === take.id) {
+          state.take = take;
+          state.lastReceipt = null;
+          if (state.page === 'student' && $('#take-status')) $('#take-status').innerHTML = `<p class="error">${e(take.error || '暂未上传成功，录音仍保存在本机。')}</p>`;
+        }
       }
       changed=true;
     }
   } finally {
     state.uploading = false
   }
-  if (changed && state.page === 'queue') await render();
+  if (changed && state.activeRole === 'student' && ['student','queue'].includes(state.page)) await render();
 }
 async function verification(result) {
   let html = `<p>${e(result.message??'请求已提交，请检查邮箱')}</p>`;
@@ -533,6 +598,9 @@ async function submit(form) {
   if($('#dialog-error'))$('#dialog-error').hidden=true;
   const data = Object.fromEntries(new FormData(form)),
     name = form.dataset.form;
+  const studentForms = ['catalog-search','student-login','register'];
+  assertActiveRole(state.activeRole, studentForms.includes(name) ? 'student' : 'admin');
+  if (!studentForms.includes(name) && name !== 'admin-login' && !state.admin) throw new Error('请先登录管理端');
   if (name === 'result-search') {
     location.hash = 'results?recording_id=' + encodeURIComponent(data.recording_id.trim());
     if (state.resultId === data.recording_id.trim()) return render();
@@ -567,6 +635,7 @@ async function submit(form) {
   }
   if (name === 'admin-login') {
     state.admin = await api.login(data.token);
+    state.page = rolePage('admin', state.page);
     form.reset();
     await render()
   }
@@ -576,6 +645,8 @@ async function submit(form) {
       body: JSON.stringify(data)
     });
     form.reset();
+    state.forceStudentLogin = false;
+    state.verificationHtml = '';
     await studentIdentity();
     state.page = 'student';
     location.hash = 'student';
@@ -661,6 +732,15 @@ async function submit(form) {
   }
 }
 async function action(action, el) {
+  if (action === 'choose-student') return selectRole('student');
+  if (action === 'choose-admin') return selectRole('admin');
+  if (action === 'switch-role') return selectRole(null);
+  const studentActions = ['logout-student','catalog-prev','catalog-next','question','choose-question','record','save-take','retry','queue-take','local-audio','server-audio','resend','verify'];
+  if (!['close','refresh'].includes(action)) {
+    const required = studentActions.includes(action) ? 'student' : 'admin';
+    assertActiveRole(state.activeRole, required);
+    if (required === 'admin' && !state.admin && action !== 'login') throw new Error('请先登录管理端');
+  }
   if (action === 'close') {
     $('#detail').close();
     return
@@ -816,7 +896,7 @@ async function action(action, el) {
     return render();
   }
   if (action === 'question' || action === 'choose-question') {
-    if (mediaBusy()) throw new Error('请先停止并保存当前录音');
+    if (mediaBusy() || state.uploading) throw new Error('请先完成当前录音或上传');
     state.questionPending=true;
     try {
       state.studentLevel=$('#student-level').value;
@@ -841,15 +921,16 @@ async function action(action, el) {
     if (!state.take) throw new Error('请先录音或选择音频文件');
     const saved = (await queueStore('getAll')).find(x => x.id === state.take.id);
     if (saved?.status === 'uploaded') {
+      completeUploadedTake(state, saved);
       state.lastReceipt = saved.receipt;
       if ($('#take-status')) $('#take-status').innerHTML = uploadReceipt(saved.receipt);
       toast('这条录音已经上传');
-      return
+      return render();
     }
     state.take.status = 'queued';
     await queueStore('put', state.take);
     await flush();
-    if($('#take-status') && !state.lastReceipt && state.take.status !== 'failed') $('#take-status').textContent = '录音已加入上传队列，请稍候或在“我的上传”查看服务器回执。';
+    if($('#take-status') && !state.lastReceipt && state.take?.status !== 'failed') $('#take-status').textContent = '录音已加入上传队列，请稍候或在“我的上传”查看服务器回执。';
     return
   }
   if (action === 'retry') return flush();
@@ -898,11 +979,13 @@ document.addEventListener('submit', async ev => {
   const submitter = ev.submitter;
   if (submitter?.disabled) return;
   if (submitter) submitter.disabled = true;
+  state.operationPending++;
   try {
     await submit(form)
   } catch (err) {
     failure(err)
   } finally {
+    state.operationPending--;
     if (submitter) submitter.disabled = false
   }
 });
@@ -910,17 +993,21 @@ document.addEventListener('click', async ev => {
   const el = ev.target.closest('[data-action]');
   if (!el || el.disabled) return;
   el.disabled = true;
+  const tracked = !['choose-student','choose-admin','switch-role','close','refresh'].includes(el.dataset.action);
+  if (tracked) state.operationPending++;
   try {
     await action(el.dataset.action, el)
   } catch (err) {
     failure(err);
     if (el.dataset.action === 'pipeline' && $('#pipeline-result')) $('#pipeline-result').innerHTML = `<div class="error">${e(err.message)}</div>`
   } finally {
+    if (tracked) state.operationPending--;
     el.disabled = false
   }
 });
 document.addEventListener('change', async ev => {
   if (ev.target.id === 'audio-file' && ev.target.files[0]) {
+    if (state.activeRole !== 'student' || !state.student || state.uploading) { failure(new Error('请先登录学生端，并等待上传完成')); return; }
     if (mediaBusy()) { failure(new Error('请先停止并保存当前录音')); return; }
     const context = {question:structuredClone(state.question),owner:state.student?.anonymous_id};
     state.finalizing = true;
@@ -942,12 +1029,12 @@ applyFixedTheme();
 async function boot() {
   try {
     state.config = await json('/api/portal/config');
-    $('#connection').textContent = '管理服务已连接';
-    try {
-      state.admin = await json('/api/me')
-    } catch {}
+    $('#connection').textContent = '服务已连接';
     const emailToken = new URLSearchParams(location.hash.slice(1)).get('verify');
     if (emailToken) {
+      state.activeRole = 'student';
+      state.forceStudentLogin = true;
+      state.student = null;
       state.verifyToken = emailToken;
       window.history.replaceState(null, '', location.pathname + location.search + '#student');
       $('#content').innerHTML = panel('<h2>正在验证邮箱…</h2>');
