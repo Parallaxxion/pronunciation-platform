@@ -645,7 +645,16 @@ def import_questions(body: ImportBody,
 def question_statistics(level: int | None = Query(None, ge=1, le=MAX_LEVEL)):
     conn = db.connect()
     try:
-        items = fetch_items(conn, level)
+        # Counts do not need text, pinyin conversion or immutable content hashes.
+        # Read one snapshot so simultaneous coverage writes cannot mix versions.
+        conn.execute("BEGIN")
+        sql = ("SELECT id AS question_id, level, status, rec_count, target_recordings "
+               "FROM questions WHERE deleted=0")
+        args = []
+        if level is not None:
+            sql += " AND level=?"
+            args.append(canonical_level(level))
+        items = conn.execute(sql, args).fetchall()
         state = conn.execute("SELECT * FROM coverage_state WHERE id=1").fetchone()
         coverage_rows = conn.execute(
             "SELECT * FROM question_coverage ORDER BY question_id").fetchall()

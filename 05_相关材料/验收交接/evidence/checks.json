@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-02",
+  "base_commit": "1f66238c036897ca4847ee98c54b4d6d38141c8b",
+  "scope": "same release changes included in this commit; see source-sha256.json",
+  "suites": [
+    {
+      "name": "student pytest",
+      "passed": 89
+    },
+    {
+      "name": "management and contracts pytest before adding load guards",
+      "passed": 195,
+      "additional_subtests": 19
+    },
+    {
+      "name": "node UI and component tests",
+      "passed": 32
+    },
+    {
+      "name": "proposition HTTP management",
+      "passed": 54
+    },
+    {
+      "name": "proposition integration hardening",
+      "passed": 8
+    },
+    {
+      "name": "load test guards",
+      "passed": 8
+    },
+    {
+      "name": "proposition statistics regression",
+      "passed": 6
+    }
+  ],
+  "suite_check_total": 392,
+  "additional_subtests": 19,
+  "real_chain_checks": 27,
+  "handoff_recovery_checks": 6,
+  "browser": {
+    "platform": "macOS Edge",
+    "checked": [
+      "blue login-first roles",
+      "student login",
+      "published question selection",
+      "synthetic WAV file upload",
+      "completed question excluded",
+      "own upload history",
+      "student route guard",
+      "admin login and navigation",
+      "student role hides admin menus even with admin cookie"
+    ],
+    "not_checked": [
+      "new microphone recording",
+      "Windows real browser",
+      "mobile browser"
+    ]
+  },
+  "server_today": {
+    "ssh": "connection_refused",
+    "updated_deployment": false
+  }
+}

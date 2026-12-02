@@ -1,0 +1,251 @@
+{
+  "started_at": "2026-12-02T07:36:47.584939+00:00",
+  "machine": {
+    "os": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.6",
+    "cpu_logical": 10,
+    "cpu_physical": 10,
+    "memory_gib": 24.0
+  },
+  "scope": "independent_process_actual_whisper_small_cpu_synthetic_speech",
+  "sample": {
+    "source": "macOS_say_Tingting",
+    "duration_seconds": 2.599,
+    "sample_rate": 16000,
+    "channels": 1,
+    "sample_width": 2,
+    "sha256": "83f293c3a10ca84616f37061e1fa7167cc522e590e78554755b9af1267942c0b"
+  },
+  "configuration": {
+    "tiers": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "cpu_threads": 4,
+    "tone_evidence": true,
+    "tone_report": "off",
+    "stage_timeout_s": 120,
+    "queue_slo_p95_s": 30,
+    "available_memory_guard_gib": 2,
+    "rss_guard_gib": 5
+  },
+  "stages": [
+    {
+      "concurrency": 1,
+      "model_load_s": 1.7705,
+      "warmup_s": 2.9223,
+      "warmup_status": "done",
+      "scope": "actual_diagnose_no_hypothesis_synthetic_speech_not_accuracy",
+      "batch_s": 2.2735,
+      "completed": 1,
+      "failed": 0,
+      "throughput_jobs_per_s": 0.4398,
+      "end_to_end": {
+        "n": 1,
+        "p50_ms": 2272.97,
+        "p95_ms": 2272.97,
+        "max_ms": 2272.97
+      },
+      "queue_wait": {
+        "n": 1,
+        "p50_ms": 0.0,
+        "p95_ms": 0.0,
+        "max_ms": 0.0
+      },
+      "model_inference": {
+        "n": 1,
+        "p50_ms": 2271.36,
+        "p95_ms": 2271.36,
+        "max_ms": 2271.36
+      },
+      "max_active_shared_model": 1,
+      "process_exit": 0,
+      "resources": {
+        "samples": 29,
+        "process_rss_peak_gib": 2.163,
+        "process_cpu_peak_percent": 314.7,
+        "process_cpu_mean_percent": 167.6,
+        "available_memory_min_gib": 7.148,
+        "limit_reason": null
+      },
+      "wall_with_load_warmup_s": 7.629,
+      "stop_reason": null
+    },
+    {
+      "concurrency": 2,
+      "model_load_s": 1.2296,
+      "warmup_s": 2.6255,
+      "warmup_status": "done",
+      "scope": "actual_diagnose_no_hypothesis_synthetic_speech_not_accuracy",
+      "batch_s": 4.3123,
+      "completed": 2,
+      "failed": 0,
+      "throughput_jobs_per_s": 0.4638,
+      "end_to_end": {
+        "n": 2,
+        "p50_ms": 2201.4,
+        "p95_ms": 4311.57,
+        "max_ms": 4311.57
+      },
+      "queue_wait": {
+        "n": 2,
+        "p50_ms": 0.0,
+        "p95_ms": 2201.15,
+        "max_ms": 2201.15
+      },
+      "model_inference": {
+        "n": 2,
+        "p50_ms": 2108.74,
+        "p95_ms": 2199.4,
+        "max_ms": 2199.4
+      },
+      "max_active_shared_model": 1,
+      "process_exit": 0,
+      "resources": {
+        "samples": 34,
+        "process_rss_peak_gib": 2.158,
+        "process_cpu_peak_percent": 310.0,
+        "process_cpu_mean_percent": 187.3,
+        "available_memory_min_gib": 7.113,
+        "limit_reason": null
+      },
+      "wall_with_load_warmup_s": 8.873,
+      "stop_reason": null
+    },
+    {
+      "concurrency": 4,
+      "model_load_s": 1.2654,
+      "warmup_s": 2.7182,
+      "warmup_status": "done",
+      "scope": "actual_diagnose_no_hypothesis_synthetic_speech_not_accuracy",
+      "batch_s": 8.3247,
+      "completed": 4,
+      "failed": 0,
+      "throughput_jobs_per_s": 0.4805,
+      "end_to_end": {
+        "n": 4,
+        "p50_ms": 4227.28,
+        "p95_ms": 8323.56,
+        "max_ms": 8323.56
+      },
+      "queue_wait": {
+        "n": 4,
+        "p50_ms": 2161.26,
+        "p95_ms": 6287.09,
+        "max_ms": 6287.09
+      },
+      "model_inference": {
+        "n": 4,
+        "p50_ms": 2058.62,
+        "p95_ms": 2159.78,
+        "max_ms": 2159.78
+      },
+      "max_active_shared_model": 1,
+      "process_exit": 0,
+      "resources": {
+        "samples": 49,
+        "process_rss_peak_gib": 2.235,
+        "process_cpu_peak_percent": 325.3,
+        "process_cpu_mean_percent": 201.4,
+        "available_memory_min_gib": 7.106,
+        "limit_reason": null
+      },
+      "wall_with_load_warmup_s": 12.946,
+      "stop_reason": null
+    },
+    {
+      "concurrency": 8,
+      "model_load_s": 1.2762,
+      "warmup_s": 2.7086,
+      "warmup_status": "done",
+      "scope": "actual_diagnose_no_hypothesis_synthetic_speech_not_accuracy",
+      "batch_s": 17.2272,
+      "completed": 8,
+      "failed": 0,
+      "throughput_jobs_per_s": 0.4644,
+      "end_to_end": {
+        "n": 8,
+        "p50_ms": 8476.96,
+        "p95_ms": 17225.05,
+        "max_ms": 17225.05
+      },
+      "queue_wait": {
+        "n": 8,
+        "p50_ms": 6254.49,
+        "p95_ms": 14989.16,
+        "max_ms": 14989.16
+      },
+      "model_inference": {
+        "n": 8,
+        "p50_ms": 2150.29,
+        "p95_ms": 2268.91,
+        "max_ms": 2268.91
+      },
+      "max_active_shared_model": 1,
+      "process_exit": 0,
+      "resources": {
+        "samples": 83,
+        "process_rss_peak_gib": 2.122,
+        "process_cpu_peak_percent": 320.1,
+        "process_cpu_mean_percent": 202.9,
+        "available_memory_min_gib": 7.061,
+        "limit_reason": null
+      },
+      "wall_with_load_warmup_s": 21.829,
+      "stop_reason": null
+    },
+    {
+      "concurrency": 16,
+      "model_load_s": 1.4218,
+      "warmup_s": 2.7499,
+      "warmup_status": "done",
+      "scope": "actual_diagnose_no_hypothesis_synthetic_speech_not_accuracy",
+      "batch_s": 33.8439,
+      "completed": 16,
+      "failed": 0,
+      "throughput_jobs_per_s": 0.4728,
+      "end_to_end": {
+        "n": 16,
+        "p50_ms": 16852.17,
+        "p95_ms": 33779.87,
+        "max_ms": 33779.87
+      },
+      "queue_wait": {
+        "n": 16,
+        "p50_ms": 14784.86,
+        "p95_ms": 31712.24,
+        "max_ms": 31712.24
+      },
+      "model_inference": {
+        "n": 16,
+        "p50_ms": 2088.06,
+        "p95_ms": 2249.3,
+        "max_ms": 2249.3
+      },
+      "max_active_shared_model": 1,
+      "process_exit": 0,
+      "resources": {
+        "samples": 146,
+        "process_rss_peak_gib": 2.201,
+        "process_cpu_peak_percent": 313.9,
+        "process_cpu_mean_percent": 209.9,
+        "available_memory_min_gib": 6.987,
+        "limit_reason": null
+      },
+      "wall_with_load_warmup_s": 38.582,
+      "stop_reason": null
+    }
+  ],
+  "excluded": [
+    "human speech accuracy",
+    "HTTP service saturation",
+    "long recordings",
+    "GPU",
+    "long soak"
+  ],
+  "stop_reason": "error_or_30_second_completion_slo_breach",
+  "completed_at": "2026-12-02T07:38:17.468362+00:00"
+}

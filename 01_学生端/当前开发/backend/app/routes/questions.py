@@ -2,6 +2,7 @@
 import hashlib
 import json
 import os
+import secrets
 import uuid
 from urllib.parse import quote, urlsplit
 
@@ -12,6 +13,7 @@ from sqlalchemy import select, func, and_, text as sql_text
 from ..database import SessionLocal
 from ..models import Question, PracticeSession, PracticeSnapshot, Recording, User
 from ..services.integration import emit
+from ..services.question_completion import completed_question_ids, require_unread_question
 from .auth import get_current_user, check_origin
 
 router = APIRouter(prefix='/api/questions', tags=['题目管理'])
@@ -71,19 +73,28 @@ def upstream_request(base, path, params):
         raise HTTPException(502, '命题服务暂不可用或题目格式不符合约定') from None
 
 
-def upstream_question(level):
-    base = upstream_configuration()
+def upstream_published_questions(level, required=False):
+    base = upstream_configuration(required=required)
     if base is None:
         return None
     try:
-        items = upstream_request(base, '/api/questions/recommend', {'level': level, 'n': 1})['items']
-        value = items[0]
-        if not isinstance(value, dict) or value.get('status') != 'published' or value.get('deleted'):
-            raise ValueError('unpublished')
-        snapshot = snapshot_of(value)
-        if snapshot['level'] != (7 if level in (8, 9) else level):
-            raise ValueError('wrong level')
-        return snapshot
+        canonical_level = 7 if level in (8, 9) else level
+        payload = upstream_request(base, '/api/questions', {'level': canonical_level, 'status': 'published'})
+        items = payload['items']
+        if not isinstance(items, list) or len(items) > 10000:
+            raise ValueError('invalid question page')
+        snapshots, seen = [], set()
+        for value in items:
+            if not isinstance(value, dict):
+                raise ValueError('invalid question')
+            if value.get('status') != 'published' or value.get('deleted'):
+                continue
+            snapshot = snapshot_of(value)
+            if snapshot['level'] != canonical_level or snapshot['question_id'] in seen:
+                raise ValueError('invalid level or duplicate identity')
+            seen.add(snapshot['question_id'])
+            snapshots.append(snapshot)
+        return snapshots
     except (httpx.HTTPError, ValueError, KeyError, IndexError, TypeError):
         raise HTTPException(502, '命题服务暂不可用或题目格式不符合约定') from None
 
@@ -97,6 +108,8 @@ def public_question(snapshot):
 
 
 def create_practice(db, snapshot, user):
+    # Caller holds BEGIN IMMEDIATE, serialized with the successful upload commit.
+    require_unread_question(db, user.id, snapshot['question_id'])
     question = db.get(Question, snapshot['question_id'])
     values = {'level': snapshot['level'], 'text': snapshot['display_text'], 'tokens': snapshot['tokens'],
               'grammar': snapshot['grammar'], 'pinyin': ' '.join(t['py'] for t in snapshot['tokens'])}
@@ -122,40 +135,25 @@ def list_published_questions(level: int = Query(..., ge=1, le=9),
                              limit: int = Query(20, ge=1, le=100),
                              offset: int = Query(0, ge=0, le=100000),
                              user: User = Depends(get_current_user)):
-    base = upstream_configuration(required=True)
     canonical_level = 7 if level in (8, 9) else level
-    payload = upstream_request(base, '/api/questions', {'level': canonical_level, 'status': 'published'})
-    try:
-        items = payload['items']
-        if not isinstance(items, list) or len(items) > 10000:
-            raise ValueError('invalid question page')
-        selected = []
-        seen = set()
-        keyword = q.strip().casefold()
-        for value in items:
-            if not isinstance(value, dict):
-                raise ValueError('invalid question')
-            # Independently enforce publication/deletion even if an upstream
-            # adapter fails to apply the requested filter.
-            if value.get('status') != 'published' or value.get('deleted'):
-                continue
-            snapshot = snapshot_of(value)
-            if snapshot['level'] != canonical_level or snapshot['question_id'] in seen:
-                raise ValueError('invalid level or duplicate identity')
-            seen.add(snapshot['question_id'])
-            item = public_question(snapshot)
-            if keyword and keyword not in (item['id'] + ' ' + item['text'] + ' ' + item['pinyin']).casefold():
-                continue
-            selected.append(item)
-        # Upstream currently exposes one complete level; paginate locally with a
-        # stable key. Browsing never creates sessions or emits integration events.
-        selected.sort(key=lambda item: item['id'])
-        total = len(selected)
-        return {'items': selected[offset:offset + limit], 'total': total, 'limit': limit,
-                'offset': offset, 'level': canonical_level, 'requested_level': level,
-                'has_more': offset + limit < total}
-    except (ValueError, KeyError, TypeError):
-        raise HTTPException(502, '命题服务暂不可用或题目格式不符合约定') from None
+    snapshots = upstream_published_questions(level, required=True)
+    with SessionLocal() as db:
+        completed = completed_question_ids(db, user.id)
+    selected, keyword = [], q.strip().casefold()
+    for snapshot in snapshots:
+        if snapshot['question_id'] in completed:
+            continue
+        item = public_question(snapshot)
+        if keyword and keyword not in (item['id'] + ' ' + item['text'] + ' ' + item['pinyin']).casefold():
+            continue
+        selected.append(item)
+    # Filter before counting/pagination so completed rows never leave empty gaps.
+    # Browsing never creates sessions or emits integration events.
+    selected.sort(key=lambda item: item['id'])
+    total = len(selected)
+    return {'items': selected[offset:offset + limit], 'total': total, 'limit': limit,
+            'offset': offset, 'level': canonical_level, 'requested_level': level,
+            'has_more': offset + limit < total}
 
 
 class SelectQuestion(BaseModel):
@@ -196,17 +194,24 @@ def select_question(body: SelectQuestion, request: Request, user: User = Depends
 
 @router.get('/next')
 def get_next_question(level: int = Query(..., ge=1, le=9), user: User = Depends(get_current_user)):
-    snapshot = upstream_question(level)
+    snapshots = upstream_published_questions(level)
     with SessionLocal() as db:
         db.execute(sql_text('BEGIN IMMEDIATE'))
-        if snapshot is None:
+        completed = completed_question_ids(db, user.id)
+        if snapshots is None:
             question = db.scalars(select(Question).outerjoin(PracticeSession,
                 PracticeSession.question_id == Question.id).outerjoin(Recording, and_(
                 Recording.practice_session_id == PracticeSession.id, Recording.upload_status == 'uploaded'))
-                .where(Question.level == level, func.json_array_length(Question.tokens) > 0)
+                .where(Question.level == (7 if level in (8, 9) else level),
+                       Question.id.not_in(completed), func.json_array_length(Question.tokens) > 0)
                 .group_by(Question.id).order_by(func.count(Recording.id), func.random()).limit(1)).first()
             if question is None:
-                raise HTTPException(404, '当前等级暂无可用题目')
+                raise HTTPException(404, '当前等级暂无未读题目，已完成的题目不会重复出现')
             snapshot = snapshot_of({'id': question.id, 'level': question.level, 'text': question.text,
                          'tokens': question.tokens, 'grammar': question.grammar, 'source': 'student'})
+        else:
+            remaining = [item for item in snapshots if item['question_id'] not in completed]
+            if not remaining:
+                raise HTTPException(404, '当前等级暂无未读题目，已完成的题目不会重复出现')
+            snapshot = secrets.choice(remaining)
         return create_practice(db, snapshot, user)

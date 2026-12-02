@@ -1,0 +1,5 @@
+-r requirements-demo.txt
+openai-whisper==20250625
+torch==2.14.0
+numpy==2.4.6
+praat-parselmouth==0.4.7

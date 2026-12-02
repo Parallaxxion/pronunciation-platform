@@ -164,15 +164,15 @@ test('固定入口优先于旧风格参数，并保留页面和邮箱验证片�
   assert.equal(blue.theme,'senior');
   assert.equal(blue.relativeURL,'/blue/?source=mail#verify=a%2Fb');
   const teal=fixedThemeLocation('https://demo.test/teal?theme=senior#recordings','/blue/');
-  assert.equal(teal.theme,'ours');
-  assert.equal(teal.relativeURL,'/teal/#recordings');
+  assert.equal(teal.theme,'senior');
+  assert.equal(teal.relativeURL,'/blue/#recordings');
   assert.equal(fixedThemeLocation('https://demo.test/?theme=senior#student').relativeURL,'/blue/#student');
-  assert.equal(fixedThemeLocation('https://demo.test/#home','/blue/').relativeURL,'/teal/#home');
+  assert.equal(fixedThemeLocation('https://demo.test/#home','/blue/').relativeURL,'/blue/#home');
 });
 test('同标签邮箱回调保留入口，明确旧参数可覆盖回调提示',()=>{
   assert.equal(fixedThemeLocation('https://demo.test/static/auth.html#verify=token','/blue/').relativeURL,'/blue/#verify=token');
-  assert.equal(fixedThemeLocation('https://demo.test/static/auth.html?theme=ours#verify=token','/blue/').relativeURL,'/teal/#verify=token');
-  assert.equal(fixedThemeLocation('https://demo.test/static/auth.html#verify=token',null).relativeURL,'/teal/#verify=token');
+  assert.equal(fixedThemeLocation('https://demo.test/static/auth.html?theme=ours#verify=token','/blue/').relativeURL,'/blue/#verify=token');
+  assert.equal(fixedThemeLocation('https://demo.test/static/auth.html#verify=token',null).relativeURL,'/blue/#verify=token');
 });
 test('固定界面不依赖可用存储或风格下拉，导航只规范当前URL',()=>{
   const updates=[];
@@ -186,4 +186,52 @@ test('固定界面不依赖可用存储或风格下拉，导航只规范当前UR
   assert.equal(browser.document.body.dataset.theme,'senior');
   assert.match(browser.document.title,/学院蓝/);
   assert.deepEqual(updates,['/blue/#recordings']);
+});
+
+
+import {rolePages, rolePage, assertActiveRole, completeUploadedTake} from './roles.mjs';
+test('登录前没有业务菜单，学生与管理菜单互不混用',()=>{
+ assert.deepEqual(rolePages(null,true),[]);
+ assert.deepEqual(rolePages('student',false),[]);
+ assert.deepEqual(rolePages('admin',false),[]);
+ assert.deepEqual(rolePages('student',true),['student','queue']);
+ for (const page of ['proposition','recordings','results','overview','history']) assert.ok(rolePages('admin',true).includes(page));
+ assert.ok(!rolePages('admin',true).includes('student'));
+});
+test('深链接服从当前角色，不因已有另一种cookie改变身份',()=>{
+ const bothCookies={activeRole:'student',student:{anonymous_id:'S1'},admin:{role:'admin'}};
+ assert.equal(rolePage(bothCookies.activeRole,'results'),'student');
+ assert.equal(rolePage(bothCookies.activeRole,'proposition'),'student');
+ assert.equal(rolePage(null,'recordings'),'home');
+ assert.equal(rolePage('admin','student'),'overview');
+ assert.equal(rolePage('student','queue'),'queue');
+ assert.throws(()=>assertActiveRole(bothCookies.activeRole,'admin'),error=>error.status===403);
+ assert.doesNotThrow(()=>assertActiveRole('admin','admin'));
+});
+test('成功回执保存后清除已完成题与试听，待录列表移除本题且保留回执',()=>{
+ const receipt={recording_id:'R1',status:'uploaded'};
+ const take={id:'T1',owner:'S1',question:'Q1',status:'uploaded',receipt};
+ const state={student:{anonymous_id:'S1'},question:{id:'Q1'},take,preview:'blob:finished',catalogRows:[{id:'Q1'},{id:'Q2'}],catalogOffset:8};
+ const revoked=[];
+ assert.equal(completeUploadedTake(state,take,url=>revoked.push(url)),true);
+ assert.equal(state.question,null);assert.equal(state.take,null);assert.equal(state.preview,null);
+ assert.deepEqual(revoked,['blob:finished']);assert.deepEqual(state.catalogRows,[{id:'Q2'}]);
+ assert.equal(state.catalogOffset,0);assert.equal(state.lastReceipt,receipt);
+});
+test('失败、未确认和其他账号上传不会清题或丢弃待传录音',()=>{
+ for(const override of [{status:'failed'},{receipt:null},{receipt:{status:'failed',recording_id:'R1'}},{owner:'S2'}]) {
+  const take={id:'T1',owner:'S1',question:'Q1',status:'uploaded',receipt:{recording_id:'R1',status:'uploaded'},...override};
+  const state={student:{anonymous_id:'S1'},question:{id:'Q1'},take,preview:'blob:keep',catalogRows:[{id:'Q1'}]};
+  const before=structuredClone(state);
+  assert.equal(completeUploadedTake(state,take,()=>assert.fail('must not revoke')),false);
+  assert.deepEqual(state,before);
+ }
+});
+test('补传旧题成功保留当前不同题的录音草稿与试听',()=>{
+ const currentTake={id:'T2',blob:{local:true}};
+ const state={student:{anonymous_id:'S1'},question:{id:'Q2'},take:currentTake,preview:'blob:new',catalogRows:[{id:'Q1'},{id:'Q2'}]};
+ const uploaded={id:'T1',owner:'S1',question:'Q1',status:'uploaded',receipt:{recording_id:'R1',status:'uploaded'}};
+ assert.equal(completeUploadedTake(state,uploaded,()=>assert.fail('must keep new preview')),true);
+ assert.equal(state.question.id,'Q2');assert.equal(state.take,currentTake);assert.equal(state.preview,'blob:new');
+ assert.deepEqual(state.catalogRows,[{id:'Q2'}]);
 });
