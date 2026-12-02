@@ -3,15 +3,16 @@ import hashlib
 import json
 import os
 import uuid
-from urllib.parse import urlsplit
+from urllib.parse import quote, urlsplit
 
 import httpx
-from fastapi import APIRouter, HTTPException, Query, Depends
+from fastapi import APIRouter, HTTPException, Query, Depends, Request
+from pydantic import BaseModel, Field, field_validator
 from sqlalchemy import select, func, and_, text as sql_text
 from ..database import SessionLocal
 from ..models import Question, PracticeSession, PracticeSnapshot, Recording, User
 from ..services.integration import emit
-from .auth import get_current_user
+from .auth import get_current_user, check_origin
 
 router = APIRouter(prefix='/api/questions', tags=['题目管理'])
 
@@ -42,10 +43,10 @@ def snapshot_of(value):
     return snapshot
 
 
-def upstream_question(level):
+def upstream_configuration(required=False):
     base = os.getenv('PROPOSITION_BASE_URL', '').rstrip('/')
     if not base:
-        if os.getenv('APP_ENV') == 'production':
+        if required or os.getenv('APP_ENV') == 'production':
             raise HTTPException(503, '正式命题服务尚未配置')
         return None
     parsed = urlsplit(base)
@@ -53,17 +54,31 @@ def upstream_question(level):
             or parsed.scheme not in ('http', 'https')
             or (parsed.scheme == 'http' and parsed.hostname not in ('127.0.0.1', 'localhost', '::1'))):
         raise HTTPException(503, '命题服务地址配置无效')
+    return base
+
+
+def upstream_request(base, path, params):
     token = os.getenv('PROPOSITION_READER_TOKEN') or os.getenv('PROPOSITION_SERVICE_TOKEN', '')
     try:
         with httpx.Client(timeout=10, trust_env=False, follow_redirects=False) as client:
-            response = client.get(base + '/api/questions/recommend', params={'level': level, 'n': 1},
+            response = client.get(base + path, params=params,
                                   headers={'Authorization': 'Bearer ' + token} if token else {})
         if response.status_code == 404:
-            raise HTTPException(404, '当前等级暂无可抽取的已发布题目')
+            raise HTTPException(404, '题目不存在或当前暂无已发布题目')
         response.raise_for_status()
-        items = response.json()['items']
+        return response.json()
+    except (httpx.HTTPError, ValueError, KeyError, IndexError, TypeError):
+        raise HTTPException(502, '命题服务暂不可用或题目格式不符合约定') from None
+
+
+def upstream_question(level):
+    base = upstream_configuration()
+    if base is None:
+        return None
+    try:
+        items = upstream_request(base, '/api/questions/recommend', {'level': level, 'n': 1})['items']
         value = items[0]
-        if value.get('status') != 'published':
+        if not isinstance(value, dict) or value.get('status') != 'published' or value.get('deleted'):
             raise ValueError('unpublished')
         snapshot = snapshot_of(value)
         if snapshot['level'] != (7 if level in (8, 9) else level):
@@ -71,6 +86,112 @@ def upstream_question(level):
         return snapshot
     except (httpx.HTTPError, ValueError, KeyError, IndexError, TypeError):
         raise HTTPException(502, '命题服务暂不可用或题目格式不符合约定') from None
+
+
+def public_question(snapshot):
+    """Student-facing allowlist: no review metadata, credentials or diagnosis."""
+    return {'id': snapshot['question_id'], 'level': snapshot['level'],
+            'text': snapshot['display_text'], 'tokens': snapshot['tokens'],
+            'pinyin': ' '.join(t['py'] for t in snapshot['tokens']),
+            'question_version': snapshot['question_version']}
+
+
+def create_practice(db, snapshot, user):
+    question = db.get(Question, snapshot['question_id'])
+    values = {'level': snapshot['level'], 'text': snapshot['display_text'], 'tokens': snapshot['tokens'],
+              'grammar': snapshot['grammar'], 'pinyin': ' '.join(t['py'] for t in snapshot['tokens'])}
+    if question is None:
+        question = Question(id=snapshot['question_id'], **values)
+        db.add(question)
+    else:
+        for key, value in values.items():
+            setattr(question, key, value)
+    db.flush()
+    practice = PracticeSession(id=str(uuid.uuid4()), user_id=user.id, question_id=question.id)
+    db.add(practice)
+    db.flush()
+    db.add(PracticeSnapshot(practice_id=practice.id, question=snapshot))
+    emit(db, 'questions', question.id, snapshot)
+    db.commit()
+    return {**public_question(snapshot), 'practice_session_id': practice.id}
+
+
+@router.get('/published')
+def list_published_questions(level: int = Query(..., ge=1, le=9),
+                             q: str = Query('', max_length=100),
+                             limit: int = Query(20, ge=1, le=100),
+                             offset: int = Query(0, ge=0, le=100000),
+                             user: User = Depends(get_current_user)):
+    base = upstream_configuration(required=True)
+    canonical_level = 7 if level in (8, 9) else level
+    payload = upstream_request(base, '/api/questions', {'level': canonical_level, 'status': 'published'})
+    try:
+        items = payload['items']
+        if not isinstance(items, list) or len(items) > 10000:
+            raise ValueError('invalid question page')
+        selected = []
+        seen = set()
+        keyword = q.strip().casefold()
+        for value in items:
+            if not isinstance(value, dict):
+                raise ValueError('invalid question')
+            # Independently enforce publication/deletion even if an upstream
+            # adapter fails to apply the requested filter.
+            if value.get('status') != 'published' or value.get('deleted'):
+                continue
+            snapshot = snapshot_of(value)
+            if snapshot['level'] != canonical_level or snapshot['question_id'] in seen:
+                raise ValueError('invalid level or duplicate identity')
+            seen.add(snapshot['question_id'])
+            item = public_question(snapshot)
+            if keyword and keyword not in (item['id'] + ' ' + item['text'] + ' ' + item['pinyin']).casefold():
+                continue
+            selected.append(item)
+        # Upstream currently exposes one complete level; paginate locally with a
+        # stable key. Browsing never creates sessions or emits integration events.
+        selected.sort(key=lambda item: item['id'])
+        total = len(selected)
+        return {'items': selected[offset:offset + limit], 'total': total, 'limit': limit,
+                'offset': offset, 'level': canonical_level, 'requested_level': level,
+                'has_more': offset + limit < total}
+    except (ValueError, KeyError, TypeError):
+        raise HTTPException(502, '命题服务暂不可用或题目格式不符合约定') from None
+
+
+class SelectQuestion(BaseModel):
+    question_id: str = Field(min_length=1, max_length=128)
+    question_version: str | None = Field(default=None, min_length=1, max_length=256)
+
+    @field_validator('question_id')
+    @classmethod
+    def safe_question_id(cls, value):
+        if value in {'.', '..'} or any(ord(c) < 32 or c in '/\\?#' for c in value):
+            raise ValueError('题号包含不支持的字符')
+        return value
+
+
+@router.post('/select')
+def select_question(body: SelectQuestion, request: Request, user: User = Depends(get_current_user)):
+    check_origin(request)
+    base = upstream_configuration(required=True)
+    # Read the current row, not /snapshot?version: the latter may return a
+    # historic or soft-deleted published snapshot. Students cannot select those.
+    value = upstream_request(base, '/api/questions/' + quote(body.question_id, safe=''), {})
+    try:
+        if not isinstance(value, dict):
+            raise ValueError('invalid question')
+        if value.get('status') != 'published' or value.get('deleted'):
+            raise HTTPException(404, '该题目当前未发布或已下架，请刷新题库')
+        snapshot = snapshot_of(value)
+        if snapshot['question_id'] != body.question_id or not 1 <= snapshot['level'] <= 7:
+            raise ValueError('incorrect identity')
+        if body.question_version is not None and body.question_version != snapshot['question_version']:
+            raise HTTPException(409, '题目版本已更新，请刷新题库后重新选择')
+    except (ValueError, KeyError, TypeError):
+        raise HTTPException(502, '命题服务暂不可用或题目格式不符合约定') from None
+    with SessionLocal() as db:
+        db.execute(sql_text('BEGIN IMMEDIATE'))
+        return create_practice(db, snapshot, user)
 
 
 @router.get('/next')
@@ -88,23 +209,4 @@ def get_next_question(level: int = Query(..., ge=1, le=9), user: User = Depends(
                 raise HTTPException(404, '当前等级暂无可用题目')
             snapshot = snapshot_of({'id': question.id, 'level': question.level, 'text': question.text,
                          'tokens': question.tokens, 'grammar': question.grammar, 'source': 'student'})
-        else:
-            question = db.get(Question, snapshot['question_id'])
-            values = {'level': snapshot['level'], 'text': snapshot['display_text'], 'tokens': snapshot['tokens'],
-                      'grammar': snapshot['grammar'], 'pinyin': ' '.join(t['py'] for t in snapshot['tokens'])}
-            if question is None:
-                question = Question(id=snapshot['question_id'], **values)
-                db.add(question)
-            else:
-                for key, value in values.items():
-                    setattr(question, key, value)
-            db.flush()
-        practice = PracticeSession(id=str(uuid.uuid4()), user_id=user.id, question_id=question.id)
-        db.add(practice)
-        db.flush()
-        db.add(PracticeSnapshot(practice_id=practice.id, question=snapshot))
-        emit(db, 'questions', question.id, snapshot)
-        db.commit()
-        return {'id': question.id, 'level': snapshot['level'], 'text': snapshot['display_text'],
-                'tokens': snapshot['tokens'], 'pinyin': question.pinyin,
-                'practice_session_id': practice.id, 'question_version': snapshot['question_version']}
+        return create_practice(db, snapshot, user)

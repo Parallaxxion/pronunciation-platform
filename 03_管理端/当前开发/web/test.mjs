@@ -157,3 +157,33 @@ test('采集电平对静音和有声数据给出测量，非发音诊断或评�
  assert.ok(Math.abs(measured.peakDb+6.0206)<.001);
  assert.equal(signalMetrics([]).rmsDb,-Infinity);
 });
+
+import {fixedThemeLocation, applyFixedTheme} from './theme.mjs';
+test('固定入口优先于旧风格参数，并保留页面和邮箱验证片段',()=>{
+  const blue=fixedThemeLocation('https://demo.test/blue/?theme=ours&source=mail#verify=a%2Fb');
+  assert.equal(blue.theme,'senior');
+  assert.equal(blue.relativeURL,'/blue/?source=mail#verify=a%2Fb');
+  const teal=fixedThemeLocation('https://demo.test/teal?theme=senior#recordings','/blue/');
+  assert.equal(teal.theme,'ours');
+  assert.equal(teal.relativeURL,'/teal/#recordings');
+  assert.equal(fixedThemeLocation('https://demo.test/?theme=senior#student').relativeURL,'/blue/#student');
+  assert.equal(fixedThemeLocation('https://demo.test/#home','/blue/').relativeURL,'/teal/#home');
+});
+test('同标签邮箱回调保留入口，明确旧参数可覆盖回调提示',()=>{
+  assert.equal(fixedThemeLocation('https://demo.test/static/auth.html#verify=token','/blue/').relativeURL,'/blue/#verify=token');
+  assert.equal(fixedThemeLocation('https://demo.test/static/auth.html?theme=ours#verify=token','/blue/').relativeURL,'/teal/#verify=token');
+  assert.equal(fixedThemeLocation('https://demo.test/static/auth.html#verify=token',null).relativeURL,'/teal/#verify=token');
+});
+test('固定界面不依赖可用存储或风格下拉，导航只规范当前URL',()=>{
+  const updates=[];
+  const browser={
+    location:new URL('https://demo.test/blue/?theme=ours#recordings'),
+    document:{body:{dataset:{}},title:'',getElementById:()=>null},
+    history:{replaceState:(_state,_title,url)=>updates.push(url)},
+    get sessionStorage(){throw new Error('storage blocked');}
+  };
+  assert.equal(applyFixedTheme(browser).path,'/blue/');
+  assert.equal(browser.document.body.dataset.theme,'senior');
+  assert.match(browser.document.title,/学院蓝/);
+  assert.deepEqual(updates,['/blue/#recordings']);
+});

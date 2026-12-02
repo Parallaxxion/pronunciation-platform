@@ -7,12 +7,13 @@ from urllib.parse import urlsplit
 
 import httpx
 from fastapi import Depends, HTTPException, Request, Response
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 
 WEB = Path(__file__).resolve().parent.parent / 'web'
 STUDENT = {
     ('GET', 'api/health'), ('GET', 'api/auth/me'), ('GET', 'api/questions/next'),
+    ('GET', 'api/questions/published'), ('POST', 'api/questions/select'),
     ('POST', 'api/auth/login'), ('POST', 'api/auth/logout'), ('POST', 'api/auth/register'),
     ('POST', 'api/auth/verify-email'), ('POST', 'api/auth/resend-verification'),
     ('POST', 'api/recordings'), ('GET', 'api/recordings'),
@@ -54,13 +55,24 @@ def install(app, current, writer):
 
     @app.get('/workspace')
     @app.get('/static/auth.html', include_in_schema=False)
+    @app.get('/teal/', include_in_schema=False)
+    @app.get('/blue/', include_in_schema=False)
     def workspace():
         return FileResponse(WEB / 'index.html')
+
+    @app.get('/teal', include_in_schema=False)
+    @app.get('/blue', include_in_schema=False)
+    def canonical_workspace(request: Request):
+        target = request.url.path + '/'
+        if request.url.query:
+            target += '?' + request.url.query
+        return RedirectResponse(target, status_code=307)
 
     @app.get('/api/portal/config')
     def config():
         return {'student_configured': bool(os.environ.get('STUDENT_BASE_URL')),
                 'proposition_configured': bool(os.environ.get('PROPOSITION_BASE_URL')),
+                'fixtures_enabled': os.environ.get('PORTAL_FIXTURES', '1') != '0',
                 'mode': 'isolated_demo' if os.environ.get('PORTAL_DEMO') == '1' else 'integration'}
 
     @app.get('/api/portal/student-statistics')

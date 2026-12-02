@@ -5,6 +5,7 @@ import io
 import json
 import os
 from pathlib import Path
+import runpy
 import secrets
 import shutil
 import socket
@@ -16,6 +17,40 @@ import wave
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[2]
 BACKEND=HERE.parent/'backend'
+
+def without_mail_settings(env):
+    return {key:value for key,value in env.items()
+            if not key.startswith('SMTP_') and key not in {'EMAIL_VERIFICATION_REQUIRED','EMAIL_VERIFICATION_PATH'}}
+
+def email_environment(enabled, config_file, student_source, inherited=None):
+    """Preflight only: no SMTP connection and no secrets in command-line output."""
+    if not enabled:
+        if config_file is not None:raise SystemExit('--email-config-file须同时启用--enable-email-verification')
+        return {}
+    try:
+        helpers=runpy.run_path(str(student_source/'backend/app/services/mail_config.py'))
+        env=dict(os.environ if inherited is None else inherited)
+        if config_file is not None:
+            path=Path(config_file)
+            if not path.is_absolute() or path.is_symlink() or path.resolve().is_relative_to(ROOT):
+                raise ValueError('private config location')
+            info=path.stat()
+            if not path.is_file() or info.st_size>16384 or (os.name=='posix' and (info.st_mode&0o077 or info.st_uid!=os.getuid())):
+                raise ValueError('private config permissions')
+            config=json.loads(path.read_text(encoding='utf-8'))
+            allowed=helpers['SMTP_KEYS']|{'EMAIL_VERIFICATION_PATH'}
+            if (not isinstance(config,dict) or set(config)-allowed
+                    or any(not isinstance(v,str) or '\x00' in v for v in config.values())):
+                raise ValueError('private config format')
+            # A supplied file is authoritative; do not silently fill missing
+            # credentials from a possibly unrelated shell account.
+            env=config
+        mail=helpers['smtp_settings'](env,strict=True)
+        mail['EMAIL_VERIFICATION_PATH']=helpers['verification_path'](env.get('EMAIL_VERIFICATION_PATH','/blue/'))
+        mail['EMAIL_VERIFICATION_REQUIRED']='1'
+        return mail
+    except (OSError, ValueError, KeyError, TypeError):
+        raise SystemExit('真实邮件配置不完整：须有HOST、PORT(465/587)、USER、PASSWORD、FROM；配置文件须位于仓库外且为600权限。未启动服务，未输出配置值。') from None
 
 def copy_source(source,target):
     if not source.is_dir():raise SystemExit(f'源码目录不存在：{source}')
@@ -77,7 +112,12 @@ def main():
     ap.add_argument('--student-source',type=Path,default=ROOT/'01_学生端/当前开发')
     ap.add_argument('--data-dir',type=Path,default=HERE.parent/'local-data/portal-demo')
     ap.add_argument('--enable-diagnosis',action='store_true',help='实际模型已配置时启用学生算法；默认明确标记未配置，不生成模拟结果')
-    args=ap.parse_args();root=args.data_dir.resolve();root.mkdir(parents=True,exist_ok=True)
+    ap.add_argument('--without-fixtures',action='store_true',help='新建干净演示环境，不生成构造录音或构造诊断；仅保留实际上传的结果')
+    ap.add_argument('--enable-email-verification',action='store_true',help='通过SMTP发送真实验证邮件，配置缺失时拒绝启动且不返回开发验证链接')
+    ap.add_argument('--email-config-file',type=Path,help='仓库外600权限的SMTP私密JSON文件；不要把授权码写入命令行')
+    args=ap.parse_args()
+    mail_env=email_environment(args.enable_email_verification,args.email_config_file,args.student_source.resolve())
+    root=args.data_dir.resolve();root.mkdir(parents=True,exist_ok=True)
     marker=root/'DEMO_ONLY'
     if not marker.exists() and any(root.iterdir()):raise SystemExit('拒绝使用已有的非演示目录，请指定新的空目录')
     marker.write_text('Only synthetic fixtures and explicitly submitted local test data.\n',encoding='utf-8')
@@ -90,14 +130,15 @@ def main():
     proposition_token=private_token(root/'proposition-token.txt')
     student_token=private_token(root/'student-sync-token.txt')
     student_stats_token=private_token(root/'student-stats-token.txt')
-    env={**os.environ,'ADMIN_TOKEN':token,'ADMIN_ACTOR':'本机演示管理员','ADMIN_DATA_DIR':str(root/'management'),'PORTAL_DEMO':'1','ADMIN_PUBLIC_ORIGIN':f'http://127.0.0.1:{args.port}','STUDENT_BASE_URL':f'http://127.0.0.1:{args.port+1}','PROPOSITION_BASE_URL':f'http://127.0.0.1:{args.port+2}'}
+    env={**without_mail_settings(os.environ),'ADMIN_TOKEN':token,'ADMIN_ACTOR':'本机演示管理员','ADMIN_DATA_DIR':str(root/'management'),'PORTAL_DEMO':'1','ADMIN_PUBLIC_ORIGIN':f'http://127.0.0.1:{args.port}','STUDENT_BASE_URL':f'http://127.0.0.1:{args.port+1}','PROPOSITION_BASE_URL':f'http://127.0.0.1:{args.port+2}'}
     # A demo must not inherit production identities, SMTP or secure-cookie configuration.
     for key in ['ADMIN_AUTH_FILE','ADMIN_COOKIE_SECURE','PROPOSITION_SERVICE_TOKEN','SMTP_HOST','SMTP_USER','SMTP_PASSWORD','SMTP_FROM']:env.pop(key,None)
     env['PROPOSITION_SERVICE_TOKEN']=proposition_token
     env['STUDENT_STATS_TOKEN']=student_stats_token
+    env['PORTAL_FIXTURES']='0' if args.without_fixtures else '1'
     os.environ.update({k:env[k] for k in ['ADMIN_TOKEN','ADMIN_ACTOR','ADMIN_DATA_DIR','PORTAL_DEMO','ADMIN_PUBLIC_ORIGIN','STUDENT_BASE_URL','PROPOSITION_BASE_URL']})
     os.environ.pop('ADMIN_AUTH_FILE',None)
-    seed(root/'management',token)
+    if not args.without_fixtures:seed(root/'management',token)
     student=root/'student';prop=root/'proposition'
     copy_source(args.student_source.resolve(),student);copy_source(args.proposition_source.resolve(),prop)
     log=(root/'services.log').open('a')
@@ -107,6 +148,7 @@ def main():
                  'STUDENT_DIAGNOSIS_ENABLED':'1' if args.enable_diagnosis else '0'}
     for key in ['ADMIN_TOKEN','ADMIN_ACTOR','ADMIN_DATA_DIR','PROPOSITION_SERVICE_TOKEN','PROPOSITION_READER_TOKEN']:
         student_env.pop(key,None)
+    student_env.update(mail_env)
     run(['-m','app.init_db'],student/'backend',student_env,log)
     prop_env={**env,'BANK_DB':str(root/'question-bank.db')}
     for key in ['ADMIN_TOKEN','ADMIN_ACTOR','ADMIN_DATA_DIR','STUDENT_SERVICE_TOKEN','STUDENT_STATS_TOKEN']:
@@ -135,8 +177,8 @@ def main():
             except httpx.HTTPError:
                 if time.monotonic()>deadline:raise SystemExit('服务启动超时，请检查 services.log')
                 time.sleep(.2)
-        print(f'Web: http://127.0.0.1:{args.port}',flush=True)
-        print(f'学院蓝: http://127.0.0.1:{args.port}/?theme=senior',flush=True)
+        print(f'青绿: http://127.0.0.1:{args.port}/teal/',flush=True)
+        print(f'学院蓝: http://127.0.0.1:{args.port}/blue/',flush=True)
         with httpx.Client(base_url=f'http://127.0.0.1:{args.port+2}',timeout=90,trust_env=False,
                           headers={'Authorization':'Bearer '+proposition_token}) as client:
             results=[]

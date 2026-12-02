@@ -4,6 +4,7 @@ import uuid
 import hashlib
 import secrets
 import smtplib
+import ssl
 
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -26,6 +27,7 @@ from fastapi.responses import JSONResponse
 from sqlalchemy import select, update
 
 from ..database import SessionLocal
+from ..services.mail_config import smtp_settings, verification_path, require_mail_origin
 from ..models import (
     User,
     EmailVerificationToken,
@@ -54,6 +56,22 @@ PRIVACY_VERSION = os.getenv(
 COOKIE_NAME = "student_session"
 VERIFICATION_TTL = timedelta(hours=24)
 RESEND_COOLDOWN = timedelta(minutes=1)
+
+
+def required_email_verification():
+    return os.getenv('EMAIL_VERIFICATION_REQUIRED', '0') == '1'
+
+
+def validate_email_verification():
+    if required_email_verification():
+        smtp_settings(os.environ, strict=True)
+        require_mail_origin(PUBLIC_BASE_URL)
+        verification_path(os.getenv('EMAIL_VERIFICATION_PATH', '/static/auth.html'))
+
+
+# Explicit mail mode must fail before serving requests if credentials/settings
+# are incomplete. Validation performs no network I/O and prints no values.
+validate_email_verification()
 
 password_hasher = PasswordHash.recommended()
 
@@ -99,18 +117,10 @@ def check_origin(request: Request):
 
 
 def send_verification_email(email, link):
-
-    host = os.getenv("SMTP_HOST", "").strip()
-    port = int(os.getenv("SMTP_PORT", "587"))
-    username = os.getenv("SMTP_USER", "")
-    password = os.getenv("SMTP_PASSWORD", "")
-    sender = os.getenv("SMTP_FROM", "") or username
-
-    if not host or not sender:
-        raise HTTPException(
-            status_code=503,
-            detail="邮件服务尚未配置"
-        )
+    settings = smtp_settings(os.environ, strict=required_email_verification())
+    host, port = settings['SMTP_HOST'], int(settings['SMTP_PORT'])
+    username, password, sender = (settings[key] for key in ('SMTP_USER', 'SMTP_PASSWORD', 'SMTP_FROM'))
+    context = ssl.create_default_context()
 
     message = EmailMessage()
     message["Subject"] = "中文发音采集系统 - 邮箱验证"
@@ -127,7 +137,7 @@ def send_verification_email(email, link):
 
     if port == 465:
         client = smtplib.SMTP_SSL(
-            host, port, timeout=15
+            host, port, timeout=15, context=context
         )
     else:
         client = smtplib.SMTP(
@@ -136,7 +146,7 @@ def send_verification_email(email, link):
 
     with client:
         if port != 465:
-            client.starttls()
+            client.starttls(context=context)
 
         if username:
             client.login(username, password)
@@ -145,17 +155,23 @@ def send_verification_email(email, link):
 
 
 def issue_verification(db, user, request, message):
+    try:
+        validate_email_verification()
+        path = verification_path(os.getenv('EMAIL_VERIFICATION_PATH', '/static/auth.html'))
+    except ValueError:
+        raise HTTPException(503, '邮件服务尚未完整配置，不能完成注册验证') from None
     raw_token = secrets.token_urlsafe(32)
     db.add(EmailVerificationToken(
         user_id=user.id,
         token_hash=hash_token(raw_token),
         expires_at=utc_now() + VERIFICATION_TTL
     ))
-    link = PUBLIC_BASE_URL + "/static/auth.html#verify=" + raw_token
+    link = PUBLIC_BASE_URL + path + "#verify=" + raw_token
     result = {"message": message}
     loopback = {"127.0.0.1", "::1", "localhost"}
     if (
         APP_ENV == "development"
+        and not required_email_verification()
         and not os.getenv("SMTP_HOST", "").strip()
         and urlsplit(PUBLIC_BASE_URL).hostname in loopback
         and request.client is not None
@@ -165,11 +181,11 @@ def issue_verification(db, user, request, message):
     else:
         try:
             send_verification_email(user.email, link)
-        except (OSError, ValueError) as exc:
+        except (OSError, ValueError):
             raise HTTPException(
                 status_code=503,
                 detail="邮件发送失败，请稍后重试"
-            ) from exc
+            ) from None
 
     db.commit()
     return result

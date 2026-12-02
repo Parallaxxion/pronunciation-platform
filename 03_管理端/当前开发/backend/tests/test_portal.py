@@ -19,11 +19,40 @@ def client(tmp_path,monkeypatch):
               {'actor':'reader','role':'viewer','token_sha256':hashlib.sha256(VIEW.encode()).hexdigest()}]
     with TestClient(create_app(tmp_path,accounts)) as c: yield c
 
-@pytest.mark.parametrize('path',['/','/static/auth.html','/web/senior.css','/workspace','/web/app.mjs','/web/queue.mjs','/web/style.css','/components/management.mjs'])
+@pytest.mark.parametrize('path',['/','/static/auth.html','/web/senior.css','/workspace','/teal/','/blue/','/web/theme.mjs','/web/app.mjs','/web/queue.mjs','/web/style.css','/components/management.mjs'])
 def test_web_assets(client,path):
     r=client.get(path)
     assert r.status_code==200
     assert r.headers['x-content-type-options']=='nosniff'
+
+
+@pytest.mark.parametrize('entry',['teal','blue'])
+def test_fixed_entry_keeps_query_and_has_absolute_assets(client,entry):
+    import re
+    response=client.get('/'+entry+'?source=mail&theme=senior',follow_redirects=False)
+    assert response.status_code==307
+    assert response.headers['location']=='/'+entry+'/?source=mail&theme=senior'
+    page=client.get(response.headers['location'])
+    assert page.status_code==200 and 'theme-choice' not in page.text
+    assets=re.findall(r'(?:src|href)="([^"#]+)"',page.text)
+    assert assets and all(path.startswith('/') for path in assets)
+    for path in assets:
+        assert client.get(path).status_code==200
+
+
+def test_fixed_entries_do_not_expose_nested_service_or_private_paths(client):
+    for path in ['/blue/backend/app.py','/teal/.env','/blue/api/health']:
+        assert client.get(path).status_code==404
+
+
+def test_config_marks_disabled_fixtures_without_changing_demo_scope(client,monkeypatch):
+    monkeypatch.setenv('PORTAL_DEMO','1')
+    monkeypatch.setenv('PORTAL_FIXTURES','0')
+    config=client.get('/api/portal/config').json()
+    assert config['fixtures_enabled'] is False
+    assert config['mode']=='isolated_demo'
+    monkeypatch.delenv('PORTAL_FIXTURES')
+    assert client.get('/api/portal/config').json()['fixtures_enabled'] is True
 
 @pytest.mark.parametrize('path',['/web/../backend/app.py','/web/.env','/gateway/student/api/admin/users','/gateway/student/api/recordings/R1/diagnosis','/gateway/student/http://evil.test'])
 def test_private_and_unlisted_paths_not_exposed(client,path):
@@ -111,6 +140,35 @@ def test_student_history_only_forwards_student_session(client,monkeypatch,method
     assert client.request(method,'/gateway/student/'+path,headers=AUTH).status_code==200
     assert seen[-1].headers['cookie']=='student_session=student-only-session'
     assert 'authorization' not in seen[-1].headers
+
+
+@pytest.mark.parametrize('method,path',[
+    ('GET','api/questions/published?level=2&limit=20&offset=0'),
+    ('POST','api/questions/select')])
+def test_student_question_selection_uses_only_student_identity(client,monkeypatch,method,path):
+    seen=[]
+    def handler(req):
+        seen.append(req)
+        return httpx.Response(200,json={'items':[]}) if req.headers.get('cookie')=='student_session=student-only-session' else httpx.Response(401)
+    stub(monkeypatch,handler)
+    kwargs={'json':{'question_id':'L2-001'}} if method=='POST' else {}
+    # A management token must not grant student access or reach the student service.
+    assert client.request(method,'/gateway/student/'+path,headers=AUTH,**kwargs).status_code==401
+    client.cookies.set('student_session','student-only-session')
+    response=client.request(method,'/gateway/student/'+path,headers=AUTH,**kwargs)
+    assert response.status_code==200
+    assert 'authorization' not in seen[-1].headers
+    assert seen[-1].headers['cookie']=='student_session=student-only-session'
+    assert str(seen[-1].url)=='http://student.test/'+path
+    if method=='POST':
+        import json
+        assert json.loads(seen[-1].content)=={'question_id':'L2-001'}
+
+
+def test_student_selection_keeps_upstream_publication_rejection(client,monkeypatch):
+    stub(monkeypatch,lambda req:httpx.Response(403,json={'detail':'题目尚未发布'}))
+    response=client.post('/gateway/student/api/questions/select',json={'question_id':'UNPUBLISHED'})
+    assert response.status_code==403 and response.json()['detail']=='题目尚未发布'
 
 
 @pytest.mark.parametrize('method,path',[
