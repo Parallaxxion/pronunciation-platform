@@ -1,5 +1,6 @@
 {
-  "base_commit": "1f66238c036897ca4847ee98c54b4d6d38141c8b",
+  "base_commit": "38448aaf4af55b842133dd8d8b630eef61f53cff",
+  "scope": "Current code including Linux restart and backup additions; pre-server fingerprints kept separately",
   "modified_or_added_source_files": {
     ".github/workflows/management-tests.yml": "74ff9ced9159d3104fbe6fc6e201d45d5671cb8c44782ee489f28fd1cb3fc726",
     "01_学生端/当前开发/backend/app/routes/questions.py": "c7f046518706d76c4c42585ff27b8e2a24fce73c9829140074ae7f4e2fa2bf2e",
@@ -9,21 +10,27 @@
     "01_学生端/当前开发/backend/tests/test_question_completion.py": "72228888123271ca3ab56a12f08ef64ae741ef75c8d181d6a302ed5f7b43af4b",
     "02_命题端/当前开发/backend/main.py": "a03cf26a43b0248f2aa6d1128685f9c0abe90e1889af355dfab55d75c327c4ef",
     "02_命题端/当前开发/backend/test_statistics.py": "f5095c239d46347d172a6a498bc1850c571d42b64c3f59097b441370797f4d56",
+    "03_管理端/当前开发/backend/deploy/preview_backup.py": "ba403101839b5fca0209e289d79d1ab30787fbaf0e3ed5b430ce62248daef4a7",
+    "03_管理端/当前开发/backend/deploy/preview_supervisor.py": "4aa7de7013eb28a98b2e85b1d8315256b7354dd8d4373ba3e9abfcc075498fd1",
     "03_管理端/当前开发/backend/loadtest/asr_capacity.py": "f88c9cab34818ed3ae58ce53bca8c2c74473a000ca3023ea5c692650284033e7",
     "03_管理端/当前开发/backend/loadtest/common.py": "f2b3886f07e56ee7bcbf9ddccbc8be35f36977161a81b1c9222b09a976e08a9a",
     "03_管理端/当前开发/backend/loadtest/read_capacity.py": "5a20b864b97f2ea51d0e60f221f5905ed453b680d3ede0909f7d6163bafe5536",
     "03_管理端/当前开发/backend/loadtest/requirements.txt": "fff7811cf4dcf3872167a037b898e275a28303f1db77fc29ec9d09d86d0717b1",
     "03_管理端/当前开发/backend/loadtest/web_capacity.py": "e314978b852dbccb77bb3b09e2da5c944f24a14c082b628c6559dd26246f3372",
     "03_管理端/当前开发/backend/requirements-dev.txt": "b69c4ae2ed091305a851e1a2ec5aa3bf62c4cfa153fc7a7f3c61231c01658d0e",
+    "03_管理端/当前开发/backend/tests/test_demo_source.py": "b7c526aaec5dacd3a6cd9be549e3b144598aa8eebce672bc8077ac33f383f2e0",
     "03_管理端/当前开发/backend/tests/test_loadtest_guards.py": "5ea0cc72ad31ec4eb0810f9e26ba3a4d17a3fd95de91e4d73df215d0b0758312",
+    "03_管理端/当前开发/backend/tests/test_restart_ports.py": "c35521708b6427803486e203cf91b74389799426e4aaf8bf2b3a56345eb511b6",
+    "03_管理端/当前开发/backend/tests/test_three_service_backup.py": "bd3c18a6cd47e814868b6010101caea61e2a71789fe4df7ed90c70f6af596d41",
     "03_管理端/当前开发/web/app.mjs": "8dcb7801c108353b3698920576bdae2764a3a9f1a0034d1e15171e5db76cd52f",
     "03_管理端/当前开发/web/index.html": "bb49ad17881eadc45bb0b1d0af8692b9d368e346a6af80b307808258abc68012",
+    "03_管理端/当前开发/web/requirements-asr-faster-whisper.txt": "5c4934afb16c61b4546e1ef3510895b2362442797003f8f1821ec22169d96d64",
     "03_管理端/当前开发/web/requirements-asr.txt": "0d777a0ecfd59d3382be0b1dbae589c35e274a859baefa8dc51d3eccdfcd48e5",
     "03_管理端/当前开发/web/roles.mjs": "2685332378021d02616b593f3967e7f3d2ed7ab22a9305c8b7a09889b88371f6",
-    "03_管理端/当前开发/web/run_demo.py": "bc2788a3428c3bb4031e578c82041bc9034968ec5113d7c61e3e0e881cca6c28",
+    "03_管理端/当前开发/web/run_demo.py": "06ecabd4875aac4c0c4b3cfac1277b34a4e745335d2235475da5e627abad4a0a",
     "03_管理端/当前开发/web/style.css": "c68bd9b3a40170bc28eb46cb98807324eb11c5d8bb6b66dc97203153e9070ffe",
     "03_管理端/当前开发/web/test.mjs": "22fc1b0996a0ae56f363a36d46daf27fa986ba2e2f40bf1b0ca69490f0db6e86",
     "03_管理端/当前开发/web/theme.mjs": "c0f4adc56b91b73a728684a5d79849b175fbb938f1bc97de71cd0bc0788e916e",
-    "03_管理端/当前开发/web/verify_live.py": "b0694e4823c66243d23b9944967aaff081c6d854f92d2fc53a3357ca5467e3d9"
+    "03_管理端/当前开发/web/verify_live.py": "25bf0e9aaf8e600df8a0f67f6d2c4b396beb5d6a303ccc0b743b13a63625b771"
   }
 }

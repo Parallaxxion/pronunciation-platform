@@ -1,0 +1,5 @@
+-r requirements-demo.txt
+faster-whisper==1.2.1
+ctranslate2==4.9.1
+numpy==2.4.6
+praat-parselmouth==0.4.7

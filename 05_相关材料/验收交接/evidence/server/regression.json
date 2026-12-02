@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-02",
+  "server_python": "3.11.18",
+  "cpu_quota_cores": 15,
+  "suites": {
+    "management_and_contracts": 212,
+    "additional_management_subtests": 19,
+    "student": 89,
+    "proposition_statistics": 6,
+    "targeted_recovery_subset_already_in_management": 18
+  },
+  "browser": {
+    "platform": "macOS Edge",
+    "server_ssh_tunnel": true,
+    "blue_login_first_rendered": true
+  },
+  "existing_business_databases_modified": false,
+  "isolated_test_datasets_only": true
+}

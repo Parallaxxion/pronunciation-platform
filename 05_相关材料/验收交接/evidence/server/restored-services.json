@@ -1,0 +1,12 @@
+{
+  "restored_services_started": true,
+  "old_data_preserved": true,
+  "users": 4,
+  "recordings": 4,
+  "diagnosis": {
+    "completed": 4
+  },
+  "coverage": 4,
+  "health_http": 200,
+  "blue_http": 200
+}

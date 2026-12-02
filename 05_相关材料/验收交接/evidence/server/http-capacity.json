@@ -1,0 +1,419 @@
+{
+  "started_at": "2026-12-02T08:45:31.184695+00:00",
+  "machine": {
+    "os": "Linux-5.15.0-60-generic-x86_64-with-glibc2.36",
+    "python": "3.11.18",
+    "cpu_logical": 128,
+    "cpu_physical": 64,
+    "memory_gib": 2015.53
+  },
+  "scope": "fresh_loopback_http_synthetic_accounts_and_audio_no_asr_no_smtp",
+  "configuration": {
+    "tiers": [
+      1,
+      5,
+      10,
+      20,
+      40,
+      80
+    ],
+    "rounds": 2,
+    "request_timeout_s": 15,
+    "stage_timeout_s": 90,
+    "audio_seconds": 2,
+    "audio_bytes": 64044,
+    "slo": {
+      "login_p95_ms": 2000,
+      "question_p95_ms": 2000,
+      "upload_p95_ms": 5000,
+      "unexpected_error_rate": 0
+    },
+    "stop": "stop after first SLO breach, unexpected error, stage timeout or resource guard"
+  },
+  "stages": [
+    {
+      "concurrent_users": 1,
+      "rounds": 2,
+      "elapsed_s": 1.381,
+      "requests": 12,
+      "request_throughput_per_s": 8.69,
+      "unexpected_http_error_rate": 0.0,
+      "flow_errors": [],
+      "metrics": {
+        "login": {
+          "n": 2,
+          "p50_ms": 119.54,
+          "p95_ms": 130.1,
+          "max_ms": 130.1,
+          "requests": 2,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 2
+          }
+        },
+        "published_questions": {
+          "n": 2,
+          "p50_ms": 182.58,
+          "p95_ms": 277.96,
+          "max_ms": 277.96,
+          "requests": 2,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 2
+          }
+        },
+        "select_question": {
+          "n": 2,
+          "p50_ms": 79.01,
+          "p95_ms": 92.66,
+          "max_ms": 92.66,
+          "requests": 2,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 2
+          }
+        },
+        "upload": {
+          "n": 2,
+          "p50_ms": 87.92,
+          "p95_ms": 230.52,
+          "max_ms": 230.52,
+          "requests": 2,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "201": 2
+          }
+        },
+        "duplicate_upload": {
+          "n": 2,
+          "p50_ms": 41.79,
+          "p95_ms": 48.75,
+          "max_ms": 48.75,
+          "requests": 2,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "201": 2
+          }
+        },
+        "own_history": {
+          "n": 2,
+          "p50_ms": 42.34,
+          "p95_ms": 46.39,
+          "max_ms": 46.39,
+          "requests": 2,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 2
+          }
+        }
+      },
+      "resources": {
+        "samples": 5,
+        "process_rss_peak_gib": 0.356,
+        "process_cpu_peak_percent": 170.6,
+        "process_cpu_mean_percent": 115.1,
+        "available_memory_min_gib": 1908.179,
+        "limit_reason": null
+      },
+      "slo_passed": true
+    },
+    {
+      "concurrent_users": 5,
+      "rounds": 2,
+      "elapsed_s": 2.647,
+      "requests": 60,
+      "request_throughput_per_s": 22.671,
+      "unexpected_http_error_rate": 0.0,
+      "flow_errors": [],
+      "metrics": {
+        "login": {
+          "n": 10,
+          "p50_ms": 165.87,
+          "p95_ms": 214.66,
+          "max_ms": 214.66,
+          "requests": 10,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 10
+          }
+        },
+        "published_questions": {
+          "n": 10,
+          "p50_ms": 629.36,
+          "p95_ms": 979.16,
+          "max_ms": 979.16,
+          "requests": 10,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 10
+          }
+        },
+        "select_question": {
+          "n": 10,
+          "p50_ms": 165.23,
+          "p95_ms": 325.65,
+          "max_ms": 325.65,
+          "requests": 10,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 10
+          }
+        },
+        "upload": {
+          "n": 10,
+          "p50_ms": 79.8,
+          "p95_ms": 147.5,
+          "max_ms": 147.5,
+          "requests": 10,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "201": 10
+          }
+        },
+        "duplicate_upload": {
+          "n": 10,
+          "p50_ms": 47.34,
+          "p95_ms": 116.91,
+          "max_ms": 116.91,
+          "requests": 10,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "201": 10
+          }
+        },
+        "own_history": {
+          "n": 10,
+          "p50_ms": 30.61,
+          "p95_ms": 74.41,
+          "max_ms": 74.41,
+          "requests": 10,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 10
+          }
+        }
+      },
+      "resources": {
+        "samples": 10,
+        "process_rss_peak_gib": 0.407,
+        "process_cpu_peak_percent": 673.7,
+        "process_cpu_mean_percent": 271.1,
+        "available_memory_min_gib": 1908.246,
+        "limit_reason": null
+      },
+      "slo_passed": true
+    },
+    {
+      "concurrent_users": 10,
+      "rounds": 2,
+      "elapsed_s": 4.826,
+      "requests": 120,
+      "request_throughput_per_s": 24.867,
+      "unexpected_http_error_rate": 0.0,
+      "flow_errors": [],
+      "metrics": {
+        "login": {
+          "n": 20,
+          "p50_ms": 259.12,
+          "p95_ms": 392.83,
+          "max_ms": 408.85,
+          "requests": 20,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 20
+          }
+        },
+        "published_questions": {
+          "n": 20,
+          "p50_ms": 1285.51,
+          "p95_ms": 1923.23,
+          "max_ms": 2032.63,
+          "requests": 20,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 20
+          }
+        },
+        "select_question": {
+          "n": 20,
+          "p50_ms": 214.85,
+          "p95_ms": 472.61,
+          "max_ms": 476.54,
+          "requests": 20,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 20
+          }
+        },
+        "upload": {
+          "n": 20,
+          "p50_ms": 99.4,
+          "p95_ms": 279.69,
+          "max_ms": 293.82,
+          "requests": 20,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "201": 20
+          }
+        },
+        "duplicate_upload": {
+          "n": 20,
+          "p50_ms": 71.3,
+          "p95_ms": 210.84,
+          "max_ms": 231.56,
+          "requests": 20,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "201": 20
+          }
+        },
+        "own_history": {
+          "n": 20,
+          "p50_ms": 33.53,
+          "p95_ms": 208.17,
+          "max_ms": 213.4,
+          "requests": 20,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 20
+          }
+        }
+      },
+      "resources": {
+        "samples": 19,
+        "process_rss_peak_gib": 0.638,
+        "process_cpu_peak_percent": 1127.2,
+        "process_cpu_mean_percent": 305.7,
+        "available_memory_min_gib": 1908.052,
+        "limit_reason": null
+      },
+      "slo_passed": true
+    },
+    {
+      "concurrent_users": 20,
+      "rounds": 2,
+      "elapsed_s": 10.068,
+      "requests": 240,
+      "request_throughput_per_s": 23.837,
+      "unexpected_http_error_rate": 0.0,
+      "flow_errors": [],
+      "metrics": {
+        "login": {
+          "n": 40,
+          "p50_ms": 522.83,
+          "p95_ms": 678.91,
+          "max_ms": 707.29,
+          "requests": 40,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 40
+          }
+        },
+        "published_questions": {
+          "n": 40,
+          "p50_ms": 2897.44,
+          "p95_ms": 3826.61,
+          "max_ms": 3863.26,
+          "requests": 40,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 40
+          }
+        },
+        "select_question": {
+          "n": 40,
+          "p50_ms": 465.39,
+          "p95_ms": 1203.99,
+          "max_ms": 1320.58,
+          "requests": 40,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 40
+          }
+        },
+        "upload": {
+          "n": 40,
+          "p50_ms": 236.42,
+          "p95_ms": 359.0,
+          "max_ms": 448.9,
+          "requests": 40,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "201": 40
+          }
+        },
+        "duplicate_upload": {
+          "n": 40,
+          "p50_ms": 173.07,
+          "p95_ms": 257.46,
+          "max_ms": 309.13,
+          "requests": 40,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "201": 40
+          }
+        },
+        "own_history": {
+          "n": 40,
+          "p50_ms": 108.43,
+          "p95_ms": 384.34,
+          "max_ms": 527.2,
+          "requests": 40,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 40
+          }
+        }
+      },
+      "resources": {
+        "samples": 40,
+        "process_rss_peak_gib": 1.428,
+        "process_cpu_peak_percent": 1397.4,
+        "process_cpu_mean_percent": 333.6,
+        "available_memory_min_gib": 1907.439,
+        "limit_reason": null
+      },
+      "slo_passed": false
+    }
+  ],
+  "excluded": [
+    "browser rendering",
+    "microphone",
+    "WAN latency",
+    "SMTP",
+    "real ASR",
+    "long soak"
+  ],
+  "credentials_written": false,
+  "preflight": {
+    "empty_users": true,
+    "empty_recordings": true,
+    "fixtures": false,
+    "smtp": false,
+    "asr": false
+  },
+  "setup_accounts": 80,
+  "stop_reason": "slo_or_error_or_resource_guard",
+  "consistency": {
+    "idempotency_checked": 72,
+    "own_history_checked": 72,
+    "cross_account_denied": 20,
+    "accepted_unique_recordings": 72,
+    "management_recordings": 72,
+    "proposition_recording_count": 72,
+    "management_diagnosis": {
+      "failed": 72
+    },
+    "all_counts_equal": true,
+    "diagnosis_disabled": true
+  },
+  "resources": {
+    "samples": 137,
+    "process_rss_peak_gib": 1.428,
+    "process_cpu_peak_percent": 1397.4,
+    "process_cpu_mean_percent": 232.7,
+    "available_memory_min_gib": 1907.439,
+    "limit_reason": null
+  },
+  "completed_at": "2026-12-02T08:46:06.248796+00:00"
+}

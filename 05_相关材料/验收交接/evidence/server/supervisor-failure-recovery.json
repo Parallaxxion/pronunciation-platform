@@ -1,0 +1,11 @@
+{
+  "unexpected_student_exit_recovered": true,
+  "recovery_seconds": 3.475,
+  "other_service_pids_unchanged": true,
+  "student_restart_count": 1,
+  "users_preserved": 4,
+  "recordings_preserved": 4,
+  "completed_diagnoses_preserved": 4,
+  "coverage_preserved": 4,
+  "restored_export_audio_checksums_valid": true
+}
