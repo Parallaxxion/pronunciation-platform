@@ -1,0 +1,21 @@
+{
+  "exit": 0,
+  "machine": {
+    "os": "Linux-5.15.0-60-generic-x86_64-with-glibc2.36",
+    "python": "3.11.18",
+    "cpu_logical": 128,
+    "cpu_physical": 64,
+    "memory_gib": 2015.53
+  },
+  "resources": {
+    "samples": 50,
+    "process_rss_peak_gib": 1.159,
+    "process_cpu_peak_percent": 413.8,
+    "process_cpu_mean_percent": 208.3,
+    "available_memory_min_gib": 1898.773,
+    "limit_reason": null
+  },
+  "cpu_quota_cores": 15,
+  "model": "faster-whisper small CPU int8",
+  "cold_model": true
+}

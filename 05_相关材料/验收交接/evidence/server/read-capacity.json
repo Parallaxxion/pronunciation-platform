@@ -1,0 +1,190 @@
+{
+  "scope": "read_only_existing_synthetic_load_dataset",
+  "tiers": [
+    {
+      "concurrent_requests": 1,
+      "routes": [
+        {
+          "path": "/api/v1/admin/statistics",
+          "latency": {
+            "n": 1,
+            "p50_ms": 24.09,
+            "p95_ms": 24.09,
+            "max_ms": 24.09
+          },
+          "errors": 0
+        },
+        {
+          "path": "/api/v1/admin/recordings?limit=20",
+          "latency": {
+            "n": 1,
+            "p50_ms": 26.23,
+            "p95_ms": 26.23,
+            "max_ms": 26.23
+          },
+          "errors": 0
+        },
+        {
+          "path": "/gateway/proposition/api/statistics",
+          "latency": {
+            "n": 1,
+            "p50_ms": 221.86,
+            "p95_ms": 221.86,
+            "max_ms": 221.86
+          },
+          "errors": 0
+        },
+        {
+          "path": "/gateway/proposition/api/questions?level=1&status=published",
+          "latency": {
+            "n": 1,
+            "p50_ms": 141.18,
+            "p95_ms": 141.18,
+            "max_ms": 141.18
+          },
+          "errors": 0
+        }
+      ]
+    },
+    {
+      "concurrent_requests": 5,
+      "routes": [
+        {
+          "path": "/api/v1/admin/statistics",
+          "latency": {
+            "n": 5,
+            "p50_ms": 96.85,
+            "p95_ms": 100.99,
+            "max_ms": 100.99
+          },
+          "errors": 0
+        },
+        {
+          "path": "/api/v1/admin/recordings?limit=20",
+          "latency": {
+            "n": 5,
+            "p50_ms": 89.38,
+            "p95_ms": 106.89,
+            "max_ms": 106.89
+          },
+          "errors": 0
+        },
+        {
+          "path": "/gateway/proposition/api/statistics",
+          "latency": {
+            "n": 5,
+            "p50_ms": 1601.63,
+            "p95_ms": 1745.25,
+            "max_ms": 1745.25
+          },
+          "errors": 0
+        },
+        {
+          "path": "/gateway/proposition/api/questions?level=1&status=published",
+          "latency": {
+            "n": 5,
+            "p50_ms": 633.56,
+            "p95_ms": 817.62,
+            "max_ms": 817.62
+          },
+          "errors": 0
+        }
+      ]
+    },
+    {
+      "concurrent_requests": 10,
+      "routes": [
+        {
+          "path": "/api/v1/admin/statistics",
+          "latency": {
+            "n": 10,
+            "p50_ms": 246.2,
+            "p95_ms": 264.86,
+            "max_ms": 264.86
+          },
+          "errors": 0
+        },
+        {
+          "path": "/api/v1/admin/recordings?limit=20",
+          "latency": {
+            "n": 10,
+            "p50_ms": 101.8,
+            "p95_ms": 158.74,
+            "max_ms": 158.74
+          },
+          "errors": 0
+        },
+        {
+          "path": "/gateway/proposition/api/statistics",
+          "latency": {
+            "n": 10,
+            "p50_ms": 3224.46,
+            "p95_ms": 4287.99,
+            "max_ms": 4287.99
+          },
+          "errors": 0
+        },
+        {
+          "path": "/gateway/proposition/api/questions?level=1&status=published",
+          "latency": {
+            "n": 10,
+            "p50_ms": 1553.2,
+            "p95_ms": 1779.32,
+            "max_ms": 1779.32
+          },
+          "errors": 0
+        }
+      ]
+    },
+    {
+      "concurrent_requests": 20,
+      "routes": [
+        {
+          "path": "/api/v1/admin/statistics",
+          "latency": {
+            "n": 20,
+            "p50_ms": 716.85,
+            "p95_ms": 801.94,
+            "max_ms": 802.95
+          },
+          "errors": 0
+        },
+        {
+          "path": "/api/v1/admin/recordings?limit=20",
+          "latency": {
+            "n": 20,
+            "p50_ms": 498.75,
+            "p95_ms": 648.31,
+            "max_ms": 648.33
+          },
+          "errors": 0
+        },
+        {
+          "path": "/gateway/proposition/api/statistics",
+          "latency": {
+            "n": 20,
+            "p50_ms": 10053.72,
+            "p95_ms": 11708.04,
+            "max_ms": 11720.04
+          },
+          "errors": 0
+        },
+        {
+          "path": "/gateway/proposition/api/questions?level=1&status=published",
+          "latency": {
+            "n": 20,
+            "p50_ms": 2786.54,
+            "p95_ms": 3393.51,
+            "max_ms": 3401.84
+          },
+          "errors": 0
+        }
+      ]
+    }
+  ],
+  "export": {
+    "seconds": 0.029,
+    "bytes": 20842,
+    "http_status": 200
+  }
+}

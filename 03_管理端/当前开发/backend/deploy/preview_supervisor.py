@@ -26,6 +26,14 @@ DATABASES = ('student-data/student.db', 'question-bank.db',
              'management/management.sqlite3', 'coverage-proposition-v2.sqlite3')
 
 
+def check_ports_available(ports):
+    for port in ports:
+        with socket.socket() as probe:
+            if os.name == 'posix':
+                probe.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+            probe.bind(('127.0.0.1', port))
+
+
 @dataclass
 class Service:
     name: str
@@ -369,8 +377,7 @@ def main(argv=None):
         private.mkdir(mode=0o700, parents=True, exist_ok=True)
         lock = acquire_lock(root)
         for port in (args.admin_port, args.student_port, args.proposition_port):
-            with socket.socket() as probe:
-                probe.bind(('127.0.0.1', port))
+            check_ports_available([port])
         if args.foreground:
             supervise(specs, private, lock)
             return 0

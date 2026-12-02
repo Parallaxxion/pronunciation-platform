@@ -18,6 +18,14 @@ HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[2]
 BACKEND=HERE.parent/'backend'
 
+def check_ports_available(ports):
+    for port in ports:
+        with socket.socket() as sock:
+            # Match Uvicorn's POSIX listener: completed connections in TIME_WAIT
+            # must not prevent an immediate restart, but live listeners still do.
+            if os.name == 'posix':sock.setsockopt(socket.SOL_SOCKET,socket.SO_REUSEADDR,1)
+            sock.bind(('127.0.0.1',port))
+
 def without_mail_settings(env):
     return {key:value for key,value in env.items()
             if not key.startswith('SMTP_') and key not in {'EMAIL_VERIFICATION_REQUIRED','EMAIL_VERIFICATION_PATH'}}
@@ -54,7 +62,7 @@ def email_environment(enabled, config_file, student_source, inherited=None):
 
 def copy_source(source,target):
     if not source.is_dir():raise SystemExit(f'源码目录不存在：{source}')
-    ignored={'.git','.venv','node_modules','__pycache__','original','wav'}
+    ignored={'.git','.venv','node_modules','__pycache__','.pytest_cache','.mypy_cache','.ruff_cache','original','wav'}
     manifest={str(p.relative_to(source)):hashlib.sha256(p.read_bytes()).hexdigest()
               for p in sorted(source.rglob('*')) if p.is_file() and not (set(p.relative_to(source).parts)&ignored)
               and p.suffix not in {'.db','.sqlite3','.pyc'} and p.name!='.env'}
@@ -65,7 +73,7 @@ def copy_source(source,target):
         elif any(not (target/name).is_file() or hashlib.sha256((target/name).read_bytes()).hexdigest()!=digest for name,digest in manifest.items()):
             raise SystemExit('已有运行目录与源码不一致，请使用新的 --data-dir')
     else:
-        shutil.copytree(source,target,ignore=shutil.ignore_patterns('.git','.venv','node_modules','__pycache__','*.db','*.sqlite3','.env','original','wav'))
+        shutil.copytree(source,target,ignore=shutil.ignore_patterns(*ignored,'*.db','*.sqlite3','*.pyc','.env'))
     marker.write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 
 def private_token(path):
@@ -121,10 +129,8 @@ def main():
     marker=root/'DEMO_ONLY'
     if not marker.exists() and any(root.iterdir()):raise SystemExit('拒绝使用已有的非演示目录，请指定新的空目录')
     marker.write_text('Only synthetic fixtures and explicitly submitted local test data.\n',encoding='utf-8')
-    for port in [args.port,args.port+1,args.port+2]:
-        with socket.socket() as sock:
-            try:sock.bind(('127.0.0.1',port))
-            except OSError as error:raise SystemExit(f'端口 {port} 无法监听：{error}')
+    try:check_ports_available([args.port,args.port+1,args.port+2])
+    except OSError as error:raise SystemExit(f'演示端口无法监听：{error}')
     token_file=root/'access-token.txt'
     token=private_token(token_file)
     proposition_token=private_token(root/'proposition-token.txt')

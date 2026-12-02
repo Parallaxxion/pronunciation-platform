@@ -41,4 +41,6 @@ python '03_管理端/当前开发/backend/loadtest/asr_capacity.py' --root "$PWD
 python '03_管理端/当前开发/web/verify_live.py' --base http://127.0.0.1:8971 --root /绝对路径/新演示目录 --wav /绝对路径/授权测试.wav --output /绝对路径/结果.json
 ```
 
+默认4账号、openai_whisper:small。服务器可用`--users 8 --expected-model whisper:small`核对Faster-Whisper；每档必须另建空库，账号上限16。完成时间是管理轮询观察上界，包含同步与冷模型加载；不是模型纯推理。
+
 它核查重复回执、完成排除、跨账号保护、4份真实模型结果、冻结题面、管理回放、覆盖一致和ZIP逐文件校验。算法接口通不等于准确率高；真人准确率需另建人工真值集。测试目录、邮箱、令牌、原始音频和数据包不得提交公开仓库。

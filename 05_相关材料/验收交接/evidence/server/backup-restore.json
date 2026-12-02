@@ -1,0 +1,22 @@
+{
+  "backup": {
+    "ok": true,
+    "operation": "backup",
+    "database_count": 4,
+    "file_count": 22,
+    "sqlite_snapshot_lock_seconds": 0.117,
+    "manifest_sha256": "207e939adcc6eb1c96cb7f20a2b5f0bc4274e5acc8318a31ed99261139d4a3ff",
+    "credentials_in_stdout": false,
+    "services_stopped": false
+  },
+  "restore": {
+    "ok": true,
+    "operation": "restore",
+    "source_manifest_sha256": "207e939adcc6eb1c96cb7f20a2b5f0bc4274e5acc8318a31ed99261139d4a3ff",
+    "database_count": 4,
+    "file_count": 22,
+    "services_started": false,
+    "recording_paths_rebased": true,
+    "original_database_modified": false
+  }
+}
