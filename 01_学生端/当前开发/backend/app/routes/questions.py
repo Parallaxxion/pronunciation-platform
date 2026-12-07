@@ -90,6 +90,10 @@ def upstream_published_questions(level, required=False):
             if value.get('status') != 'published' or value.get('deleted'):
                 continue
             snapshot = snapshot_of(value)
+            count = value.get('rec_count', 0)
+            if type(count) is not int or count < 0:
+                raise ValueError('invalid recording coverage')
+            snapshot['_coverage_count'] = count
             if snapshot['level'] != canonical_level or snapshot['question_id'] in seen:
                 raise ValueError('invalid level or duplicate identity')
             seen.add(snapshot['question_id'])
@@ -108,6 +112,7 @@ def public_question(snapshot):
 
 
 def create_practice(db, snapshot, user):
+    snapshot = {k:v for k,v in snapshot.items() if not k.startswith('_')}
     # Caller holds BEGIN IMMEDIATE, serialized with the successful upload commit.
     require_unread_question(db, user.id, snapshot['question_id'])
     question = db.get(Question, snapshot['question_id'])
@@ -140,7 +145,7 @@ def list_published_questions(level: int = Query(..., ge=1, le=9),
     with SessionLocal() as db:
         completed = completed_question_ids(db, user.id)
     selected, keyword = [], q.strip().casefold()
-    for snapshot in snapshots:
+    for snapshot in sorted(snapshots, key=lambda item:(item.get('_coverage_count', 0), item['question_id'])):
         if snapshot['question_id'] in completed:
             continue
         item = public_question(snapshot)
@@ -149,11 +154,10 @@ def list_published_questions(level: int = Query(..., ge=1, le=9),
         selected.append(item)
     # Filter before counting/pagination so completed rows never leave empty gaps.
     # Browsing never creates sessions or emits integration events.
-    selected.sort(key=lambda item: item['id'])
     total = len(selected)
     return {'items': selected[offset:offset + limit], 'total': total, 'limit': limit,
             'offset': offset, 'level': canonical_level, 'requested_level': level,
-            'has_more': offset + limit < total}
+            'has_more': offset + limit < total, 'selection_policy':'low_coverage_unread_first'}
 
 
 class SelectQuestion(BaseModel):
@@ -213,5 +217,6 @@ def get_next_question(level: int = Query(..., ge=1, le=9), user: User = Depends(
             remaining = [item for item in snapshots if item['question_id'] not in completed]
             if not remaining:
                 raise HTTPException(404, '当前等级暂无未读题目，已完成的题目不会重复出现')
-            snapshot = secrets.choice(remaining)
+            lowest = min(item.get('_coverage_count', 0) for item in remaining)
+            snapshot = secrets.choice([item for item in remaining if item.get('_coverage_count', 0) == lowest])
         return create_practice(db, snapshot, user)

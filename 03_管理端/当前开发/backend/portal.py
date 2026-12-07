@@ -26,7 +26,7 @@ def allowed(service, method, path):
     identifier = r'[A-Za-z0-9][A-Za-z0-9_.:-]{0,127}'
     if service == 'student':
         return ((method, path) in STUDENT or
-                method == 'GET' and bool(re.fullmatch(r'api/recordings/' + identifier + r'/audio', path)))
+                method == 'GET' and bool(re.fullmatch(r'api/recordings/' + identifier + r'/(audio|diagnosis)', path)))
     if service != 'proposition':
         return False
     if method == 'GET':

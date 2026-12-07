@@ -54,7 +54,7 @@ def test_config_marks_disabled_fixtures_without_changing_demo_scope(client,monke
     monkeypatch.delenv('PORTAL_FIXTURES')
     assert client.get('/api/portal/config').json()['fixtures_enabled'] is True
 
-@pytest.mark.parametrize('path',['/web/../backend/app.py','/web/.env','/gateway/student/api/admin/users','/gateway/student/api/recordings/R1/diagnosis','/gateway/student/http://evil.test'])
+@pytest.mark.parametrize('path',['/web/../backend/app.py','/web/.env','/gateway/student/api/admin/users','/gateway/student/http://evil.test'])
 def test_private_and_unlisted_paths_not_exposed(client,path):
     assert client.get(path).status_code==404
 
@@ -128,7 +128,7 @@ def test_large_upload_rejected(client):
 
 
 @pytest.mark.parametrize('method,path',[('GET','api/recordings?limit=20&offset=2'),
-    ('GET','api/recordings/R1/audio?variant=original')])
+    ('GET','api/recordings/R1/audio?variant=original'), ('GET','api/recordings/R1/diagnosis')])
 def test_student_history_only_forwards_student_session(client,monkeypatch,method,path):
     seen=[]
     def handler(req):

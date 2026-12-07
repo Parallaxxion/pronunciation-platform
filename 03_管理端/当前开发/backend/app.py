@@ -53,7 +53,7 @@ def load_accounts(env=None):
 def create_app(data_dir=None, accounts=None):
     accounts = accounts if accounts is not None else load_accounts()
     store = Store(data_dir or os.environ.get('ADMIN_DATA_DIR', str(BASE.parent / 'local-data')))
-    app = FastAPI(title='发音采集管理端', version='0.3.0', docs_url='/api/docs', redoc_url=None,
+    app = FastAPI(title='中文发音智能诊断与评价系统', version='0.4.0', docs_url='/api/docs', redoc_url=None,
                   openapi_url='/api/openapi.json')
     app.state.store = store
     sessions = {}
@@ -125,7 +125,7 @@ def create_app(data_dir=None, accounts=None):
 
     @app.get('/api/health')
     def health():
-        return {'status': 'ok', 'service': 'management', 'version': '0.3.0'}
+        return {'status': 'ok', 'service': 'management', 'version': '0.4.0'}
 
     @app.post('/api/session')
     def login(request: Request, response: Response, authorization: HTTPAuthorizationCredentials | None = Depends(bearer)):
@@ -280,6 +280,11 @@ def create_app(data_dir=None, accounts=None):
         path = export_bundle(store, level)
         return FileResponse(path, media_type='application/zip', filename='management-export.zip',
                             background=BackgroundTask(path.unlink, missing_ok=True))
+
+    from annotations import install as install_annotations
+    install_annotations(app, store, current, writer, mutate)
+    from collection_targets import install as install_targets
+    install_targets(app, store, current, writer, mutate)
 
     @app.get('/api/v1/admin/{kind}')
     def list_entities(kind: Literal['speakers', 'questions', 'recordings'], deleted: bool = False,

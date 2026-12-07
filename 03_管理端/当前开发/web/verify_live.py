@@ -50,7 +50,7 @@ def run(a):
     check(len({r[0] for r in rows})==a.users,'users_upload_idempotency_completion_exclusion')
     for i,c in enumerate(clients):
         if a.users>1:check(c.get(sp+'/recordings/'+rows[(i+1)%a.users][0]+'/audio').status_code==404,'cross_account_audio_denied_'+str(i))
-        check(c.get(sp+'/recordings/'+rows[i][0]+'/diagnosis').status_code==404,'student_diagnosis_hidden_'+str(i))
+        check(c.get(sp+'/recordings/'+rows[i][0]+'/diagnosis').status_code==200,'own_student_diagnosis_access_'+str(i))
     deadline=time.monotonic()+180;managed=[];completion_observed={}
     while time.monotonic()<deadline:
         managed=[admin.get('/api/v1/admin/recordings/'+r[0]) for r in rows]

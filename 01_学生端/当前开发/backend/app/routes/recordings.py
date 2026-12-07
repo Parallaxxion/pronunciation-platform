@@ -243,4 +243,19 @@ def my_audio(recording_id: str, variant: Literal['wav','original']='wav', user: 
 
 @router.get('/{recording_id}/diagnosis')
 def student_diagnosis(recording_id: str, user: User=Depends(get_current_user)):
-    raise HTTPException(403, '本阶段诊断结果仅供管理端核查')
+    # Dec 7 requirement: students may read their own result, never another user's.
+    from ..services.public_result import public_result
+    with SessionLocal() as db:
+        row = db.execute(select(Recording).join(PracticeSession,
+            PracticeSession.id == Recording.practice_session_id).where(Recording.id == recording_id,
+            PracticeSession.user_id == user.id)).scalar_one_or_none()
+        if row is None:
+            raise HTTPException(404, '录音不存在')
+        snapshot = recorded_question(db, row)
+        if snapshot is None:
+            raise HTTPException(409, '历史录音缺少题面快照，暂不能展示逐字结果')
+        payload = db.get(DiagnosisPayload, recording_id)
+        diagnosis = public_result(payload.result if payload else {'status':'pending'}, recording_id, snapshot)
+        return {'recording_id':recording_id, 'question_id':snapshot['question_id'],
+                'question_snapshot':snapshot, 'diagnosis':diagnosis,
+                'diagnosis_available':True, 'data_source':'own_recording'}

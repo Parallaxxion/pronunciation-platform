@@ -90,7 +90,8 @@ test('选择文件与下载保留实际音频格式，不把 MP3/WAV 标成 WebM
 });
 test('切换账号清除题目和试听对象，不删除已按账号隔离的草稿', () => {
   const state = {preview:'blob:previous-user',question:{id:'old'},take:{id:'draft'},
-    queueRows:[{owner:'previous-user'}],serverRows:[{recording_id:'old'}],student:{anonymous_id:'old'}};
+    queueRows:[{owner:'previous-user'}],serverRows:[{recording_id:'old'}],student:{anonymous_id:'old'},
+    studentResultId:'old-recording',studentResultPending:true};
   const revoked=[];
   clearStudentCapture(state, url => revoked.push(url));
   assert.deepEqual(revoked, ['blob:previous-user']);
@@ -99,6 +100,8 @@ test('切换账号清除题目和试听对象，不删除已按账号隔离的�
   assert.equal(state.take,null);
   assert.deepEqual(state.queueRows,[]);
   assert.deepEqual(state.serverRows,[]);
+  assert.equal(state.studentResultId,'');
+  assert.equal(state.studentResultPending,false);
   assert.deepEqual(state.student,{anonymous_id:'old'});
 });
 test('未知题库响应明确报错；统计报告不能被误判成失败', () => {
@@ -194,7 +197,7 @@ test('登录前没有业务菜单，学生与管理菜单互不混用',()=>{
  assert.deepEqual(rolePages(null,true),[]);
  assert.deepEqual(rolePages('student',false),[]);
  assert.deepEqual(rolePages('admin',false),[]);
- assert.deepEqual(rolePages('student',true),['student','queue']);
+ assert.deepEqual(rolePages('student',true),['student','queue','student-results']);
  for (const page of ['proposition','recordings','results','overview','history']) assert.ok(rolePages('admin',true).includes(page));
  assert.ok(!rolePages('admin',true).includes('student'));
 });
@@ -234,4 +237,23 @@ test('补传旧题成功保留当前不同题的录音草稿与试听',()=>{
  assert.equal(completeUploadedTake(state,uploaded,()=>assert.fail('must keep new preview')),true);
  assert.equal(state.question.id,'Q2');assert.equal(state.take,currentTake);assert.equal(state.preview,'blob:new');
  assert.deepEqual(state.catalogRows,[{id:'Q2'}]);
+});
+
+
+import {recordingMetadata, goldView} from './maintenance.mjs';
+test('录音详情显示时间、设备且不执行设备字段中的HTML',()=>{
+ const html=recordingMetadata({recording_id:'R1',speaker_id:'S1',question_id:'Q1',take_no:1,recorded_at:'2026-12-07T12:00:00Z',device:{userAgent:'<script>alert(1)</script>'}});
+ assert.ok(html.includes('2026-12-07T12:00:00Z'));assert.ok(html.includes('&lt;script&gt;'));assert.ok(!html.includes('<script>'));
+ assert.ok(recordingMetadata({}).includes('历史记录未提供设备信息'));
+});
+test('未标注与人工确认无偏误有不同展示，金标版本保留',()=>{
+ assert.ok(goldView({}).includes('等待标注工作台人工确认'));
+ const gold={version:2,annotations:[],confirmed_at:'test',confirmed_by:'reviewer',note:''};
+ assert.ok(goldView({gold}).includes('人工已确认：未标记偏误'));
+ assert.ok(goldView({gold,machine_changed_since_confirmation:true}).includes('已保留原人工金标'));
+});
+test('学生结果页可访问但人工标注菜单仍只供管理端',()=>{
+ assert.equal(rolePage('student','student-results'),'student-results');
+ assert.equal(rolePage('student','annotations'),'student');
+ assert.ok(rolePages('admin',true).includes('annotations'));
 });

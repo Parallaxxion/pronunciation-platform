@@ -131,6 +131,13 @@ def main():
     marker.write_text('Only synthetic fixtures and explicitly submitted local test data.\n',encoding='utf-8')
     try:check_ports_available([args.port,args.port+1,args.port+2])
     except OSError as error:raise SystemExit(f'演示端口无法监听：{error}')
+    (root/'demo-profile.json').write_text(json.dumps({
+        'email_verification_enabled':args.enable_email_verification,
+        'diagnosis_enabled':args.enable_diagnosis,
+        'fixtures_enabled':not args.without_fixtures,
+        'tone_report':os.environ.get('TONE_REPORT','off'),
+        'tone_evidence':os.environ.get('TONE_EVIDENCE','0'),
+    },ensure_ascii=False,indent=2),encoding='utf-8')
     token_file=root/'access-token.txt'
     token=private_token(token_file)
     proposition_token=private_token(root/'proposition-token.txt')
