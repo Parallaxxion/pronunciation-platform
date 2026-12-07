@@ -1,5 +1,5 @@
-const STUDENT_PAGES = ['student', 'queue'];
-const ADMIN_PAGES = ['overview', 'proposition', 'recordings', 'results', 'questions', 'speakers', 'history'];
+const STUDENT_PAGES = ['student', 'queue', 'student-results'];
+const ADMIN_PAGES = ['overview', 'proposition', 'recordings', 'results', 'questions', 'speakers', 'history', 'annotations'];
 
 export function rolePages(role, authenticated = false) {
   if (!authenticated) return [];

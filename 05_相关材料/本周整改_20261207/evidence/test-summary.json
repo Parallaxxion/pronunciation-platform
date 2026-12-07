@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-07",
+  "base_commit": "c77af7ae5c4752ac22852048c6e422acd0bea4a3",
+  "management_contracts": 237,
+  "subtests": 19,
+  "student": 92,
+  "frontend": 35,
+  "browser": 24,
+  "healthcheck": 6,
+  "platform": "macOS ARM64 / Python 3.14.6 / Node 24.16.0 / headless Microsoft Edge",
+  "model": "openai_whisper:small",
+  "cpu_threads": 4,
+  "tone_report": "strict",
+  "new_server_deployment": false,
+  "human_accuracy_evaluation": false,
+  "final_video_recorded": false
+}

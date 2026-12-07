@@ -81,7 +81,7 @@ def test_snapshot_history_and_service_auth(setup):
         assert db.get(DiagnosisPayload,rid).result['status']=='failed'
     assert client.get('/api/recordings').json()['items'][0]['question_text']=='我。'
     assert 'diagnosis' not in client.get('/api/recordings').text
-    assert client.get('/api/recordings/'+rid+'/diagnosis').status_code==403
+    assert client.get('/api/recordings/'+rid+'/diagnosis').json()['diagnosis']['status']=='failed'
     assert client.get('/api/recordings/'+rid+'/audio').content==wav_bytes()
     assert client.get('/api/v1/integration/changes').status_code==401
     page=client.get('/api/v1/integration/changes',headers=token).json()

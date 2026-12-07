@@ -1,0 +1,23 @@
+{
+  "normal": {
+    "file": "synthetic-voice.wav",
+    "text": "这是我朋友，他叫小明。",
+    "duration_seconds": 2.599,
+    "source": "macOS say Tingting, archived 2026-12-02"
+  },
+  "substitution": {
+    "file": "synthetic-substitution.wav",
+    "text": "这是我朋友，他叫小红。",
+    "expected_question": "这是我朋友，他叫小明。",
+    "expected_event": {
+      "type": "substitution",
+      "char_index": 8,
+      "expected": "ming2",
+      "actual": "hong2"
+    },
+    "duration_seconds": 2.5993125,
+    "sha256": "cdaa3094682e1dd86a15c79a67bece056abda9941eb39e511ac1df364b03195f",
+    "source": "macOS say Tingting, generated 2026-12-07"
+  },
+  "scope": "合成语音链路与字词替换示例；不作为真人声韵母或声调准确率评估"
+}

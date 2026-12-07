@@ -19,13 +19,22 @@ def capture(store, level=None):
         speakers = store.list(db, 'speakers')
         all_speakers = speakers + store.list(db, 'speakers', True)
         questions = store.list(db, 'questions') + store.list(db, 'questions', True)
+        from collection_targets import read_config, effective_target
+        target_config = read_config(db)
+        questions = [{**q, 'target_recordings':effective_target(q, target_config)} for q in questions]
         recordings = [r for r in store.list(db, 'recordings') if r['upload_status'] == 'uploaded']
         coverage = store.coverage(db)['items']
+        from annotations import export_gold
+        gold = export_gold(db, {r['recording_id'] for r in recordings
+                                if level is None or r['question_snapshot']['level'] == level})
     if level is not None:
         recordings = [r for r in recordings if r['question_snapshot']['level'] == level]
     return {'snapshot_version': f'{instance}:{sequence:012d}', 'generated_at': now(),
             'filter': {'level': level}, 'speakers': speakers, 'all_speakers': all_speakers,
-            'questions': questions, 'recordings': recordings, 'coverage': coverage}
+            'questions': questions, 'recordings': recordings, 'coverage': coverage,
+            'gold_annotations': gold,
+            'collection_targets': target_config,
+            'gold_snapshot_version': hashlib.sha256(encoded(gold).encode()).hexdigest()}
 
 
 def statistics(snapshot):
@@ -55,6 +64,7 @@ def statistics(snapshot):
                  'gap':None if q['target_recordings'] is None else max(0,q['target_recordings']-counts[q['question_id']])}
                 for q in questions]
     return {'snapshot_version': snapshot['snapshot_version'], 'generated_at': snapshot['generated_at'],
+            'collection_targets': snapshot.get('collection_targets'),
             'filter': snapshot['filter'], 'counting_policy': 'uploaded_not_deleted_distinct_recording_id',
             'known_active_speakers': len(snapshot['speakers']),
             'registered_user_total': None,
@@ -130,10 +140,13 @@ def export_bundle(store, level=None):
                 'speakers.json': encoded([s for s in snapshot['all_speakers'] if s['speaker_id'] in related]).encode(),
                 'annotations.jsonl': ''.join(encoded({'recording_id':r['recording_id'], 'available':r['diagnosis_available'],
                                                        'diagnosis':r['diagnosis']})+'\n' for r in rows).encode(),
+                'human-gold.jsonl': ''.join(encoded(g)+'\n' for g in snapshot['gold_annotations']).encode(),
                 'statistics.json': encoded(statistics(snapshot)).encode(),
                 'export.json': encoded({'schema_version':'management-export-v1', 'snapshot_version':snapshot['snapshot_version'],
                                          'generated_at':snapshot['generated_at'], 'filter':snapshot['filter'],
                                          'recording_count':len(rows), 'scope':'uploaded_not_deleted',
+                                         'human_gold_count':len(snapshot['gold_annotations']),
+                                         'gold_snapshot_version':snapshot['gold_snapshot_version'],
                                          'csv_note':'CSV 对公式前缀加单引号；机器处理请读取保留原值的 manifest.jsonl',
                                          'audio_note':'相同内容按 SHA256 复用文件；录音次数仍按 recording_id 独立统计'}).encode()}
             for name, data in payloads.items():

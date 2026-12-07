@@ -1,0 +1,32 @@
+{
+  "base_commit": "c77af7ae5c4752ac22852048c6e422acd0bea4a3",
+  "scope": "changed executable source and tests in this delivery",
+  "files": {
+    "01_学生端/当前开发/backend/app/services/public_result.py": "28ed3033bad8da5056d823fca49bc60c444db2781f5279864b40d8571f99150e",
+    "01_学生端/当前开发/backend/tests/test_week1207.py": "c102ffc35e7aab65d251517f05bf4f27362e705e1f095a9013a82a9ef07f40fa",
+    "03_管理端/当前开发/backend/annotations.py": "5fdc4de334ffc321044eb2614cca9937d5dfd096c87286f0262213e9e18f64ce",
+    "03_管理端/当前开发/backend/collection_targets.py": "9937987224c3de34cc2f9ed54285847f15c1b652968ff582f29466abaa9e0442",
+    "03_管理端/当前开发/backend/deploy/weekly_healthcheck.py": "2eba5f61dbbaeec696cbeab4244363e174b58b5f2e269ada2e99aa19ed46f1ac",
+    "03_管理端/当前开发/backend/tests/test_annotations.py": "ed78a17c557feb67ac2a261369e897bea69a68fee0b6aaf2a4414a7964c4195f",
+    "03_管理端/当前开发/backend/tests/test_collection_targets.py": "c59864fd58ff9c329afa58258648967095c57bd63d227e5b7a7f113f3e667319",
+    "03_管理端/当前开发/backend/tests/test_weekly_healthcheck.py": "37dfed4097a25525b612b160e9aa49d97676b09930fcd946c803a3e7a5f69d7b",
+    "03_管理端/当前开发/web/e2e_week1207.mjs": "b1b81a87a31e9f40339359fba8057c5f8e1659c96cf1840e57cf2cca103fd50f",
+    "03_管理端/当前开发/web/maintenance.mjs": "1d331a7743d6ba330abe2256e3c8f8b717274c8c792f0ecf9a6e0237991ea822",
+    "01_学生端/当前开发/backend/app/routes/questions.py": "b0c0059ad3ba8f2d0a8a054aa878f256f4b06f49dad9d940127d9b1de901623b",
+    "01_学生端/当前开发/backend/app/routes/recordings.py": "f43cae8616c34c86e54e5554fb3a004a92845bd0bfc02bade768c71c2e56f85e",
+    "01_学生端/当前开发/backend/tests/test_integration_api.py": "806c5f45e865e7e23d4b138d012ac2127d00c21254ac2f68ed053dd938f4d23a",
+    "03_管理端/当前开发/backend/app.py": "a38447c793432c25b5bcbd1ff71d6d4ea8e084357781c610444a4fd9b9211cbb",
+    "03_管理端/当前开发/backend/portal.py": "b40d5606e4c68b569f8d22a683a5f7849f72d274d1da036ef885ed20b3ea98cb",
+    "03_管理端/当前开发/backend/reporting.py": "b6227608dd9ff9561a7440218b6178dec7b90004e5d30132c94e8a65aaefe721",
+    "03_管理端/当前开发/backend/store.py": "667ec8b0eec4ffe9ff2df4275fe850a5bafa81d8e15c9f9d3ead135a498772f2",
+    "03_管理端/当前开发/backend/tests/test_portal.py": "6dd9988b3dae242a9e8fb31ae3ee97c3299e42d5a59e8c76cdd715b183871631",
+    "03_管理端/当前开发/web/app.mjs": "4305480842cabcbf551c1007ad3137c79acfa79efb80d2ae0ea1174c90ee587e",
+    "03_管理端/当前开发/web/index.html": "d7986dc36e215f5ee0942a16b4377ed49db692e4cda69ab6cbdfa7625f6bbd9b",
+    "03_管理端/当前开发/web/roles.mjs": "d4db89874db0ba034b0331d6e7ca2ed52f6befc7d33fa796798863d31c7ee42a",
+    "03_管理端/当前开发/web/run_demo.py": "2dc5dece23c76a835a9b971f6b789fdf9f33b3334d88814885209d1eb966a610",
+    "03_管理端/当前开发/web/session.mjs": "e64d4281d31399376b2874c960fb3212947119b644bdd1daef534e741bfb053d",
+    "03_管理端/当前开发/web/style.css": "72125f5d7714d1eee2c514a27d7d73290bcc3283618bfdf5446c9f8319cfc257",
+    "03_管理端/当前开发/web/test.mjs": "50af52a7f5b91fade3814ecb72b77f635ff03bb2ec66a47461b9273bd08acf96",
+    "03_管理端/当前开发/web/verify_live.py": "94540b346cb60bd9e2dfc824810bcd92bfa3d6a2ffb6982fc39d942808d9fee4"
+  }
+}

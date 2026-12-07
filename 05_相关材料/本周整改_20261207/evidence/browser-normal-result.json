@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "checks": [
+    "student_role_has_only_three_student_menus",
+    "real_audio_upload",
+    "actual_model_student_result_complete",
+    "actual_local_model_identity",
+    "success_excludes_completed_question",
+    "student_cannot_read_admin",
+    "anonymous_cannot_read_diagnosis",
+    "management_sync_real_result",
+    "student_management_error_type_position_match",
+    "target_config_and_gap",
+    "recording_time_device_visible",
+    "automatic_machine_prelabel_task",
+    "gold_history_ui",
+    "gold_json_export",
+    "deleted_recording_hides_annotation_task",
+    "delete_and_ui_undo_restore",
+    "proposition_validate_gate",
+    "proposition_stats_gate",
+    "proposition_publish_gate",
+    "proposition_question_creation",
+    "proposition_question_delete",
+    "proposition_test_question_soft_deleted",
+    "mobile_entry_no_horizontal_overflow",
+    "no_browser_page_errors"
+  ],
+  "model": "openai_whisper:small+weighted-dp-v2;text-proxy;f0-evidence",
+  "input": "2.599-second synthetic speech, not human accuracy evidence",
+  "tone_report": "strict",
+  "configuration_source": "demo-profile.json written by the launcher; model identity verified in result",
+  "elapsed_until_result_seconds": 2.039,
+  "recording_id": "c3c26675-bb00-4a64-8ea5-1b3c73fd31cb",
+  "limitations": [
+    "No real SMTP",
+    "No real microphone capture",
+    "No live proposition annotation workbench",
+    "No campus server deployment",
+    "Gold was explicitly constructed for interface testing"
+  ],
+  "errors": []
+}

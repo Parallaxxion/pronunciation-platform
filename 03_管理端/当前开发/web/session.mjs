@@ -8,6 +8,9 @@ export function clearStudentCapture(state, revoke = url => URL.revokeObjectURL(u
   state.queueRows = [];
   state.serverRows = [];
   state.lastReceipt = null;
+  clearTimeout(state.resultTimer);
+  state.studentResultId = '';
+  state.studentResultPending = false;
   state.catalogRows = [];
   state.catalogOffset = 0;
   state.catalogQuery = '';
