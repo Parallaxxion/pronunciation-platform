@@ -12,3 +12,8 @@ node_modules/
 .test_tmp/
 .pipeline_levels_*/
 local-data/
+# 私有标注金标、录音缓存与集成源码参考
+backend/annotation-data/
+.annotation-test/
+.integration-reference/
+.integration-runtime/

@@ -54,6 +54,13 @@ app.add_middleware(
     allow_origins=CORS_ORIGINS or ["*"], allow_methods=["*"], allow_headers=["*"],
 )
 
+# 标注金标与题库分开持久化；启动时不会改动既有题库和录音计数。
+from backend.annotations import router as annotation_router  # noqa: E402
+from fastapi.staticfiles import StaticFiles  # noqa: E402
+app.include_router(annotation_router)
+app.mount('/annotation', StaticFiles(directory=str(ROOT / 'frontend' / 'annotation'), html=True),
+          name='annotation-workbench')
+
 
 @app.middleware("http")
 async def no_cache_api(request, call_next):
