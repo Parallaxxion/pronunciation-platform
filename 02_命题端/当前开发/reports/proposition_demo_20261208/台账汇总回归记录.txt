@@ -1,0 +1,8 @@
+test_dry_run_does_not_write (__main__.StampTests.test_dry_run_does_not_write) ... ok
+test_resolved_counts_become_zero (__main__.StampTests.test_resolved_counts_become_zero) ... ok
+test_unresolved_issues_are_preserved (__main__.StampTests.test_unresolved_issues_are_preserved) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.638s
+
+OK

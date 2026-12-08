@@ -1,0 +1,4 @@
+﻿请先打开“完整部署说明.md”。
+Windows x64 / Python 3.13 可使用包内 wheels 离线安装。
+已含7级7701题及发布复核材料。
+首次启动：python start_annotation.py（请先按说明安装依赖）。

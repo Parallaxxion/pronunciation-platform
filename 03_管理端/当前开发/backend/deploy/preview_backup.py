@@ -8,7 +8,11 @@ import argparse, contextlib, datetime, hashlib, json, os, shutil, sqlite3, tempf
 from pathlib import Path, PurePosixPath
 
 DATABASES=['coverage-proposition-v2.sqlite3','question-bank.db','management/management.sqlite3','student-data/student.db']
-ENV_KEYS={'ADMIN_TOKEN','ADMIN_AUTH_FILE','ADMIN_ACTOR','ADMIN_DATA_DIR','ADMIN_PUBLIC_ORIGIN','ADMIN_COOKIE_SECURE',
+ANNOTATION_DB='annotation-data/gold.sqlite3'
+def databases(root):
+ return DATABASES+([ANNOTATION_DB] if (root/ANNOTATION_DB).is_file() else [])
+
+ENV_KEYS={'ANNOTATION_INTEGRATION','ANNOTATION_DATA_DIR','ADMIN_TOKEN','ADMIN_AUTH_FILE','ADMIN_ACTOR','ADMIN_DATA_DIR','ADMIN_PUBLIC_ORIGIN','ADMIN_COOKIE_SECURE',
  'STUDENT_BASE_URL','PROPOSITION_BASE_URL','STUDENT_SERVICE_TOKEN','STUDENT_STATS_TOKEN','PROPOSITION_SERVICE_TOKEN',
  'PROPOSITION_READER_TOKEN','STUDENT_SOURCE_ID','STUDENT_DATA_SOURCE','STUDENT_DATA_DIR','STUDENT_AUDIO_DIR',
  'STUDENT_DIAGNOSIS_ENABLED','DATA_ROOT','BANK_DB','APP_ENV','PUBLIC_BASE_URL','PRIVACY_VERSION',
@@ -48,6 +52,13 @@ def referenced_audio(folder, original_root):
     if not path.is_relative_to(allowed):raise ValueError('student audio outside preview')
     relative=path.relative_to(original_root).as_posix()
     files[relative]={'sha256':row['file_sha256'] if variant=='original' else None}
+ if (folder/ANNOTATION_DB).is_file():
+  with contextlib.closing(read_db(folder/ANNOTATION_DB)) as db:
+   for row in db.execute('SELECT payload,status FROM annotation_tasks'):
+    digest=json.loads(row['payload'])['audio_sha256']
+    if len(digest)!=64 or any(c not in '0123456789abcdef' for c in digest):raise ValueError('invalid annotation audio hash')
+    name='annotation-data/audio/'+digest
+    if (folder/name).is_file() or (original_root/name).is_file() or row['status']=='confirmed':files[name]={'sha256':digest}
  return files
 
 def selected_environments(root):
@@ -67,7 +78,7 @@ def selected_environments(root):
 
 @contextlib.contextmanager
 def paused_writers(root):
- paths=[root/'coverage-proposition-v2.sqlite3.lock']+[root/x for x in DATABASES]
+ paths=[root/'coverage-proposition-v2.sqlite3.lock']+[root/x for x in databases(root)]
  deadline=time.monotonic()+30
  while True:
   connections=[]
@@ -93,7 +104,7 @@ def verify(folder):
   safe_name(name);path=folder/name
   if path.is_symlink() or not path.is_file() or sha(path)!=info['sha256'] or path.stat().st_size!=info['bytes']:raise ValueError('file verification failed')
   if path.stat().st_mode & 0o077:raise ValueError('private file permissions are not 600')
- for name in DATABASES:db_valid(folder/name)
+ for name in databases(folder):db_valid(folder/name)
  for name,info in referenced_audio(folder,Path(manifest['source_root'])).items():
   if name not in files:raise ValueError('referenced audio missing')
   if info.get('sha256') and files[name]['sha256']!=info['sha256']:raise ValueError('referenced audio checksum mismatch')
@@ -114,7 +125,7 @@ def backup(source,destination):
    stage=Path(temporary);stage.chmod(0o700)
    with paused_writers(source):
     start=time.monotonic()
-    for name in DATABASES:
+    for name in databases(source):
      target=stage/name;target.parent.mkdir(mode=0o700,parents=True,exist_ok=True)
      with contextlib.closing(read_db(source/name)) as live, contextlib.closing(sqlite3.connect(target)) as output:
       live.backup(output)
@@ -134,7 +145,7 @@ def backup(source,destination):
    env_path.write_text(json.dumps(selected_environments(source),ensure_ascii=False,indent=2));env_path.chmod(0o600)
    files={p.relative_to(stage).as_posix():{'bytes':p.stat().st_size,'sha256':sha(p)} for p in stage.rglob('*') if p.is_file()}
    manifest={'schema':'three-service-preview-backup-v1','created_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),
-     'source_root':str(source),'database_order':DATABASES,'sqlite_snapshot_lock_seconds':held,
+     'source_root':str(source),'database_order':databases(source),'sqlite_snapshot_lock_seconds':held,
      'scope':'private_preview_data_and_credentials','files':files,
      'restore_notes':['Restore into a new local persistent directory; do not run SQLite on this backup filesystem.',
        'Restore does not copy application source or model weights. Use the matching release/runtime.',
@@ -144,7 +155,7 @@ def backup(source,destination):
    shutil.copytree(stage,partial);partial.chmod(0o700)
    for p in partial.rglob('*'):p.chmod(0o700 if p.is_dir() else 0o600)
    result=verify(partial);partial.rename(destination)
-   return {'ok':True,'operation':'backup','database_count':len(DATABASES),'file_count':len(result['files']),
+   return {'ok':True,'operation':'backup','database_count':len(databases(source)),'file_count':len(result['files']),
            'sqlite_snapshot_lock_seconds':held,'manifest_sha256':sha(destination/'backup-manifest.json'),
            'credentials_in_stdout':False,'services_stopped':False}
  except BaseException:
@@ -171,11 +182,11 @@ def restore(source,destination):
     for key,value in env.items():
      if value==str(old) or value.startswith(str(old)+'/'):env[key]=str(destination)+value[len(str(old)):]
    env_path.write_text(json.dumps(envs,ensure_ascii=False,indent=2));env_path.chmod(0o600)
-  for name in DATABASES:db_valid(destination/name)
+  for name in databases(destination):db_valid(destination/name)
   for name in referenced_audio(destination,destination):
    if not (destination/name).is_file():raise ValueError('restored audio missing')
   summary={'ok':True,'operation':'restore','source_manifest_sha256':sha(source/'backup-manifest.json'),
-           'database_count':len(DATABASES),'file_count':len(manifest['files']),'services_started':False,
+           'database_count':len(databases(source)),'file_count':len(manifest['files']),'services_started':False,
            'recording_paths_rebased':True,'original_database_modified':False}
   (destination/'RESTORE-SUMMARY.json').write_text(json.dumps(summary,ensure_ascii=False,indent=2));(destination/'RESTORE-SUMMARY.json').chmod(0o600)
   return summary
@@ -187,7 +198,7 @@ def main():
  parser=argparse.ArgumentParser();parser.add_argument('operation',choices=['backup','verify','restore']);parser.add_argument('source');parser.add_argument('destination',nargs='?')
  args=parser.parse_args()
  if args.operation=='verify':
-  m=verify(args.source);answer={'ok':True,'operation':'verify','database_count':len(DATABASES),'file_count':len(m['files'])}
+  m=verify(args.source);answer={'ok':True,'operation':'verify','database_count':len(databases(Path(args.source))),'file_count':len(m['files'])}
  else:
   if not args.destination:raise ValueError('destination required')
   answer=globals()[args.operation](args.source,args.destination)

@@ -62,7 +62,7 @@ def email_environment(enabled, config_file, student_source, inherited=None):
 
 def copy_source(source,target):
     if not source.is_dir():raise SystemExit(f'源码目录不存在：{source}')
-    ignored={'.git','.venv','node_modules','__pycache__','.pytest_cache','.mypy_cache','.ruff_cache','original','wav'}
+    ignored={'.git','.venv','node_modules','__pycache__','.pytest_cache','.mypy_cache','.ruff_cache','original','wav','runtime-data','annotation-data','.annotation-test','wheels'}
     manifest={str(p.relative_to(source)):hashlib.sha256(p.read_bytes()).hexdigest()
               for p in sorted(source.rglob('*')) if p.is_file() and not (set(p.relative_to(source).parts)&ignored)
               and p.suffix not in {'.db','.sqlite3','.pyc'} and p.name!='.env'}
@@ -147,6 +147,8 @@ def main():
     # A demo must not inherit production identities, SMTP or secure-cookie configuration.
     for key in ['ADMIN_AUTH_FILE','ADMIN_COOKIE_SECURE','PROPOSITION_SERVICE_TOKEN','SMTP_HOST','SMTP_USER','SMTP_PASSWORD','SMTP_FROM']:env.pop(key,None)
     env['PROPOSITION_SERVICE_TOKEN']=proposition_token
+    env['ANNOTATION_INTEGRATION']='1' if (args.proposition_source/'backend/annotations.py').exists() else '0'
+    env['ANNOTATION_DATA_DIR']=str(root/'annotation-data')
     env['STUDENT_STATS_TOKEN']=student_stats_token
     env['PORTAL_FIXTURES']='0' if args.without_fixtures else '1'
     os.environ.update({k:env[k] for k in ['ADMIN_TOKEN','ADMIN_ACTOR','ADMIN_DATA_DIR','PORTAL_DEMO','ADMIN_PUBLIC_ORIGIN','STUDENT_BASE_URL','PROPOSITION_BASE_URL']})

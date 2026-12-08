@@ -1,0 +1,220 @@
+服务令牌保存在私有文件： <private-test-data>/独立部署/service-token.txt
+[bootstrap] <python> backend/init_db.py --db <private-test-data>/独立部署/bank.db
+[init_db] 数据库已建立：<private-test-data>/独立部署/bank.db
+[init_db] 表：coverage_snapshots, coverage_state, idempotency_keys, question_actions, question_coverage, question_history, questions, recording_events, run_records, sqlite_sequence
+[init_db] questions 表当前 0 行；run_records 表当前 0 行
+[init_db] 提示：下一步运行 python backend/import_bank.py 导入题库
+[bootstrap] <python> backend/import_bank.py --db <private-test-data>/独立部署/bank.db --level 1 --bank <repo>/02_命题端/当前开发/banks/level1/final.json
+[import] 源题库：<repo>/02_命题端/当前开发/banks/level1/final.json，共 425 题
+[import] 新导入 425 题，更新 0 题，跳过 0 题（内容未变/已删除/不合法）
+[import] 数据库现有 425 题：1 级 425 题
+[import] 多音字提示（101 题，建议人工复核）：
+  - L1-004 识: 题库=shi / pypinyin=shí
+  - L1-008 系: 题库=xi / pypinyin=xì
+  - L1-014 爸: 题库=ba / pypinyin=bà；妈: 题库=ma / pypinyin=mā
+  - L1-015 哥: 题库=ge / pypinyin=gē；姐: 题库=jie / pypinyin=jiě
+  - L1-017 妈: 题库=ma / pypinyin=mā
+  - L1-019 奶: 题库=nai / pypinyin=nǎi
+  - L1-041 少: 题库=shao / pypinyin=shǎo
+  - L1-042 个: 题库=gè / pypinyin=ge
+  - L1-046 个: 题库=gè / pypinyin=ge；不: 题库=bú / pypinyin=bù
+  - L1-047 一: 题库=yì / pypinyin=yī
+  - L1-051 不: 题库=bú / pypinyin=bù
+  - L1-055 不: 题库=bú / pypinyin=bù
+  - L1-058 不: 题库=bú / pypinyin=bù
+  - L1-063 一: 题库=yí / pypinyin=yī
+  - L1-068 觉: 题库=jué / pypinyin=jiào；得: 题库=de / pypinyin=dé
+  - L1-075 得: 题库=de / pypinyin=dé
+  - L1-077 白: 题库=bai / pypinyin=bái；一: 题库=yí / pypinyin=yī
+  - L1-079 过: 题库=guo / pypinyin=guò
+  - L1-080 过: 题库=guo / pypinyin=guò
+  - L1-085 谢: 题库=xie / pypinyin=xiè
+  … 其余 81 题略
+[bootstrap] <python> backend/import_bank.py --db <private-test-data>/独立部署/bank.db --level 2 --bank <repo>/02_命题端/当前开发/banks/level2/final.json
+[import] 源题库：<repo>/02_命题端/当前开发/banks/level2/final.json，共 645 题
+[import] 新导入 645 题，更新 0 题，跳过 0 题（内容未变/已删除/不合法）
+[import] 数据库现有 1070 题：1 级 425 题、2 级 645 题
+[import] 多音字提示（228 题，建议人工复核）：
+  - L2-003 息: 题库=xi / pypinyin=xī
+  - L2-004 好: 题库=hǎo / pypinyin=hào
+  - L2-006 不: 题库=bú / pypinyin=bù
+  - L2-007 得: 题库=de / pypinyin=dé；不: 题库=bú / pypinyin=bù
+  - L2-008 一: 题库=yí / pypinyin=yī
+  - L2-010 一: 题库=yí / pypinyin=yī
+  - L2-013 亮: 题库=liang / pypinyin=liàng
+  - L2-016 一: 题库=yí / pypinyin=yī
+  - L2-017 一: 题库=yì / pypinyin=yī
+  - L2-018 不: 题库=bú / pypinyin=bù
+  - L2-022 过: 题库=guo / pypinyin=guò；一: 题库=yí / pypinyin=yī
+  - L2-024 得: 题库=de / pypinyin=dé；不: 题库=bú / pypinyin=bù
+  - L2-025 个: 题库=gè / pypinyin=ge
+  - L2-026 服: 题库=fu / pypinyin=fú
+  - L2-028 一: 题库=yí / pypinyin=yī
+  - L2-032 重: 题库=zhòng / pypinyin=chóng
+  - L2-034 一: 题库=yì / pypinyin=yī
+  - L2-038 不: 题库=bú / pypinyin=bù
+  - L2-041 候: 题库=hou / pypinyin=hòu
+  - L2-042 候: 题库=hou / pypinyin=hòu
+  … 其余 208 题略
+[bootstrap] <python> backend/import_bank.py --db <private-test-data>/独立部署/bank.db --level 3 --bank <repo>/02_命题端/当前开发/banks/level3/final.json
+[import] 源题库：<repo>/02_命题端/当前开发/banks/level3/final.json，共 986 题
+[import] 新导入 986 题，更新 0 题，跳过 0 题（内容未变/已删除/不合法）
+[import] 数据库现有 2056 题：1 级 425 题、2 级 645 题、3 级 986 题
+[import] 多音字提示（274 题，建议人工复核）：
+  - L3-001 一: 题库=yī / pypinyin=yì
+  - L3-005 不: 题库=bú / pypinyin=bù
+  - L3-007 量: 题库=liàng / pypinyin=liáng
+  - L3-011 一: 题库=yì / pypinyin=yī
+  - L3-016 一: 题库=yì / pypinyin=yī
+  - L3-017 一: 题库=yì / pypinyin=yī
+  - L3-018 过: 题库=guo / pypinyin=guò；一: 题库=yì / pypinyin=yī
+  - L3-019 一: 题库=yí / pypinyin=yī
+  - L3-020 一: 题库=yì / pypinyin=yī
+  - L3-022 干: 题库=gàn / pypinyin=gān
+  - L3-023 个: 题库=gè / pypinyin=ge
+  - L3-025 不: 题库=bú / pypinyin=bù；得: 题库=de / pypinyin=dé
+  - L3-027 意: 题库=yi / pypinyin=yì
+  - L3-037 一: 题库=yì / pypinyin=yī
+  - L3-045 妈: 题库=ma / pypinyin=mā
+  - L3-048 一: 题库=yì / pypinyin=yī
+  - L3-059 得: 题库=de / pypinyin=dé
+  - L3-063 一: 题库=yí / pypinyin=yī；一: 题库=yí / pypinyin=yī
+  - L3-065 一: 题库=yì / pypinyin=yī
+  - L3-066 一: 题库=yì / pypinyin=yī；过: 题库=guo / pypinyin=guò
+  … 其余 254 题略
+[bootstrap] <python> backend/import_bank.py --db <private-test-data>/独立部署/bank.db --level 4 --bank <repo>/02_命题端/当前开发/banks/level4/final.json
+[import] 源题库：<repo>/02_命题端/当前开发/banks/level4/final.json，共 1341 题
+[import] 新导入 1341 题，更新 0 题，跳过 0 题（内容未变/已删除/不合法）
+[import] 数据库现有 3397 题：1 级 425 题、2 级 645 题、3 级 986 题、4 级 1341 题
+[import] 多音字提示（501 题，建议人工复核）：
+  - L4-001 得: 题库=děi / pypinyin=dé；妈: 题库=ma / pypinyin=mā
+  - L4-002 得: 题库=de / pypinyin=dé
+  - L4-003 家: 题库=jia / pypinyin=jiā；谢: 题库=xie / pypinyin=xiè
+  - L4-005 一: 题库=yì / pypinyin=yī；一: 题库=yí / pypinyin=yī
+  - L4-007 得: 题库=de / pypinyin=dé
+  - L4-010 一: 题库=yí / pypinyin=yī
+  - L4-012 过: 题库=guo / pypinyin=guò
+  - L4-013 一: 题库=yì / pypinyin=yī
+  - L4-015 一: 题库=yí / pypinyin=yī；是: 题库=shi / pypinyin=shì
+  - L4-017 是: 题库=shi / pypinyin=shì
+  - L4-020 便: 题库=biàn / pypinyin=pián
+  - L4-021 几: 题库=jǐ / pypinyin=jī
+  - L4-022 不: 题库=bú / pypinyin=bù；一: 题库=yí / pypinyin=yī
+  - L4-023 的: 题库=de / pypinyin=dí
+  - L4-029 个: 题库=gè / pypinyin=ge
+  - L4-030 一: 题库=yì / pypinyin=yī
+  - L4-036 友: 题库=you / pypinyin=yǒu
+  - L4-037 个: 题库=gè / pypinyin=ge
+  - L4-041 得: 题库=de / pypinyin=dé
+  - L4-043 儿: 题库=ér / pypinyin=er
+  … 其余 481 题略
+[bootstrap] <python> backend/import_bank.py --db <private-test-data>/独立部署/bank.db --level 5 --bank <repo>/02_命题端/当前开发/banks/level5/final.json
+[import] 源题库：<repo>/02_命题端/当前开发/banks/level5/final.json，共 967 题
+[import] 新导入 967 题，更新 0 题，跳过 0 题（内容未变/已删除/不合法）
+[import] 数据库现有 4364 题：1 级 425 题、2 级 645 题、3 级 986 题、4 级 1341 题、5 级 967 题
+[import] 多音字提示（305 题，建议人工复核）：
+  - L5-001 了: 题库=le / pypinyin=liǎo；不: 题库=bú / pypinyin=bù
+  - L5-002 情: 题库=qing / pypinyin=qíng
+  - L5-004 一: 题库=yì / pypinyin=yī
+  - L5-005 一: 题库=yì / pypinyin=yī
+  - L5-007 得: 题库=de / pypinyin=dé
+  - L5-008 得: 题库=de / pypinyin=dé；得: 题库=de / pypinyin=dé
+  - L5-009 一: 题库=yì / pypinyin=yī
+  - L5-010 过: 题库=guo / pypinyin=guò
+  - L5-014 都: 题库=dōu / pypinyin=dū；不: 题库=bú / pypinyin=bù
+  - L5-015 都: 题库=dōu / pypinyin=dū
+  - L5-021 不: 题库=bú / pypinyin=bù
+  - L5-025 一: 题库=yì / pypinyin=yī
+  - L5-029 儿: 题库=r / pypinyin=ér
+  - L5-030 倒: 题库=dào / pypinyin=dǎo
+  - L5-031 干: 题库=gàn / pypinyin=gān
+  - L5-038 将: 题库=jiāng / pypinyin=jiàng
+  - L5-041 一: 题库=yí / pypinyin=yī
+  - L5-043 不: 题库=bú / pypinyin=bù
+  - L5-046 处: 题库=chù / pypinyin=chǔ
+  - L5-051 不: 题库=bú / pypinyin=bù
+  … 其余 285 题略
+[bootstrap] <python> backend/import_bank.py --db <private-test-data>/独立部署/bank.db --level 6 --bank <repo>/02_命题端/当前开发/banks/level6/final.json
+[import] 源题库：<repo>/02_命题端/当前开发/banks/level6/final.json，共 1659 题
+[import] 新导入 1659 题，更新 0 题，跳过 0 题（内容未变/已删除/不合法）
+[import] 数据库现有 6023 题：1 级 425 题、2 级 645 题、3 级 986 题、4 级 1341 题、5 级 967 题、6 级 1659 题
+[import] 多音字提示（436 题，建议人工复核）：
+  - L6-003 个: 题库=gè / pypinyin=ge
+  - L6-005 过: 题库=guo / pypinyin=guò
+  - L6-008 一: 题库=yì / pypinyin=yī
+  - L6-009 个: 题库=gè / pypinyin=ge
+  - L6-013 一: 题库=yì / pypinyin=yī
+  - L6-014 一: 题库=yí / pypinyin=yī
+  - L6-015 一: 题库=yì / pypinyin=yī；一: 题库=yì / pypinyin=yī
+  - L6-016 一: 题库=yí / pypinyin=yī
+  - L6-017 一: 题库=yí / pypinyin=yī；一: 题库=yì / pypinyin=yī
+  - L6-018 一: 题库=yì / pypinyin=yī；一: 题库=yì / pypinyin=yī
+  - L6-019 一: 题库=yì / pypinyin=yī
+  - L6-020 一: 题库=yì / pypinyin=yī
+  - L6-021 一: 题库=yì / pypinyin=yī
+  - L6-024 几: 题库=jǐ / pypinyin=jī
+  - L6-025 得: 题库=děi / pypinyin=dé
+  - L6-026 一: 题库=yì / pypinyin=yī
+  - L6-027 一: 题库=yì / pypinyin=yī
+  - L6-028 不: 题库=bú / pypinyin=bù
+  - L6-030 个: 题库=gè / pypinyin=ge；一: 题库=yì / pypinyin=yī
+  - L6-032 一: 题库=yí / pypinyin=yī
+  … 其余 416 题略
+[bootstrap] <python> backend/import_bank.py --db <private-test-data>/独立部署/bank.db --level 7 --bank <repo>/02_命题端/当前开发/banks/level7/final.json
+[import] 源题库：<repo>/02_命题端/当前开发/banks/level7/final.json，共 1678 题
+[import] 新导入 1678 题，更新 0 题，跳过 0 题（内容未变/已删除/不合法）
+[import] 数据库现有 7701 题：1 级 425 题、2 级 645 题、3 级 986 题、4 级 1341 题、5 级 967 题、6 级 1659 题、7 级 1678 题
+[import] 多音字提示（402 题，建议人工复核）：
+  - L7-006 一: 题库=yí / pypinyin=yī
+  - L7-007 一: 题库=yì / pypinyin=yī
+  - L7-018 一: 题库=yí / pypinyin=yī
+  - L7-020 要: 题库=yào / pypinyin=yāo；不: 题库=bú / pypinyin=bù
+  - L7-025 不: 题库=bú / pypinyin=bù
+  - L7-030 不: 题库=bú / pypinyin=bù
+  - L7-032 一: 题库=yí / pypinyin=yī
+  - L7-034 一: 题库=yí / pypinyin=yī
+  - L7-038 一: 题库=yī / pypinyin=yí
+  - L7-048 一: 题库=yí / pypinyin=yī
+  - L7-053 一: 题库=yì / pypinyin=yī
+  - L7-054 一: 题库=yì / pypinyin=yī；一: 题库=yí / pypinyin=yī
+  - L7-056 一: 题库=yì / pypinyin=yī
+  - L7-058 一: 题库=yì / pypinyin=yī
+  - L7-059 一: 题库=yí / pypinyin=yī
+  - L7-060 一: 题库=yì / pypinyin=yī
+  - L7-064 不: 题库=bú / pypinyin=bù
+  - L7-069 一: 题库=yí / pypinyin=yī
+  - L7-072 儿: 题库=r / pypinyin=er
+  - L7-074 不: 题库=bú / pypinyin=bù
+  … 其余 382 题略
+{
+  "ok": true,
+  "db": "<private-test-data>/独立部署/bank.db",
+  "levels_imported": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "levels_missing": [],
+  "questions_total": 7701,
+  "by_level": {
+    "1": 425,
+    "2": 645,
+    "3": 986,
+    "4": 1341,
+    "5": 967,
+    "6": 1659,
+    "7": 1678
+  }
+}
+第 1 级发布门禁通过
+第 2 级发布门禁通过
+第 3 级发布门禁通过
+第 4 级发布门禁通过
+第 5 级发布门禁通过
+第 6 级发布门禁通过
+第 7 级发布门禁通过
+{"questions_total": 7701, "by_level_status": [[1, "published", 425], [2, "published", 645], [3, "published", 986], [4, "published", 1341], [5, "published", 967], [6, "published", 1659], [7, "published", 1678]]}

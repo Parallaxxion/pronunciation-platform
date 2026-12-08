@@ -509,8 +509,8 @@
    "id": "L1-042",
    "level": 1,
    "round": 1,
-   "text": "这个十块钱，我买了。",
-   "pinyin": "zhè gè shí kuài qián， wǒ mǎi le。",
+   "text": "这个本子是十块钱。",
+   "pinyin": "zhè gè běn zi shì shí kuài qián。",
    "grammar": [
     "G1-43",
     "G1-40",
@@ -2940,8 +2940,8 @@
    "id": "L1-243",
    "level": 1,
    "round": 2,
-   "text": "上课了，请听老师说。",
-   "pinyin": "shàng kè le， qǐng tīng lǎo shī shuō。",
+   "text": "上课了，请听老师说话。",
+   "pinyin": "shàng kè le， qǐng tīng lǎo shī shuō huà。",
    "grammar": [
     "G1-26",
     "G1-21"

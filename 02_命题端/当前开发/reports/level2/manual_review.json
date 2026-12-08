@@ -299,6 +299,13 @@
       "before": "他也受到帮助。",
       "after": "他听懂了老师的话。",
       "problem": "「受到帮助」没有结果补语"
+    },
+    {
+      "id": "PINYIN-L2-159",
+      "severity": "P1",
+      "field": "pinyin",
+      "status": "resolved",
+      "resolution": "2026-12-01 机检发现「十一点」标为 shí yì diǎn，已改为 shí yī diǎn（十一为序数，一不变调）"
     }
   ],
   "p0_open": 0,
@@ -328,13 +335,23 @@
     "docs/复核2026-11-29/题库定稿说明.md",
     "docs/复核2026-11-29/题库全量审查表.xlsx"
   ],
-  "bank_path": "banks/level2/final.json",
-  "bank_sha256": "ad35768b86b92519c659002df225aae3c89709a062170cf9ab3e9d05af3a83f2",
-  "stamped_at": "2026-11-29T23:46:53+08:00",
+  "bank_path": "banks\\level2\\final.json",
+  "bank_sha256": "f96a0508c9d6d1ce89bd8a9646c504cd5d9c132c497b15a47e73fe1d0ae48a3b",
+  "stamped_at": "2026-12-01T15:56:31+08:00",
   "known_limitations": [
     "P1/P2 未解决项保留在 issues 中，按现行策略不阻断发布。",
     "覆盖率冲突保留原句 66 条（七级 54 条），见覆盖率冲突处理报告.md。",
     "约 600 句改写涉及多音字，已过门禁变调与音节校验，仍建议人工抽查。"
   ],
-  "review_note": "本结论依据 2026-11-29 发布记录生成；如逐条复核结论变化，请更新 issues 后重新运行 stamp_review.py。"
+  "review_note": "本结论依据 2026-11-29 发布记录生成；如逐条复核结论变化，请更新 issues 后重新运行 stamp_review.py。",
+  "closure_log": [
+    {
+      "date": "2026-12-01",
+      "closed": [
+        "PINYIN-L2-159"
+      ],
+      "bank_sha256": "f96a0508c9d6d1ce89bd8a9646c504cd5d9c132c497b15a47e73fe1d0ae48a3b",
+      "note": "改写句多音字机检（248 条可判定）发现的唯一变调错误"
+    }
+  ]
 }

@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "scope": "synthetic fixture; no real diagnosis",
+  "checks": [
+    "unified_launcher",
+    "admin_cookie_proxy",
+    "no_service_token_in_browser_requests",
+    "stale_standalone_token_ignored",
+    "audio_loaded",
+    "mobile_width",
+    "no_page_errors"
+  ]
+}

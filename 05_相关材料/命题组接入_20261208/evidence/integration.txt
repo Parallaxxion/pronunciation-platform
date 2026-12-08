@@ -1,0 +1,8 @@
+test_real_management_import_gold_and_permissions (__main__.IntegrationTests.test_real_management_import_gold_and_permissions) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 4.154s
+
+OK
+
+新增/更新: /private/var/folders/03/5xzldv8n0rj7vhhl1w6xxc9c0000gn/T/annotation-admin-axwj5f_k/03_管理端/当前开发/backend/admin_annotation_extension.py
