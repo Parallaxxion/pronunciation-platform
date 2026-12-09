@@ -217,7 +217,7 @@ async function render() {
 }
 
 function roleLanding() {
-  return `<div class="role-welcome"><span class="badge">学院蓝工作台</span><h2>中文发音智能诊断与评价系统</h2><p class="muted">请选择你的身份，登录后继续。</p><div class="role-cards"><button class="card role-card" data-action="choose-student"><span class="number">STUDENT</span><h3>学生端</h3><p>选择题目、朗读录音，查看自己的诊断和上传记录。</p><span class="primary">学生登录</span></button><button class="card role-card" data-action="choose-admin"><span class="number">MANAGEMENT</span><h3>管理端</h3><p>管理题库、核查录音，查看采集统计与导出数据。</p><span class="primary">管理登录</span></button></div></div>`;
+  return `<div class="role-welcome"><span class="badge">欢迎使用</span><h2>中文发音智能诊断与评价系统</h2><p class="muted">请选择你的身份，登录后继续。</p><div class="role-cards"><button class="card role-card" data-action="choose-student"><span class="number">STUDENT</span><h3>学生端</h3><p>选择题目、朗读录音，查看自己的诊断和上传记录。</p><span class="primary">学生登录</span></button><button class="card role-card" data-action="choose-admin"><span class="number">MANAGEMENT</span><h3>管理端</h3><p>管理题库、核查录音，查看采集统计与导出数据。</p><span class="primary">管理登录</span></button></div></div>`;
 }
 
 function login() {
@@ -602,6 +602,8 @@ async function verification(result) {
   if ($('#verification')) { $('#verification').innerHTML = state.verificationHtml; $('#verification').scrollIntoView({block:'start'}); }
 }
 async function completeEmailVerification() {
+  if (state.verifyingEmail) return state.verifyingEmail;
+  const pending = (async () => {
   try {
     await json('/gateway/student/api/auth/verify-email', {method:'POST', body:JSON.stringify({token:state.verifyToken})});
     state.verifyToken = null;
@@ -609,6 +611,9 @@ async function completeEmailVerification() {
   } catch (err) {
     state.verificationHtml = panel(`<h2>邮箱验证未完成</h2><p class="error">${e(err.message)}</p><p>无需重新注册。可以重试验证；链接过期时，在登录区填写邮箱和密码后重新发送验证邮件。</p>${button('重试邮箱验证','verify','primary')}`);
   }
+  })();
+  state.verifyingEmail = pending;
+  try { await pending; } finally { state.verifyingEmail = null; }
 }
 async function submit(form) {
   if($('#dialog-error'))$('#dialog-error').hidden=true;
@@ -666,6 +671,7 @@ async function submit(form) {
     await render()
   }
   if (name === 'student-login') {
+    if (state.verifyingEmail) await state.verifyingEmail;
     await json('/gateway/student/api/auth/login', {
       method: 'POST',
       body: JSON.stringify(data)

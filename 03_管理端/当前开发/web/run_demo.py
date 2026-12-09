@@ -192,7 +192,7 @@ def main():
             except httpx.HTTPError:
                 if time.monotonic()>deadline:raise SystemExit('服务启动超时，请检查 services.log')
                 time.sleep(.2)
-        print(f'学院蓝: http://127.0.0.1:{args.port}/blue/',flush=True)
+        print(f'系统入口: http://127.0.0.1:{args.port}/blue/',flush=True)
         with httpx.Client(base_url=f'http://127.0.0.1:{args.port+2}',timeout=90,trust_env=False,
                           headers={'Authorization':'Bearer '+proposition_token}) as client:
             results=[]
