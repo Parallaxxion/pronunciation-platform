@@ -132,6 +132,10 @@ def specifications(args):
         'PROPOSITION_SERVICE_TOKEN': ('proposition-token.txt', ('proposition', 'management', 'sync')),
         'STUDENT_STATS_TOKEN': ('student-stats-token.txt', ('student', 'management')),
     }
+    if any('STUDENT_ACCOUNT_TOKEN' in env for env in named.values()):
+        token_roles['STUDENT_ACCOUNT_TOKEN']=('student-account-token.txt',('student','management'))
+        if any('STUDENT_ACCOUNT_TOKEN' in named[role] for role in ('proposition','sync')):
+            raise ValueError('account_token_must_not_reach_sync_or_proposition')
     for key, (filename, roles) in token_roles.items():
         token = private_file(root / filename).read_text(encoding='utf-8').strip()
         if len(token) < 32 or any(char.isspace() for char in token):

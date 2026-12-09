@@ -331,6 +331,8 @@ def create_app(data_dir=None, accounts=None):
         from admin_annotation_extension import install as install_workbench
         install_workbench(app, store, current, writer)
 
+    from student_accounts import install as install_student_accounts
+    install_student_accounts(app, writer)
     from portal import install
     install(app, current, writer)
 

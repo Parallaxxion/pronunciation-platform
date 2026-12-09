@@ -12,7 +12,7 @@ ANNOTATION_DB='annotation-data/gold.sqlite3'
 def databases(root):
  return DATABASES+([ANNOTATION_DB] if (root/ANNOTATION_DB).is_file() else [])
 
-ENV_KEYS={'ANNOTATION_INTEGRATION','ANNOTATION_DATA_DIR','ADMIN_TOKEN','ADMIN_AUTH_FILE','ADMIN_ACTOR','ADMIN_DATA_DIR','ADMIN_PUBLIC_ORIGIN','ADMIN_COOKIE_SECURE',
+ENV_KEYS={'STUDENT_ACCOUNT_TOKEN','ANNOTATION_INTEGRATION','ANNOTATION_DATA_DIR','ADMIN_TOKEN','ADMIN_AUTH_FILE','ADMIN_ACTOR','ADMIN_DATA_DIR','ADMIN_PUBLIC_ORIGIN','ADMIN_COOKIE_SECURE',
  'STUDENT_BASE_URL','PROPOSITION_BASE_URL','STUDENT_SERVICE_TOKEN','STUDENT_STATS_TOKEN','PROPOSITION_SERVICE_TOKEN',
  'PROPOSITION_READER_TOKEN','STUDENT_SOURCE_ID','STUDENT_DATA_SOURCE','STUDENT_DATA_DIR','STUDENT_AUDIO_DIR',
  'STUDENT_DIAGNOSIS_ENABLED','DATA_ROOT','BANK_DB','APP_ENV','PUBLIC_BASE_URL','PRIVACY_VERSION',
@@ -135,7 +135,7 @@ def backup(source,destination):
    for name,expected in referenced_audio(stage,source).items():
     copy_private(source/name,stage/name)
     if expected.get('sha256') and sha(stage/name)!=expected['sha256']:raise ValueError('source audio changed')
-   for name in ('DEMO_ONLY','access-token.txt','proposition-token.txt','student-sync-token.txt','student-stats-token.txt',
+   for name in ('DEMO_ONLY','access-token.txt','proposition-token.txt','student-sync-token.txt','student-stats-token.txt','student-account-token.txt',
                 'question-publish-results.json','integration-status.json','real-audio-acceptance-summary.json',
                 'positive-recording-acceptance-c.json','deployment-summary-c.json','registration-statistics-summary.json'):
     if (source/name).is_file():copy_private(source/name,stage/name)

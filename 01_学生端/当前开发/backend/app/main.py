@@ -35,6 +35,8 @@ app.include_router(auth_router)
 app.include_router(recordings_router)
 app.include_router(integration_router)
 app.include_router(statistics_router)
+from .routes.accounts import router as accounts_router
+app.include_router(accounts_router)
 
 
 @app.on_event('startup')
