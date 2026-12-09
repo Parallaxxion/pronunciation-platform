@@ -1,0 +1,82 @@
+{
+  "source": "已复核正式句的隔离演示副本，并非新增题量",
+  "levels": [
+    {
+      "level": 1,
+      "candidate": 106,
+      "supplement": 319,
+      "final": 425,
+      "candidate_invalid": 0,
+      "candidate_stats": "fail",
+      "final_invalid": 0,
+      "final_stats": "pass",
+      "formal_bank_sha256_unchanged": "5123e88761c1105e98dfe2c9f017c8a4d91321fcf1e96767c99fd09ec5c40108"
+    },
+    {
+      "level": 2,
+      "candidate": 161,
+      "supplement": 484,
+      "final": 645,
+      "candidate_invalid": 0,
+      "candidate_stats": "fail",
+      "final_invalid": 0,
+      "final_stats": "pass",
+      "formal_bank_sha256_unchanged": "f96a0508c9d6d1ce89bd8a9646c504cd5d9c132c497b15a47e73fe1d0ae48a3b"
+    },
+    {
+      "level": 3,
+      "candidate": 246,
+      "supplement": 740,
+      "final": 986,
+      "candidate_invalid": 0,
+      "candidate_stats": "fail",
+      "final_invalid": 0,
+      "final_stats": "pass",
+      "formal_bank_sha256_unchanged": "bd7c2403e3ef18e164bbcfca685d01332152a41ebc23df78576ada064a6222e2"
+    },
+    {
+      "level": 4,
+      "candidate": 335,
+      "supplement": 1006,
+      "final": 1341,
+      "candidate_invalid": 0,
+      "candidate_stats": "fail",
+      "final_invalid": 0,
+      "final_stats": "pass",
+      "formal_bank_sha256_unchanged": "643c1548dd700de736350a5f77082c2ac3b26e51d283fcf04fd12e4626a84502"
+    },
+    {
+      "level": 5,
+      "candidate": 241,
+      "supplement": 726,
+      "final": 967,
+      "candidate_invalid": 0,
+      "candidate_stats": "fail",
+      "final_invalid": 0,
+      "final_stats": "pass",
+      "formal_bank_sha256_unchanged": "f99e7bce505bb8abdbbbe5721d5b0de0d82e7cc443dbf8a3854d987d72149da0"
+    },
+    {
+      "level": 6,
+      "candidate": 414,
+      "supplement": 1245,
+      "final": 1659,
+      "candidate_invalid": 0,
+      "candidate_stats": "fail",
+      "final_invalid": 0,
+      "final_stats": "pass",
+      "formal_bank_sha256_unchanged": "74a50fa5f48b9731311591522df88cb1f26eed9ed8f10033b9019afb1df9df39"
+    },
+    {
+      "level": 7,
+      "candidate": 419,
+      "supplement": 1259,
+      "final": 1678,
+      "candidate_invalid": 0,
+      "candidate_stats": "fail",
+      "final_invalid": 0,
+      "final_stats": "pass",
+      "formal_bank_sha256_unchanged": "86480e3f1bb2d65a5c5f36cd04f3227ee47371e4863f39c782f6ccfc77369b41"
+    }
+  ]
+}

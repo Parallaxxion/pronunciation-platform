@@ -1,0 +1,7 @@
+{
+  "ok": true,
+  "student_process_recovered_seconds": 3.348,
+  "recordings_preserved": 8,
+  "scope": "isolated_preview_single_process_restart",
+  "container_restart_tested": false
+}

@@ -19,6 +19,7 @@ import {questionPayload, editableStatuses, importPayload} from './proposition.mj
 import {startLevelMeter, recordedLevel} from './audio-level.mjs';
 import {applyFixedTheme} from './theme.mjs';
 import {rolePages, rolePage, assertActiveRole, completeUploadedTake} from './roles.mjs';
+import {accountFields, accountsTable, accountDetail as accountView} from './accounts.mjs';
 import {recordingMetadata, goldView} from './maintenance.mjs';
 const $ = s => document.querySelector(s),
   api = new ManagementClient();
@@ -55,6 +56,7 @@ const names = {
   results: '诊断结果（管理）',
   questions: '题目管理',
   speakers: '说话人管理',
+  accounts: '学生账号管理',
   history: '操作记录',
   annotations: '人工标注记录'
 };
@@ -88,12 +90,12 @@ function failure(err) {
 }
 async function json(path, options = {}) {
   if (path.startsWith('/gateway/student/')) assertActiveRole(state.activeRole, 'student');
-  if (path.startsWith('/gateway/proposition/') || path === '/api/me' || path === '/api/portal/student-statistics') assertActiveRole(state.activeRole, 'admin');
+  if (path.startsWith('/gateway/proposition/') || path === '/api/me' || path === '/api/portal/student-statistics' || path.startsWith('/api/student-accounts')) assertActiveRole(state.activeRole, 'admin');
   const headers = options.body instanceof FormData ? {} : {
     'Content-Type': 'application/json'
   };
   let mutation;
-  if (path.startsWith('/gateway/proposition/') && options.method && !['GET', 'HEAD'].includes(options.method)) {
+  if ((path.startsWith('/gateway/proposition/') || path.startsWith('/api/student-accounts')) && options.method && !['GET', 'HEAD'].includes(options.method)) {
     mutation=mutationKeys.begin(path,options.method,options.body);
     headers['Idempotency-Key'] = mutation.key;
   }
@@ -188,11 +190,17 @@ async function render() {
     else if (page === 'overview') html = await overview();
     else if (page === 'results') html = await resultPage();
     else if (page === 'history') html = await history();
+    else if (page === 'accounts') html = state.admin.role==='admin' ? accountsTable(await accountJson('?'+new URLSearchParams({...state.filter,offset:state.offset,limit:20})),state.filter) : panel('<p>学生账号含身份信息，仅管理员可访问。</p>');
     else if (page === 'annotations') html = await annotationsPage();
     else html = await entities(page);
     if (epoch === state.epoch && role === state.activeRole) {
       renderChrome();
       $('#content').innerHTML = html;
+      if(role==='student' && !state.student && state.invitation){
+        const form=$('[data-form="register"]');
+        for(const key of ['email','nationality','native_language','chinese_level']) if(form?.elements[key])form.elements[key].value=state.invitation[key];
+        if(form)form.elements.email.readOnly=true;
+      }
       if (role === 'student' && state.student && state.studentResultPending && $('#student-result')) scheduleStudentResult(epoch);
       if (page === 'results' && state.activeRole === 'admin' && state.admin && state.resultPending) {
         const refreshResult = () => {
@@ -217,7 +225,7 @@ async function render() {
 }
 
 function roleLanding() {
-  return `<div class="role-welcome"><span class="badge">学院蓝工作台</span><h2>中文发音智能诊断与评价系统</h2><p class="muted">请选择你的身份，登录后继续。</p><div class="role-cards"><button class="card role-card" data-action="choose-student"><span class="number">STUDENT</span><h3>学生端</h3><p>选择题目、朗读录音，查看自己的诊断和上传记录。</p><span class="primary">学生登录</span></button><button class="card role-card" data-action="choose-admin"><span class="number">MANAGEMENT</span><h3>管理端</h3><p>管理题库、核查录音，查看采集统计与导出数据。</p><span class="primary">管理登录</span></button></div></div>`;
+  return `<div class="role-welcome"><span class="badge">欢迎使用</span><h2>中文发音智能诊断与评价系统</h2><p class="muted">请选择你的身份，登录后继续。</p><div class="role-cards"><button class="card role-card" data-action="choose-student"><span class="number">STUDENT</span><h3>学生端</h3><p>选择题目、朗读录音，查看自己的诊断和上传记录。</p><span class="primary">学生登录</span></button><button class="card role-card" data-action="choose-admin"><span class="number">MANAGEMENT</span><h3>管理端</h3><p>管理题库、核查录音，查看采集统计与导出数据。</p><span class="primary">管理登录</span></button></div></div>`;
 }
 
 function login() {
@@ -314,7 +322,7 @@ function recordDetail(row) {
 
 function editor(kind, row) {
   const q = kind === 'questions';
-  return `<h2>${row?'编辑':'新增'}${q?'管理题目':'说话人'}</h2><p class="muted">此处维护管理端数据。${q?'命题发布请到命题工作区。':'上游学生账号的停用需学生服务支持。'}</p><form data-form="entity" class="stack"><label>${q?'题目':'说话人'}编号<input name="id" value="${e(row?.[q?'question_id':'speaker_id']??'')}" pattern="[A-Za-z0-9][A-Za-z0-9_.:\-]{0,127}" required ${row?'readonly':''}></label><label>等级<select name="level">${levels(row?.level??1,false)}</select></label>${q?`<label>题目文本<textarea name="text" required rows="2">${e(row?.display_text??'')}</textarea></label><label>逐字拼音（按汉字顺序，用空格分隔，如 wo3 ai4 ni3）<input name="pinyin" value="${e(row?.tokens?.map(t=>t.py).join(' ')??'')}" required></label><label>采集目标（留空表示未确认）<input type="number" min="0" name="target" value="${row?.target_recordings??''}"></label>`:`<label>国籍<input name="nationality" required value="${e(row?.nationality??'')}"></label><label>母语<input name="language" required value="${e(row?.language??'')}"></label>`}<button class="primary">保存</button></form>`
+  return `<h2>${row?'编辑':'新增'}${q?'管理题目':'说话人'}</h2><p class="muted">此处维护管理端数据。${q?'命题发布请到命题工作区。':'真实登录账号请进入“学生账号管理”。'}</p><form data-form="entity" class="stack"><label>${q?'题目':'说话人'}编号<input name="id" value="${e(row?.[q?'question_id':'speaker_id']??'')}" pattern="[A-Za-z0-9][A-Za-z0-9_.:\-]{0,127}" required ${row?'readonly':''}></label><label>等级<select name="level">${levels(row?.level??1,false)}</select></label>${q?`<label>题目文本<textarea name="text" required rows="2">${e(row?.display_text??'')}</textarea></label><label>逐字拼音（按汉字顺序，用空格分隔，如 wo3 ai4 ni3）<input name="pinyin" value="${e(row?.tokens?.map(t=>t.py).join(' ')??'')}" required></label><label>采集目标（留空表示未确认）<input type="number" min="0" name="target" value="${row?.target_recordings??''}"></label>`:`<label>国籍<input name="nationality" required value="${e(row?.nationality??'')}"></label><label>母语<input name="language" required value="${e(row?.language??'')}"></label>`}<button class="primary">保存</button></form>`
 }
 async function showDetail(index) {
   const row = state.rows[index],
@@ -602,6 +610,8 @@ async function verification(result) {
   if ($('#verification')) { $('#verification').innerHTML = state.verificationHtml; $('#verification').scrollIntoView({block:'start'}); }
 }
 async function completeEmailVerification() {
+  if (state.verifyingEmail) return state.verifyingEmail;
+  const pending = (async () => {
   try {
     await json('/gateway/student/api/auth/verify-email', {method:'POST', body:JSON.stringify({token:state.verifyToken})});
     state.verifyToken = null;
@@ -609,6 +619,9 @@ async function completeEmailVerification() {
   } catch (err) {
     state.verificationHtml = panel(`<h2>邮箱验证未完成</h2><p class="error">${e(err.message)}</p><p>无需重新注册。可以重试验证；链接过期时，在登录区填写邮箱和密码后重新发送验证邮件。</p>${button('重试邮箱验证','verify','primary')}`);
   }
+  })();
+  state.verifyingEmail = pending;
+  try { await pending; } finally { state.verifyingEmail = null; }
 }
 async function submit(form) {
   if($('#dialog-error'))$('#dialog-error').hidden=true;
@@ -617,6 +630,20 @@ async function submit(form) {
   const studentForms = ['catalog-search','student-login','register'];
   assertActiveRole(state.activeRole, studentForms.includes(name) ? 'student' : 'admin');
   if (!studentForms.includes(name) && name !== 'admin-login' && !state.admin) throw new Error('请先登录管理端');
+  if (name === 'account-filter') { state.filter=data; state.offset=0; return render(); }
+  if (name === 'account-invite' || name === 'account-edit') {
+    data.chinese_level=Number(data.chinese_level);
+    if(name==='account-edit') data.expected_version=state.accountRow.version;
+    const result=await accountJson(name==='account-invite'?'/invitations':'/'+state.accountRow.anonymous_id,{method:name==='account-invite'?'POST':'PUT',body:JSON.stringify(data)});
+    await render();return accountEditor(result.item.anonymous_id);
+  }
+  if (name === 'account-change') {
+    const op=state.accountOperation;
+    const payload={expected_version:state.accountRow.version,reason:data.reason};
+    if(op.status) payload.status=op.status;
+    const result=await accountJson(op.path,{method:'POST',body:JSON.stringify(payload)});
+    await render();return accountEditor(result.item.anonymous_id);
+  }
   if (name === 'collection-targets') {
     const levels = Object.fromEntries(Array.from({length:9},(_,i)=>String(i+1)).filter(i=>data['level_'+i]!=='').map(i=>[i,Number(data['level_'+i])]));
     await adminJson('collection-targets', {method:'PUT', body:{expected_version:state.targetConfig.version,
@@ -666,6 +693,7 @@ async function submit(form) {
     await render()
   }
   if (name === 'student-login') {
+    if (state.verifyingEmail) await state.verifyingEmail;
     await json('/gateway/student/api/auth/login', {
       method: 'POST',
       body: JSON.stringify(data)
@@ -682,11 +710,12 @@ async function submit(form) {
   if (name === 'register') {
     data.chinese_level = Number(data.chinese_level);
     data.consent = data.consent === 'on';
+    if(state.inviteToken)data.invitation_token=state.inviteToken;
     const result = await json('/gateway/student/api/auth/register', {
       method: 'POST',
       body: JSON.stringify(data)
     });
-    form.reset();
+    form.reset();state.inviteToken=null;state.invitation=null;
     const loginEmail = $('[data-form="student-login"] [name="email"]');
     if (loginEmail) loginEmail.value = data.email;
     await verification(result)
@@ -766,6 +795,13 @@ async function action(action, el) {
     const required = studentActions.includes(action) ? 'student' : 'admin';
     assertActiveRole(state.activeRole, required);
     if (required === 'admin' && !state.admin && action !== 'login') throw new Error('请先登录管理端');
+  }
+  if (action === 'account-detail') return accountEditor(el.dataset.id);
+  if (action === 'account-invite') return modal('<h2>创建学生注册邀请</h2><p>不自动发送邮件，不预设密码或代替本人同意。创建后将邀请链接交给学生本人。</p><form data-form="account-invite" class="form-grid">'+accountFields({},true)+'<button class="primary wide">创建邀请</button></form>');
+  if (['account-status','account-undo','account-renew'].includes(action)) {
+    const id=state.accountRow.anonymous_id;
+    state.accountOperation={path:action==='account-undo'?'/actions/'+el.dataset.id+'/undo':'/'+id+(action==='account-renew'?'/renew':'/status'),status:el.dataset.status};
+    return modal('<h2>'+({disabled:'停用账号',deleted:'软删除 / 撤销邀请',active:'恢复使用'}[el.dataset.status]??(action==='account-renew'?'重新生成邀请':'撤销账号操作'))+'</h2><p>'+e(state.accountRow.email)+'</p><p>历史录音保留。停用或删除立即撤销登录会话，恢复后须重新登录。</p><form data-form="account-change" class="stack"><label>操作原因<textarea name="reason" required maxlength="500" rows="3"></textarea></label><button class="primary">确认操作</button></form>');
   }
   if (action === 'student-result') {
     state.studentResultId=el.dataset.id;
@@ -1077,6 +1113,12 @@ async function boot() {
   try {
     state.config = await json('/api/portal/config');
     $('#connection').textContent = '服务已连接';
+    const inviteToken=new URLSearchParams(location.hash.slice(1)).get('invite');
+    if(inviteToken){
+      state.activeRole='student';state.forceStudentLogin=true;state.student=null;
+      state.invitation=await json('/gateway/student/api/auth/invitation',{method:'POST',body:JSON.stringify({token:inviteToken})});state.inviteToken=inviteToken;
+      state.verificationHtml=panel('<h2>完成学生账号注册</h2><p>请本人设置密码、核对背景资料并确认录音用途，再完成邮箱验证。</p>');
+    }
     const emailToken = new URLSearchParams(location.hash.slice(1)).get('verify');
     if (emailToken) {
       state.activeRole = 'student';
@@ -1105,9 +1147,11 @@ async function targetEditor() {
 }
 
 async function annotationsPage() {
+  const capabilities=await json('/api/health');
+  const workbench=capabilities.annotation_workbench?'<p><a class="primary" href="/annotation/">打开人工标注工作台</a> · <a href="/annotation/?view=records">查看工作台记录</a></p>':'';
   const result=await adminJson('annotation-tasks?'+new URLSearchParams({...state.filter,offset:state.offset,limit:20}));
   state.total=result.total;
-  return panel(`<h2>人工标注记录</h2><p class="muted">导入的录音自动进入待标注列表。机器预标与人工金标分别保存，机器结果更新不会覆盖人工确认。</p><form data-form="annotation-filter" class="toolbar"><label>状态<select name="status"><option value="">全部</option><option value="pending" ${state.filter.status==='pending'?'selected':''}>待人工确认</option><option value="confirmed" ${state.filter.status==='confirmed'?'selected':''}>已确认</option></select></label><label>学生匿名编号<input name="speaker_id" value="${e(state.filter.speaker_id??'')}"></label><label>录音编号<input name="recording_id" value="${e(state.filter.recording_id??'')}"></label><button class="primary">查询</button>${state.admin.role==='admin'?button('导出人工金标 JSON','gold-export'):''}</form><div class="scroll-table"><table><thead><tr><th>录音 / 题目</th><th>学生</th><th>机器预标</th><th>人工金标</th><th>操作</th></tr></thead><tbody>${result.items.map(t=>`<tr><td>${e(t.recording_id)}<small>${e(t.question_id)}</small></td><td>${e(t.speaker_id)}</td><td>${tag(t.machine_prelabel.status)}</td><td>${t.gold?'已确认 · v'+e(t.gold_version):'待人工确认'}</td><td><button data-action="annotation-detail" data-id="${e(t.recording_id)}">查看标注</button></td></tr>`).join('')||'<tr><td colspan="5" class="empty">没有符合条件的标注任务</td></tr>'}</tbody></table></div><div class="pagination"><button data-action="prev" ${state.offset===0?'disabled':''}>上一页</button><span>共 ${result.total} 条</span><button data-action="next" ${state.offset+20>=result.total?'disabled':''}>下一页</button></div>`);
+  return panel(`<h2>人工标注记录</h2>${workbench}<p class="muted">导入的录音自动进入待标注列表。机器预标与人工金标分别保存，机器结果更新不会覆盖人工确认。</p><form data-form="annotation-filter" class="toolbar"><label>状态<select name="status"><option value="">全部</option><option value="pending" ${state.filter.status==='pending'?'selected':''}>待人工确认</option><option value="confirmed" ${state.filter.status==='confirmed'?'selected':''}>已确认</option></select></label><label>学生匿名编号<input name="speaker_id" value="${e(state.filter.speaker_id??'')}"></label><label>录音编号<input name="recording_id" value="${e(state.filter.recording_id??'')}"></label><button class="primary">查询</button>${state.admin.role==='admin'?button('导出人工金标 JSON','gold-export'):''}</form><div class="scroll-table"><table><thead><tr><th>录音 / 题目</th><th>学生</th><th>机器预标</th><th>人工金标</th><th>操作</th></tr></thead><tbody>${result.items.map(t=>`<tr><td>${e(t.recording_id)}<small>${e(t.question_id)}</small></td><td>${e(t.speaker_id)}</td><td>${tag(t.machine_prelabel.status)}</td><td>${t.gold?'已确认 · v'+e(t.gold_version):'待人工确认'}</td><td><button data-action="annotation-detail" data-id="${e(t.recording_id)}">查看标注</button></td></tr>`).join('')||'<tr><td colspan="5" class="empty">没有符合条件的标注任务</td></tr>'}</tbody></table></div><div class="pagination"><button data-action="prev" ${state.offset===0?'disabled':''}>上一页</button><span>共 ${result.total} 条</span><button data-action="next" ${state.offset+20>=result.total?'disabled':''}>下一页</button></div>`);
 }
 
 async function annotationDetail(id) {
@@ -1148,4 +1192,15 @@ function scheduleStudentResult(epoch, started=Date.now()) {
       if(state.studentResultPending)scheduleStudentResult(epoch,started);
     } catch(err){failure(err);}
   },2500);
+}
+
+
+async function accountJson(path='',options={}) {
+  if(state.admin?.role!=='admin')throw new Error('仅管理员可管理学生账号');
+  return json('/api/student-accounts'+path,options);
+}
+async function accountEditor(id){
+  const row=await accountJson('/'+encodeURIComponent(id));
+  const history=await accountJson('/'+encodeURIComponent(id)+'/history');
+  state.accountRow=row;modal(accountView(row,history));
 }

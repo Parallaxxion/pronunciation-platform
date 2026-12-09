@@ -1,0 +1,7 @@
+test_workbench (__main__.BrowserTests.test_workbench) ... PASS real-browser: audio, dashed prelabels, eight types, draft, gold, export, reload, next, mobile layout
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 2.414s
+
+OK

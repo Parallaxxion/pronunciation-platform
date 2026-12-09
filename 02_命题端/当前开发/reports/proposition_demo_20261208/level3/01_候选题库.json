@@ -1,0 +1,2659 @@
+{
+  "items": [
+    {
+      "id": "L3-001",
+      "level": 3,
+      "round": 1,
+      "text": "他是我们班的第一名，学习很认真。",
+      "pinyin": "tā shì wǒ men bān de dì yī míng， xué xí hěn rèn zhēn。",
+      "grammar": [
+        "G3-01",
+        "G3-68",
+        "G3-77"
+      ]
+    },
+    {
+      "id": "L3-002",
+      "level": 3,
+      "round": 1,
+      "text": "老王是我老同学，我们一起长大。",
+      "pinyin": "lǎo wáng shì wǒ lǎo tóng xué， wǒ men yì qǐ zhǎng dà。",
+      "grammar": [
+        "G3-01",
+        "G3-68",
+        "G3-47"
+      ]
+    },
+    {
+      "id": "L3-003",
+      "level": 3,
+      "round": 1,
+      "text": "这儿的人都很热情，常请我们做客。",
+      "pinyin": "zhè ér de rén dōu hěn rè qíng， cháng qǐng wǒ men zuò kè。",
+      "grammar": [
+        "G3-57",
+        "G3-38",
+        "G3-02"
+      ]
+    },
+    {
+      "id": "L3-004",
+      "level": 3,
+      "round": 1,
+      "text": "孩子们在门口玩，笑声很大。",
+      "pinyin": "hái zi men zài mén kǒu wán， xiào shēng hěn dà。",
+      "grammar": [
+        "G3-10",
+        "G3-02",
+        "G3-56"
+      ]
+    },
+    {
+      "id": "L3-005",
+      "level": 3,
+      "round": 1,
+      "text": "他敢一个人爬山，从不害怕。",
+      "pinyin": "tā gǎn yí gè rén pá shān， cóng bú hài pà。",
+      "grammar": [
+        "G3-03",
+        "G3-56",
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-006",
+      "level": 3,
+      "round": 1,
+      "text": "我不敢在河里游泳，水太深。",
+      "pinyin": "wǒ bù gǎn zài hé lǐ yóu yǒng， shuǐ tài shēn。",
+      "grammar": [
+        "G3-03",
+        "G3-32",
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-007",
+      "level": 3,
+      "round": 1,
+      "text": "这件事要大家一起商量，别一个人定。",
+      "pinyin": "zhè jiàn shì yào dà jiā yì qǐ shāng liàng， bié yí gè rén dìng。",
+      "grammar": [
+        "G3-47",
+        "G3-02",
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-008",
+      "level": 3,
+      "round": 1,
+      "text": "我们需要买些菜，晚上做饭。",
+      "pinyin": "wǒ men xū yào mǎi xiē cài， wǎn shàng zuò fàn。",
+      "grammar": [
+        "G3-04",
+        "G3-02",
+        "G3-46"
+      ]
+    },
+    {
+      "id": "L3-009",
+      "level": 3,
+      "round": 1,
+      "text": "他帮了我的忙，我很感谢他。",
+      "pinyin": "tā bāng le wǒ de máng， wǒ hěn gǎn xiè tā。",
+      "grammar": [
+        "G3-05",
+        "G3-45",
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-010",
+      "level": 3,
+      "round": 1,
+      "text": "我们明天见面吧。",
+      "pinyin": "wǒ men míng tiān jiàn miàn ba。",
+      "grammar": [
+        "G3-05"
+      ]
+    },
+    {
+      "id": "L3-011",
+      "level": 3,
+      "round": 1,
+      "text": "他打开包，拿出一本书。",
+      "pinyin": "tā dǎ kāi bāo， ná chū yì běn shū。",
+      "grammar": [
+        "G3-06",
+        "G3-47",
+        "G3-56"
+      ]
+    },
+    {
+      "id": "L3-012",
+      "level": 3,
+      "round": 1,
+      "text": "我们完成了任务，可以休息了。",
+      "pinyin": "wǒ men wán chéng le rèn wù， kě yǐ xiū xī le。",
+      "grammar": [
+        "G3-06",
+        "G3-57",
+        "G3-02"
+      ]
+    },
+    {
+      "id": "L3-013",
+      "level": 3,
+      "round": 1,
+      "text": "你想吃什么就点什么。",
+      "pinyin": "nǐ xiǎng chī shén me jiù diǎn shén me。",
+      "grammar": [
+        "G3-07"
+      ]
+    },
+    {
+      "id": "L3-014",
+      "level": 3,
+      "round": 1,
+      "text": "谁来都可以。",
+      "pinyin": "shuí lái dōu kě yǐ。",
+      "grammar": [
+        "G3-07"
+      ]
+    },
+    {
+      "id": "L3-015",
+      "level": 3,
+      "round": 1,
+      "text": "各国朋友都来了，一起联欢。",
+      "pinyin": "gè guó péng yǒu dōu lái le， yì qǐ lián huān。",
+      "grammar": [
+        "G3-08",
+        "G3-79",
+        "G3-38"
+      ]
+    },
+    {
+      "id": "L3-016",
+      "level": 3,
+      "round": 1,
+      "text": "他每天都去公园，走一小时。",
+      "pinyin": "tā měi tiān dōu qù gōng yuán， zǒu yì xiǎo shí。",
+      "grammar": [
+        "G3-08",
+        "G3-52",
+        "G3-51"
+      ]
+    },
+    {
+      "id": "L3-017",
+      "level": 3,
+      "round": 1,
+      "text": "他买了一把香蕉，打算带回家。",
+      "pinyin": "tā mǎi le yì bǎ xiāng jiāo， dǎ suàn dài huí jiā。",
+      "grammar": [
+        "G3-54",
+        "G3-44",
+        "G3-57"
+      ]
+    },
+    {
+      "id": "L3-018",
+      "level": 3,
+      "round": 1,
+      "text": "天上飞过一群鸟，叫声很响。",
+      "pinyin": "tiān shàng fēi guo yì qún niǎo， jiào shēng hěn xiǎng。",
+      "grammar": [
+        "G3-55",
+        "G3-57",
+        "G3-27"
+      ]
+    },
+    {
+      "id": "L3-019",
+      "level": 3,
+      "round": 1,
+      "text": "他批评了我一顿，我知道错了。",
+      "pinyin": "tā pī píng le wǒ yí dùn， wǒ zhī dào cuò le。",
+      "grammar": [
+        "G3-10",
+        "G3-50",
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-020",
+      "level": 3,
+      "round": 1,
+      "text": "他喝了一口水，接着往下说。",
+      "pinyin": "tā hē le yì kǒu shuǐ， jiē zhe wǎng xià shuō。",
+      "grammar": [
+        "G3-10",
+        "G3-50",
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-021",
+      "level": 3,
+      "round": 1,
+      "text": "家家都有电视，看节目很方便。",
+      "pinyin": "jiā jiā dōu yǒu diàn shì， kàn jié mù hěn fāng biàn。",
+      "grammar": [
+        "G3-11",
+        "G3-38",
+        "G3-02"
+      ]
+    },
+    {
+      "id": "L3-022",
+      "level": 3,
+      "round": 1,
+      "text": "他的衣服件件都新，很干净。",
+      "pinyin": "tā de yī fú jiàn jiàn dōu xīn， hěn gàn jìng。",
+      "grammar": [
+        "G3-11"
+      ]
+    },
+    {
+      "id": "L3-023",
+      "level": 3,
+      "round": 1,
+      "text": "这个房间比较大，能住四个人。",
+      "pinyin": "zhè gè fáng jiān bǐ jiào dà， néng zhù sì gè rén。",
+      "grammar": [
+        "G3-58",
+        "G3-12",
+        "G3-46"
+      ]
+    },
+    {
+      "id": "L3-024",
+      "level": 3,
+      "round": 1,
+      "text": "他比以前更努力，成绩上来了。",
+      "pinyin": "tā bǐ yǐ qián gèng nǔ lì， chéng jì shàng lái le。",
+      "grammar": [
+        "G3-58",
+        "G3-65",
+        "G3-56"
+      ]
+    },
+    {
+      "id": "L3-025",
+      "level": 3,
+      "round": 1,
+      "text": "光说不做没有用，得动手。",
+      "pinyin": "guāng shuō bú zuò méi yǒu yòng， de dòng shǒu。",
+      "grammar": [
+        "G3-48",
+        "G3-41",
+        "G3-44"
+      ]
+    },
+    {
+      "id": "L3-026",
+      "level": 3,
+      "round": 1,
+      "text": "今天只来了五个人，比上次少。",
+      "pinyin": "jīn tiān zhǐ lái le wǔ gè rén， bǐ shàng cì shǎo。",
+      "grammar": [
+        "G3-58",
+        "G3-56",
+        "G3-46"
+      ]
+    },
+    {
+      "id": "L3-027",
+      "level": 3,
+      "round": 1,
+      "text": "他本来想去，后来改主意了。",
+      "pinyin": "tā běn lái xiǎng qù，hòu lái gǎi zhǔ yi le。",
+      "grammar": [
+        "G3-14"
+      ]
+    },
+    {
+      "id": "L3-028",
+      "level": 3,
+      "round": 1,
+      "text": "他从来不喝酒，只喝茶水。",
+      "pinyin": "tā cóng lái bù hē jiǔ， zhǐ hē chá shuǐ。",
+      "grammar": [
+        "G3-14",
+        "G3-56",
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-029",
+      "level": 3,
+      "round": 1,
+      "text": "他通常七点起床。",
+      "pinyin": "tā tōng cháng qī diǎn qǐ chuáng。",
+      "grammar": [
+        "G3-15"
+      ]
+    },
+    {
+      "id": "L3-030",
+      "level": 3,
+      "round": 1,
+      "text": "他往往最后一个走，关门关灯。",
+      "pinyin": "tā wǎng wǎng zuì hòu yí gè zǒu， guān mén guān dēng。",
+      "grammar": [
+        "G3-15",
+        "G3-56",
+        "G3-46"
+      ]
+    },
+    {
+      "id": "L3-031",
+      "level": 3,
+      "round": 1,
+      "text": "我们吃完饭再看电视。",
+      "pinyin": "wǒ men chī wán fàn zài kàn diàn shì。",
+      "grammar": [
+        "G3-16"
+      ]
+    },
+    {
+      "id": "L3-032",
+      "level": 3,
+      "round": 1,
+      "text": "你洗完手再吃。",
+      "pinyin": "nǐ xǐ wán shǒu zài chī。",
+      "grammar": [
+        "G3-16"
+      ]
+    },
+    {
+      "id": "L3-033",
+      "level": 3,
+      "round": 1,
+      "text": "同学要互相帮助。",
+      "pinyin": "tóng xué yào hù xiāng bāng zhù。",
+      "grammar": [
+        "G3-17"
+      ]
+    },
+    {
+      "id": "L3-034",
+      "level": 3,
+      "round": 1,
+      "text": "校长亲自来了。",
+      "pinyin": "xiào zhǎng qīn zì lái le。",
+      "grammar": [
+        "G3-17"
+      ]
+    },
+    {
+      "id": "L3-035",
+      "level": 3,
+      "round": 1,
+      "text": "他大概三十岁。",
+      "pinyin": "tā dà gài sān shí suì。",
+      "grammar": [
+        "G3-18"
+      ]
+    },
+    {
+      "id": "L3-036",
+      "level": 3,
+      "round": 1,
+      "text": "天这么阴，恐怕要下雨。",
+      "pinyin": "tiān zhè me yīn，kǒng pà yào xià yǔ。",
+      "grammar": [
+        "G3-18"
+      ]
+    },
+    {
+      "id": "L3-037",
+      "level": 3,
+      "round": 1,
+      "text": "我白跑了一天。",
+      "pinyin": "wǒ bái pǎo le yì tiān。",
+      "grammar": [
+        "G3-19"
+      ]
+    },
+    {
+      "id": "L3-038",
+      "level": 3,
+      "round": 1,
+      "text": "他终于成功了。",
+      "pinyin": "tā zhōng yú chéng gōng le。",
+      "grammar": [
+        "G3-19"
+      ]
+    },
+    {
+      "id": "L3-039",
+      "level": 3,
+      "round": 1,
+      "text": "这路车由学校开出。",
+      "pinyin": "zhè lù chē yóu xué xiào kāi chū。",
+      "grammar": [
+        "G3-20"
+      ]
+    },
+    {
+      "id": "L3-040",
+      "level": 3,
+      "round": 1,
+      "text": "他由南门进来。",
+      "pinyin": "tā yóu nán mén jìn lái。",
+      "grammar": [
+        "G3-20"
+      ]
+    },
+    {
+      "id": "L3-041",
+      "level": 3,
+      "round": 1,
+      "text": "自从学中文，他爱吃中国菜。",
+      "pinyin": "zì cóng xué zhōng wén，tā ài chī zhōng guó cài。",
+      "grammar": [
+        "G3-21"
+      ]
+    },
+    {
+      "id": "L3-042",
+      "level": 3,
+      "round": 1,
+      "text": "自从来北京，他每天都很忙。",
+      "pinyin": "zì cóng lái běi jīng，tā měi tiān dōu hěn máng。",
+      "grammar": [
+        "G3-21"
+      ]
+    },
+    {
+      "id": "L3-043",
+      "level": 3,
+      "round": 1,
+      "text": "大门朝南开。",
+      "pinyin": "dà mén cháo nán kāi。",
+      "grammar": [
+        "G3-22"
+      ]
+    },
+    {
+      "id": "L3-044",
+      "level": 3,
+      "round": 1,
+      "text": "他朝我笑了笑。",
+      "pinyin": "tā cháo wǒ xiào le xiào。",
+      "grammar": [
+        "G3-22"
+      ]
+    },
+    {
+      "id": "L3-045",
+      "level": 3,
+      "round": 1,
+      "text": "妈妈每天为我们做饭。",
+      "pinyin": "mā ma měi tiān wèi wǒ men zuò fàn。",
+      "grammar": [
+        "G3-23"
+      ]
+    },
+    {
+      "id": "L3-046",
+      "level": 3,
+      "round": 1,
+      "text": "他为我们买了水果。",
+      "pinyin": "tā wèi wǒ men mǎi le shuǐ guǒ。",
+      "grammar": [
+        "G3-23"
+      ]
+    },
+    {
+      "id": "L3-047",
+      "level": 3,
+      "round": 1,
+      "text": "我们要向老师学习。",
+      "pinyin": "wǒ men yào xiàng lǎo shī xué xí。",
+      "grammar": [
+        "G3-24"
+      ]
+    },
+    {
+      "id": "L3-048",
+      "level": 3,
+      "round": 1,
+      "text": "他向我借了一本书。",
+      "pinyin": "tā xiàng wǒ jiè le yì běn shū。",
+      "grammar": [
+        "G3-24"
+      ]
+    },
+    {
+      "id": "L3-049",
+      "level": 3,
+      "round": 1,
+      "text": "由于下雨，比赛取消了。",
+      "pinyin": "yóu yú xià yǔ，bǐ sài qǔ xiāo le。",
+      "grammar": [
+        "G3-25"
+      ]
+    },
+    {
+      "id": "L3-050",
+      "level": 3,
+      "round": 1,
+      "text": "因为太忙，他没来。",
+      "pinyin": "yīn wèi tài máng，tā méi lái。",
+      "grammar": [
+        "G3-25"
+      ]
+    },
+    {
+      "id": "L3-051",
+      "level": 3,
+      "round": 1,
+      "text": "为了健康，他每天跑步。",
+      "pinyin": "wèi le jiàn kāng，tā měi tiān pǎo bù。",
+      "grammar": [
+        "G3-26"
+      ]
+    },
+    {
+      "id": "L3-052",
+      "level": 3,
+      "round": 1,
+      "text": "为了学中文，他来到中国。",
+      "pinyin": "wèi le xué zhōng wén，tā lái dào zhōng guó。",
+      "grammar": [
+        "G3-26"
+      ]
+    },
+    {
+      "id": "L3-053",
+      "level": 3,
+      "round": 1,
+      "text": "他把书放在桌子上。",
+      "pinyin": "tā bǎ shū fàng zài zhuō zi shàng。",
+      "grammar": [
+        "G3-27"
+      ]
+    },
+    {
+      "id": "L3-054",
+      "level": 3,
+      "round": 1,
+      "text": "杯子被弟弟打破了。",
+      "pinyin": "bēi zi bèi dì di dǎ pò le。",
+      "grammar": [
+        "G3-27"
+      ]
+    },
+    {
+      "id": "L3-055",
+      "level": 3,
+      "round": 1,
+      "text": "除了英语，他还会说中文。",
+      "pinyin": "chú le yīng yǔ，tā hái huì shuō zhōng wén。",
+      "grammar": [
+        "G3-28"
+      ]
+    },
+    {
+      "id": "L3-056",
+      "level": 3,
+      "round": 1,
+      "text": "除了他，我们都去了。",
+      "pinyin": "chú le tā，wǒ men dōu qù le。",
+      "grammar": [
+        "G3-28"
+      ]
+    },
+    {
+      "id": "L3-057",
+      "level": 3,
+      "round": 1,
+      "text": "请按时间完成作业。",
+      "pinyin": "qǐng àn shí jiān wán chéng zuò yè。",
+      "grammar": [
+        "G3-06",
+        "G3-29",
+        "G3-57"
+      ]
+    },
+    {
+      "id": "L3-058",
+      "level": 3,
+      "round": 1,
+      "text": "他按照地图找到了路。",
+      "pinyin": "tā àn zhào dì tú zhǎo dào le lù。",
+      "grammar": [
+        "G3-29"
+      ]
+    },
+    {
+      "id": "L3-059",
+      "level": 3,
+      "round": 1,
+      "text": "他会唱歌，并且唱得很好。",
+      "pinyin": "tā huì chàng gē，bìng qiě chàng de hěn hǎo。",
+      "grammar": [
+        "G3-30"
+      ]
+    },
+    {
+      "id": "L3-060",
+      "level": 3,
+      "round": 1,
+      "text": "他不光会画画，还会跳舞。",
+      "pinyin": "tā bù guāng huì huà huà，hái huì tiào wǔ。",
+      "grammar": [
+        "G3-30"
+      ]
+    },
+    {
+      "id": "L3-061",
+      "level": 3,
+      "round": 2,
+      "text": "他讲了笑话，大家哈哈地笑了。",
+      "pinyin": "tā jiǎng le xiào huà， dà jiā hā hā dì xiào le。",
+      "grammar": [
+        "G3-31",
+        "G3-59",
+        "G3-02"
+      ]
+    },
+    {
+      "id": "L3-062",
+      "level": 3,
+      "round": 2,
+      "text": "他哈哈笑着说没关系，下次再来。",
+      "pinyin": "tā hā hā xiào zhe shuō méi guān xì， xià cì zài lái。",
+      "grammar": [
+        "G3-31",
+        "G3-16",
+        "G3-41"
+      ]
+    },
+    {
+      "id": "L3-063",
+      "level": 3,
+      "round": 2,
+      "text": "他在房间里看书，一坐一下午。",
+      "pinyin": "tā zài fáng jiān lǐ kàn shū， yí zuò yí xià wǔ。",
+      "grammar": [
+        "G3-32",
+        "G3-50",
+        "G3-56"
+      ]
+    },
+    {
+      "id": "L3-064",
+      "level": 3,
+      "round": 2,
+      "text": "我的朋友小张来了，带了很多水果。",
+      "pinyin": "wǒ de péng yǒu xiǎo zhāng lái le， dài le hěn duō shuǐ guǒ。",
+      "grammar": [
+        "G3-01",
+        "G3-32",
+        "G3-50"
+      ]
+    },
+    {
+      "id": "L3-065",
+      "level": 3,
+      "round": 2,
+      "text": "书架上放着一排排书，看着舒服。",
+      "pinyin": "shū jià shàng fàng zhe yì pái pái shū， kàn zhe shū fú。",
+      "grammar": [
+        "G3-09",
+        "G3-11"
+      ]
+    },
+    {
+      "id": "L3-066",
+      "level": 3,
+      "round": 2,
+      "text": "日子一天天过去，他慢慢习惯了。",
+      "pinyin": "rì zi yì tiān tiān guo qù， tā màn màn xí guàn le。",
+      "grammar": [
+        "G3-02",
+        "G3-47"
+      ]
+    },
+    {
+      "id": "L3-067",
+      "level": 3,
+      "round": 2,
+      "text": "这个包不大不小，正合适。",
+      "pinyin": "zhè gè bāo bú dà bù xiǎo， zhèng hé shì。",
+      "grammar": [
+        "G3-34",
+        "G3-01",
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-068",
+      "level": 3,
+      "round": 2,
+      "text": "他穿得不长不短，很合适。",
+      "pinyin": "tā chuān de bù zhǎng bù duǎn，hěn hé shì。",
+      "grammar": [
+        "G3-34"
+      ]
+    },
+    {
+      "id": "L3-069",
+      "level": 3,
+      "round": 2,
+      "text": "这个苹果看起来好吃，我买两个。",
+      "pinyin": "zhè gè píng guǒ kàn qǐ lái hǎo chī， wǒ mǎi liǎng gè。",
+      "grammar": [
+        "G3-35"
+      ]
+    },
+    {
+      "id": "L3-070",
+      "level": 3,
+      "round": 2,
+      "text": "他看起来有点累，早点回去休息。",
+      "pinyin": "tā kàn qǐ lái yǒu diǎn lèi， zǎo diǎn huí qù xiū xī。",
+      "grammar": [
+        "G3-35",
+        "G3-47",
+        "G3-56"
+      ]
+    },
+    {
+      "id": "L3-071",
+      "level": 3,
+      "round": 2,
+      "text": "这件衣服看上去不错，多少钱？",
+      "pinyin": "zhè jiàn yī fú kàn shàng qù bú cuò， duō shǎo qián？",
+      "grammar": [
+        "G3-36",
+        "G3-78",
+        "G3-56"
+      ]
+    },
+    {
+      "id": "L3-072",
+      "level": 3,
+      "round": 2,
+      "text": "沙发看上去很新，其实用了十年。",
+      "pinyin": "shā fā kàn shàng qù hěn xīn， qí shí yòng le shí nián。",
+      "grammar": [
+        "G3-36",
+        "G3-52",
+        "G3-51"
+      ]
+    },
+    {
+      "id": "L3-073",
+      "level": 3,
+      "round": 2,
+      "text": "图书馆里书很多，看都看不完。",
+      "pinyin": "tú shū guǎn lǐ shū hěn duō， kàn dōu kàn bù wán。",
+      "grammar": [
+        "G3-38",
+        "G3-43"
+      ]
+    },
+    {
+      "id": "L3-074",
+      "level": 3,
+      "round": 2,
+      "text": "这儿水果有的是。",
+      "pinyin": "zhè r shuǐ guǒ yǒu de shì。",
+      "grammar": [
+        "G3-37"
+      ]
+    },
+    {
+      "id": "L3-075",
+      "level": 3,
+      "round": 2,
+      "text": "除了上课，他还参加了活动。",
+      "pinyin": "chú le shàng kè，tā hái cān jiā le huó dòng。",
+      "grammar": [
+        "G3-38"
+      ]
+    },
+    {
+      "id": "L3-076",
+      "level": 3,
+      "round": 2,
+      "text": "除了我，他们也都去过长城。",
+      "pinyin": "chú le wǒ，tā men yě dōu qù guo cháng chéng。",
+      "grammar": [
+        "G3-38"
+      ]
+    },
+    {
+      "id": "L3-077",
+      "level": 3,
+      "round": 2,
+      "text": "从今天起，我要每天跑步。",
+      "pinyin": "cóng jīn tiān qǐ，wǒ yào měi tiān pǎo bù。",
+      "grammar": [
+        "G3-39"
+      ]
+    },
+    {
+      "id": "L3-078",
+      "level": 3,
+      "round": 2,
+      "text": "从现在起，你就是我的老师。",
+      "pinyin": "cóng xiàn zài qǐ，nǐ jiù shì wǒ de lǎo shī。",
+      "grammar": [
+        "G3-39"
+      ]
+    },
+    {
+      "id": "L3-079",
+      "level": 3,
+      "round": 2,
+      "text": "对学生来说，时间很重要。",
+      "pinyin": "duì xué shēng lái shuō，shí jiān hěn zhòng yào。",
+      "grammar": [
+        "G3-40"
+      ]
+    },
+    {
+      "id": "L3-080",
+      "level": 3,
+      "round": 2,
+      "text": "对他来说，中文不难。",
+      "pinyin": "duì tā lái shuō，zhōng wén bù nán。",
+      "grammar": [
+        "G3-40"
+      ]
+    },
+    {
+      "id": "L3-081",
+      "level": 3,
+      "round": 2,
+      "text": "他一口水也没喝，就出门了。",
+      "pinyin": "tā yì kǒu shuǐ yě méi hē， jiù chū mén le。",
+      "grammar": [
+        "G3-10",
+        "G3-41",
+        "G3-60"
+      ]
+    },
+    {
+      "id": "L3-082",
+      "level": 3,
+      "round": 2,
+      "text": "这个字我一次没写错，写得很对。",
+      "pinyin": "zhè gè zì wǒ yí cì méi xiě cuò， xiě de hěn duì。",
+      "grammar": [
+        "G3-41"
+      ]
+    },
+    {
+      "id": "L3-083",
+      "level": 3,
+      "round": 2,
+      "text": "中文越学越有意思，我天天练。",
+      "pinyin": "zhōng wén yuè xué yuè yǒu yì sī， wǒ tiān tiān liàn。",
+      "grammar": [
+        "G3-42",
+        "G3-43",
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-084",
+      "level": 3,
+      "round": 2,
+      "text": "天气越来越冷，得多穿点。",
+      "pinyin": "tiān qì yuè lái yuè lěng， de duō chuān diǎn。",
+      "grammar": [
+        "G3-42",
+        "G3-56",
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-085",
+      "level": 3,
+      "round": 2,
+      "text": "跑步对身体有好处，我天天跑。",
+      "pinyin": "pǎo bù duì shēn tǐ yǒu hǎo chù， wǒ tiān tiān pǎo。",
+      "grammar": [
+        "G3-43",
+        "G3-56",
+        "G3-46"
+      ]
+    },
+    {
+      "id": "L3-086",
+      "level": 3,
+      "round": 2,
+      "text": "早起对他很难，常常起晚。",
+      "pinyin": "zǎo qǐ duì tā hěn nán， cháng cháng qǐ wǎn。",
+      "grammar": [
+        "G3-43"
+      ]
+    },
+    {
+      "id": "L3-087",
+      "level": 3,
+      "round": 2,
+      "text": "他打算去上海，票已经买了。",
+      "pinyin": "tā dǎ suàn qù shàng hǎi， piào yǐ jīng mǎi le。",
+      "grammar": [
+        "G3-44",
+        "G3-56",
+        "G3-46"
+      ]
+    },
+    {
+      "id": "L3-088",
+      "level": 3,
+      "round": 2,
+      "text": "她喜欢安静，不爱去人多的地方。",
+      "pinyin": "tā xǐ huān ān jìng， bú ài qù rén duō de dì fāng。",
+      "grammar": [
+        "G3-44",
+        "G3-45",
+        "G3-56"
+      ]
+    },
+    {
+      "id": "L3-089",
+      "level": 3,
+      "round": 2,
+      "text": "跳舞的女孩是我朋友，学了很多年。",
+      "pinyin": "tiào wǔ de nǚ hái shì wǒ péng yǒu， xué le hěn duō nián。",
+      "grammar": [
+        "G3-32",
+        "G3-68",
+        "G3-50"
+      ]
+    },
+    {
+      "id": "L3-090",
+      "level": 3,
+      "round": 2,
+      "text": "他讲的故事很有意思，大家都笑了。",
+      "pinyin": "tā jiǎng de gù shì hěn yǒu yì sī， dà jiā dōu xiào le。",
+      "grammar": [
+        "G3-79",
+        "G3-38",
+        "G3-02"
+      ]
+    },
+    {
+      "id": "L3-091",
+      "level": 3,
+      "round": 2,
+      "text": "他买到了那本书，很高兴。",
+      "pinyin": "tā mǎi dào le nà běn shū， hěn gāo xìng。",
+      "grammar": [
+        "G3-46",
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-092",
+      "level": 3,
+      "round": 2,
+      "text": "你的话我没记住，再说一遍吧。",
+      "pinyin": "nǐ de huà wǒ méi jì zhù， zài shuō yí biàn ba。",
+      "grammar": [
+        "G3-16",
+        "G3-41",
+        "G3-50"
+      ]
+    },
+    {
+      "id": "L3-093",
+      "level": 3,
+      "round": 2,
+      "text": "他从包里拿出一本书，看了起来。",
+      "pinyin": "tā cóng bāo lǐ ná chū yì běn shū， kàn le qǐ lái。",
+      "grammar": [
+        "G3-39",
+        "G3-47",
+        "G3-56"
+      ]
+    },
+    {
+      "id": "L3-094",
+      "level": 3,
+      "round": 2,
+      "text": "你站起来吧，大家都等着呢。",
+      "pinyin": "nǐ zhàn qǐ lái ba， dà jiā dōu děng zhe ne。",
+      "grammar": [
+        "G3-38",
+        "G3-47",
+        "G3-02"
+      ]
+    },
+    {
+      "id": "L3-095",
+      "level": 3,
+      "round": 2,
+      "text": "这本书你看得懂吗？",
+      "pinyin": "zhè běn shū nǐ kàn de dǒng ma？",
+      "grammar": [
+        "G3-48"
+      ]
+    },
+    {
+      "id": "L3-096",
+      "level": 3,
+      "round": 2,
+      "text": "太多了，我吃不了。",
+      "pinyin": "tài duō le，wǒ chī bù liǎo。",
+      "grammar": [
+        "G3-48"
+      ]
+    },
+    {
+      "id": "L3-097",
+      "level": 3,
+      "round": 2,
+      "text": "他累得很。",
+      "pinyin": "tā lèi de hěn。",
+      "grammar": [
+        "G3-49"
+      ]
+    },
+    {
+      "id": "L3-098",
+      "level": 3,
+      "round": 2,
+      "text": "这个游戏孩子喜欢，玩得不想走。",
+      "pinyin": "zhè gè yóu xì hái zi xǐ huān， wán de bù xiǎng zǒu。",
+      "grammar": [
+        "G3-49",
+        "G3-02",
+        "G3-46"
+      ]
+    },
+    {
+      "id": "L3-099",
+      "level": 3,
+      "round": 2,
+      "text": "我找了他两次。",
+      "pinyin": "wǒ zhǎo le tā liǎng cì。",
+      "grammar": [
+        "G3-50"
+      ]
+    },
+    {
+      "id": "L3-100",
+      "level": 3,
+      "round": 2,
+      "text": "他去过两次上海。",
+      "pinyin": "tā qù guo liǎng cì shàng hǎi。",
+      "grammar": [
+        "G3-50"
+      ]
+    },
+    {
+      "id": "L3-101",
+      "level": 3,
+      "round": 2,
+      "text": "我学了两年中文。",
+      "pinyin": "wǒ xué le liǎng nián zhōng wén。",
+      "grammar": [
+        "G3-51"
+      ]
+    },
+    {
+      "id": "L3-102",
+      "level": 3,
+      "round": 2,
+      "text": "他等了我半个小时。",
+      "pinyin": "tā děng le wǒ bàn gè xiǎo shí。",
+      "grammar": [
+        "G3-51"
+      ]
+    },
+    {
+      "id": "L3-103",
+      "level": 3,
+      "round": 2,
+      "text": "他们来中国两个月了。",
+      "pinyin": "tā men lái zhōng guó liǎng gè yuè le。",
+      "grammar": [
+        "G3-52"
+      ]
+    },
+    {
+      "id": "L3-104",
+      "level": 3,
+      "round": 2,
+      "text": "他结婚十年了。",
+      "pinyin": "tā jié hūn shí nián le。",
+      "grammar": [
+        "G3-52"
+      ]
+    },
+    {
+      "id": "L3-105",
+      "level": 3,
+      "round": 2,
+      "text": "他身体一直很好。",
+      "pinyin": "tā shēn tǐ yì zhí hěn hǎo。",
+      "grammar": [
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-106",
+      "level": 3,
+      "round": 2,
+      "text": "这本书我看过了。",
+      "pinyin": "zhè běn shū wǒ kàn guo le。",
+      "grammar": [
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-107",
+      "level": 3,
+      "round": 2,
+      "text": "他把衣服洗干净了。",
+      "pinyin": "tā bǎ yī fu xǐ gān jìng le。",
+      "grammar": [
+        "G3-54"
+      ]
+    },
+    {
+      "id": "L3-108",
+      "level": 3,
+      "round": 2,
+      "text": "他把桌上的书放整齐，屋子干净多了。",
+      "pinyin": "tā bǎ zhuō shàng de shū fàng zhěng qí， wū zi gàn jìng duō le。",
+      "grammar": [
+        "G3-54",
+        "G3-27",
+        "G3-09"
+      ]
+    },
+    {
+      "id": "L3-109",
+      "level": 3,
+      "round": 2,
+      "text": "我的词典叫弟弟弄脏了。",
+      "pinyin": "wǒ de cí diǎn jiào dì di nòng zāng le。",
+      "grammar": [
+        "G3-55"
+      ]
+    },
+    {
+      "id": "L3-110",
+      "level": 3,
+      "round": 2,
+      "text": "那台电脑被他修好了。",
+      "pinyin": "nà tái diàn nǎo bèi tā xiū hǎo le。",
+      "grammar": [
+        "G3-55"
+      ]
+    },
+    {
+      "id": "L3-111",
+      "level": 3,
+      "round": 2,
+      "text": "他笑着说没事儿。",
+      "pinyin": "tā xiào zhe shuō méi shì r。",
+      "grammar": [
+        "G3-56"
+      ]
+    },
+    {
+      "id": "L3-112",
+      "level": 3,
+      "round": 2,
+      "text": "他去超市买水果。",
+      "pinyin": "tā qù chāo shì mǎi shuǐ guǒ。",
+      "grammar": [
+        "G3-56"
+      ]
+    },
+    {
+      "id": "L3-113",
+      "level": 3,
+      "round": 2,
+      "text": "经理叫他介绍一下情况。",
+      "pinyin": "jīng lǐ jiào tā jiè shào yí xià qíng kuàng。",
+      "grammar": [
+        "G3-57"
+      ]
+    },
+    {
+      "id": "L3-114",
+      "level": 3,
+      "round": 2,
+      "text": "妈妈让我早点回家。",
+      "pinyin": "mā ma ràng wǒ zǎo diǎn huí jiā。",
+      "grammar": [
+        "G3-57"
+      ]
+    },
+    {
+      "id": "L3-115",
+      "level": 3,
+      "round": 2,
+      "text": "他跑得比我快多了。",
+      "pinyin": "tā pǎo de bǐ wǒ kuài duō le。",
+      "grammar": [
+        "G3-58"
+      ]
+    },
+    {
+      "id": "L3-116",
+      "level": 3,
+      "round": 2,
+      "text": "我的成绩不如他好。",
+      "pinyin": "wǒ de chéng jì bù rú tā hǎo。",
+      "grammar": [
+        "G3-58"
+      ]
+    },
+    {
+      "id": "L3-117",
+      "level": 3,
+      "round": 2,
+      "text": "他打球打得很好，常参加比赛。",
+      "pinyin": "tā dǎ qiú dǎ de hěn hǎo， cháng cān jiā bǐ sài。",
+      "grammar": [
+        "G3-59",
+        "G3-58",
+        "G3-49"
+      ]
+    },
+    {
+      "id": "L3-118",
+      "level": 3,
+      "round": 2,
+      "text": "他看电视看了两个小时，忘了写作业。",
+      "pinyin": "tā kàn diàn shì kàn le liǎng gè xiǎo shí， wàng le xiě zuò yè。",
+      "grammar": [
+        "G3-52",
+        "G3-59",
+        "G3-51"
+      ]
+    },
+    {
+      "id": "L3-119",
+      "level": 3,
+      "round": 2,
+      "text": "篮球他喜欢，排球他也喜欢。",
+      "pinyin": "lán qiú tā xǐ huan，pái qiú tā yě xǐ huan。",
+      "grammar": [
+        "G3-60"
+      ]
+    },
+    {
+      "id": "L3-120",
+      "level": 3,
+      "round": 2,
+      "text": "面条儿我爱吃，米饭我也爱吃。",
+      "pinyin": "miàn tiáo r wǒ ài chī，mǐ fàn wǒ yě ài chī。",
+      "grammar": [
+        "G3-60"
+      ]
+    },
+    {
+      "id": "L3-121",
+      "level": 3,
+      "round": 3,
+      "text": "天气一会儿冷，一会儿热。",
+      "pinyin": "tiān qì yí huì r lěng，yí huì r rè。",
+      "grammar": [
+        "G3-61"
+      ]
+    },
+    {
+      "id": "L3-122",
+      "level": 3,
+      "round": 3,
+      "text": "他一会儿唱歌，一会儿跳舞。",
+      "pinyin": "tā yí huì r chàng gē，yí huì r tiào wǔ。",
+      "grammar": [
+        "G3-61"
+      ]
+    },
+    {
+      "id": "L3-123",
+      "level": 3,
+      "round": 3,
+      "text": "一方面学习，另一方面休息。",
+      "pinyin": "yì fāng miàn xué xí，lìng yì fāng miàn xiū xi。",
+      "grammar": [
+        "G3-62"
+      ]
+    },
+    {
+      "id": "L3-124",
+      "level": 3,
+      "round": 3,
+      "text": "这儿一方面安静，一方面方便。",
+      "pinyin": "zhè r yì fāng miàn ān jìng，yì fāng miàn fāng biàn。",
+      "grammar": [
+        "G3-62"
+      ]
+    },
+    {
+      "id": "L3-125",
+      "level": 3,
+      "round": 3,
+      "text": "晚会上大家又唱歌，又跳舞。",
+      "pinyin": "wǎn huì shàng dà jiā yòu chàng gē，yòu tiào wǔ。",
+      "grammar": [
+        "G3-63"
+      ]
+    },
+    {
+      "id": "L3-126",
+      "level": 3,
+      "round": 3,
+      "text": "这件衣服又好看，又便宜。",
+      "pinyin": "zhè jiàn yī fu yòu hǎo kàn，yòu pián yi。",
+      "grammar": [
+        "G3-63"
+      ]
+    },
+    {
+      "id": "L3-127",
+      "level": 3,
+      "round": 3,
+      "text": "先找到方法，然后坚持下去。",
+      "pinyin": "xiān zhǎo dào fāng fǎ，rán hòu jiān chí xià qù。",
+      "grammar": [
+        "G3-64"
+      ]
+    },
+    {
+      "id": "L3-128",
+      "level": 3,
+      "round": 3,
+      "text": "他先看书，然后写作业。",
+      "pinyin": "tā xiān kàn shū，rán hòu xiě zuò yè。",
+      "grammar": [
+        "G3-64"
+      ]
+    },
+    {
+      "id": "L3-129",
+      "level": 3,
+      "round": 3,
+      "text": "他提出了问题，并且解决了它。",
+      "pinyin": "tā tí chū le wèn tí，bìng qiě jiě jué le tā。",
+      "grammar": [
+        "G3-65"
+      ]
+    },
+    {
+      "id": "L3-130",
+      "level": 3,
+      "round": 3,
+      "text": "这本书很好，并且很有用。",
+      "pinyin": "zhè běn shū hěn hǎo，bìng qiě hěn yǒu yòng。",
+      "grammar": [
+        "G3-65"
+      ]
+    },
+    {
+      "id": "L3-131",
+      "level": 3,
+      "round": 3,
+      "text": "他不仅会中文，还会外语。",
+      "pinyin": "tā bù jǐn huì zhōng wén， hái huì wài yǔ。",
+      "grammar": [
+        "G3-30",
+        "G3-66",
+        "G3-65"
+      ]
+    },
+    {
+      "id": "L3-132",
+      "level": 3,
+      "round": 3,
+      "text": "他不仅来过，而且住过一年。",
+      "pinyin": "tā bù jǐn lái guo，ér qiě zhù guo yì nián。",
+      "grammar": [
+        "G3-66"
+      ]
+    },
+    {
+      "id": "L3-133",
+      "level": 3,
+      "round": 3,
+      "text": "他不在办公室就在实验室，很少休息。",
+      "pinyin": "tā bú zài bàn gōng shì jiù zài shí yàn shì， hěn shǎo xiū xī。",
+      "grammar": [
+        "G3-69",
+        "G3-13",
+        "G3-77"
+      ]
+    },
+    {
+      "id": "L3-134",
+      "level": 3,
+      "round": 3,
+      "text": "这双鞋不是太大，就是太小。",
+      "pinyin": "zhè shuāng xié bú shì tài dà，jiù shì tài xiǎo。",
+      "grammar": [
+        "G3-67"
+      ]
+    },
+    {
+      "id": "L3-135",
+      "level": 3,
+      "round": 3,
+      "text": "这件衣服好看是好看，就是贵。",
+      "pinyin": "zhè jiàn yī fu hǎo kàn shì hǎo kàn，jiù shì guì。",
+      "grammar": [
+        "G3-68"
+      ]
+    },
+    {
+      "id": "L3-136",
+      "level": 3,
+      "round": 3,
+      "text": "坐车方便是方便，不过人太多。",
+      "pinyin": "zuò chē fāng biàn shì fāng biàn，bú guò rén tài duō。",
+      "grammar": [
+        "G3-68"
+      ]
+    },
+    {
+      "id": "L3-137",
+      "level": 3,
+      "round": 3,
+      "text": "要是不开心，我就唱歌。",
+      "pinyin": "yào shi bù kāi xīn，wǒ jiù chàng gē。",
+      "grammar": [
+        "G3-69"
+      ]
+    },
+    {
+      "id": "L3-138",
+      "level": 3,
+      "round": 3,
+      "text": "要是你有时间，就跟我一起去。",
+      "pinyin": "yào shi nǐ yǒu shí jiān，jiù gēn wǒ yì qǐ qù。",
+      "grammar": [
+        "G3-69"
+      ]
+    },
+    {
+      "id": "L3-139",
+      "level": 3,
+      "round": 3,
+      "text": "只有认真检查，才能发现问题。",
+      "pinyin": "zhǐ yǒu rèn zhēn jiǎn chá，cái néng fā xiàn wèn tí。",
+      "grammar": [
+        "G3-70"
+      ]
+    },
+    {
+      "id": "L3-140",
+      "level": 3,
+      "round": 3,
+      "text": "只有多说多听，才能说好中文。",
+      "pinyin": "zhǐ yǒu duō shuō duō tīng，cái néng shuō hǎo zhōng wén。",
+      "grammar": [
+        "G3-70"
+      ]
+    },
+    {
+      "id": "L3-141",
+      "level": 3,
+      "round": 3,
+      "text": "由于身体不好，他提前退休了。",
+      "pinyin": "yóu yú shēn tǐ bù hǎo，tā tí qián tuì xiū le。",
+      "grammar": [
+        "G3-71"
+      ]
+    },
+    {
+      "id": "L3-142",
+      "level": 3,
+      "round": 3,
+      "text": "由于下雨，我们没去公园。",
+      "pinyin": "yóu yú xià yǔ，wǒ men méi qù gōng yuán。",
+      "grammar": [
+        "G3-71"
+      ]
+    },
+    {
+      "id": "L3-143",
+      "level": 3,
+      "round": 3,
+      "text": "为了学中文，他每天看电视。",
+      "pinyin": "wèi le xué zhōng wén，tā měi tiān kàn diàn shì。",
+      "grammar": [
+        "G3-72"
+      ]
+    },
+    {
+      "id": "L3-144",
+      "level": 3,
+      "round": 3,
+      "text": "为了保护环境，我们要少开车。",
+      "pinyin": "wèi le bǎo hù huán jìng，wǒ men yào shǎo kāi chē。",
+      "grammar": [
+        "G3-72"
+      ]
+    },
+    {
+      "id": "L3-145",
+      "level": 3,
+      "round": 3,
+      "text": "他下了课就去图书馆。",
+      "pinyin": "tā xià le kè jiù qù tú shū guǎn。",
+      "grammar": [
+        "G3-73"
+      ]
+    },
+    {
+      "id": "L3-146",
+      "level": 3,
+      "round": 3,
+      "text": "他喝了酒就会脸红。",
+      "pinyin": "tā hē le jiǔ jiù huì liǎn hóng。",
+      "grammar": [
+        "G3-73"
+      ]
+    },
+    {
+      "id": "L3-147",
+      "level": 3,
+      "round": 3,
+      "text": "他三十岁左右，还没结婚。",
+      "pinyin": "tā sān shí suì zuǒ yòu， hái méi jié hūn。",
+      "grammar": [
+        "G3-74",
+        "G3-66",
+        "G3-41"
+      ]
+    },
+    {
+      "id": "L3-148",
+      "level": 3,
+      "round": 3,
+      "text": "三四个人就够，不用再叫人。",
+      "pinyin": "sān sì gè rén jiù gòu， bú yòng zài jiào rén。",
+      "grammar": [
+        "G3-16",
+        "G3-74",
+        "G3-55"
+      ]
+    },
+    {
+      "id": "L3-149",
+      "level": 3,
+      "round": 3,
+      "text": "中文一点儿也不简单，得慢慢学。",
+      "pinyin": "zhōng wén yì diǎn ér yě bù jiǎn dān， de màn màn xué。",
+      "grammar": [
+        "G3-75",
+        "G3-41",
+        "G3-60"
+      ]
+    },
+    {
+      "id": "L3-150",
+      "level": 3,
+      "round": 3,
+      "text": "这双鞋一点也不舒服，我换一双。",
+      "pinyin": "zhè shuāng xié yì diǎn yě bù shū fú， wǒ huàn yì shuāng。",
+      "grammar": [
+        "G3-41",
+        "G3-60",
+        "G3-65"
+      ]
+    },
+    {
+      "id": "L3-151",
+      "level": 3,
+      "round": 3,
+      "text": "难道你没去过长城吗？",
+      "pinyin": "nán dào nǐ méi qù guo cháng chéng ma？",
+      "grammar": [
+        "G3-76"
+      ]
+    },
+    {
+      "id": "L3-152",
+      "level": 3,
+      "round": 3,
+      "text": "这不是你的书吗？",
+      "pinyin": "zhè bú shì nǐ de shū ma？",
+      "grammar": [
+        "G3-76"
+      ]
+    },
+    {
+      "id": "L3-153",
+      "level": 3,
+      "round": 3,
+      "text": "他这个人很负责，交给他放心。",
+      "pinyin": "tā zhè gè rén hěn fù zé， jiāo gěi tā fàng xīn。",
+      "grammar": [
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-154",
+      "level": 3,
+      "round": 3,
+      "text": "这部电影很有意思，值得一看。",
+      "pinyin": "zhè bù diàn yǐng hěn yǒu yì sī， zhí de yí kàn。",
+      "grammar": [
+        "G3-44",
+        "G3-49",
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-155",
+      "level": 3,
+      "round": 3,
+      "text": "今天是星期六？",
+      "pinyin": "jīn tiān shì xīng qī liù？",
+      "grammar": [
+        "G3-78"
+      ]
+    },
+    {
+      "id": "L3-156",
+      "level": 3,
+      "round": 3,
+      "text": "你打算去旅行？去哪儿？",
+      "pinyin": "nǐ dǎ suàn qù lǚ xíng？ qù nǎ ér？",
+      "grammar": [
+        "G3-78",
+        "G3-44",
+        "G3-09"
+      ]
+    },
+    {
+      "id": "L3-157",
+      "level": 3,
+      "round": 3,
+      "text": "都十一点了，你别看电视了。",
+      "pinyin": "dōu shí yī diǎn le，nǐ bié kàn diàn shì le。",
+      "grammar": [
+        "G3-79"
+      ]
+    },
+    {
+      "id": "L3-158",
+      "level": 3,
+      "round": 3,
+      "text": "都三天了，他怎么还没回来？",
+      "pinyin": "dōu sān tiān le，tā zěn me hái méi huí lái？",
+      "grammar": [
+        "G3-79"
+      ]
+    },
+    {
+      "id": "L3-159",
+      "level": 3,
+      "round": 3,
+      "text": "慢就慢吧，能完成就行。",
+      "pinyin": "màn jiù màn ba，néng wán chéng jiù xíng。",
+      "grammar": [
+        "G3-80"
+      ]
+    },
+    {
+      "id": "L3-160",
+      "level": 3,
+      "round": 3,
+      "text": "忙就忙点儿吧，过几天休息。",
+      "pinyin": "máng jiù máng diǎn r ba，guò jǐ tiān xiū xi。",
+      "grammar": [
+        "G3-80"
+      ]
+    },
+    {
+      "id": "L3-161",
+      "level": 3,
+      "round": 3,
+      "text": "舒服什么啊，空调坏了。",
+      "pinyin": "shū fu shén me a，kōng tiáo huài le。",
+      "grammar": [
+        "G3-81"
+      ]
+    },
+    {
+      "id": "L3-162",
+      "level": 3,
+      "round": 3,
+      "text": "玩儿什么啊，我们赶快工作吧。",
+      "pinyin": "wán r shén me a，wǒ men gǎn kuài gōng zuò ba。",
+      "grammar": [
+        "G3-81"
+      ]
+    },
+    {
+      "id": "L3-163",
+      "level": 3,
+      "round": 3,
+      "text": "他搬了家，屋里又亮又大。",
+      "pinyin": "tā bān le jiā，wū lǐ yòu liàng yòu dà。",
+      "grammar": [
+        "G3-63"
+      ]
+    },
+    {
+      "id": "L3-164",
+      "level": 3,
+      "round": 3,
+      "text": "这种金币比银子贵，很少见。",
+      "pinyin": "zhè zhǒng jīn bì bǐ yín zi guì， hěn shǎo jiàn。",
+      "grammar": [
+        "G3-58",
+        "G3-02",
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-165",
+      "level": 3,
+      "round": 3,
+      "text": "墙上除了字，还有画。",
+      "pinyin": "qiáng shàng chú le zì， hái yǒu huà。",
+      "grammar": [
+        "G3-28",
+        "G3-66",
+        "G3-65"
+      ]
+    },
+    {
+      "id": "L3-166",
+      "level": 3,
+      "round": 3,
+      "text": "对他来说广播很重要，天天听。",
+      "pinyin": "duì tā lái shuō guǎng bō hěn zhòng yào， tiān tiān tīng。",
+      "grammar": [
+        "G3-40",
+        "G3-44",
+        "G3-43"
+      ]
+    },
+    {
+      "id": "L3-167",
+      "level": 3,
+      "round": 3,
+      "text": "他补好衣服就出门，急着上班。",
+      "pinyin": "tā bǔ hǎo yī fú jiù chū mén， jí zhe shàng bān。",
+      "grammar": [
+        "G3-69",
+        "G3-13",
+        "G3-47"
+      ]
+    },
+    {
+      "id": "L3-168",
+      "level": 3,
+      "round": 3,
+      "text": "这块布比那块漂亮，做衣服吧。",
+      "pinyin": "zhè kuài bù bǐ nà kuài piào liàng， zuò yī fú ba。",
+      "grammar": [
+        "G3-58"
+      ]
+    },
+    {
+      "id": "L3-169",
+      "level": 3,
+      "round": 3,
+      "text": "这些木材好极了，做家具正合适。",
+      "pinyin": "zhè xiē mù cái hǎo jí le， zuò jiā jù zhèng hé shì。",
+      "grammar": [
+        "G3-49",
+        "G3-02",
+        "G3-46"
+      ]
+    },
+    {
+      "id": "L3-170",
+      "level": 3,
+      "round": 3,
+      "text": "他采了花就回家，放在桌上。",
+      "pinyin": "tā cǎi le huā jiù huí jiā， fàng zài zhuō shàng。",
+      "grammar": [
+        "G3-73"
+      ]
+    },
+    {
+      "id": "L3-171",
+      "level": 3,
+      "round": 3,
+      "text": "彩色的画看起来美，挂在墙上。",
+      "pinyin": "cǎi sè de huà kàn qǐ lái měi， guà zài qiáng shàng。",
+      "grammar": [
+        "G3-35"
+      ]
+    },
+    {
+      "id": "L3-172",
+      "level": 3,
+      "round": 3,
+      "text": "他曾经来过这里，还照过相。",
+      "pinyin": "tā céng jīng lái guo zhè lǐ， hái zhào guo xiāng。",
+      "grammar": [
+        "G3-14",
+        "G3-66",
+        "G3-65"
+      ]
+    },
+    {
+      "id": "L3-173",
+      "level": 3,
+      "round": 3,
+      "text": "自从警察来了，现场很安静。",
+      "pinyin": "zì cóng jǐng chá lái le，xiàn chǎng hěn ān jìng。",
+      "grammar": [
+        "G3-21"
+      ]
+    },
+    {
+      "id": "L3-174",
+      "level": 3,
+      "round": 3,
+      "text": "这个厂从去年起生产商品，卖得很好。",
+      "pinyin": "zhè gè chǎng cóng qù nián qǐ shēng chǎn shāng pǐn， mài de hěn hǎo。",
+      "grammar": [
+        "G3-39",
+        "G3-49",
+        "G3-47"
+      ]
+    },
+    {
+      "id": "L3-175",
+      "level": 3,
+      "round": 3,
+      "text": "由于孩子吵架，我们没睡好。",
+      "pinyin": "yóu yú hái zi chǎo jià，wǒ men méi shuì hǎo。",
+      "grammar": [
+        "G3-25"
+      ]
+    },
+    {
+      "id": "L3-176",
+      "level": 3,
+      "round": 3,
+      "text": "她穿了一件衬衫，还穿了裙子。",
+      "pinyin": "tā chuān le yí jiàn chèn shān， hái chuān le qún zi。",
+      "grammar": [
+        "G3-66",
+        "G3-65",
+        "G3-12"
+      ]
+    },
+    {
+      "id": "L3-177",
+      "level": 3,
+      "round": 3,
+      "text": "这个工作过程相当长，慢慢做。",
+      "pinyin": "zhè gè gōng zuò guo chéng xiāng dāng zhǎng， màn màn zuò。",
+      "grammar": [
+        "G3-12",
+        "G3-47",
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-178",
+      "level": 3,
+      "round": 3,
+      "text": "手机需要电，得赶紧充。",
+      "pinyin": "shǒu jī xū yào diàn， de gǎn jǐn chōng。",
+      "grammar": [
+        "G3-04",
+        "G3-14",
+        "G3-43"
+      ]
+    },
+    {
+      "id": "L3-179",
+      "level": 3,
+      "round": 3,
+      "text": "他念了三年初中，成绩不错。",
+      "pinyin": "tā niàn le sān nián chū zhōng， chéng jì bú cuò。",
+      "grammar": [
+        "G3-52",
+        "G3-51",
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-180",
+      "level": 3,
+      "round": 3,
+      "text": "对他来说基础很重要，先学好。",
+      "pinyin": "duì tā lái shuō jī chǔ hěn zhòng yào， xiān xué hǎo。",
+      "grammar": [
+        "G3-40"
+      ]
+    },
+    {
+      "id": "L3-181",
+      "level": 3,
+      "round": 1,
+      "text": "自从有了手机，消息传得很快。",
+      "pinyin": "zì cóng yǒu le shǒu jī，xiāo xi chuán de hěn kuài。",
+      "grammar": [
+        "G3-21"
+      ]
+    },
+    {
+      "id": "L3-182",
+      "level": 3,
+      "round": 1,
+      "text": "他创作的画很好看，很多人买。",
+      "pinyin": "tā chuàng zuò de huà hěn hǎo kàn， hěn duō rén mǎi。",
+      "grammar": [
+        "G3-50",
+        "G3-45",
+        "G3-46"
+      ]
+    },
+    {
+      "id": "L3-183",
+      "level": 3,
+      "round": 1,
+      "text": "这件事以后再说，先办别的。",
+      "pinyin": "zhè jiàn shì yǐ hòu zài shuō， xiān bàn bié de。",
+      "grammar": [
+        "G3-16",
+        "G3-56",
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-184",
+      "level": 3,
+      "round": 1,
+      "text": "农村景色看起来很美，空气也好。",
+      "pinyin": "nóng cūn jǐng sè kàn qǐ lái hěn měi， kōng qì yě hǎo。",
+      "grammar": [
+        "G3-35",
+        "G3-60",
+        "G3-65"
+      ]
+    },
+    {
+      "id": "L3-185",
+      "level": 3,
+      "round": 1,
+      "text": "他把钱存在银行，图个安全。",
+      "pinyin": "tā bǎ qián cún zài yín xíng， tú gè ān quán。",
+      "grammar": [
+        "G3-54",
+        "G3-27",
+        "G3-09"
+      ]
+    },
+    {
+      "id": "L3-186",
+      "level": 3,
+      "round": 1,
+      "text": "他达到了目的。",
+      "pinyin": "tā dá dào le mù dì。",
+      "grammar": [
+        "G3-46"
+      ]
+    },
+    {
+      "id": "L3-187",
+      "level": 3,
+      "round": 1,
+      "text": "时代早就变了。",
+      "pinyin": "shí dài zǎo jiù biàn le。",
+      "grammar": [
+        "G3-13"
+      ]
+    },
+    {
+      "id": "L3-188",
+      "level": 3,
+      "round": 1,
+      "text": "请你等待一下。",
+      "pinyin": "qǐng nǐ děng dài yí xià。",
+      "grammar": [
+        "G3-50"
+      ]
+    },
+    {
+      "id": "L3-189",
+      "level": 3,
+      "round": 1,
+      "text": "这把刀比那把快。",
+      "pinyin": "zhè bǎ dāo bǐ nà bǎ kuài。",
+      "grammar": [
+        "G3-58"
+      ]
+    },
+    {
+      "id": "L3-190",
+      "level": 3,
+      "round": 1,
+      "text": "有人带我们参观了古城。",
+      "pinyin": "yǒu rén dài wǒ men cān guān le gǔ chéng。",
+      "grammar": [
+        "G3-57",
+        "G3-02",
+        "G3-56"
+      ]
+    },
+    {
+      "id": "L3-191",
+      "level": 3,
+      "round": 1,
+      "text": "他到底来了没有？",
+      "pinyin": "tā dào dǐ lái le méi yǒu？",
+      "grammar": [
+        "G3-19"
+      ]
+    },
+    {
+      "id": "L3-192",
+      "level": 3,
+      "round": 1,
+      "text": "我订了两张票。",
+      "pinyin": "wǒ dìng le liǎng zhāng piào。",
+      "grammar": [
+        "G3-09"
+      ]
+    },
+    {
+      "id": "L3-193",
+      "level": 3,
+      "round": 1,
+      "text": "他高兴极了。",
+      "pinyin": "tā gāo xìng jí le。",
+      "grammar": [
+        "G3-49"
+      ]
+    },
+    {
+      "id": "L3-194",
+      "level": 3,
+      "round": 1,
+      "text": "这事恐怕很麻烦。",
+      "pinyin": "zhè shì kǒng pà hěn má fan。",
+      "grammar": [
+        "G3-18"
+      ]
+    },
+    {
+      "id": "L3-195",
+      "level": 3,
+      "round": 1,
+      "text": "他其实反对这个办法。",
+      "pinyin": "tā qí shí fǎn duì zhè ge bàn fǎ。",
+      "grammar": [
+        "G3-19"
+      ]
+    },
+    {
+      "id": "L3-196",
+      "level": 3,
+      "round": 1,
+      "text": "这个范围比那个大。",
+      "pinyin": "zhè ge fàn wéi bǐ nà ge dà。",
+      "grammar": [
+        "G3-58"
+      ]
+    },
+    {
+      "id": "L3-197",
+      "level": 3,
+      "round": 1,
+      "text": "他需要防止感冒。",
+      "pinyin": "tā xū yào fáng zhǐ gǎn mào。",
+      "grammar": [
+        "G3-04"
+      ]
+    },
+    {
+      "id": "L3-198",
+      "level": 3,
+      "round": 1,
+      "text": "他访问了中国就回国了。",
+      "pinyin": "tā fǎng wèn le zhōng guó jiù huí guó le。",
+      "grammar": [
+        "G3-73"
+      ]
+    },
+    {
+      "id": "L3-199",
+      "level": 3,
+      "round": 1,
+      "text": "他喝了一口咖啡。",
+      "pinyin": "tā hē le yì kǒu kā fēi。",
+      "grammar": [
+        "G3-10"
+      ]
+    },
+    {
+      "id": "L3-200",
+      "level": 3,
+      "round": 1,
+      "text": "这个费用比那个低。",
+      "pinyin": "zhè ge fèi yong bǐ nà ge dī。",
+      "grammar": [
+        "G3-58"
+      ]
+    },
+    {
+      "id": "L3-201",
+      "level": 3,
+      "round": 1,
+      "text": "这里水果便宜又丰富，买的人很多。",
+      "pinyin": "zhè lǐ shuǐ guǒ biàn yi yòu fēng fù， mǎi de rén hěn duō。",
+      "grammar": [
+        "G3-63",
+        "G3-50",
+        "G3-45"
+      ]
+    },
+    {
+      "id": "L3-202",
+      "level": 3,
+      "round": 1,
+      "text": "他其实否定了这个计划。",
+      "pinyin": "tā qí shí fǒu dìng le zhè ge jì huà。",
+      "grammar": [
+        "G3-19"
+      ]
+    },
+    {
+      "id": "L3-203",
+      "level": 3,
+      "round": 1,
+      "text": "他们一家总是很幸福。",
+      "pinyin": "tā men yì jiā zǒng shì hěn xìng fú。",
+      "grammar": [
+        "G3-15"
+      ]
+    },
+    {
+      "id": "L3-204",
+      "level": 3,
+      "round": 1,
+      "text": "他父亲是医生，并且很忙。",
+      "pinyin": "tā fù qīn shì yī shēng，bìng qiě hěn máng。",
+      "grammar": [
+        "G3-30"
+      ]
+    },
+    {
+      "id": "L3-205",
+      "level": 3,
+      "round": 1,
+      "text": "他付了钱就走了。",
+      "pinyin": "tā fù le qián jiù zǒu le。",
+      "grammar": [
+        "G3-73"
+      ]
+    },
+    {
+      "id": "L3-206",
+      "level": 3,
+      "round": 1,
+      "text": "他做事做得很认真。",
+      "pinyin": "tā zuò shì zuò de hěn rèn zhēn。",
+      "grammar": [
+        "G3-59"
+      ]
+    },
+    {
+      "id": "L3-207",
+      "level": 3,
+      "round": 1,
+      "text": "他家本来很富。",
+      "pinyin": "tā jiā běn lái hěn fù。",
+      "grammar": [
+        "G3-14",
+        "G3-02",
+        "G3-56"
+      ]
+    },
+    {
+      "id": "L3-208",
+      "level": 3,
+      "round": 1,
+      "text": "这个格子不大不小，正合适。",
+      "pinyin": "zhè gè gé zi bú dà bù xiǎo， zhèng hé shì。",
+      "grammar": [
+        "G3-34",
+        "G3-01",
+        "G3-02"
+      ]
+    },
+    {
+      "id": "L3-209",
+      "level": 3,
+      "round": 1,
+      "text": "树根深极了，见不到底。",
+      "pinyin": "shù gēn shēn jí le， jiàn bú dào dǐ。",
+      "grammar": [
+        "G3-49"
+      ]
+    },
+    {
+      "id": "L3-210",
+      "level": 3,
+      "round": 1,
+      "text": "姑姑终于来了，我们都很高兴。",
+      "pinyin": "gū gū zhōng yú lái le， wǒ men dōu hěn gāo xìng。",
+      "grammar": [
+        "G3-59",
+        "G3-19",
+        "G3-38"
+      ]
+    },
+    {
+      "id": "L3-211",
+      "level": 3,
+      "round": 1,
+      "text": "古人的话相当有道理，值得想想。",
+      "pinyin": "gǔ rén de huà xiāng dāng yǒu dào lǐ， zhí de xiǎng xiǎng。",
+      "grammar": [
+        "G3-44",
+        "G3-49",
+        "G3-12"
+      ]
+    },
+    {
+      "id": "L3-212",
+      "level": 3,
+      "round": 1,
+      "text": "画被挂在墙上，大家都来看。",
+      "pinyin": "huà bèi guà zài qiáng shàng， dà jiā dōu lái kàn。",
+      "grammar": [
+        "G3-55",
+        "G3-32",
+        "G3-27"
+      ]
+    },
+    {
+      "id": "L3-213",
+      "level": 3,
+      "round": 1,
+      "text": "这事其实很奇怪，我说不清。",
+      "pinyin": "zhè shì qí shí hěn qí guài， wǒ shuō bù qīng。",
+      "grammar": [
+        "G3-48",
+        "G3-19",
+        "G3-44"
+      ]
+    },
+    {
+      "id": "L3-214",
+      "level": 3,
+      "round": 1,
+      "text": "他其实管理这个厂。",
+      "pinyin": "tā qí shí guǎn lǐ zhè ge chǎng。",
+      "grammar": [
+        "G3-19"
+      ]
+    },
+    {
+      "id": "L3-215",
+      "level": 3,
+      "round": 1,
+      "text": "任何人也要按规定做，谁都不行。",
+      "pinyin": "rèn hé rén yě yào àn guī dìng zuò， shuí dōu bù xíng。",
+      "grammar": [
+        "G3-29"
+      ]
+    },
+    {
+      "id": "L3-216",
+      "level": 3,
+      "round": 1,
+      "text": "这件事其实害了他，他后来很难过。",
+      "pinyin": "zhè jiàn shì qí shí hài le tā， tā hòu lái hěn nán guo。",
+      "grammar": [
+        "G3-19"
+      ]
+    },
+    {
+      "id": "L3-217",
+      "level": 3,
+      "round": 1,
+      "text": "如何做才好呢？请你给个建议。",
+      "pinyin": "rú hé zuò cái hǎo ne？ qǐng nǐ gěi gè jiàn yì。",
+      "grammar": [
+        "G3-70",
+        "G3-14",
+        "G3-57"
+      ]
+    },
+    {
+      "id": "L3-218",
+      "level": 3,
+      "round": 1,
+      "text": "中华文化相当有名，很多人来学。",
+      "pinyin": "zhōng huá wén huà xiāng dāng yǒu míng， hěn duō rén lái xué。",
+      "grammar": [
+        "G3-50",
+        "G3-12",
+        "G3-43"
+      ]
+    },
+    {
+      "id": "L3-219",
+      "level": 3,
+      "round": 1,
+      "text": "他有三年经验，做事很好。",
+      "pinyin": "tā yǒu sān nián jīng yàn， zuò shì hěn hǎo。",
+      "grammar": [
+        "G3-52",
+        "G3-51",
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-220",
+      "level": 3,
+      "round": 1,
+      "text": "除了技术，经验也很重要。",
+      "pinyin": "chú le jì shù， jīng yàn yě hěn zhòng yào。",
+      "grammar": [
+        "G3-28",
+        "G3-60",
+        "G3-65"
+      ]
+    },
+    {
+      "id": "L3-221",
+      "level": 3,
+      "round": 1,
+      "text": "他立刻就走了，没等我们。",
+      "pinyin": "tā lì kè jiù zǒu le， méi děng wǒ men。",
+      "grammar": [
+        "G3-41",
+        "G3-69",
+        "G3-13"
+      ]
+    },
+    {
+      "id": "L3-222",
+      "level": 3,
+      "round": 1,
+      "text": "他把大家集合起来，说了几句。",
+      "pinyin": "tā bǎ dà jiā jí hé qǐ lái， shuō le jǐ jù。",
+      "grammar": [
+        "G3-54",
+        "G3-44",
+        "G3-27"
+      ]
+    },
+    {
+      "id": "L3-223",
+      "level": 3,
+      "round": 1,
+      "text": "这是新世纪第一天，大家都很高兴。",
+      "pinyin": "zhè shì xīn shì jì dì yī tiān， dà jiā dōu hěn gāo xìng。",
+      "grammar": [
+        "G3-01"
+      ]
+    },
+    {
+      "id": "L3-224",
+      "level": 3,
+      "round": 1,
+      "text": "他技术大概很好，什么都会修。",
+      "pinyin": "tā jì shù dà gài hěn hǎo， shén me dōu huì xiū。",
+      "grammar": [
+        "G3-07",
+        "G3-74",
+        "G3-18"
+      ]
+    },
+    {
+      "id": "L3-225",
+      "level": 3,
+      "round": 1,
+      "text": "经济发展比我想的快，城市变了。",
+      "pinyin": "jīng jì fā zhǎn bǐ wǒ xiǎng de kuài， chéng shì biàn le。",
+      "grammar": [
+        "G3-58",
+        "G3-45",
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-226",
+      "level": 3,
+      "round": 1,
+      "text": "他继续学习，然后回家。",
+      "pinyin": "tā jì xù xué xí，rán hòu huí jiā。",
+      "grammar": [
+        "G3-64"
+      ]
+    },
+    {
+      "id": "L3-227",
+      "level": 3,
+      "round": 1,
+      "text": "这个价钱一点儿也不贵。",
+      "pinyin": "zhè ge jià qián yì diǎn r yě bú guì。",
+      "grammar": [
+        "G3-75"
+      ]
+    },
+    {
+      "id": "L3-228",
+      "level": 3,
+      "round": 1,
+      "text": "他建议我们去，说那儿很好。",
+      "pinyin": "tā jiàn yì wǒ men qù， shuō nà ér hěn hǎo。",
+      "grammar": [
+        "G3-44",
+        "G3-57",
+        "G3-02"
+      ]
+    },
+    {
+      "id": "L3-229",
+      "level": 3,
+      "round": 1,
+      "text": "他其实马上要出国，正在办手续。",
+      "pinyin": "tā qí shí mǎ shàng yào chū guó， zhèng zài bàn shǒu xù。",
+      "grammar": [
+        "G3-19",
+        "G3-47",
+        "G3-56"
+      ]
+    },
+    {
+      "id": "L3-230",
+      "level": 3,
+      "round": 1,
+      "text": "为了做菜，他买了香蕉。",
+      "pinyin": "wèi le zuò cài，tā mǎi le xiāng jiāo。",
+      "grammar": [
+        "G3-72"
+      ]
+    },
+    {
+      "id": "L3-231",
+      "level": 3,
+      "round": 1,
+      "text": "世界面积很大。",
+      "pinyin": "shì jiè miàn jī hěn dà。",
+      "grammar": [
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-232",
+      "level": 3,
+      "round": 1,
+      "text": "黄色的花越少越贵。",
+      "pinyin": "huáng sè de huā yuè shǎo yuè guì。",
+      "grammar": [
+        "G3-42",
+        "G3-45",
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-233",
+      "level": 3,
+      "round": 1,
+      "text": "他为这事尽了力，最后没成。",
+      "pinyin": "tā wèi zhè shì jǐn le lì， zuì hòu méi chéng。",
+      "grammar": [
+        "G3-23"
+      ]
+    },
+    {
+      "id": "L3-234",
+      "level": 3,
+      "round": 1,
+      "text": "时间紧张得很，快点准备。",
+      "pinyin": "shí jiān jǐn zhāng de hěn， kuài diǎn zhǔn bèi。",
+      "grammar": [
+        "G3-49",
+        "G3-09",
+        "G3-43"
+      ]
+    },
+    {
+      "id": "L3-235",
+      "level": 3,
+      "round": 1,
+      "text": "他精神好极了，一早就在忙。",
+      "pinyin": "tā jīng shén hǎo jí le， yì zǎo jiù zài máng。",
+      "grammar": [
+        "G3-73",
+        "G3-49",
+        "G3-69"
+      ]
+    },
+    {
+      "id": "L3-236",
+      "level": 3,
+      "round": 1,
+      "text": "景色看起来很美，我们多待会儿。",
+      "pinyin": "jǐng sè kàn qǐ lái hěn měi， wǒ men duō dài huì ér。",
+      "grammar": [
+        "G3-35",
+        "G3-47",
+        "G3-02"
+      ]
+    },
+    {
+      "id": "L3-237",
+      "level": 3,
+      "round": 1,
+      "text": "由于警察来了，大家放心了。",
+      "pinyin": "yóu yú jǐng chá lái le，dà jiā fàng xīn le。",
+      "grammar": [
+        "G3-25"
+      ]
+    },
+    {
+      "id": "L3-238",
+      "level": 3,
+      "round": 1,
+      "text": "把旧衣服收起来。",
+      "pinyin": "bǎ jiù yī fu shōu qǐ lái。",
+      "grammar": [
+        "G3-54"
+      ]
+    },
+    {
+      "id": "L3-239",
+      "level": 3,
+      "round": 1,
+      "text": "他把孩子救了，家长很感谢。",
+      "pinyin": "tā bǎ hái zi jiù le， jiā zhǎng hěn gǎn xiè。",
+      "grammar": [
+        "G3-54",
+        "G3-27",
+        "G3-09"
+      ]
+    },
+    {
+      "id": "L3-240",
+      "level": 3,
+      "round": 1,
+      "text": "他向我要工具，我借给他了。",
+      "pinyin": "tā xiàng wǒ yào gōng jù， wǒ jiè gěi tā le。",
+      "grammar": [
+        "G3-24",
+        "G3-53"
+      ]
+    },
+    {
+      "id": "L3-241",
+      "level": 3,
+      "round": 2,
+      "text": "这个剧好看极了，我看了两遍。",
+      "pinyin": "zhè gè jù hǎo kàn jí le， wǒ kàn le liǎng biàn。",
+      "grammar": [
+        "G3-50",
+        "G3-49",
+        "G3-46"
+      ]
+    },
+    {
+      "id": "L3-242",
+      "level": 3,
+      "round": 2,
+      "text": "据说从明天起放假。",
+      "pinyin": "jù shuō cóng míng tiān qǐ fàng jià。",
+      "grammar": [
+        "G3-39"
+      ]
+    },
+    {
+      "id": "L3-243",
+      "level": 3,
+      "round": 2,
+      "text": "他生气极了。",
+      "pinyin": "tā shēng qì jí le。",
+      "grammar": [
+        "G3-49"
+      ]
+    },
+    {
+      "id": "L3-244",
+      "level": 3,
+      "round": 2,
+      "text": "这个药苦极了。",
+      "pinyin": "zhè ge yào kǔ jí le。",
+      "grammar": [
+        "G3-49"
+      ]
+    },
+    {
+      "id": "L3-245",
+      "level": 3,
+      "round": 2,
+      "text": "他买了一条裤子，还买了鞋。",
+      "pinyin": "tā mǎi le yì tiáo kù zi，hái mǎi le xié。",
+      "grammar": [
+        "G3-66"
+      ]
+    },
+    {
+      "id": "L3-246",
+      "level": 3,
+      "round": 2,
+      "text": "他困极了。",
+      "pinyin": "tā kùn jí le。",
+      "grammar": [
+        "G3-49"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "date": "2026-12-09",
+  "scope": "disposable local accounts; no SMTP or audio testing",
+  "checks": [
+    "admin_account_menu",
+    "invite_link_created",
+    "student_invite_email_prefilled",
+    "invited_email_fixed",
+    "student_cannot_see_account_management",
+    "invitation_profile_registered",
+    "admin_update_profile",
+    "student_sees_updated_profile",
+    "account-status_disabled",
+    "existing_student_session_revoked",
+    "disabled_login_rejected",
+    "account-undo_",
+    "undo_does_not_restore_old_session",
+    "account-status_deleted",
+    "soft_delete_revokes_session",
+    "account-status_active",
+    "restored_account_can_login",
+    "identity_preserved_after_restore",
+    "student_cannot_call_admin_account_api",
+    "no_browser_runtime_errors"
+  ],
+  "errors": []
+}

@@ -1,0 +1,4179 @@
+{
+  "items": [
+    {
+      "id": "L6-001",
+      "level": 6,
+      "round": 1,
+      "text": "这种事说不清，是超自然的现象。",
+      "pinyin": "zhè zhǒng shì shuō bù qīng， shì chāo zì rán de xiàn xiàng。",
+      "grammar": [
+        "G6-01",
+        "G6-32",
+        "G6-58"
+      ]
+    },
+    {
+      "id": "L6-002",
+      "level": 6,
+      "round": 1,
+      "text": "大家意见不同，我们从多角度分析问题。",
+      "pinyin": "dà jiā yì jiàn bù tóng， wǒ men cóng duō jiǎo dù fēn xī wèn tí。",
+      "grammar": [
+        "G6-15",
+        "G6-20",
+        "G6-01"
+      ]
+    },
+    {
+      "id": "L6-003",
+      "level": 6,
+      "round": 1,
+      "text": "这个方案，反对的意见不少。",
+      "pinyin": "zhè gè fāng àn， fǎn duì de yì jiàn bù shǎo。",
+      "grammar": [
+        "G6-01",
+        "G6-53",
+        "G6-64"
+      ]
+    },
+    {
+      "id": "L6-004",
+      "level": 6,
+      "round": 1,
+      "text": "屋里无人，十分安静，只听见钟声。",
+      "pinyin": "wū lǐ wú rén， shí fēn ān jìng， zhǐ tīng jiàn zhōng shēng。",
+      "grammar": [
+        "G6-26",
+        "G6-05",
+        "G6-01"
+      ]
+    },
+    {
+      "id": "L6-005",
+      "level": 6,
+      "round": 1,
+      "text": "他参加过比赛，是上届的亚军。",
+      "pinyin": "tā cān jiā guo bǐ sài， shì shàng jiè de yà jūn。",
+      "grammar": [
+        "G6-01",
+        "G6-32",
+        "G6-58"
+      ]
+    },
+    {
+      "id": "L6-006",
+      "level": 6,
+      "round": 1,
+      "text": "医生提醒，准妈妈要注意饮食。",
+      "pinyin": "yī shēng tí xǐng， zhǔn mā mā yào zhù yì yǐn shí。",
+      "grammar": [
+        "G6-01"
+      ]
+    },
+    {
+      "id": "L6-007",
+      "level": 6,
+      "round": 1,
+      "text": "这几年城市的现代化发展很快。",
+      "pinyin": "zhè jǐ nián chéng shì de xiàn dài huà fā zhǎn hěn kuài。",
+      "grammar": [
+        "G6-02",
+        "G6-27",
+        "G6-67"
+      ]
+    },
+    {
+      "id": "L6-008",
+      "level": 6,
+      "round": 1,
+      "text": "车间里，这是一台新型机器。",
+      "pinyin": "chē jiān lǐ， zhè shì yì tái xīn xíng jī qì。",
+      "grammar": [
+        "G6-02",
+        "G6-32",
+        "G6-58"
+      ]
+    },
+    {
+      "id": "L6-009",
+      "level": 6,
+      "round": 1,
+      "text": "各地都有反映，这个问题有普遍性。",
+      "pinyin": "gè dì dōu yǒu fǎn yìng， zhè gè wèn tí yǒu pǔ biàn xìng。",
+      "grammar": [
+        "G6-02",
+        "G6-51",
+        "G6-47"
+      ]
+    },
+    {
+      "id": "L6-010",
+      "level": 6,
+      "round": 1,
+      "text": "在学校门口，中式早餐很受欢迎。",
+      "pinyin": "zài xué xiào mén kǒu， zhōng shì zǎo cān hěn shòu huān yíng。",
+      "grammar": [
+        "G6-04",
+        "G6-02",
+        "G6-62"
+      ]
+    },
+    {
+      "id": "L6-011",
+      "level": 6,
+      "round": 1,
+      "text": "本市有两处公园，周末人很多。",
+      "pinyin": "běn shì yǒu liǎng chù gōng yuán， zhōu mò rén hěn duō。",
+      "grammar": [
+        "G6-03",
+        "G6-01"
+      ]
+    },
+    {
+      "id": "L6-012",
+      "level": 6,
+      "round": 1,
+      "text": "你放心，此事由我负责。",
+      "pinyin": "nǐ fàng xīn， cǐ shì yóu wǒ fù zé。",
+      "grammar": [
+        "G6-03"
+      ]
+    },
+    {
+      "id": "L6-013",
+      "level": 6,
+      "round": 1,
+      "text": "他一天吃三餐，从不吃零食。",
+      "pinyin": "tā yì tiān chī sān cān， cóng bù chī líng shí。",
+      "grammar": [
+        "G6-04",
+        "G6-53",
+        "G6-64"
+      ]
+    },
+    {
+      "id": "L6-014",
+      "level": 6,
+      "round": 1,
+      "text": "下班路上，他买了一串葡萄。",
+      "pinyin": "xià bān lù shàng， tā mǎi le yí chuàn pú táo。",
+      "grammar": [
+        "G6-04",
+        "G6-35",
+        "G6-59"
+      ]
+    },
+    {
+      "id": "L6-015",
+      "level": 6,
+      "round": 1,
+      "text": "杯里只剩一滴水，他去倒了一杯。",
+      "pinyin": "bēi lǐ zhǐ shèng yì dī shuǐ， tā qù dào le yì bēi。",
+      "grammar": [
+        "G6-04",
+        "G6-65",
+        "G6-35"
+      ]
+    },
+    {
+      "id": "L6-016",
+      "level": 6,
+      "round": 1,
+      "text": "旧眼镜坏了，他买了一副新的。",
+      "pinyin": "jiù yǎn jìng huài le， tā mǎi le yí fù xīn de。",
+      "grammar": [
+        "G6-04",
+        "G6-35",
+        "G6-59"
+      ]
+    },
+    {
+      "id": "L6-017",
+      "level": 6,
+      "round": 1,
+      "text": "一进门，屋里有一股香味。",
+      "pinyin": "yí jìn mén， wū lǐ yǒu yì gǔ xiāng wèi。",
+      "grammar": [
+        "G6-04",
+        "G6-35",
+        "G6-59"
+      ]
+    },
+    {
+      "id": "L6-018",
+      "level": 6,
+      "round": 1,
+      "text": "这部电视剧共二十集，一集一小时。",
+      "pinyin": "zhè bù diàn shì jù gòng èr shí jí， yì jí yì xiǎo shí。",
+      "grammar": [
+        "G6-04",
+        "G6-35",
+        "G6-27"
+      ]
+    },
+    {
+      "id": "L6-019",
+      "level": 6,
+      "round": 1,
+      "text": "他从院子里折了一枝花，插在瓶里。",
+      "pinyin": "tā cóng yuàn zi lǐ zhé le yì zhī huā， chā zài píng lǐ。",
+      "grammar": [
+        "G6-04",
+        "G6-35",
+        "G6-59"
+      ]
+    },
+    {
+      "id": "L6-020",
+      "level": 6,
+      "round": 1,
+      "text": "方案有争议，大家讨论了一番。",
+      "pinyin": "fāng àn yǒu zhēng yì， dà jiā tǎo lùn le yì fān。",
+      "grammar": [
+        "G6-05",
+        "G6-35",
+        "G6-59"
+      ]
+    },
+    {
+      "id": "L6-021",
+      "level": 6,
+      "round": 1,
+      "text": "天刚亮，我听到一声鸟叫。",
+      "pinyin": "tiān gāng liàng， wǒ tīng dào yì shēng niǎo jiào。",
+      "grammar": [
+        "G6-05",
+        "G6-41",
+        "G6-56"
+      ]
+    },
+    {
+      "id": "L6-022",
+      "level": 6,
+      "round": 1,
+      "text": "为了办成手续，他跑了两趟。",
+      "pinyin": "wèi le bàn chéng shǒu xù， tā pǎo le liǎng tàng。",
+      "grammar": [
+        "G6-37",
+        "G6-05"
+      ]
+    },
+    {
+      "id": "L6-023",
+      "level": 6,
+      "round": 1,
+      "text": "听说儿子考上了大学，他特高兴。",
+      "pinyin": "tīng shuō ér zi kǎo shàng le dà xué， tā tè gāo xìng。",
+      "grammar": [
+        "G6-06"
+      ]
+    },
+    {
+      "id": "L6-024",
+      "level": 6,
+      "round": 1,
+      "text": "今天异常寒冷，路上几乎没人。",
+      "pinyin": "jīn tiān yì cháng hán lěng， lù shàng jǐ hū méi rén。",
+      "grammar": [
+        "G6-06"
+      ]
+    },
+    {
+      "id": "L6-025",
+      "level": 6,
+      "round": 1,
+      "text": "这儿净是垃圾，得找人清理。",
+      "pinyin": "zhè ér jìng shì lā jī， děi zhǎo rén qīng lǐ。",
+      "grammar": [
+        "G6-07",
+        "G6-32",
+        "G6-58"
+      ]
+    },
+    {
+      "id": "L6-026",
+      "level": 6,
+      "round": 1,
+      "text": "时间不多了，大家一齐动手。",
+      "pinyin": "shí jiān bù duō le， dà jiā yì qí dòng shǒu。",
+      "grammar": [
+        "G6-07",
+        "G6-01",
+        "G6-53"
+      ]
+    },
+    {
+      "id": "L6-027",
+      "level": 6,
+      "round": 1,
+      "text": "困难不少，我们一同努力。",
+      "pinyin": "kùn nán bù shǎo， wǒ men yì tóng nǔ lì。",
+      "grammar": [
+        "G6-07",
+        "G6-15",
+        "G6-20"
+      ]
+    },
+    {
+      "id": "L6-028",
+      "level": 6,
+      "round": 1,
+      "text": "开会时他尽说些废话，大家很不耐烦。",
+      "pinyin": "kāi huì shí tā jǐn shuō xiē fèi huà， dà jiā hěn bú nài fán。",
+      "grammar": [
+        "G6-07",
+        "G6-53",
+        "G6-64"
+      ]
+    },
+    {
+      "id": "L6-029",
+      "level": 6,
+      "round": 1,
+      "text": "毕业多年，老师时时关心我们。",
+      "pinyin": "bì yè duō nián， lǎo shī shí shí guān xīn wǒ men。",
+      "grammar": [
+        "G6-08",
+        "G6-01"
+      ]
+    },
+    {
+      "id": "L6-030",
+      "level": 6,
+      "round": 1,
+      "text": "那个名字，我一时想不起来。",
+      "pinyin": "nà gè míng zì， wǒ yì shí xiǎng bù qǐ lái。",
+      "grammar": [
+        "G6-43",
+        "G6-08",
+        "G6-39"
+      ]
+    },
+    {
+      "id": "L6-031",
+      "level": 6,
+      "round": 1,
+      "text": "现在劝也没用，他早晚会明白。",
+      "pinyin": "xiàn zài quàn yě méi yòng， tā zǎo wǎn huì míng bái。",
+      "grammar": [
+        "G6-08",
+        "G6-62",
+        "G6-52"
+      ]
+    },
+    {
+      "id": "L6-032",
+      "level": 6,
+      "round": 1,
+      "text": "他一下课便回家了，也不多留。",
+      "pinyin": "tā yí xià kè biàn huí jiā le， yě bù duō liú。",
+      "grammar": [
+        "G6-09",
+        "G6-44",
+        "G6-52"
+      ]
+    },
+    {
+      "id": "L6-033",
+      "level": 6,
+      "round": 1,
+      "text": "看到他的样子，我不禁笑了起来。",
+      "pinyin": "kàn dào tā de yàng zi， wǒ bú jìn xiào le qǐ lái。",
+      "grammar": [
+        "G6-10",
+        "G6-39",
+        "G6-56"
+      ]
+    },
+    {
+      "id": "L6-034",
+      "level": 6,
+      "round": 1,
+      "text": "听见有人喊，他赶忙跑出门。",
+      "pinyin": "tīng jiàn yǒu rén hǎn， tā gǎn máng pǎo chū mén。",
+      "grammar": [
+        "G6-10"
+      ]
+    },
+    {
+      "id": "L6-035",
+      "level": 6,
+      "round": 1,
+      "text": "事故现场我亲眼看见了。",
+      "pinyin": "shì gù xiàn chǎng wǒ qīn yǎn kàn jiàn le。",
+      "grammar": [
+        "G6-10",
+        "G6-63"
+      ]
+    },
+    {
+      "id": "L6-036",
+      "level": 6,
+      "round": 1,
+      "text": "听说你病了，他特地来看你。",
+      "pinyin": "tīng shuō nǐ bìng le， tā tè dì lái kàn nǐ。",
+      "grammar": [
+        "G6-10",
+        "G6-06",
+        "G6-63"
+      ]
+    },
+    {
+      "id": "L6-037",
+      "level": 6,
+      "round": 1,
+      "text": "连续加班，他仿佛不知道累。",
+      "pinyin": "lián xù jiā bān， tā fǎng fú bù zhī dào lèi。",
+      "grammar": [
+        "G6-11",
+        "G6-47",
+        "G6-53"
+      ]
+    },
+    {
+      "id": "L6-038",
+      "level": 6,
+      "round": 1,
+      "text": "这种东西不干净，我才不要呢。",
+      "pinyin": "zhè zhǒng dōng xi bù gān jìng， wǒ cái bú yào ne。",
+      "grammar": [
+        "G6-12",
+        "G6-07",
+        "G6-36"
+      ]
+    },
+    {
+      "id": "L6-039",
+      "level": 6,
+      "round": 1,
+      "text": "你正找他，他刚好回来了。",
+      "pinyin": "nǐ zhèng zhǎo tā， tā gāng hǎo huí lái le。",
+      "grammar": [
+        "G6-12",
+        "G6-31",
+        "G6-65"
+      ]
+    },
+    {
+      "id": "L6-040",
+      "level": 6,
+      "round": 1,
+      "text": "家人反对，他偏要去那儿。",
+      "pinyin": "jiā rén fǎn duì， tā piān yào qù nà ér。",
+      "grammar": [
+        "G6-12",
+        "G6-01",
+        "G6-65"
+      ]
+    },
+    {
+      "id": "L6-041",
+      "level": 6,
+      "round": 1,
+      "text": "哥哥很安静，弟弟却恰好相反。",
+      "pinyin": "gē gē hěn ān jìng， dì dì què qià hǎo xiāng fǎn。",
+      "grammar": [
+        "G6-12",
+        "G6-49",
+        "G6-31"
+      ]
+    },
+    {
+      "id": "L6-042",
+      "level": 6,
+      "round": 1,
+      "text": "他出生于北京，后来搬到上海。",
+      "pinyin": "tā chū shēng yú běi jīng， hòu lái bān dào shàng hǎi。",
+      "grammar": [
+        "G6-13",
+        "G6-56",
+        "G6-65"
+      ]
+    },
+    {
+      "id": "L6-043",
+      "level": 6,
+      "round": 1,
+      "text": "大熊猫生活于西南的山林里。",
+      "pinyin": "dà xióng māo shēng huó yú xī nán de shān lín lǐ。",
+      "grammar": [
+        "G6-13",
+        "G6-36"
+      ]
+    },
+    {
+      "id": "L6-044",
+      "level": 6,
+      "round": 1,
+      "text": "晚饭后，他沿着湖边散步。",
+      "pinyin": "wǎn fàn hòu， tā yán zhe hú biān sàn bù。",
+      "grammar": [
+        "G6-62",
+        "G6-14"
+      ]
+    },
+    {
+      "id": "L6-045",
+      "level": 6,
+      "round": 1,
+      "text": "同你一样，我也是学生，也要交作业。",
+      "pinyin": "tóng nǐ yí yàng， wǒ yě shì xué shēng， yě yào jiāo zuò yè。",
+      "grammar": [
+        "G6-15",
+        "G6-20",
+        "G6-52"
+      ]
+    },
+    {
+      "id": "L6-046",
+      "level": 6,
+      "round": 1,
+      "text": "出门在外，你要与同学搞好关系。",
+      "pinyin": "chū mén zài wài， nǐ yào yǔ tóng xué gǎo hǎo guān xì。",
+      "grammar": [
+        "G6-15",
+        "G6-20",
+        "G6-31"
+      ]
+    },
+    {
+      "id": "L6-047",
+      "level": 6,
+      "round": 1,
+      "text": "至于费用，我们回头再讨论。",
+      "pinyin": "zhì yú fèi yòng， wǒ men huí tóu zài tǎo lùn。",
+      "grammar": [
+        "G6-16",
+        "G6-13"
+      ]
+    },
+    {
+      "id": "L6-048",
+      "level": 6,
+      "round": 1,
+      "text": "他因病请假，所以这几天的课都停了。",
+      "pinyin": "tā yīn bìng qǐng jiǎ， suǒ yǐ zhè jǐ tiān de kè dōu tíng le。",
+      "grammar": [
+        "G6-17",
+        "G6-22",
+        "G6-51"
+      ]
+    },
+    {
+      "id": "L6-049",
+      "level": 6,
+      "round": 1,
+      "text": "除他以外，人都来了，会议照开。",
+      "pinyin": "chú tā yǐ wài， rén dōu lái le， huì yì zhào kāi。",
+      "grammar": [
+        "G6-18",
+        "G6-51",
+        "G6-47"
+      ]
+    },
+    {
+      "id": "L6-050",
+      "level": 6,
+      "round": 1,
+      "text": "据专家介绍，这方法很好用。",
+      "pinyin": "jù zhuān jiā jiè shào， zhè fāng fǎ hěn hǎo yòng。",
+      "grammar": [
+        "G6-19",
+        "G6-31",
+        "G6-27"
+      ]
+    },
+    {
+      "id": "L6-051",
+      "level": 6,
+      "round": 1,
+      "text": "据说，他还没决定什么时候出发。",
+      "pinyin": "jù shuō， tā hái méi jué dìng shén me shí hou chū fā。",
+      "grammar": [
+        "G6-19",
+        "G6-61"
+      ]
+    },
+    {
+      "id": "L6-052",
+      "level": 6,
+      "round": 1,
+      "text": "她善良而乐观，大家都喜欢她。",
+      "pinyin": "tā shàn liáng ér lè guān， dà jiā dōu xǐ huan tā。",
+      "grammar": [
+        "G6-37",
+        "G6-20",
+        "G6-51"
+      ]
+    },
+    {
+      "id": "L6-053",
+      "level": 6,
+      "round": 1,
+      "text": "我同他都是新员工，一起培训。",
+      "pinyin": "wǒ tóng tā dōu shì xīn yuán gōng， yì qǐ péi xùn。",
+      "grammar": [
+        "G6-15",
+        "G6-20",
+        "G6-51"
+      ]
+    },
+    {
+      "id": "L6-054",
+      "level": 6,
+      "round": 1,
+      "text": "比赛刚开始，不料外面下起雨来。",
+      "pinyin": "bǐ sài gāng kāi shǐ， bú liào wài miàn xià qǐ yǔ lái。",
+      "grammar": [
+        "G6-21",
+        "G6-53",
+        "G6-64"
+      ]
+    },
+    {
+      "id": "L6-055",
+      "level": 6,
+      "round": 1,
+      "text": "若你不便，我们就改天再约。",
+      "pinyin": "ruò nǐ bú biàn， wǒ men jiù gǎi tiān zài yuē。",
+      "grammar": [
+        "G6-21",
+        "G6-09",
+        "G6-44"
+      ]
+    },
+    {
+      "id": "L6-056",
+      "level": 6,
+      "round": 1,
+      "text": "据我所知，这是真的，不用怀疑。",
+      "pinyin": "jù wǒ suǒ zhī， zhè shì zhēn de， bú yòng huái yí。",
+      "grammar": [
+        "G6-19",
+        "G6-22",
+        "G6-32"
+      ]
+    },
+    {
+      "id": "L6-057",
+      "level": 6,
+      "round": 1,
+      "text": "你提的方案，正是我所想的。",
+      "pinyin": "nǐ tí de fāng àn， zhèng shì wǒ suǒ xiǎng de。",
+      "grammar": [
+        "G6-22",
+        "G6-32",
+        "G6-58"
+      ]
+    },
+    {
+      "id": "L6-058",
+      "level": 6,
+      "round": 1,
+      "text": "你别当真，我只是开玩笑罢了。",
+      "pinyin": "nǐ bié dāng zhēn， wǒ zhǐ shì kāi wán xiào bà le。",
+      "grammar": [
+        "G6-23",
+        "G6-32",
+        "G6-58"
+      ]
+    },
+    {
+      "id": "L6-059",
+      "level": 6,
+      "round": 1,
+      "text": "你慢点说嘛，别着急。",
+      "pinyin": "nǐ màn diǎn shuō ma， bié zháo jí。",
+      "grammar": [
+        "G6-23",
+        "G6-14"
+      ]
+    },
+    {
+      "id": "L6-060",
+      "level": 6,
+      "round": 1,
+      "text": "你等等我，我们一起走啦。",
+      "pinyin": "nǐ děng děng wǒ， wǒ men yì qǐ zǒu la。",
+      "grammar": [
+        "G6-23",
+        "G6-35",
+        "G6-59"
+      ]
+    },
+    {
+      "id": "L6-061",
+      "level": 6,
+      "round": 1,
+      "text": "干活累了，他喝了一大杯茶。",
+      "pinyin": "gàn huó lèi le， tā hē le yí dà bēi chá。",
+      "grammar": [
+        "G6-24",
+        "G6-35",
+        "G6-59"
+      ]
+    },
+    {
+      "id": "L6-062",
+      "level": 6,
+      "round": 1,
+      "text": "不太饿，我吃了一小份饭。",
+      "pinyin": "bú tài è， wǒ chī le yì xiǎo fèn fàn。",
+      "grammar": [
+        "G6-24",
+        "G6-53",
+        "G6-64"
+      ]
+    },
+    {
+      "id": "L6-063",
+      "level": 6,
+      "round": 1,
+      "text": "路上的石头或大或小，得留神。",
+      "pinyin": "lù shàng de shí tou huò dà huò xiǎo， děi liú shén。",
+      "grammar": [
+        "G6-25",
+        "G6-63"
+      ]
+    },
+    {
+      "id": "L6-064",
+      "level": 6,
+      "round": 1,
+      "text": "天气变化，对心情或多或少有影响。",
+      "pinyin": "tiān qì biàn huà， duì xīn qíng huò duō huò shǎo yǒu yǐng xiǎng。",
+      "grammar": [
+        "G6-25",
+        "G6-02",
+        "G6-01"
+      ]
+    },
+    {
+      "id": "L6-065",
+      "level": 6,
+      "round": 1,
+      "text": "出门在外，他无时无刻不想家。",
+      "pinyin": "chū mén zài wài， tā wú shí wú kè bù xiǎng jiā。",
+      "grammar": [
+        "G6-26",
+        "G6-01",
+        "G6-53"
+      ]
+    },
+    {
+      "id": "L6-066",
+      "level": 6,
+      "round": 1,
+      "text": "没人管你，你简直是无法无天了。",
+      "pinyin": "méi rén guǎn nǐ， nǐ jiǎn zhí shì wú fǎ wú tiān le。",
+      "grammar": [
+        "G6-26",
+        "G6-01",
+        "G6-32"
+      ]
+    },
+    {
+      "id": "L6-067",
+      "level": 6,
+      "round": 1,
+      "text": "开会时他总是说这说那。",
+      "pinyin": "kāi huì shí tā zǒng shì shuō zhè shuō nà。",
+      "grammar": [
+        "G6-32",
+        "G6-58",
+        "G6-27"
+      ]
+    },
+    {
+      "id": "L6-068",
+      "level": 6,
+      "round": 1,
+      "text": "饭菜不错，他老是嫌这嫌那。",
+      "pinyin": "fàn cài bú cuò， tā lǎo shì xián zhè xián nà。",
+      "grammar": [
+        "G6-32",
+        "G6-58",
+        "G6-53"
+      ]
+    },
+    {
+      "id": "L6-069",
+      "level": 6,
+      "round": 1,
+      "text": "人群里，他左躲右闪，挤了半天，终于到了最前面。",
+      "pinyin": "rén qún lǐ， tā zuǒ duǒ yòu shǎn， jǐ le bàn tiān， zhōng yú dào le zuì qián miàn。",
+      "grammar": [
+        "G6-28",
+        "G6-13",
+        "G6-56"
+      ]
+    },
+    {
+      "id": "L6-070",
+      "level": 6,
+      "round": 1,
+      "text": "他左思右想，一夜没睡好，还是决定找她说清楚。",
+      "pinyin": "tā zuǒ sī yòu xiǎng， yí yè méi shuì hǎo， hái shì jué dìng zhǎo tā shuō qīng chǔ。",
+      "grammar": [
+        "G6-28",
+        "G6-46",
+        "G6-31"
+      ]
+    },
+    {
+      "id": "L6-071",
+      "level": 6,
+      "round": 1,
+      "text": "颜色太深，这件衣服不怎么好看。",
+      "pinyin": "yán sè tài shēn， zhè jiàn yī fu bù zěn me hǎo kàn。",
+      "grammar": [
+        "G6-29",
+        "G6-31",
+        "G6-53"
+      ]
+    },
+    {
+      "id": "L6-072",
+      "level": 6,
+      "round": 1,
+      "text": "他今天不怎么舒服，请假回家了。",
+      "pinyin": "tā jīn tiān bù zěn me shū fu， qǐng jiǎ huí jiā le。",
+      "grammar": [
+        "G6-29",
+        "G6-53",
+        "G6-64"
+      ]
+    },
+    {
+      "id": "L6-073",
+      "level": 6,
+      "round": 1,
+      "text": "他唱得不怎么样，但很投入。",
+      "pinyin": "tā chàng de bù zěn me yàng， dàn hěn tóu rù。",
+      "grammar": [
+        "G6-30",
+        "G6-29",
+        "G6-49"
+      ]
+    },
+    {
+      "id": "L6-074",
+      "level": 6,
+      "round": 1,
+      "text": "我好容易找到你，别再走开。",
+      "pinyin": "wǒ hǎo róng yì zhǎo dào nǐ， bié zài zǒu kāi。",
+      "grammar": [
+        "G6-56",
+        "G6-31"
+      ]
+    },
+    {
+      "id": "L6-075",
+      "level": 6,
+      "round": 1,
+      "text": "你好容易走到这一步，要坚持下去。",
+      "pinyin": "nǐ hǎo róng yì zǒu dào zhè yí bù， yào jiān chí xià qù。",
+      "grammar": [
+        "G6-39",
+        "G6-56",
+        "G6-31"
+      ]
+    },
+    {
+      "id": "L6-076",
+      "level": 6,
+      "round": 1,
+      "text": "那倒是个好办法，可以试试。",
+      "pinyin": "nà dào shì gè hǎo bàn fǎ， kě yǐ shì shì。",
+      "grammar": [
+        "G6-21",
+        "G6-31",
+        "G6-32"
+      ]
+    },
+    {
+      "id": "L6-077",
+      "level": 6,
+      "round": 1,
+      "text": "你说得有道理，那倒也是，就按你说的办。",
+      "pinyin": "nǐ shuō de yǒu dào lǐ， nà dào yě shì， jiù àn nǐ shuō de bàn。",
+      "grammar": [
+        "G6-52",
+        "G6-57",
+        "G6-47"
+      ]
+    },
+    {
+      "id": "L6-078",
+      "level": 6,
+      "round": 1,
+      "text": "也就是说，考试快到了，我们得抓紧时间准备。",
+      "pinyin": "yě jiù shì shuō， kǎo shì kuài dào le， wǒ men děi zhuā jǐn shí jiān zhǔn bèi。",
+      "grammar": [
+        "G6-33",
+        "G6-52",
+        "G6-57"
+      ]
+    },
+    {
+      "id": "L6-079",
+      "level": 6,
+      "round": 1,
+      "text": "他没来，这就是说，责任不在你。",
+      "pinyin": "tā méi lái， zhè jiù shì shuō， zé rèn bú zài nǐ。",
+      "grammar": [
+        "G6-33",
+        "G6-52",
+        "G6-57"
+      ]
+    },
+    {
+      "id": "L6-080",
+      "level": 6,
+      "round": 1,
+      "text": "他也有难处，算了，别难为他了。",
+      "pinyin": "tā yě yǒu nán chù， suàn le， bié nán wei tā le。",
+      "grammar": [
+        "G6-34",
+        "G6-52",
+        "G6-47"
+      ]
+    },
+    {
+      "id": "L6-081",
+      "level": 6,
+      "round": 1,
+      "text": "争也没用，这事就这样算了吧。",
+      "pinyin": "zhēng yě méi yòng， zhè shì jiù zhè yàng suàn le ba。",
+      "grammar": [
+        "G6-34",
+        "G6-52",
+        "G6-57"
+      ]
+    },
+    {
+      "id": "L6-082",
+      "level": 6,
+      "round": 1,
+      "text": "他摔得不轻，身上青一块紫一块。",
+      "pinyin": "tā shuāi de bù qīng， shēn shàng qīng yí kuài zǐ yí kuài。",
+      "grammar": [
+        "G6-35"
+      ]
+    },
+    {
+      "id": "L6-083",
+      "level": 6,
+      "round": 1,
+      "text": "会上大家你一句我一句，很热闹。",
+      "pinyin": "huì shàng dà jiā nǐ yí jù wǒ yí jù， hěn rè nào。",
+      "grammar": [
+        "G6-35",
+        "G6-59"
+      ]
+    },
+    {
+      "id": "L6-084",
+      "level": 6,
+      "round": 1,
+      "text": "他不看路，东一脚西一脚地跑。",
+      "pinyin": "tā bú kàn lù， dōng yì jiǎo xī yì jiǎo de pǎo。",
+      "grammar": [
+        "G6-36",
+        "G6-53",
+        "G6-63"
+      ]
+    },
+    {
+      "id": "L6-085",
+      "level": 6,
+      "round": 1,
+      "text": "他东一句西一句，说了半天，大家没听懂他想说什么。",
+      "pinyin": "tā dōng yí jù xī yí jù， shuō le bàn tiān， dà jiā méi tīng dǒng tā xiǎng shuō shén me。",
+      "grammar": [
+        "G6-61",
+        "G6-36",
+        "G6-35"
+      ]
+    },
+    {
+      "id": "L6-086",
+      "level": 6,
+      "round": 1,
+      "text": "他为了比赛而努力，天天练到很晚。",
+      "pinyin": "tā wèi le bǐ sài ér nǔ lì， tiān tiān liàn dào hěn wǎn。",
+      "grammar": [
+        "G6-37",
+        "G6-62",
+        "G6-20"
+      ]
+    },
+    {
+      "id": "L6-087",
+      "level": 6,
+      "round": 1,
+      "text": "我们都在为了能有一个健康的身体而锻炼。",
+      "pinyin": "wǒ men dōu zài wèi le néng yǒu yí gè jiàn kāng de shēn tǐ ér duàn liàn。",
+      "grammar": [
+        "G6-37",
+        "G6-20",
+        "G6-51"
+      ]
+    },
+    {
+      "id": "L6-088",
+      "level": 6,
+      "round": 1,
+      "text": "他走进教室。",
+      "pinyin": "tā zǒu jìn jiào shì。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-089",
+      "level": 6,
+      "round": 1,
+      "text": "学校建了新食堂。",
+      "pinyin": "xué xiào jiàn le xīn shí táng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-090",
+      "level": 6,
+      "round": 1,
+      "text": "铃一响，教室很快安静下来。",
+      "pinyin": "líng yì xiǎng， jiào shì hěn kuài ān jìng xià lái。",
+      "grammar": [
+        "G6-39",
+        "G6-65",
+        "G6-35"
+      ]
+    },
+    {
+      "id": "L6-091",
+      "level": 6,
+      "round": 1,
+      "text": "麻药过去，他渐渐醒了过来。",
+      "pinyin": "má yào guò qù， tā jiàn jiàn xǐng le guò lái。",
+      "grammar": [
+        "G6-39",
+        "G6-65"
+      ]
+    },
+    {
+      "id": "L6-092",
+      "level": 6,
+      "round": 1,
+      "text": "这双鞋把脚磨破了，只好换掉。",
+      "pinyin": "zhè shuāng xié bǎ jiǎo mó pò le， zhǐ hǎo huàn diào。",
+      "grammar": [
+        "G6-40",
+        "G6-31",
+        "G6-63"
+      ]
+    },
+    {
+      "id": "L6-093",
+      "level": 6,
+      "round": 1,
+      "text": "孩子的一句话，把妈妈感动得泪流不止。",
+      "pinyin": "hái zi de yí jù huà， bǎ mā mā gǎn dòng de lèi liú bù zhǐ。",
+      "grammar": [
+        "G6-40",
+        "G6-63",
+        "G6-53"
+      ]
+    },
+    {
+      "id": "L6-094",
+      "level": 6,
+      "round": 1,
+      "text": "她手一滑，杯子被摔碎了。",
+      "pinyin": "tā shǒu yì huá， bēi zi bèi shuāi suì le。",
+      "grammar": [
+        "G6-41",
+        "G6-35",
+        "G6-59"
+      ]
+    },
+    {
+      "id": "L6-095",
+      "level": 6,
+      "round": 1,
+      "text": "锁不结实，自行车被小偷给偷走了。",
+      "pinyin": "suǒ bù jié shí， zì xíng chē bèi xiǎo tōu gěi tōu zǒu le。",
+      "grammar": [
+        "G6-41",
+        "G6-53",
+        "G6-64"
+      ]
+    },
+    {
+      "id": "L6-096",
+      "level": 6,
+      "round": 1,
+      "text": "这周天气时而晴，时而雨，很反常。",
+      "pinyin": "zhè zhōu tiān qì shí ér qíng， shí ér yǔ， hěn fǎn cháng。",
+      "grammar": [
+        "G6-42",
+        "G6-37",
+        "G6-20"
+      ]
+    },
+    {
+      "id": "L6-097",
+      "level": 6,
+      "round": 1,
+      "text": "最近他时而高兴，时而难过。",
+      "pinyin": "zuì jìn tā shí ér gāo xìng， shí ér nán guò。",
+      "grammar": [
+        "G6-42",
+        "G6-37",
+        "G6-20"
+      ]
+    },
+    {
+      "id": "L6-098",
+      "level": 6,
+      "round": 1,
+      "text": "听到消息，他一时高兴一时难过。",
+      "pinyin": "tīng dào xiāo xi， tā yì shí gāo xìng yì shí nán guò。",
+      "grammar": [
+        "G6-43",
+        "G6-08",
+        "G6-56"
+      ]
+    },
+    {
+      "id": "L6-099",
+      "level": 6,
+      "round": 1,
+      "text": "今年产量一时升一时降，很不稳定。",
+      "pinyin": "jīn nián chǎn liàng yì shí shēng yì shí jiàng， hěn bù wěn dìng。",
+      "grammar": [
+        "G6-43",
+        "G6-08",
+        "G6-53"
+      ]
+    },
+    {
+      "id": "L6-100",
+      "level": 6,
+      "round": 1,
+      "text": "他一回家便吃饭，然后写作业。",
+      "pinyin": "tā yì huí jiā biàn chī fàn， rán hòu xiě zuò yè。",
+      "grammar": [
+        "G6-09",
+        "G6-44",
+        "G6-35"
+      ]
+    },
+    {
+      "id": "L6-101",
+      "level": 6,
+      "round": 1,
+      "text": "他不但不帮忙，反而添麻烦，大家都头疼。",
+      "pinyin": "tā bú dàn bù bāng máng， fǎn ér tiān má fán， dà jiā dōu tóu téng。",
+      "grammar": [
+        "G6-45",
+        "G6-54",
+        "G6-49"
+      ]
+    },
+    {
+      "id": "L6-102",
+      "level": 6,
+      "round": 1,
+      "text": "今天天气不凉，反而更热。",
+      "pinyin": "jīn tiān tiān qì bù liáng， fǎn ér gèng rè。",
+      "grammar": [
+        "G6-45",
+        "G6-37",
+        "G6-20"
+      ]
+    },
+    {
+      "id": "L6-103",
+      "level": 6,
+      "round": 1,
+      "text": "不是读完就行了，还要写一篇作文交上来。",
+      "pinyin": "bú shì dú wán jiù xíng le， hái yào xiě yì piān zuò wén jiāo shàng lái。",
+      "grammar": [
+        "G6-46",
+        "G6-57",
+        "G6-32"
+      ]
+    },
+    {
+      "id": "L6-104",
+      "level": 6,
+      "round": 1,
+      "text": "连大人都做不到，孩子更难，别逼他。",
+      "pinyin": "lián dà rén dōu zuò bú dào， hái zi gèng nán， bié bī tā。",
+      "grammar": [
+        "G6-51",
+        "G6-56",
+        "G6-47"
+      ]
+    },
+    {
+      "id": "L6-105",
+      "level": 6,
+      "round": 1,
+      "text": "这事总得有人去，要么你去，要么我去。",
+      "pinyin": "zhè shì zǒng děi yǒu rén qù， yào me nǐ qù， yào me wǒ qù。",
+      "grammar": [
+        "G6-48",
+        "G6-63",
+        "G6-65"
+      ]
+    },
+    {
+      "id": "L6-106",
+      "level": 6,
+      "round": 1,
+      "text": "时间就这两天，要么今天，要么明天。",
+      "pinyin": "shí jiān jiù zhè liǎng tiān， yào me jīn tiān， yào me míng tiān。",
+      "grammar": [
+        "G6-48",
+        "G6-57",
+        "G6-27"
+      ]
+    },
+    {
+      "id": "L6-107",
+      "level": 6,
+      "round": 1,
+      "text": "他虽小，但经验不少，办事很稳。",
+      "pinyin": "tā suī xiǎo， dàn jīng yàn bù shǎo， bàn shì hěn wěn。",
+      "grammar": [
+        "G6-49",
+        "G6-53",
+        "G6-64"
+      ]
+    },
+    {
+      "id": "L6-108",
+      "level": 6,
+      "round": 1,
+      "text": "他虽失败，却仍微笑，说明心里有底。",
+      "pinyin": "tā suī shī bài， què réng wēi xiào， shuō míng xīn lǐ yǒu dǐ。",
+      "grammar": [
+        "G6-49"
+      ]
+    },
+    {
+      "id": "L6-109",
+      "level": 6,
+      "round": 1,
+      "text": "快点，要不然会迟到，来不及了。",
+      "pinyin": "kuài diǎn， yào bù rán huì chí dào， lái bù jí le。",
+      "grammar": [
+        "G6-50",
+        "G6-56",
+        "G6-53"
+      ]
+    },
+    {
+      "id": "L6-110",
+      "level": 6,
+      "round": 1,
+      "text": "今天别去了，不然会下雨。",
+      "pinyin": "jīn tiān bié qù le， bù rán huì xià yǔ。",
+      "grammar": [
+        "G6-50",
+        "G6-53",
+        "G6-65"
+      ]
+    },
+    {
+      "id": "L6-111",
+      "level": 6,
+      "round": 1,
+      "text": "凡是对的都该坚持，不能半途而废。",
+      "pinyin": "fán shì duì de dōu gāi jiān chí， bù néng bàn tú ér fèi。",
+      "grammar": [
+        "G6-37",
+        "G6-20",
+        "G6-51"
+      ]
+    },
+    {
+      "id": "L6-112",
+      "level": 6,
+      "round": 1,
+      "text": "凡是来的人都签了名，一个不落。",
+      "pinyin": "fán shì lái de rén dōu qiān le míng， yí gè bú luò。",
+      "grammar": [
+        "G6-51",
+        "G6-47",
+        "G6-32"
+      ]
+    },
+    {
+      "id": "L6-113",
+      "level": 6,
+      "round": 1,
+      "text": "就算他错了，也别骂，好好说。",
+      "pinyin": "jiù suàn tā cuò le， yě bié mà， hǎo hǎo shuō。",
+      "grammar": [
+        "G6-52",
+        "G6-57",
+        "G6-31"
+      ]
+    },
+    {
+      "id": "L6-114",
+      "level": 6,
+      "round": 1,
+      "text": "已经约好了，就是下雨也去。",
+      "pinyin": "yǐ jīng yuē hǎo le， jiù shì xià yǔ yě qù。",
+      "grammar": [
+        "G6-52",
+        "G6-57",
+        "G6-31"
+      ]
+    },
+    {
+      "id": "L6-115",
+      "level": 6,
+      "round": 1,
+      "text": "两人吵过一次，反倒不打不相识了。",
+      "pinyin": "liǎng rén chǎo guo yí cì， fǎn dào bù dǎ bù xiāng shí le。",
+      "grammar": [
+        "G6-01",
+        "G6-53",
+        "G6-64"
+      ]
+    },
+    {
+      "id": "L6-116",
+      "level": 6,
+      "round": 1,
+      "text": "不达标准不休息，大家都很拼。",
+      "pinyin": "bù dá biāo zhǔn bù xiū xī， dà jiā dōu hěn pīn。",
+      "grammar": [
+        "G6-51",
+        "G6-47",
+        "G6-01"
+      ]
+    },
+    {
+      "id": "L6-117",
+      "level": 6,
+      "round": 1,
+      "text": "只要肯奋斗，就容易成功；只有不断付出，才能有所收获。",
+      "pinyin": "zhǐ yào kěn fèn dòu， jiù róng yì chéng gōng； zhǐ yǒu bú duàn fù chū， cái néng yǒu suǒ shōu huò。",
+      "grammar": [
+        "G6-12",
+        "G6-22",
+        "G6-57"
+      ]
+    },
+    {
+      "id": "L6-118",
+      "level": 6,
+      "round": 1,
+      "text": "因为他事情很多，所以没能过来；我们知道他很忙，都很理解他。",
+      "pinyin": "yīn wèi tā shì qíng hěn duō， suǒ yǐ méi néng guo lái； wǒ men zhī dào tā hěn máng， dōu hěn lǐ jiě tā。",
+      "grammar": [
+        "G6-17",
+        "G6-22",
+        "G6-39"
+      ]
+    },
+    {
+      "id": "L6-119",
+      "level": 6,
+      "round": 1,
+      "text": "时间还早，他非要现在走不可。",
+      "pinyin": "shí jiān hái zǎo， tā fēi yào xiàn zài zǒu bù kě。",
+      "grammar": [
+        "G6-55",
+        "G6-21",
+        "G6-62"
+      ]
+    },
+    {
+      "id": "L6-120",
+      "level": 6,
+      "round": 1,
+      "text": "不管怎样，我非去不可，你别劝。",
+      "pinyin": "bù guǎn zěn yàng， wǒ fēi qù bù kě， nǐ bié quàn。",
+      "grammar": [
+        "G6-55",
+        "G6-54",
+        "G6-21"
+      ]
+    },
+    {
+      "id": "L6-121",
+      "level": 6,
+      "round": 1,
+      "text": "他越来越过分，欺负到你头上来了。",
+      "pinyin": "tā yuè lái yuè guò fèn， qī fu dào nǐ tóu shàng lái le。",
+      "grammar": [
+        "G6-56",
+        "G6-65"
+      ]
+    },
+    {
+      "id": "L6-122",
+      "level": 6,
+      "round": 1,
+      "text": "这种好事怎么轮到我头上？",
+      "pinyin": "zhè zhǒng hǎo shì zěn me lún dào wǒ tóu shàng？",
+      "grammar": [
+        "G6-29",
+        "G6-56",
+        "G6-31"
+      ]
+    },
+    {
+      "id": "L6-123",
+      "level": 6,
+      "round": 1,
+      "text": "你说要等，等等就等等吧。",
+      "pinyin": "nǐ shuō yào děng， děng děng jiù děng děng ba。",
+      "grammar": [
+        "G6-57"
+      ]
+    },
+    {
+      "id": "L6-124",
+      "level": 6,
+      "round": 1,
+      "text": "钱少点就少点吧，够用就行。",
+      "pinyin": "qián shǎo diǎn jiù shǎo diǎn ba， gòu yòng jiù xíng。",
+      "grammar": [
+        "G6-57"
+      ]
+    },
+    {
+      "id": "L6-125",
+      "level": 6,
+      "round": 1,
+      "text": "会去是去了，不知结果怎么样。",
+      "pinyin": "huì qù shì qù le， bù zhī jié guǒ zěn me yàng。",
+      "grammar": [
+        "G6-30",
+        "G6-29",
+        "G6-32"
+      ]
+    },
+    {
+      "id": "L6-126",
+      "level": 6,
+      "round": 1,
+      "text": "这东西好是好，但太贵了。",
+      "pinyin": "zhè dōng xī hǎo shì hǎo， dàn tài guì le。",
+      "grammar": [
+        "G6-49",
+        "G6-36",
+        "G6-31"
+      ]
+    },
+    {
+      "id": "L6-127",
+      "level": 6,
+      "round": 1,
+      "text": "这价格不看不知道，一看吓一跳。",
+      "pinyin": "zhè jià gé bú kàn bù zhī dào， yí kàn xià yí tiào。",
+      "grammar": [
+        "G6-63",
+        "G6-53",
+        "G6-64"
+      ]
+    },
+    {
+      "id": "L6-128",
+      "level": 6,
+      "round": 1,
+      "text": "这活儿不做不知道，一做真不会。",
+      "pinyin": "zhè huó ér bú zuò bù zhī dào， yí zuò zhēn bú huì。",
+      "grammar": [
+        "G6-53",
+        "G6-64",
+        "G6-35"
+      ]
+    },
+    {
+      "id": "L6-129",
+      "level": 6,
+      "round": 1,
+      "text": "好你个小子，竟敢骗我！",
+      "pinyin": "hǎo nǐ gè xiǎo zi， jìng gǎn piàn wǒ！",
+      "grammar": [
+        "G6-60",
+        "G6-31"
+      ]
+    },
+    {
+      "id": "L6-130",
+      "level": 6,
+      "round": 1,
+      "text": "行，你说什么就是什么。",
+      "pinyin": "xíng， nǐ shuō shén me jiù shì shén me。",
+      "grammar": [
+        "G6-61",
+        "G6-52",
+        "G6-57"
+      ]
+    },
+    {
+      "id": "L6-131",
+      "level": 6,
+      "round": 1,
+      "text": "办事得有依据，你想什么就是什么？",
+      "pinyin": "bàn shì děi yǒu yī jù， nǐ xiǎng shén me jiù shì shén me？",
+      "grammar": [
+        "G6-61",
+        "G6-19",
+        "G6-52"
+      ]
+    },
+    {
+      "id": "L6-132",
+      "level": 6,
+      "round": 1,
+      "text": "他早不来晚不来，偏偏现在来。",
+      "pinyin": "tā zǎo bù lái wǎn bù lái， piān piān xiàn zài lái。",
+      "grammar": [
+        "G6-12",
+        "G6-62",
+        "G6-53"
+      ]
+    },
+    {
+      "id": "L6-133",
+      "level": 6,
+      "round": 1,
+      "text": "早不走晚不走，偏偏需要他的时候走了。",
+      "pinyin": "zǎo bù zǒu wǎn bù zǒu， piān piān xū yào tā de shí hou zǒu le。",
+      "grammar": [
+        "G6-12",
+        "G6-62",
+        "G6-53"
+      ]
+    },
+    {
+      "id": "L6-134",
+      "level": 6,
+      "round": 1,
+      "text": "听说要放假，看把他乐得。",
+      "pinyin": "tīng shuō yào fàng jiǎ， kàn bǎ tā lè de。",
+      "grammar": [
+        "G6-40",
+        "G6-63"
+      ]
+    },
+    {
+      "id": "L6-135",
+      "level": 6,
+      "round": 1,
+      "text": "突然一声雷，瞧把他吓得。",
+      "pinyin": "tū rán yì shēng léi， qiáo bǎ tā xià de。",
+      "grammar": [
+        "G6-05",
+        "G6-40",
+        "G6-63"
+      ]
+    },
+    {
+      "id": "L6-136",
+      "level": 6,
+      "round": 1,
+      "text": "他放着好日子不过，偏要去冒险。",
+      "pinyin": "tā fàng zhe hǎo rì zi bú guò， piān yào qù mào xiǎn。",
+      "grammar": [
+        "G6-12",
+        "G6-31",
+        "G6-14"
+      ]
+    },
+    {
+      "id": "L6-137",
+      "level": 6,
+      "round": 1,
+      "text": "他放着学不上，跑去打工。",
+      "pinyin": "tā fàng zhe xué bú shàng， pǎo qù dǎ gōng。",
+      "grammar": [
+        "G6-14",
+        "G6-53",
+        "G6-64"
+      ]
+    },
+    {
+      "id": "L6-138",
+      "level": 6,
+      "round": 1,
+      "text": "说来说去，就是没结果，白费时间。",
+      "pinyin": "shuō lái shuō qù， jiù shì méi jié guǒ， bái fèi shí jiān。",
+      "grammar": [
+        "G6-52",
+        "G6-57",
+        "G6-32"
+      ]
+    },
+    {
+      "id": "L6-139",
+      "level": 6,
+      "round": 1,
+      "text": "争来争去，都没用，还是听安排。",
+      "pinyin": "zhēng lái zhēng qù， dōu méi yòng， hái shì tīng ān pái。",
+      "grammar": [
+        "G6-46",
+        "G6-51",
+        "G6-47"
+      ]
+    },
+    {
+      "id": "L6-140",
+      "level": 6,
+      "round": 1,
+      "text": "坏了就坏了，有什么大不了，再买一个。",
+      "pinyin": "huài le jiù huài le， yǒu shén me dà bù le， zài mǎi yí gè。",
+      "grammar": [
+        "G6-66",
+        "G6-61",
+        "G6-57"
+      ]
+    },
+    {
+      "id": "L6-141",
+      "level": 6,
+      "round": 1,
+      "text": "输了就输了，没什么值得难过的，下次再来。",
+      "pinyin": "shū le jiù shū le， méi shén me zhí de nán guò de， xià cì zài lái。",
+      "grammar": [
+        "G6-66",
+        "G6-61",
+        "G6-57"
+      ]
+    },
+    {
+      "id": "L6-142",
+      "level": 6,
+      "round": 1,
+      "text": "他这也不吃，那也不喝，瘦了不少。",
+      "pinyin": "tā zhè yě bù chī， nà yě bù hē， shòu le bù shǎo。",
+      "grammar": [
+        "G6-52",
+        "G6-47",
+        "G6-53"
+      ]
+    },
+    {
+      "id": "L6-143",
+      "level": 6,
+      "round": 1,
+      "text": "那也不对，这也不合适，你让我怎么办。",
+      "pinyin": "nà yě bú duì， zhè yě bù hé shì， nǐ ràng wǒ zěn me bàn。",
+      "grammar": [
+        "G6-29",
+        "G6-52",
+        "G6-41"
+      ]
+    },
+    {
+      "id": "L6-144",
+      "level": 6,
+      "round": 1,
+      "text": "他挨了批评，很不好受，回家没说。",
+      "pinyin": "tā āi le pī píng， hěn bù hǎo shòu， huí jiā méi shuō。",
+      "grammar": [
+        "G6-31",
+        "G6-53",
+        "G6-64"
+      ]
+    },
+    {
+      "id": "L6-145",
+      "level": 6,
+      "round": 1,
+      "text": "他太骄傲，不听劝，结果吃了亏。",
+      "pinyin": "tā tài jiāo ào， bù tīng quàn， jié guǒ chī le kuī。",
+      "grammar": [
+        "G6-53",
+        "G6-64",
+        "G6-59"
+      ]
+    },
+    {
+      "id": "L6-146",
+      "level": 6,
+      "round": 2,
+      "text": "他是我们的榜样，大家都很敬重他，我们要向他学习。",
+      "pinyin": "tā shì wǒ men de bǎng yàng， dà jiā dōu hěn jìng zhòng tā， wǒ men yào xiàng tā xué xí。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-147",
+      "level": 6,
+      "round": 2,
+      "text": "傍晚的气温降下来了。",
+      "pinyin": "bàng wǎn de qì wēn jiàng xià lái le。",
+      "grammar": [
+        "G6-39",
+        "G6-62",
+        "G6-65"
+      ],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-148",
+      "level": 6,
+      "round": 2,
+      "text": "同胞兄弟长得很像。",
+      "pinyin": "tóng bāo xiōng dì zhǎng de hěn xiàng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-149",
+      "level": 6,
+      "round": 2,
+      "text": "暴雨下了一整夜。",
+      "pinyin": "bào yǔ xià le yì zhěng yè。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-150",
+      "level": 6,
+      "round": 2,
+      "text": "气球一爆，孩子便吓哭了。",
+      "pinyin": "qì qiú yí bào， hái zi biàn xià kū le。",
+      "grammar": [
+        "G6-09",
+        "G6-44",
+        "G6-35"
+      ]
+    },
+    {
+      "id": "L6-151",
+      "level": 6,
+      "round": 2,
+      "text": "他奔跑了很久。",
+      "pinyin": "tā bēn pǎo le hěn jiǔ。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-152",
+      "level": 6,
+      "round": 2,
+      "text": "别逼他做决定。",
+      "pinyin": "bié bī tā zuò jué dìng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-153",
+      "level": 6,
+      "round": 2,
+      "text": "东西太重，盒子被压扁了。",
+      "pinyin": "dōng xī tài zhòng， hé zi bèi yā biǎn le。",
+      "grammar": [
+        "G6-36",
+        "G6-41"
+      ]
+    },
+    {
+      "id": "L6-154",
+      "level": 6,
+      "round": 2,
+      "text": "他拨开小草走过去。",
+      "pinyin": "tā bō kāi xiǎo cǎo zǒu guò qù。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-155",
+      "level": 6,
+      "round": 2,
+      "text": "湖面起了波浪。",
+      "pinyin": "hú miàn qǐ le bō làng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-156",
+      "level": 6,
+      "round": 2,
+      "text": "他用网捕了很多鱼。",
+      "pinyin": "tā yòng wǎng bǔ le hěn duō yú。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-157",
+      "level": 6,
+      "round": 2,
+      "text": "他一脚踩进了水里。",
+      "pinyin": "tā yì jiǎo cǎi jìn le shuǐ lǐ。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-158",
+      "level": 6,
+      "round": 2,
+      "text": "他腿有残疾。",
+      "pinyin": "tā tuǐ yǒu cán jí。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-159",
+      "level": 6,
+      "round": 2,
+      "text": "这个结局很悲惨。",
+      "pinyin": "zhè ge jié jú hěn bēi cǎn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-160",
+      "level": 6,
+      "round": 2,
+      "text": "货物放在仓库里。",
+      "pinyin": "huò wù fàng zài cāng kù lǐ。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-161",
+      "level": 6,
+      "round": 2,
+      "text": "怕丢，他把钱藏在柜里。",
+      "pinyin": "pà diū， tā bǎ qián cáng zài guì lǐ。",
+      "grammar": [
+        "G6-40",
+        "G6-63"
+      ]
+    },
+    {
+      "id": "L6-162",
+      "level": 6,
+      "round": 2,
+      "text": "厕所在二楼，走上去很近。",
+      "pinyin": "cè suǒ zài èr lóu， zǒu shàng qù hěn jìn。",
+      "grammar": [
+        "G6-22",
+        "G6-65"
+      ]
+    },
+    {
+      "id": "L6-163",
+      "level": 6,
+      "round": 2,
+      "text": "路的两侧种着树。",
+      "pinyin": "lù de liǎng cè zhǒng zhe shù。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-164",
+      "level": 6,
+      "round": 2,
+      "text": "政府出台了新政策。",
+      "pinyin": "zhèng fǔ chū tái le xīn zhèng cè。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-165",
+      "level": 6,
+      "round": 2,
+      "text": "国家繁荣昌盛。",
+      "pinyin": "guó jiā fán róng chāng shèng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-166",
+      "level": 6,
+      "round": 2,
+      "text": "这条路很畅通。",
+      "pinyin": "zhè tiáo lù hěn chàng tōng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-167",
+      "level": 6,
+      "round": 2,
+      "text": "妈妈在炒菜。",
+      "pinyin": "mā ma zài chǎo cài。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-168",
+      "level": 6,
+      "round": 2,
+      "text": "他们撤离了村子。",
+      "pinyin": "tā men chè lí le cūn zi。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-169",
+      "level": 6,
+      "round": 2,
+      "text": "外面下着雨，他撑着一把伞。",
+      "pinyin": "wài miàn xià zhe yǔ， tā chēng zhe yì bǎ sǎn。",
+      "grammar": [
+        "G6-40",
+        "G6-14",
+        "G6-63"
+      ]
+    },
+    {
+      "id": "L6-170",
+      "level": 6,
+      "round": 2,
+      "text": "他崇拜这位英雄。",
+      "pinyin": "tā chóng bài zhè wèi yīng xióng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-171",
+      "level": 6,
+      "round": 2,
+      "text": "她养了一只宠物。",
+      "pinyin": "tā yǎng le yì zhī chǒng wù。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-172",
+      "level": 6,
+      "round": 2,
+      "text": "每次发工资，他都把钱储存起来。",
+      "pinyin": "měi cì fā gōng zī， tā dōu bǎ qián chǔ cún qǐ lái。",
+      "grammar": [
+        "G6-39",
+        "G6-40",
+        "G6-51"
+      ]
+    },
+    {
+      "id": "L6-173",
+      "level": 6,
+      "round": 2,
+      "text": "菜里加点醋。",
+      "pinyin": "cài lǐ jiā diǎn cù。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-174",
+      "level": 6,
+      "round": 2,
+      "text": "他搭车去城里。",
+      "pinyin": "tā dā chē qù chéng lǐ。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-175",
+      "level": 6,
+      "round": 2,
+      "text": "一个新时代诞生了。",
+      "pinyin": "yí gè xīn shí dài dàn shēng le。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-176",
+      "level": 6,
+      "round": 2,
+      "text": "他是党员。",
+      "pinyin": "tā shì dǎng yuán。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-177",
+      "level": 6,
+      "round": 2,
+      "text": "材料存进了档案。",
+      "pinyin": "cái liào cún jìn le dàng àn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-178",
+      "level": 6,
+      "round": 2,
+      "text": "这个岛很小。",
+      "pinyin": "zhè ge dǎo hěn xiǎo。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-179",
+      "level": 6,
+      "round": 2,
+      "text": "她喜欢舞蹈。",
+      "pinyin": "tā xǐ huan wǔ dǎo。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-180",
+      "level": 6,
+      "round": 2,
+      "text": "一觉醒来，他的钱被人盗走了。",
+      "pinyin": "yì jué xǐng lái， tā de qián bèi rén dào zǒu le。",
+      "grammar": [
+        "G6-41",
+        "G6-65",
+        "G6-35"
+      ]
+    },
+    {
+      "id": "L6-181",
+      "level": 6,
+      "round": 2,
+      "text": "他抵达了北京。",
+      "pinyin": "tā dǐ dá le běi jīng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-182",
+      "level": 6,
+      "round": 2,
+      "text": "古代有个皇帝。",
+      "pinyin": "gǔ dài yǒu gè huáng dì。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-183",
+      "level": 6,
+      "round": 2,
+      "text": "天花板上挂着吊灯。",
+      "pinyin": "tiān huā bǎn shàng guà zhe diào dēng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-184",
+      "level": 6,
+      "round": 2,
+      "text": "股价下跌了很多。",
+      "pinyin": "gǔ jià xià diē le hěn duō。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-185",
+      "level": 6,
+      "round": 2,
+      "text": "老师督促我们复习。",
+      "pinyin": "lǎo shī dū cù wǒ men fù xí。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-186",
+      "level": 6,
+      "round": 2,
+      "text": "我们打个赌吧。",
+      "pinyin": "wǒ men dǎ gè dǔ ba。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-187",
+      "level": 6,
+      "round": 2,
+      "text": "他们渡过了河。",
+      "pinyin": "tā men dù guò le hé。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-188",
+      "level": 6,
+      "round": 2,
+      "text": "请端一杯茶来。",
+      "pinyin": "qǐng duān yì bēi chá lái。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-189",
+      "level": 6,
+      "round": 2,
+      "text": "他蹲在门口。",
+      "pinyin": "tā dūn zài mén kǒu。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-190",
+      "level": 6,
+      "round": 2,
+      "text": "他夺得了冠军。",
+      "pinyin": "tā duó dé le guàn jūn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-191",
+      "level": 6,
+      "round": 2,
+      "text": "他额头很热。",
+      "pinyin": "tā é tóu hěn rè。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-192",
+      "level": 6,
+      "round": 2,
+      "text": "我们要感恩父母。",
+      "pinyin": "wǒ men yào gǎn ēn fù mǔ。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-193",
+      "level": 6,
+      "round": 2,
+      "text": "他犯了一个错。",
+      "pinyin": "tā fàn le yí gè cuò。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-194",
+      "level": 6,
+      "round": 2,
+      "text": "吸烟伤肺。",
+      "pinyin": "xī yān shāng fèi。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-195",
+      "level": 6,
+      "round": 2,
+      "text": "会场气氛很好。",
+      "pinyin": "huì chǎng qì fēn hěn hǎo。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-196",
+      "level": 6,
+      "round": 2,
+      "text": "她穿粉红的衣服。",
+      "pinyin": "tā chuān fěn hóng de yī fu。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-197",
+      "level": 6,
+      "round": 2,
+      "text": "他很愤怒。",
+      "pinyin": "tā hěn fèn nù。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-198",
+      "level": 6,
+      "round": 2,
+      "text": "山峰很高。",
+      "pinyin": "shān fēng hěn gāo。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-199",
+      "level": 6,
+      "round": 2,
+      "text": "刀很锋利。",
+      "pinyin": "dāo hěn fēng lì。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-200",
+      "level": 6,
+      "round": 2,
+      "text": "他奉献了一生。",
+      "pinyin": "tā fèng xiàn le yì shēng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-201",
+      "level": 6,
+      "round": 2,
+      "text": "树叶浮在水上。",
+      "pinyin": "shù yè fú zài shuǐ shàng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-202",
+      "level": 6,
+      "round": 2,
+      "text": "他肝不好，要休息，不能太累。",
+      "pinyin": "tā gān bù hǎo， yào xiū xī， bù néng tài lèi。",
+      "grammar": [
+        "G6-31",
+        "G6-53",
+        "G6-64"
+      ]
+    },
+    {
+      "id": "L6-203",
+      "level": 6,
+      "round": 2,
+      "text": "旗杆上挂着一面旗。",
+      "pinyin": "qí gān shàng guà zhe yí miàn qí。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-204",
+      "level": 6,
+      "round": 2,
+      "text": "他在岗位上工作。",
+      "pinyin": "tā zài gǎng wèi shàng gōng zuò。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-205",
+      "level": 6,
+      "round": 2,
+      "text": "船停在港口。",
+      "pinyin": "chuán tíng zài gǎng kǒu。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-206",
+      "level": 6,
+      "round": 2,
+      "text": "他写了一篇稿子。",
+      "pinyin": "tā xiě le yì piān gǎo zi。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-207",
+      "level": 6,
+      "round": 2,
+      "text": "球队开始进攻。",
+      "pinyin": "qiú duì kāi shǐ jìn gōng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-208",
+      "level": 6,
+      "round": 2,
+      "text": "故宫很大。",
+      "pinyin": "gù gōng hěn dà。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-209",
+      "level": 6,
+      "round": 2,
+      "text": "他要巩固知识。",
+      "pinyin": "tā yào gǒng gù zhī shi。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-210",
+      "level": 6,
+      "round": 2,
+      "text": "他做出了贡献。",
+      "pinyin": "tā zuò chū le gòng xiàn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-211",
+      "level": 6,
+      "round": 2,
+      "text": "老人很孤独。",
+      "pinyin": "lǎo rén hěn gū dú。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-212",
+      "level": 6,
+      "round": 2,
+      "text": "山谷里很静。",
+      "pinyin": "shān gǔ lǐ hěn jìng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-213",
+      "level": 6,
+      "round": 2,
+      "text": "外面刮着大风。",
+      "pinyin": "wài miàn guā zhe dà fēng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-214",
+      "level": 6,
+      "round": 2,
+      "text": "前面拐弯就到了。",
+      "pinyin": "qián miàn guǎi wān jiù dào le。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-215",
+      "level": 6,
+      "round": 2,
+      "text": "他一贯很认真。",
+      "pinyin": "tā yí guàn hěn rèn zhēn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-216",
+      "level": 6,
+      "round": 2,
+      "text": "列车沿着轨道走，一路很平稳。",
+      "pinyin": "liè chē yán zhe guǐ dào zǒu， yí lù hěn píng wěn。",
+      "grammar": [
+        "G6-14",
+        "G6-35",
+        "G6-59"
+      ]
+    },
+    {
+      "id": "L6-217",
+      "level": 6,
+      "round": 2,
+      "text": "他跪在地上。",
+      "pinyin": "tā guì zài dì shang。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-218",
+      "level": 6,
+      "round": 2,
+      "text": "这是个很大的遗憾。",
+      "pinyin": "zhè shì gè hěn dà de yí hàn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-219",
+      "level": 6,
+      "round": 2,
+      "text": "这项工作很耗时。",
+      "pinyin": "zhè xiàng gōng zuò hěn hào shí。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-220",
+      "level": 6,
+      "round": 2,
+      "text": "他对自己很狠。",
+      "pinyin": "tā duì zì jǐ hěn hěn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-221",
+      "level": 6,
+      "round": 2,
+      "text": "他横穿了马路。",
+      "pinyin": "tā héng chuān le mǎ lù。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-222",
+      "level": 6,
+      "round": 2,
+      "text": "要平衡工作和休息。",
+      "pinyin": "yào píng héng gōng zuò hé xiū xi。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-223",
+      "level": 6,
+      "round": 2,
+      "text": "这座建筑很宏伟。",
+      "pinyin": "zhè zuò jiàn zhù hěn hóng wěi。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-224",
+      "level": 6,
+      "round": 2,
+      "text": "洪水冲毁了房子。",
+      "pinyin": "hóng shuǐ chōng huǐ le fáng zi。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-225",
+      "level": 6,
+      "round": 2,
+      "text": "壶里还有水。",
+      "pinyin": "hú lǐ hái yǒu shuǐ。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-226",
+      "level": 6,
+      "round": 2,
+      "text": "孩子有很多幻想。",
+      "pinyin": "hái zi yǒu hěn duō huàn xiǎng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-227",
+      "level": 6,
+      "round": 2,
+      "text": "患者需要休息。",
+      "pinyin": "huàn zhě xū yào xiū xi。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-228",
+      "level": 6,
+      "round": 2,
+      "text": "皇帝住在皇宫。",
+      "pinyin": "huáng dì zhù zài huáng gōng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-229",
+      "level": 6,
+      "round": 2,
+      "text": "太阳的光辉洒在大地上。",
+      "pinyin": "tài yáng de guāng huī sǎ zài dà dì shang。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-230",
+      "level": 6,
+      "round": 2,
+      "text": "一场大火过后，房子被毁坏了。",
+      "pinyin": "yì chǎng dà huǒ guò hòu， fáng zi bèi huǐ huài le。",
+      "grammar": [
+        "G6-41",
+        "G6-35",
+        "G6-59"
+      ]
+    },
+    {
+      "id": "L6-231",
+      "level": 6,
+      "round": 2,
+      "text": "他喜欢绘画。",
+      "pinyin": "tā xǐ huan huì huà。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-232",
+      "level": 6,
+      "round": 2,
+      "text": "她聪慧过人。",
+      "pinyin": "tā cōng huì guò rén。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-233",
+      "level": 6,
+      "round": 2,
+      "text": "他昏迷了很久。",
+      "pinyin": "tā hūn mí le hěn jiǔ。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-234",
+      "level": 6,
+      "round": 2,
+      "text": "做这道菜要把两种材料混合。",
+      "pinyin": "zuò zhè dào cài yào bǎ liǎng zhǒng cái liào hùn hé。",
+      "grammar": [
+        "G6-40",
+        "G6-63",
+        "G6-27"
+      ]
+    },
+    {
+      "id": "L6-235",
+      "level": 6,
+      "round": 2,
+      "text": "这是个吉利的日子。",
+      "pinyin": "zhè shì gè jí lì de rì zi。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-236",
+      "level": 6,
+      "round": 2,
+      "text": "疾病要早治疗。",
+      "pinyin": "jí bìng yào zǎo zhì liáo。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-237",
+      "level": 6,
+      "round": 2,
+      "text": "这是最佳方案。",
+      "pinyin": "zhè shì zuì jiā fāng àn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-238",
+      "level": 6,
+      "round": 2,
+      "text": "嘉宾来了很多。",
+      "pinyin": "jiā bīn lái le hěn duō。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-239",
+      "level": 6,
+      "round": 2,
+      "text": "笔尖断了。",
+      "pinyin": "bǐ jiān duàn le。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-240",
+      "level": 6,
+      "round": 2,
+      "text": "监考老师很严格。",
+      "pinyin": "jiān kǎo lǎo shī hěn yán gé。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-241",
+      "level": 6,
+      "round": 2,
+      "text": "他捡到一个钱包。",
+      "pinyin": "tā jiǎn dào yí gè qián bāo。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-242",
+      "level": 6,
+      "round": 2,
+      "text": "书房墙上挂着一把剑。",
+      "pinyin": "shū fáng qiáng shàng guà zhe yì bǎ jiàn。",
+      "grammar": [
+        "G6-40",
+        "G6-14",
+        "G6-63"
+      ]
+    },
+    {
+      "id": "L6-243",
+      "level": 6,
+      "round": 2,
+      "text": "军舰停在港口。",
+      "pinyin": "jūn jiàn tíng zài gǎng kǒu。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-244",
+      "level": 6,
+      "round": 2,
+      "text": "实践出真知。",
+      "pinyin": "shí jiàn chū zhēn zhī。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-245",
+      "level": 6,
+      "round": 2,
+      "text": "我们要借鉴经验。",
+      "pinyin": "wǒ men yào jiè jiàn jīng yàn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-246",
+      "level": 6,
+      "round": 2,
+      "text": "火箭升上了天。",
+      "pinyin": "huǒ jiàn shēng shàng le tiān。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-247",
+      "level": 6,
+      "round": 2,
+      "text": "菜里加了酱油。",
+      "pinyin": "cài lǐ jiā le jiàng yóu。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-248",
+      "level": 6,
+      "round": 2,
+      "text": "他很焦急。",
+      "pinyin": "tā hěn jiāo jí。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-249",
+      "level": 6,
+      "round": 2,
+      "text": "答案即将揭晓。",
+      "pinyin": "dá àn jí jiāng jiē xiǎo。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-250",
+      "level": 6,
+      "round": 2,
+      "text": "他是一位杰出的作家。",
+      "pinyin": "tā shì yí wèi jié chū de zuò jiā。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-251",
+      "level": 6,
+      "round": 2,
+      "text": "房间很整洁。",
+      "pinyin": "fáng jiān hěn zhěng jié。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-252",
+      "level": 6,
+      "round": 2,
+      "text": "他截断了一根电线。",
+      "pinyin": "tā jié duàn le yì gēn diàn xiàn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-253",
+      "level": 6,
+      "round": 2,
+      "text": "村里有一口井。",
+      "pinyin": "cūn lǐ yǒu yì kǒu jǐng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-254",
+      "level": 6,
+      "round": 2,
+      "text": "这是唯一的途径。",
+      "pinyin": "zhè shì wéi yī de tú jìng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-255",
+      "level": 6,
+      "round": 2,
+      "text": "老师纠正了我的错。",
+      "pinyin": "lǎo shī jiū zhèng le wǒ de cuò。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-256",
+      "level": 6,
+      "round": 2,
+      "text": "他捐了一笔钱。",
+      "pinyin": "tā juān le yì bǐ qián。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-257",
+      "level": 6,
+      "round": 2,
+      "text": "手上有细菌。",
+      "pinyin": "shǒu shàng yǒu xì jūn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-258",
+      "level": 6,
+      "round": 2,
+      "text": "文章刊登在报上。",
+      "pinyin": "wén zhāng kān dēng zài bào shàng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-259",
+      "level": 6,
+      "round": 2,
+      "text": "他们抗议这个决定。",
+      "pinyin": "tā men kàng yì zhè ge jué dìng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-260",
+      "level": 6,
+      "round": 2,
+      "text": "他扣了分。",
+      "pinyin": "tā kòu le fēn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-261",
+      "level": 6,
+      "round": 2,
+      "text": "他酷爱读书。",
+      "pinyin": "tā kù ài dú shū。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-262",
+      "level": 6,
+      "round": 2,
+      "text": "他跨过了小河。",
+      "pinyin": "tā kuà guò le xiǎo hé。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-263",
+      "level": 6,
+      "round": 2,
+      "text": "道路很宽阔。",
+      "pinyin": "dào lù hěn kuān kuò。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-264",
+      "level": 6,
+      "round": 2,
+      "text": "他依赖父母。",
+      "pinyin": "tā yī lài fù mǔ。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-265",
+      "level": 6,
+      "round": 2,
+      "text": "他靠着栏杆。",
+      "pinyin": "tā kào zhe lán gān。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-266",
+      "level": 6,
+      "round": 2,
+      "text": "他太懒了。",
+      "pinyin": "tā tài lǎn le。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-267",
+      "level": 6,
+      "round": 2,
+      "text": "门很牢固。",
+      "pinyin": "mén hěn láo gù。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-268",
+      "level": 6,
+      "round": 2,
+      "text": "这座桥梁很长。",
+      "pinyin": "zhè zuò qiáo liáng hěn cháng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-269",
+      "level": 6,
+      "round": 2,
+      "text": "请你原谅他。",
+      "pinyin": "qǐng nǐ yuán liàng tā。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-270",
+      "level": 6,
+      "round": 2,
+      "text": "墙上有一道裂口。",
+      "pinyin": "qiáng shàng yǒu yí dào liè kǒu。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-271",
+      "level": 6,
+      "round": 2,
+      "text": "他头脑很灵活。",
+      "pinyin": "tā tóu nǎo hěn líng huó。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-272",
+      "level": 6,
+      "round": 2,
+      "text": "炉子上的水开了。",
+      "pinyin": "lú zi shàng de shuǐ kāi le。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-273",
+      "level": 6,
+      "round": 2,
+      "text": "他露出了笑容。",
+      "pinyin": "tā lù chū le xiào róng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-274",
+      "level": 6,
+      "round": 2,
+      "text": "他略加思考就答应了。",
+      "pinyin": "tā lüè jiā sī kǎo jiù dā ying le。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-275",
+      "level": 6,
+      "round": 2,
+      "text": "东西埋在土里。",
+      "pinyin": "dōng xi mái zài tǔ lǐ。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-276",
+      "level": 6,
+      "round": 2,
+      "text": "麦子熟了。",
+      "pinyin": "mài zi shú le。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-277",
+      "level": 6,
+      "round": 2,
+      "text": "他吃了两个馒头。",
+      "pinyin": "tā chī le liǎng gè mán tou。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-278",
+      "level": 6,
+      "round": 2,
+      "text": "做事不能盲目。",
+      "pinyin": "zuò shì bù néng máng mù。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-279",
+      "level": 6,
+      "round": 2,
+      "text": "梅花开了。",
+      "pinyin": "méi huā kāi le。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-280",
+      "level": 6,
+      "round": 2,
+      "text": "他蒙住了眼睛。",
+      "pinyin": "tā méng zhù le yǎn jing。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-281",
+      "level": 6,
+      "round": 2,
+      "text": "两国结成联盟。",
+      "pinyin": "liǎng guó jié chéng lián méng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-282",
+      "level": 6,
+      "round": 2,
+      "text": "风很猛烈。",
+      "pinyin": "fēng hěn měng liè。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-283",
+      "level": 6,
+      "round": 2,
+      "text": "棉衣很暖和。",
+      "pinyin": "mián yī hěn nuǎn huo。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-284",
+      "level": 6,
+      "round": 2,
+      "text": "这个办法很巧妙。",
+      "pinyin": "zhè ge bàn fǎ hěn qiǎo miào。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-285",
+      "level": 6,
+      "round": 2,
+      "text": "灯灭了。",
+      "pinyin": "dēng miè le。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-286",
+      "level": 6,
+      "round": 2,
+      "text": "上面盖着一层薄膜。",
+      "pinyin": "shàng miàn gài zhe yì céng báo mó。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-287",
+      "level": 6,
+      "round": 2,
+      "text": "他磨练了意志。",
+      "pinyin": "tā mó liàn le yì zhì。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-288",
+      "level": 6,
+      "round": 2,
+      "text": "钢笔没墨水了。",
+      "pinyin": "gāng bǐ méi mò shuǐ le。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-289",
+      "level": 6,
+      "round": 2,
+      "text": "他靠手艺谋生。",
+      "pinyin": "tā kào shǒu yì móu shēng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-290",
+      "level": 6,
+      "round": 2,
+      "text": "这里有一座古墓。",
+      "pinyin": "zhè lǐ yǒu yí zuò gǔ mù。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-291",
+      "level": 6,
+      "round": 3,
+      "text": "老师采纳了我的意见。",
+      "pinyin": "lǎo shī cǎi nà le wǒ de yì jiàn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-292",
+      "level": 6,
+      "round": 3,
+      "text": "鞋上全是泥。",
+      "pinyin": "xié shàng quán shì ní。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-293",
+      "level": 6,
+      "round": 3,
+      "text": "他扭伤了脚。",
+      "pinyin": "tā niǔ shāng le jiǎo。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-294",
+      "level": 6,
+      "round": 3,
+      "text": "他发怒了。",
+      "pinyin": "tā fā nù le。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-295",
+      "level": 6,
+      "round": 3,
+      "text": "他守住了承诺。",
+      "pinyin": "tā shǒu zhù le chéng nuò。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-296",
+      "level": 6,
+      "round": 3,
+      "text": "我盼着他回来。",
+      "pinyin": "wǒ pàn zhe tā huí lái。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-297",
+      "level": 6,
+      "round": 3,
+      "text": "他泡了一杯茶。",
+      "pinyin": "tā pào le yì bēi chá。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-298",
+      "level": 6,
+      "round": 3,
+      "text": "外面放起了花炮。",
+      "pinyin": "wài miàn fàng qǐ le huā pào。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-299",
+      "level": 6,
+      "round": 3,
+      "text": "他家很贫困。",
+      "pinyin": "tā jiā hěn pín kùn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-300",
+      "level": 6,
+      "round": 3,
+      "text": "公司聘请了他。",
+      "pinyin": "gōng sī pìn qǐng le tā。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-301",
+      "level": 6,
+      "round": 3,
+      "text": "屏幕上出现了字。",
+      "pinyin": "píng mù shàng chū xiàn le zì。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-302",
+      "level": 6,
+      "round": 3,
+      "text": "山坡上种着树。",
+      "pinyin": "shān pō shàng zhǒng zhe shù。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-303",
+      "level": 6,
+      "round": 3,
+      "text": "他扑灭了火。",
+      "pinyin": "tā pū miè le huǒ。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-304",
+      "level": 6,
+      "round": 3,
+      "text": "他铺开一张纸。",
+      "pinyin": "tā pù kāi yì zhāng zhǐ。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-305",
+      "level": 6,
+      "round": 3,
+      "text": "国歌响起，国旗升起来了。",
+      "pinyin": "guó gē xiǎng qǐ， guó qí shēng qǐ lái le。",
+      "grammar": [
+        "G6-39",
+        "G6-65"
+      ]
+    },
+    {
+      "id": "L6-306",
+      "level": 6,
+      "round": 3,
+      "text": "他家搬到了新城。",
+      "pinyin": "tā jiā bān dào le xīn chéng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-307",
+      "level": 6,
+      "round": 3,
+      "text": "他牵着孩子的手。",
+      "pinyin": "tā qiān zhe hái zi de shǒu。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-308",
+      "level": 6,
+      "round": 3,
+      "text": "他用铅笔画画。",
+      "pinyin": "tā yòng qiān bǐ huà huà。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-309",
+      "level": 6,
+      "round": 3,
+      "text": "他很谦虚。",
+      "pinyin": "tā hěn qiān xū。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-310",
+      "level": 6,
+      "round": 3,
+      "text": "他有很大的潜力。",
+      "pinyin": "tā yǒu hěn dà de qián lì。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-311",
+      "level": 6,
+      "round": 3,
+      "text": "我向你道歉。",
+      "pinyin": "wǒ xiàng nǐ dào qiàn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-312",
+      "level": 6,
+      "round": 3,
+      "text": "茄子很新鲜。",
+      "pinyin": "qié zi hěn xīn xiān。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-313",
+      "level": 6,
+      "round": 3,
+      "text": "不能侵犯别人的权利。",
+      "pinyin": "bù néng qīn fàn bié rén de quán lì。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-314",
+      "level": 6,
+      "round": 3,
+      "text": "房子有点倾斜。",
+      "pinyin": "fáng zi yǒu diǎn qīng xié。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-315",
+      "level": 6,
+      "round": 3,
+      "text": "他们挖了一条渠。",
+      "pinyin": "tā men wā le yì tiáo qú。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-316",
+      "level": 6,
+      "round": 3,
+      "text": "他用了一张券。",
+      "pinyin": "tā yòng le yì zhāng quàn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-317",
+      "level": 6,
+      "round": 3,
+      "text": "雪融化了。",
+      "pinyin": "xuě róng huà le。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-318",
+      "level": 6,
+      "round": 3,
+      "text": "小孩需要母乳。",
+      "pinyin": "xiǎo hái xū yào mǔ rǔ。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-319",
+      "level": 6,
+      "round": 3,
+      "text": "别轻视别人。",
+      "pinyin": "bié qīng shì bié rén。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-320",
+      "level": 6,
+      "round": 3,
+      "text": "声音太大，他把耳朵塞住了。",
+      "pinyin": "shēng yīn tài dà， tā bǎ ěr duǒ sāi zhù le。",
+      "grammar": [
+        "G6-05",
+        "G6-40",
+        "G6-63"
+      ]
+    },
+    {
+      "id": "L6-321",
+      "level": 6,
+      "round": 3,
+      "text": "他丧失了信心。",
+      "pinyin": "tā sàng shī le xìn xīn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-322",
+      "level": 6,
+      "round": 3,
+      "text": "汤太热，请给我一把勺子。",
+      "pinyin": "tāng tài rè， qǐng gěi wǒ yì bǎ sháo zi。",
+      "grammar": [
+        "G6-40"
+      ]
+    },
+    {
+      "id": "L6-323",
+      "level": 6,
+      "round": 3,
+      "text": "他咬到了舌头。",
+      "pinyin": "tā yǎo dào le shé tou。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-324",
+      "level": 6,
+      "round": 3,
+      "text": "这涉及很多问题。",
+      "pinyin": "zhè shè jí hěn duō wèn tí。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-325",
+      "level": 6,
+      "round": 3,
+      "text": "老师审查了论文。",
+      "pinyin": "lǎo shī shěn chá le lùn wén。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-326",
+      "level": 6,
+      "round": 3,
+      "text": "他牺牲了很多时间。",
+      "pinyin": "tā xī shēng le hěn duō shí jiān。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-327",
+      "level": 6,
+      "round": 3,
+      "text": "这是一项神圣的工作。",
+      "pinyin": "zhè shì yí xiàng shén shèng de gōng zuò。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-328",
+      "level": 6,
+      "round": 3,
+      "text": "花盛开了。",
+      "pinyin": "huā shèng kāi le。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-329",
+      "level": 6,
+      "round": 3,
+      "text": "他爱吃红薯。",
+      "pinyin": "tā ài chī hóng shǔ。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-330",
+      "level": 6,
+      "round": 3,
+      "text": "今天很凉爽。",
+      "pinyin": "jīn tiān hěn liáng shuǎng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-331",
+      "level": 6,
+      "round": 3,
+      "text": "他要按时交税。",
+      "pinyin": "tā yào àn shí jiāo shuì。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-332",
+      "level": 6,
+      "round": 3,
+      "text": "山上有座古寺。",
+      "pinyin": "shān shàng yǒu zuò gǔ sì。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-333",
+      "level": 6,
+      "round": 3,
+      "text": "他慢慢苏醒了。",
+      "pinyin": "tā màn màn sū xǐng le。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-334",
+      "level": 6,
+      "round": 3,
+      "text": "他的素质很高。",
+      "pinyin": "tā de sù zhì hěn gāo。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-335",
+      "level": 6,
+      "round": 3,
+      "text": "远处有一座塔。",
+      "pinyin": "yuǎn chù yǒu yí zuò tǎ。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-336",
+      "level": 6,
+      "round": 3,
+      "text": "他工作很踏实。",
+      "pinyin": "tā gōng zuò hěn tā shi。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-337",
+      "level": 6,
+      "round": 3,
+      "text": "他叹了口气。",
+      "pinyin": "tā tàn le kǒu qì。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-338",
+      "level": 6,
+      "round": 3,
+      "text": "他探望了老师。",
+      "pinyin": "tā tàn wàng le lǎo shī。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-339",
+      "level": 6,
+      "round": 3,
+      "text": "他掏出了钱包。",
+      "pinyin": "tā tāo chū le qián bāo。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-340",
+      "level": 6,
+      "round": 3,
+      "text": "孩子们在踢球。",
+      "pinyin": "hái zi men zài tī qiú。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-341",
+      "level": 6,
+      "round": 3,
+      "text": "田野里一片绿。",
+      "pinyin": "tián yě lǐ yí piàn lǜ。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-342",
+      "level": 6,
+      "round": 3,
+      "text": "这是铜做的。",
+      "pinyin": "zhè shì tóng zuò de。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-343",
+      "level": 6,
+      "round": 3,
+      "text": "他收了一个徒弟。",
+      "pinyin": "tā shōu le yí gè tú dì。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-344",
+      "level": 6,
+      "round": 3,
+      "text": "他吞下了药。",
+      "pinyin": "tā tūn xià le yào。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-345",
+      "level": 6,
+      "round": 3,
+      "text": "他拖了地板。",
+      "pinyin": "tā tuō le dì bǎn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-346",
+      "level": 6,
+      "round": 3,
+      "text": "他们挖了一口井。",
+      "pinyin": "tā men wā le yì kǒu jǐng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-347",
+      "level": 6,
+      "round": 3,
+      "text": "娃娃睡着了。",
+      "pinyin": "wá wa shuì zháo le。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-348",
+      "level": 6,
+      "round": 3,
+      "text": "哇，真漂亮，我不禁叫了出来。",
+      "pinyin": "wa， zhēn piào liàng， wǒ bú jìn jiào le chū lái。",
+      "grammar": [
+        "G6-10",
+        "G6-41",
+        "G6-53"
+      ]
+    },
+    {
+      "id": "L6-349",
+      "level": 6,
+      "round": 3,
+      "text": "船停在港湾。",
+      "pinyin": "chuán tíng zài gǎng wān。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-350",
+      "level": 6,
+      "round": 3,
+      "text": "他很顽强。",
+      "pinyin": "tā hěn wán qiáng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-351",
+      "level": 6,
+      "round": 3,
+      "text": "生意很旺。",
+      "pinyin": "shēng yi hěn wàng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-352",
+      "level": 6,
+      "round": 3,
+      "text": "他很有威信。",
+      "pinyin": "tā hěn yǒu wēi xìn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-353",
+      "level": 6,
+      "round": 3,
+      "text": "天上乌云密布。",
+      "pinyin": "tiān shàng wū yún mì bù。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-354",
+      "level": 6,
+      "round": 3,
+      "text": "队伍排得很齐。",
+      "pinyin": "duì wu pái dé hěn qí。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-355",
+      "level": 6,
+      "round": 3,
+      "text": "他领悟了这个道理。",
+      "pinyin": "tā lǐng wù le zhè ge dào lǐ。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-356",
+      "level": 6,
+      "round": 3,
+      "text": "他陷入了沉思。",
+      "pinyin": "tā xiàn rù le chén sī。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-357",
+      "level": 6,
+      "round": 3,
+      "text": "气氛很祥和。",
+      "pinyin": "qì fēn hěn xiáng hé。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-358",
+      "level": 6,
+      "round": 3,
+      "text": "我晓得这件事。",
+      "pinyin": "wǒ xiǎo de zhè jiàn shì。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-359",
+      "level": 6,
+      "round": 3,
+      "text": "他威胁我。",
+      "pinyin": "tā wēi xié wǒ。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-360",
+      "level": 6,
+      "round": 3,
+      "text": "社会很和谐。",
+      "pinyin": "shè huì hěn hé xié。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-361",
+      "level": 6,
+      "round": 3,
+      "text": "这是机械设备。",
+      "pinyin": "zhè shì jī xiè shè bèi。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-362",
+      "level": 6,
+      "round": 3,
+      "text": "他的薪水不低。",
+      "pinyin": "tā de xīn shui bù dī。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-363",
+      "level": 6,
+      "round": 3,
+      "text": "他样子很凶。",
+      "pinyin": "tā yàng zi hěn xiōng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-364",
+      "level": 6,
+      "round": 3,
+      "text": "他卷起了袖子。",
+      "pinyin": "tā juǎn qǐ le xiù zi。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-365",
+      "level": 6,
+      "round": 3,
+      "text": "他情绪很好。",
+      "pinyin": "tā qíng xù hěn hǎo。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-366",
+      "level": 6,
+      "round": 3,
+      "text": "灯悬挂在天花板上。",
+      "pinyin": "dēng xuán guà zài tiān huā bǎn shàng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-367",
+      "level": 6,
+      "round": 3,
+      "text": "风车在旋转。",
+      "pinyin": "fēng chē zài xuán zhuǎn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-368",
+      "level": 6,
+      "round": 3,
+      "text": "要遵循规律。",
+      "pinyin": "yào zūn xún guī lǜ。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-369",
+      "level": 6,
+      "round": 3,
+      "text": "他收到了讯息。",
+      "pinyin": "tā shōu dào le xùn xī。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-370",
+      "level": 6,
+      "round": 3,
+      "text": "夏天很炎热。",
+      "pinyin": "xià tiān hěn yán rè。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-371",
+      "level": 6,
+      "round": 3,
+      "text": "宴会上人很多。",
+      "pinyin": "yàn huì shàng rén hěn duō。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-372",
+      "level": 6,
+      "round": 3,
+      "text": "海洋很大。",
+      "pinyin": "hǎi yáng hěn dà。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-373",
+      "level": 6,
+      "round": 3,
+      "text": "他仰头看天。",
+      "pinyin": "tā yǎng tóu kàn tiān。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-374",
+      "level": 6,
+      "round": 3,
+      "text": "人需要氧气。",
+      "pinyin": "rén xū yào yǎng qì。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-375",
+      "level": 6,
+      "round": 3,
+      "text": "阳光很耀眼。",
+      "pinyin": "yáng guāng hěn yào yǎn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-376",
+      "level": 6,
+      "round": 3,
+      "text": "野外有很多花。",
+      "pinyin": "yě wài yǒu hěn duō huā。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-377",
+      "level": 6,
+      "round": 3,
+      "text": "血液是红色的。",
+      "pinyin": "xuè yè shì hóng sè de。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-378",
+      "level": 6,
+      "round": 3,
+      "text": "仪式开始了。",
+      "pinyin": "yí shì kāi shǐ le。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-379",
+      "level": 6,
+      "round": 3,
+      "text": "他隐藏在树后。",
+      "pinyin": "tā yǐn cáng zài shù hòu。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-380",
+      "level": 6,
+      "round": 3,
+      "text": "他很担忧。",
+      "pinyin": "tā hěn dān yōu。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-381",
+      "level": 6,
+      "round": 3,
+      "text": "周末有娱乐活动。",
+      "pinyin": "zhōu mò yǒu yú lè huó dòng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-382",
+      "level": 6,
+      "round": 3,
+      "text": "他心情愉快。",
+      "pinyin": "tā xīn qíng yú kuài。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-383",
+      "level": 6,
+      "round": 3,
+      "text": "遇到困难时，老师给予我帮助。",
+      "pinyin": "yù dào kùn nán shí， lǎo shī gěi yǔ wǒ bāng zhù。",
+      "grammar": [
+        "G6-41",
+        "G6-56"
+      ]
+    },
+    {
+      "id": "L6-384",
+      "level": 6,
+      "round": 3,
+      "text": "他长大后想当宇航员。",
+      "pinyin": "tā zhǎng dà hòu xiǎng dāng yǔ háng yuán。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-385",
+      "level": 6,
+      "round": 3,
+      "text": "他没有食欲。",
+      "pinyin": "tā méi yǒu shí yù。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-386",
+      "level": 6,
+      "round": 3,
+      "text": "他获得了荣誉。",
+      "pinyin": "tā huò dé le róng yù。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-387",
+      "level": 6,
+      "round": 3,
+      "text": "他们援助了灾区。",
+      "pinyin": "tā men yuán zhù le zāi qū。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-388",
+      "level": 6,
+      "round": 3,
+      "text": "这是我们的缘分。",
+      "pinyin": "zhè shì wǒ men de yuán fēn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-389",
+      "level": 6,
+      "round": 3,
+      "text": "听到喊声，他跳跃着跑过来。",
+      "pinyin": "tīng dào hǎn shēng， tā tiào yuè zhe pǎo guò lái。",
+      "grammar": [
+        "G6-05",
+        "G6-39",
+        "G6-56"
+      ]
+    },
+    {
+      "id": "L6-390",
+      "level": 6,
+      "round": 3,
+      "text": "我有点头晕。",
+      "pinyin": "wǒ yǒu diǎn tóu yūn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-391",
+      "level": 6,
+      "round": 3,
+      "text": "妈妈允许我去。",
+      "pinyin": "mā ma yǔn xǔ wǒ qù。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-392",
+      "level": 6,
+      "round": 3,
+      "text": "他遭到了批评。",
+      "pinyin": "tā zāo dào le pī píng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-393",
+      "level": 6,
+      "round": 3,
+      "text": "他烧一直不退，医生给他扎针。",
+      "pinyin": "tā shāo yì zhí bú tuì， yī shēng gěi tā zhā zhēn。",
+      "grammar": [
+        "G6-41",
+        "G6-53",
+        "G6-64"
+      ]
+    },
+    {
+      "id": "L6-394",
+      "level": 6,
+      "round": 3,
+      "text": "气球炸了。",
+      "pinyin": "qì qiú zhà le。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-395",
+      "level": 6,
+      "round": 3,
+      "text": "这是一片住宅。",
+      "pinyin": "zhè shì yí piàn zhù zhái。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-396",
+      "level": 6,
+      "round": 3,
+      "text": "他欠了很多债。",
+      "pinyin": "tā qiàn le hěn duō zhài。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-397",
+      "level": 6,
+      "round": 3,
+      "text": "他记了一笔账。",
+      "pinyin": "tā jì le yì bǐ zhàng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-398",
+      "level": 6,
+      "round": 3,
+      "text": "语言是个障碍。",
+      "pinyin": "yǔ yán shì gè zhàng ài。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-399",
+      "level": 6,
+      "round": 3,
+      "text": "他喜欢哲学。",
+      "pinyin": "tā xǐ huan zhé xué。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-400",
+      "level": 6,
+      "round": 3,
+      "text": "这是一个小镇。",
+      "pinyin": "zhè shì yí gè xiǎo zhèn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-401",
+      "level": 6,
+      "round": 3,
+      "text": "症状很明显。",
+      "pinyin": "zhèng zhuàng hěn míng xiǎn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-402",
+      "level": 6,
+      "round": 3,
+      "text": "植物靠种子繁殖。",
+      "pinyin": "zhí wù kào zhǒng zi fán zhí。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-403",
+      "level": 6,
+      "round": 3,
+      "text": "他对朋友很忠诚。",
+      "pinyin": "tā duì péng you hěn zhōng chéng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-404",
+      "level": 6,
+      "round": 3,
+      "text": "他的脚肿了。",
+      "pinyin": "tā de jiǎo zhǒng le。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-405",
+      "level": 6,
+      "round": 3,
+      "text": "他早上喝粥。",
+      "pinyin": "tā zǎo shang hē zhōu。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-406",
+      "level": 6,
+      "round": 3,
+      "text": "诸位请安静。",
+      "pinyin": "zhū wèi qǐng ān jìng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-407",
+      "level": 6,
+      "round": 3,
+      "text": "他在煮饭。",
+      "pinyin": "tā zài zhǔ fàn。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-408",
+      "level": 6,
+      "round": 3,
+      "text": "部队驻扎在城外。",
+      "pinyin": "bù duì zhù zhā zài chéng wài。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-409",
+      "level": 6,
+      "round": 3,
+      "text": "柱子很粗。",
+      "pinyin": "zhù zi hěn cū。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-410",
+      "level": 6,
+      "round": 3,
+      "text": "他赚了不少钱。",
+      "pinyin": "tā zhuàn le bù shǎo qián。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-411",
+      "level": 6,
+      "round": 3,
+      "text": "这是一个村庄。",
+      "pinyin": "zhè shì yí gè cūn zhuāng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-412",
+      "level": 6,
+      "round": 3,
+      "text": "他身体很强壮。",
+      "pinyin": "tā shēn tǐ hěn qiáng zhuàng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-413",
+      "level": 6,
+      "round": 3,
+      "text": "他捉住了一只鸟。",
+      "pinyin": "tā zhuō zhù le yì zhī niǎo。",
+      "grammar": [],
+      "kind": "vocabulary"
+    },
+    {
+      "id": "L6-414",
+      "level": 6,
+      "round": 3,
+      "text": "我咨询了医生。",
+      "pinyin": "wǒ zī xún le yī shēng。",
+      "grammar": [],
+      "kind": "vocabulary"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "ok": true,
+  "restart_preserves_counts": true,
+  "counts": {
+    "student-data/student.db": {
+      "users": 10,
+      "recordings": 8
+    },
+    "management/management.sqlite3": {
+      "recordings": 8,
+      "gold_annotations": 2,
+      "gold_history": 2
+    },
+    "annotation-data/gold.sqlite3": {
+      "annotation_tasks": 8
+    }
+  },
+  "health": [
+    200,
+    200,
+    200
+  ],
+  "smtp_tls_authentication": true,
+  "real_mail_mode_enabled": true,
+  "smtp_delivery_not_retested": true,
+  "trial_account_login": true,
+  "credentials_in_report": false
+}

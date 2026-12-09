@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-09",
+  "student_server_python311": {
+    "passed": 103
+  },
+  "management_and_contracts_local_python314": {
+    "passed": 247,
+    "subtests": 19
+  },
+  "management_server_python311": {
+    "passed": 220
+  },
+  "contracts_server_python311": {
+    "passed": 27,
+    "subtests": 19
+  },
+  "frontend_node": {
+    "passed": 35
+  },
+  "isolated_browser_accounts": {
+    "passed": 20
+  },
+  "boundaries": [
+    "No live human recording test",
+    "No new capacity measurement",
+    "No real SMTP delivery test",
+    "Shared web address provided by senior"
+  ]
+}

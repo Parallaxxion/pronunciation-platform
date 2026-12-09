@@ -1,0 +1,28 @@
+COMMAND: scripts/pipeline.py --level 1 --bank F:\github\chinese-proposition-subsystem\reports\proposition_demo_20261208\level1\01_候选题库.json --tag demo_l1_candidate
+EXPECTED=2 ACTUAL=2
+=== 1 级命题 pipeline（标签 demo_l1_candidate）===
+第 1 步 校验：106 题中不合格 0 题，重复 id 0 个
+第 2 步 统计：字覆盖 215/300（71.7%），语法覆盖 44/48（91.7%）
+结论：未达标
+  - 字覆盖率 71.7% 低于阈值 90.0%
+  - 有 85 个字出现 0 次
+  - 有 47 个核心字出现少于 3 次
+  - 语法覆盖率 91.7% 低于阈值 100.0%
+  - 有 4 个语法点使用 0 次
+  - 有 5 个语法点使用少于 2 次
+  - 词汇覆盖率 47.9% 低于阈值 100.0%
+  - 有 259 个词汇出现 0 次
+  - 合格题量 106 不在目标区间 [110, 460]
+第 3 步 调整：按 reports/level1/adjust_plan_demo_l1_candidate.json 补题（建议 31 题），
+       合并后作为新一轮题库重跑：python scripts/pipeline.py --merge ... --out ... 然后再 check
+
+COMMAND: scripts/pipeline.py --out F:\github\chinese-proposition-subsystem\reports\proposition_demo_20261208\level1\04_现场合并.json F:\github\chinese-proposition-subsystem\reports\proposition_demo_20261208\level1\01_候选题库.json F:\github\chinese-proposition-subsystem\reports\proposition_demo_20261208\level1\02_补题增量.json
+EXPECTED=0 ACTUAL=0
+合并 2 个题库，去重后 425 题，已写出 F:\github\chinese-proposition-subsystem\reports\proposition_demo_20261208\level1\04_现场合并.json
+
+COMMAND: scripts/pipeline.py --level 1 --bank F:\github\chinese-proposition-subsystem\reports\proposition_demo_20261208\level1\04_现场合并.json --tag demo_l1_merged
+EXPECTED=0 ACTUAL=0
+=== 1 级命题 pipeline（标签 demo_l1_merged）===
+第 1 步 校验：425 题中不合格 0 题，重复 id 0 个
+第 2 步 统计：字覆盖 300/300（100.0%），语法覆盖 48/48（100.0%）
+结论：达标。报告见 reports/level1/stats_demo_l1_merged.md

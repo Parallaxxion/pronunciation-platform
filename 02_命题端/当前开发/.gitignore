@@ -12,3 +12,11 @@ node_modules/
 .test_tmp/
 .pipeline_levels_*/
 local-data/
+
+# Annotation private runtime and platform-specific offline dependencies
+runtime-data/
+backend/annotation-data/
+wheels/
+*.bak_before_annotations
+
+.annotation-test/

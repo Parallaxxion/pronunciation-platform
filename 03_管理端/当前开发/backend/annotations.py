@@ -1,9 +1,10 @@
 """Management half of the annotation handoff; machine output never overwrites gold."""
+import os
 import hashlib
 import json
 from typing import Literal
 
-from fastapi import Depends, Query, Request
+from fastapi import Depends, Query, Request, HTTPException
 from pydantic import Field, model_validator
 
 from contracts import Input, Digest, ContractError
@@ -24,8 +25,8 @@ class Annotation(Input):
     type: Literal['substitution', 'tone', 'intonation', 'omission', 'repetition', 'insertion', 'filler', 'pause']
     char_index: int | None = Field(default=None, strict=True, ge=0)
     boundary_index: int | None = Field(default=None, strict=True, ge=0)
-    actual: str | None = Field(default=None, max_length=200)
-    detail: str | None = Field(default=None, max_length=500)
+    actual: str | None = Field(default=None, max_length=2000)
+    detail: str | None = Field(default=None, max_length=2000)
     repeat_count: int | None = Field(default=None, strict=True, ge=1, le=1000)
     duration_ms: int | None = Field(default=None, strict=True, gt=0, le=3600000)
 
@@ -50,7 +51,7 @@ class GoldSubmission(Input):
     expected_version: int = Field(strict=True, ge=0)
     task_revision: Digest
     annotations: list[Annotation] = Field(max_length=2000)
-    note: str = Field(default='', max_length=1000)
+    note: str = Field(default='', max_length=4000)
 
 
 def digest(value):
@@ -145,6 +146,8 @@ def install(app, store, current, writer, mutate):
 
     @app.put('/api/v1/admin/annotations/{recording_id}')
     async def put_gold(recording_id: str, body: GoldSubmission, request: Request, account=Depends(writer)):
+        if os.environ.get('ANNOTATION_INTEGRATION') == '1':
+            raise HTTPException(409, '请在人工标注工作台保存，管理端仅同步确认结果')
         return await mutate(request, account, lambda db: save_gold(store, db, recording_id, body, account['actor']))
 
     @app.get('/api/v1/admin/annotations/{recording_id}/history')

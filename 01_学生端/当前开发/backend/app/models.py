@@ -433,3 +433,43 @@ class RecordingSnapshot(Base):
     tokens: Mapped[list] = mapped_column(JSON, default=list)
     grammar: Mapped[list] = mapped_column(JSON, default=list)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utc_now)
+
+
+class AccountControl(Base):
+    """Extension preserves the existing users table and recording foreign keys."""
+    __tablename__ = 'account_controls'
+    user_id: Mapped[int] = mapped_column(ForeignKey('users.id'), primary_key=True)
+    status: Mapped[str] = mapped_column(String(16), default='active')
+    version: Mapped[int] = mapped_column(Integer, default=1)
+
+
+class AccountInvitation(Base):
+    __tablename__ = 'account_invitations'
+    anonymous_id: Mapped[str] = mapped_column(String(50), primary_key=True)
+    email: Mapped[str] = mapped_column(String(255), unique=True)
+    profile: Mapped[dict] = mapped_column(JSON)
+    status: Mapped[str] = mapped_column(String(16), default='invited')
+    version: Mapped[int] = mapped_column(Integer, default=1)
+    expires_at: Mapped[datetime] = mapped_column(DateTime(timezone=True))
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utc_now)
+
+
+class AccountAction(Base):
+    __tablename__ = 'account_actions'
+    id: Mapped[int] = mapped_column(primary_key=True)
+    anonymous_id: Mapped[str] = mapped_column(String(50), index=True)
+    actor: Mapped[str] = mapped_column(String(100))
+    operation: Mapped[str] = mapped_column(String(30))
+    reason: Mapped[str] = mapped_column(String(500))
+    before: Mapped[dict | None] = mapped_column(JSON, nullable=True)
+    after: Mapped[dict] = mapped_column(JSON)
+    undone: Mapped[bool] = mapped_column(Boolean, default=False)
+    undo_of: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utc_now)
+
+
+class AccountMutation(Base):
+    __tablename__ = 'account_mutations'
+    key: Mapped[str] = mapped_column(String(64), primary_key=True)
+    fingerprint: Mapped[str] = mapped_column(String(64))
+    response: Mapped[dict] = mapped_column(JSON)

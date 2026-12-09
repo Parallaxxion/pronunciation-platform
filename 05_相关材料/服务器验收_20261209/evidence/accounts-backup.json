@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "database_count": 5,
+  "file_count": 36,
+  "sqlite_snapshot_lock_seconds": 0.068,
+  "manifest_sha256": "e7f8d79981ceeeab6a8ffb3deef03339b24d907fedba6b30df90927e1dee2f20",
+  "private_backup": "20261209-accounts-ready",
+  "credentials_in_stdout": false,
+  "services_stopped": false
+}

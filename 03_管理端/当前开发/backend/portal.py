@@ -15,7 +15,7 @@ STUDENT = {
     ('GET', 'api/health'), ('GET', 'api/auth/me'), ('GET', 'api/questions/next'),
     ('GET', 'api/questions/published'), ('POST', 'api/questions/select'),
     ('POST', 'api/auth/login'), ('POST', 'api/auth/logout'), ('POST', 'api/auth/register'),
-    ('POST', 'api/auth/verify-email'), ('POST', 'api/auth/resend-verification'),
+    ('POST', 'api/auth/invitation'), ('POST', 'api/auth/verify-email'), ('POST', 'api/auth/resend-verification'),
     ('POST', 'api/recordings'), ('GET', 'api/recordings'),
 }
 
