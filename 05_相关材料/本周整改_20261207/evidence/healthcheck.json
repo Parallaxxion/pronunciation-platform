@@ -1,0 +1,48 @@
+{
+  "checked_at": "2026-12-07T14:08:48.774659+00:00",
+  "scope": "read_only_management_and_integration_metadata",
+  "ok": true,
+  "checks": [
+    {
+      "name": "management_health",
+      "passed": true
+    },
+    {
+      "name": "portal_config",
+      "passed": true
+    },
+    {
+      "name": "statistics",
+      "passed": true
+    },
+    {
+      "name": "annotation_tasks",
+      "passed": true
+    },
+    {
+      "name": "collection_targets",
+      "passed": true
+    },
+    {
+      "name": "sync_cursor",
+      "passed": true
+    }
+  ],
+  "warnings": [],
+  "summary": {
+    "service_version": "0.4.0",
+    "mode": "isolated_demo",
+    "active_recordings": 4,
+    "annotation_task_count": 4,
+    "target_config_version": 4,
+    "sync_updated_at": "2026-12-07T14:05:54.056282+00:00"
+  },
+  "not_checked": [
+    "actual microphone",
+    "SMTP delivery",
+    "ASR accuracy",
+    "backup restore",
+    "upstream availability",
+    "public HTTPS reachability"
+  ]
+}

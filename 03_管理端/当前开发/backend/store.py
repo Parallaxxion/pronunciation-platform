@@ -72,6 +72,9 @@ class Store:
             db.execute('INSERT OR IGNORE INTO settings VALUES(?,?)', ('instance', uuid.uuid4().hex))
             from synchronization import SCHEMA
             db.executescript(SCHEMA)
+            from annotations import SCHEMA as ANNOTATION_SCHEMA
+            db.executescript(ANNOTATION_SCHEMA)
+            db.execute('INSERT OR IGNORE INTO annotation_tasks SELECT id,? FROM recordings', (now(),))
 
     @contextmanager
     def db(self, write=False):
@@ -138,6 +141,8 @@ class Store:
             db.execute(f'INSERT INTO {kind} VALUES(?,?,?,?)', (entity_id, version, int(deleted), encoded(body)))
         result = {**body, 'version': version, 'deleted': deleted}
         timestamp = now()
+        if kind == 'recordings':
+            db.execute('INSERT OR IGNORE INTO annotation_tasks VALUES(?,?)', (entity_id, timestamp))
         db.execute('INSERT INTO history VALUES(?,?,?,?,?,?)',
                    (kind, entity_id, version, encoded(body), int(deleted), timestamp))
         action_id = db.execute('INSERT INTO actions(actor,kind,entity_id,operation,before_json,after_json,created_at,undo_of) VALUES(?,?,?,?,?,?,?,?)',
@@ -237,13 +242,15 @@ class Store:
         return {'sha256': digest, 'size': len(data), 'is_standard_wav': is_wav}
 
     def coverage(self, db):
+        from collection_targets import read_config, effective_target
+        target_config = read_config(db)
         recordings = self.list(db, 'recordings')
         items = []
         # Deleted questions remain in the snapshot so the receiver can clear old counts.
         questions = self.list(db, 'questions') + self.list(db, 'questions', True)
         for question in sorted(questions, key=lambda q: q['question_id']):
             rows = [r for r in recordings if r['question_id'] == question['question_id'] and r['upload_status'] == 'uploaded']
-            target = question['target_recordings']
+            target = effective_target(question, target_config)
             items.append({'question_id': question['question_id'], 'recording_count': len(rows),
                           'unique_speaker_count': len({r['speaker_id'] for r in rows}),
                           'target_recordings': target, 'gap': None if target is None else max(0, target-len(rows))})

@@ -1,0 +1,15 @@
+{
+  "ok": true,
+  "recording_id": "28effbe6-c8c9-414a-97ad-0add19035d7f",
+  "question_id": "L1-012",
+  "management_count": 5,
+  "proposition_count": 5,
+  "gold_version": 1,
+  "human_gold_count": 5,
+  "scope": "local_authorized_synthetic_recording_after_delete_undo",
+  "checks": [
+    "coverage_writeback_matches",
+    "human_gold_export_preserved",
+    "gold_count_matches"
+  ]
+}
