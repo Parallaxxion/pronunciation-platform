@@ -1,0 +1,20 @@
+test_real_management_import_gold_and_permissions (__main__.IntegrationTests.test_real_management_import_gold_and_permissions) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 13.506s
+
+OK
+--- C:\Users\Lenovo\AppData\Local\Temp\annotation-admin-ilzp70_p\03_管理端\当前开发\backend\app.py
++++ C:\Users\Lenovo\AppData\Local\Temp\annotation-admin-ilzp70_p\03_管理端\当前开发\backend\app.py
+@@ -322,6 +322,9 @@
+                       request: Request, account=Depends(writer)):
+         return await mutate(request, account, lambda db: store.set_deleted(db, kind, entity_id, body.expected_version, False, account['actor']))
+
++    from admin_annotation_extension import install as install_annotations
++    install_annotations(app, store, current, writer)
++
+     from portal import install
+     install(app, current, writer)
+
+
+新增/更新: C:\Users\Lenovo\AppData\Local\Temp\annotation-admin-ilzp70_p\03_管理端\当前开发\backend\admin_annotation_extension.py

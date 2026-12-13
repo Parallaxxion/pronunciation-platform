@@ -1,0 +1,128 @@
+[
+  {
+    "ok": true,
+    "level": 1,
+    "bank": "/Users/parallax/learning/发音诊断与评价系统/20261207_本周整改/pronunciation-platform/02_命题端/当前开发/banks/level1/final.json",
+    "bank_count": 425,
+    "db_count": 425,
+    "missing_in_db": [],
+    "extra_active_in_db": [],
+    "extra_deleted_in_db": [],
+    "content_mismatch": [],
+    "published_content_mismatch": [],
+    "next_steps": [
+      "missing_in_db：运行 backend/import_bank.py --level N 导入新增题",
+      "extra_active_in_db：人工确认后通过 DELETE /api/questions/{id} 软删除，不要直接删库",
+      "content_mismatch：运行 backend/import_bank.py --level N 写新版本并保留录音计数",
+      "published_content_mismatch：导入后状态会降为 ready，必须重新校验/统计/发布"
+    ]
+  },
+  {
+    "ok": true,
+    "level": 2,
+    "bank": "/Users/parallax/learning/发音诊断与评价系统/20261207_本周整改/pronunciation-platform/02_命题端/当前开发/banks/level2/final.json",
+    "bank_count": 645,
+    "db_count": 645,
+    "missing_in_db": [],
+    "extra_active_in_db": [],
+    "extra_deleted_in_db": [],
+    "content_mismatch": [],
+    "published_content_mismatch": [],
+    "next_steps": [
+      "missing_in_db：运行 backend/import_bank.py --level N 导入新增题",
+      "extra_active_in_db：人工确认后通过 DELETE /api/questions/{id} 软删除，不要直接删库",
+      "content_mismatch：运行 backend/import_bank.py --level N 写新版本并保留录音计数",
+      "published_content_mismatch：导入后状态会降为 ready，必须重新校验/统计/发布"
+    ]
+  },
+  {
+    "ok": true,
+    "level": 3,
+    "bank": "/Users/parallax/learning/发音诊断与评价系统/20261207_本周整改/pronunciation-platform/02_命题端/当前开发/banks/level3/final.json",
+    "bank_count": 986,
+    "db_count": 986,
+    "missing_in_db": [],
+    "extra_active_in_db": [],
+    "extra_deleted_in_db": [],
+    "content_mismatch": [],
+    "published_content_mismatch": [],
+    "next_steps": [
+      "missing_in_db：运行 backend/import_bank.py --level N 导入新增题",
+      "extra_active_in_db：人工确认后通过 DELETE /api/questions/{id} 软删除，不要直接删库",
+      "content_mismatch：运行 backend/import_bank.py --level N 写新版本并保留录音计数",
+      "published_content_mismatch：导入后状态会降为 ready，必须重新校验/统计/发布"
+    ]
+  },
+  {
+    "ok": true,
+    "level": 4,
+    "bank": "/Users/parallax/learning/发音诊断与评价系统/20261207_本周整改/pronunciation-platform/02_命题端/当前开发/banks/level4/final.json",
+    "bank_count": 1341,
+    "db_count": 1341,
+    "missing_in_db": [],
+    "extra_active_in_db": [],
+    "extra_deleted_in_db": [],
+    "content_mismatch": [],
+    "published_content_mismatch": [],
+    "next_steps": [
+      "missing_in_db：运行 backend/import_bank.py --level N 导入新增题",
+      "extra_active_in_db：人工确认后通过 DELETE /api/questions/{id} 软删除，不要直接删库",
+      "content_mismatch：运行 backend/import_bank.py --level N 写新版本并保留录音计数",
+      "published_content_mismatch：导入后状态会降为 ready，必须重新校验/统计/发布"
+    ]
+  },
+  {
+    "ok": true,
+    "level": 5,
+    "bank": "/Users/parallax/learning/发音诊断与评价系统/20261207_本周整改/pronunciation-platform/02_命题端/当前开发/banks/level5/final.json",
+    "bank_count": 967,
+    "db_count": 967,
+    "missing_in_db": [],
+    "extra_active_in_db": [],
+    "extra_deleted_in_db": [],
+    "content_mismatch": [],
+    "published_content_mismatch": [],
+    "next_steps": [
+      "missing_in_db：运行 backend/import_bank.py --level N 导入新增题",
+      "extra_active_in_db：人工确认后通过 DELETE /api/questions/{id} 软删除，不要直接删库",
+      "content_mismatch：运行 backend/import_bank.py --level N 写新版本并保留录音计数",
+      "published_content_mismatch：导入后状态会降为 ready，必须重新校验/统计/发布"
+    ]
+  },
+  {
+    "ok": true,
+    "level": 6,
+    "bank": "/Users/parallax/learning/发音诊断与评价系统/20261207_本周整改/pronunciation-platform/02_命题端/当前开发/banks/level6/final.json",
+    "bank_count": 1659,
+    "db_count": 1659,
+    "missing_in_db": [],
+    "extra_active_in_db": [],
+    "extra_deleted_in_db": [],
+    "content_mismatch": [],
+    "published_content_mismatch": [],
+    "next_steps": [
+      "missing_in_db：运行 backend/import_bank.py --level N 导入新增题",
+      "extra_active_in_db：人工确认后通过 DELETE /api/questions/{id} 软删除，不要直接删库",
+      "content_mismatch：运行 backend/import_bank.py --level N 写新版本并保留录音计数",
+      "published_content_mismatch：导入后状态会降为 ready，必须重新校验/统计/发布"
+    ]
+  },
+  {
+    "ok": true,
+    "level": 7,
+    "bank": "/Users/parallax/learning/发音诊断与评价系统/20261207_本周整改/pronunciation-platform/02_命题端/当前开发/banks/level7/final.json",
+    "bank_count": 1678,
+    "db_count": 1678,
+    "missing_in_db": [],
+    "extra_active_in_db": [],
+    "extra_deleted_in_db": [],
+    "content_mismatch": [],
+    "published_content_mismatch": [],
+    "next_steps": [
+      "missing_in_db：运行 backend/import_bank.py --level N 导入新增题",
+      "extra_active_in_db：人工确认后通过 DELETE /api/questions/{id} 软删除，不要直接删库",
+      "content_mismatch：运行 backend/import_bank.py --level N 写新版本并保留录音计数",
+      "published_content_mismatch：导入后状态会降为 ready，必须重新校验/统计/发布"
+    ]
+  }
+]

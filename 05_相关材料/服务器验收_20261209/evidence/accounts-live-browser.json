@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "date": "2026-12-09",
+  "scope": "deployed read-only account UI check",
+  "account_count": 10,
+  "admin_login": true,
+  "account_menu": true,
+  "filter": true,
+  "browser_errors": [],
+  "no_live_account_changed": true
+}

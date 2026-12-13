@@ -1,0 +1,3669 @@
+{
+  "items": [
+    {
+      "id": "L4-001",
+      "level": 4,
+      "round": 1,
+      "text": "我得马上回家，妈妈在等我。",
+      "pinyin": "wǒ děi mǎ shàng huí jiā，mā ma zài děng wǒ。",
+      "grammar": [
+        "G4-01"
+      ]
+    },
+    {
+      "id": "L4-002",
+      "level": 4,
+      "round": 1,
+      "text": "这工作得两个人一起干，一个人不行。",
+      "pinyin": "zhè gōng zuò de liǎng gè rén yì qǐ gàn， yí gè rén bù xíng。",
+      "grammar": [
+        "G4-71",
+        "G4-01",
+        "G4-76"
+      ]
+    },
+    {
+      "id": "L4-003",
+      "level": 4,
+      "round": 1,
+      "text": "人家帮了你，你总得说声谢谢。",
+      "pinyin": "rén jia bāng le nǐ，nǐ zǒng děi shuō shēng xiè xie。",
+      "grammar": [
+        "G4-02"
+      ]
+    },
+    {
+      "id": "L4-004",
+      "level": 4,
+      "round": 1,
+      "text": "别笑人家，人家也是为你好。",
+      "pinyin": "bié xiào rén jiā， rén jiā yě shì wèi nǐ hǎo。",
+      "grammar": [
+        "G4-02",
+        "G4-44",
+        "G4-53"
+      ]
+    },
+    {
+      "id": "L4-005",
+      "level": 4,
+      "round": 1,
+      "text": "他买了一打鸡蛋，一共十二个。",
+      "pinyin": "tā mǎi le yì dǎ jī dàn， yí gòng shí èr gè。",
+      "grammar": [
+        "G4-06",
+        "G4-03",
+        "G4-68"
+      ]
+    },
+    {
+      "id": "L4-006",
+      "level": 4,
+      "round": 1,
+      "text": "门口种了两棵小树，今年刚活。",
+      "pinyin": "mén kǒu zhǒng le liǎng kē xiǎo shù， jīn nián gāng huó。",
+      "grammar": [
+        "G4-03",
+        "G4-34",
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-007",
+      "level": 4,
+      "round": 1,
+      "text": "屋子里坐满人，热闹得很。",
+      "pinyin": "wū zi lǐ zuò mǎn rén， rè nào de hěn。",
+      "grammar": [
+        "G4-04",
+        "G4-71",
+        "G4-01"
+      ]
+    },
+    {
+      "id": "L4-008",
+      "level": 4,
+      "round": 1,
+      "text": "桌子上摆满菜，都是他做的。",
+      "pinyin": "zhuō zi shàng bǎi mǎn cài， dōu shì tā zuò de。",
+      "grammar": [
+        "G4-04",
+        "G4-53",
+        "G4-54"
+      ]
+    },
+    {
+      "id": "L4-009",
+      "level": 4,
+      "round": 1,
+      "text": "今天天气格外冷，路上没什么人。",
+      "pinyin": "jīn tiān tiān qì gé wài lěng， lù shàng méi shén me rén。",
+      "grammar": [
+        "G4-05",
+        "G4-69",
+        "G4-37"
+      ]
+    },
+    {
+      "id": "L4-010",
+      "level": 4,
+      "round": 1,
+      "text": "这道题极其简单，他一下就做完了。",
+      "pinyin": "zhè dào tí jí qí jiǎn dān， tā yí xià jiù zuò wán le。",
+      "grammar": [
+        "G4-55",
+        "G4-05",
+        "G4-75"
+      ]
+    },
+    {
+      "id": "L4-011",
+      "level": 4,
+      "round": 1,
+      "text": "我们班共有四十人，男生一半。",
+      "pinyin": "wǒ men bān gòng yǒu sì shí rén， nán shēng yí bàn。",
+      "grammar": [
+        "G4-06",
+        "G4-62",
+        "G4-68"
+      ]
+    },
+    {
+      "id": "L4-012",
+      "level": 4,
+      "round": 1,
+      "text": "这些书共十本，我都看过了。",
+      "pinyin": "zhè xiē shū gòng shí běn， wǒ dōu kàn guo le。",
+      "grammar": [
+        "G4-06",
+        "G4-53",
+        "G4-54"
+      ]
+    },
+    {
+      "id": "L4-013",
+      "level": 4,
+      "round": 1,
+      "text": "请按时吃药，一天三次。",
+      "pinyin": "qǐng àn shí chī yào， yì tiān sān cì。",
+      "grammar": [
+        "G4-07",
+        "G4-68",
+        "G4-65"
+      ]
+    },
+    {
+      "id": "L4-014",
+      "level": 4,
+      "round": 1,
+      "text": "天渐渐黑了，他急忙跑回家。",
+      "pinyin": "tiān jiàn jiàn hēi le，tā jí máng pǎo huí jiā。",
+      "grammar": [
+        "G4-07"
+      ]
+    },
+    {
+      "id": "L4-015",
+      "level": 4,
+      "round": 1,
+      "text": "我一再提醒他，他还是忘了。",
+      "pinyin": "wǒ yí zài tí xǐng tā，tā hái shi wàng le。",
+      "grammar": [
+        "G4-08"
+      ]
+    },
+    {
+      "id": "L4-016",
+      "level": 4,
+      "round": 1,
+      "text": "他再三相问，我才把实情说出来。",
+      "pinyin": "tā zài sān xiāng wèn， wǒ cái bǎ shí qíng shuō chū lái。",
+      "grammar": [
+        "G4-08",
+        "G4-38",
+        "G4-61"
+      ]
+    },
+    {
+      "id": "L4-017",
+      "level": 4,
+      "round": 1,
+      "text": "他很累，却还是来了。",
+      "pinyin": "tā hěn lèi，què hái shi lái le。",
+      "grammar": [
+        "G4-09"
+      ]
+    },
+    {
+      "id": "L4-018",
+      "level": 4,
+      "round": 1,
+      "text": "我请他来，他却没来。",
+      "pinyin": "wǒ qǐng tā lái，tā què méi lái。",
+      "grammar": [
+        "G4-09"
+      ]
+    },
+    {
+      "id": "L4-019",
+      "level": 4,
+      "round": 1,
+      "text": "他未必知道这件事，别问他。",
+      "pinyin": "tā wèi bì zhī dào zhè jiàn shì， bié wèn tā。",
+      "grammar": [
+        "G4-10",
+        "G4-34",
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-020",
+      "level": 4,
+      "round": 1,
+      "text": "贵的未必好，便宜的也能用。",
+      "pinyin": "guì de wèi bì hǎo， biàn yi de yě néng yòng。",
+      "grammar": [
+        "G4-10"
+      ]
+    },
+    {
+      "id": "L4-021",
+      "level": 4,
+      "round": 1,
+      "text": "我几乎忘了这件事，幸好你提。",
+      "pinyin": "wǒ jǐ hū wàng le zhè jiàn shì， xìng hǎo nǐ tí。",
+      "grammar": [
+        "G4-11"
+      ]
+    },
+    {
+      "id": "L4-022",
+      "level": 4,
+      "round": 1,
+      "text": "他似乎不太高兴，一句话没说。",
+      "pinyin": "tā sì hū bú tài gāo xìng， yí jù huà méi shuō。",
+      "grammar": [
+        "G4-11",
+        "G4-60",
+        "G4-68"
+      ]
+    },
+    {
+      "id": "L4-023",
+      "level": 4,
+      "round": 1,
+      "text": "他的确很努力，天天学到很晚。",
+      "pinyin": "tā de què hěn nǔ lì， tiān tiān xué dào hěn wǎn。",
+      "grammar": [
+        "G4-12",
+        "G4-34",
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-024",
+      "level": 4,
+      "round": 1,
+      "text": "你究竟去哪儿了？大家都找你。",
+      "pinyin": "nǐ jiū jìng qù nǎ ér le？ dà jiā dōu zhǎo nǐ。",
+      "grammar": [
+        "G4-12",
+        "G4-53",
+        "G4-54"
+      ]
+    },
+    {
+      "id": "L4-025",
+      "level": 4,
+      "round": 1,
+      "text": "他自幼喜欢画画，一直没停。",
+      "pinyin": "tā zì yòu xǐ huān huà huà， yì zhí méi tíng。",
+      "grammar": [
+        "G4-13",
+        "G4-68",
+        "G4-65"
+      ]
+    },
+    {
+      "id": "L4-026",
+      "level": 4,
+      "round": 1,
+      "text": "这封信自南方寄来，走了半个月。",
+      "pinyin": "zhè fēng xìn zì nán fāng jì lái， zǒu le bàn gè yuè。",
+      "grammar": [
+        "G4-13",
+        "G4-61",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-027",
+      "level": 4,
+      "round": 1,
+      "text": "对于这件事，我很生气。",
+      "pinyin": "duì yú zhè jiàn shì，wǒ hěn shēng qì。",
+      "grammar": [
+        "G4-14"
+      ]
+    },
+    {
+      "id": "L4-028",
+      "level": 4,
+      "round": 1,
+      "text": "对于孩子，爱最重要。",
+      "pinyin": "duì yú hái zi，ài zuì zhòng yào。",
+      "grammar": [
+        "G4-14"
+      ]
+    },
+    {
+      "id": "L4-029",
+      "level": 4,
+      "round": 1,
+      "text": "关于这个问题，我们下次再谈。",
+      "pinyin": "guān yú zhè gè wèn tí，wǒ men xià cì zài tán。",
+      "grammar": [
+        "G4-15"
+      ]
+    },
+    {
+      "id": "L4-030",
+      "level": 4,
+      "round": 1,
+      "text": "他写了一本关于鸟的书，很受欢迎。",
+      "pinyin": "tā xiě le yì běn guān yú niǎo de shū， hěn shòu huān yíng。",
+      "grammar": [
+        "G4-15",
+        "G4-68",
+        "G4-65"
+      ]
+    },
+    {
+      "id": "L4-031",
+      "level": 4,
+      "round": 1,
+      "text": "我替他买了票，他一定很高兴。",
+      "pinyin": "wǒ tì tā mǎi le piào， tā yí dìng hěn gāo xìng。",
+      "grammar": [
+        "G4-16",
+        "G4-68",
+        "G4-65"
+      ]
+    },
+    {
+      "id": "L4-032",
+      "level": 4,
+      "round": 1,
+      "text": "你别替我做决定，我自己能行。",
+      "pinyin": "nǐ bié tì wǒ zuò jué dìng， wǒ zì jǐ néng xíng。",
+      "grammar": [
+        "G4-16",
+        "G4-13",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-033",
+      "level": 4,
+      "round": 1,
+      "text": "根据规定，这里不能停车。",
+      "pinyin": "gēn jù guī dìng，zhè lǐ bù néng tíng chē。",
+      "grammar": [
+        "G4-17"
+      ]
+    },
+    {
+      "id": "L4-034",
+      "level": 4,
+      "round": 1,
+      "text": "根据他的经验，明天会下雨。",
+      "pinyin": "gēn jù tā de jīng yàn，míng tiān huì xià yǔ。",
+      "grammar": [
+        "G4-17"
+      ]
+    },
+    {
+      "id": "L4-035",
+      "level": 4,
+      "round": 1,
+      "text": "作为学生，要按时交作业。",
+      "pinyin": "zuò wéi xué shēng，yào àn shí jiāo zuò yè。",
+      "grammar": [
+        "G4-18"
+      ]
+    },
+    {
+      "id": "L4-036",
+      "level": 4,
+      "round": 1,
+      "text": "作为朋友，我提醒你别去。",
+      "pinyin": "zuò wéi péng you，wǒ tí xǐng nǐ bié qù。",
+      "grammar": [
+        "G4-18"
+      ]
+    },
+    {
+      "id": "L4-037",
+      "level": 4,
+      "round": 1,
+      "text": "会上讨论并通过了这个方案。",
+      "pinyin": "huì shàng tǎo lùn bìng tōng guò le zhè gè fāng àn。",
+      "grammar": [
+        "G4-19"
+      ]
+    },
+    {
+      "id": "L4-038",
+      "level": 4,
+      "round": 1,
+      "text": "桌上有书、笔和纸，写材料够用。",
+      "pinyin": "zhuō shàng yǒu shū、 bǐ hé zhǐ， xiě cái liào gòu yòng。",
+      "grammar": [
+        "G4-37",
+        "G4-33",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-039",
+      "level": 4,
+      "round": 1,
+      "text": "此外，还有两个问题要解决。",
+      "pinyin": "cǐ wài，hái yǒu liǎng gè wèn tí yào jiě jué。",
+      "grammar": [
+        "G4-20"
+      ]
+    },
+    {
+      "id": "L4-040",
+      "level": 4,
+      "round": 1,
+      "text": "他甚至连饭都没吃，就走了。",
+      "pinyin": "tā shèn zhì lián fàn dōu méi chī， jiù zǒu le。",
+      "grammar": [
+        "G4-47",
+        "G4-55",
+        "G4-20"
+      ]
+    },
+    {
+      "id": "L4-041",
+      "level": 4,
+      "round": 1,
+      "text": "他高兴得像个孩子似的。",
+      "pinyin": "tā gāo xìng de xiàng gè hái zi shì de。",
+      "grammar": [
+        "G4-71",
+        "G4-01",
+        "G4-21",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-042",
+      "level": 4,
+      "round": 1,
+      "text": "天上的云像羊群似的。",
+      "pinyin": "tiān shàng de yún xiàng yáng qún shì de。",
+      "grammar": [
+        "G4-21"
+      ]
+    },
+    {
+      "id": "L4-043",
+      "level": 4,
+      "round": 1,
+      "text": "啊，这风景真美，我们多待会儿。",
+      "pinyin": "a， zhè fēng jǐng zhēn měi， wǒ men duō dài huì ér。",
+      "grammar": [
+        "G4-22",
+        "G4-34",
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-044",
+      "level": 4,
+      "round": 1,
+      "text": "啊，雨下得真大，路上没人了。",
+      "pinyin": "a， yǔ xià de zhēn dà， lù shàng méi rén le。",
+      "grammar": [
+        "G4-22",
+        "G4-71",
+        "G4-01"
+      ]
+    },
+    {
+      "id": "L4-045",
+      "level": 4,
+      "round": 1,
+      "text": "节日里大家大吃大喝。",
+      "pinyin": "jié rì lǐ dà jiā dà chī dà hē。",
+      "grammar": [
+        "G4-23",
+        "G4-34",
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-046",
+      "level": 4,
+      "round": 1,
+      "text": "他们在门口大吵大闹，声音很大。",
+      "pinyin": "tā men zài mén kǒu dà chǎo dà nào， shēng yīn hěn dà。",
+      "grammar": [
+        "G4-23",
+        "G4-32",
+        "G4-33"
+      ]
+    },
+    {
+      "id": "L4-047",
+      "level": 4,
+      "round": 1,
+      "text": "他一针一线地补着衣服。",
+      "pinyin": "tā yì zhēn yí xiàn dì bǔ zhe yī fu。",
+      "grammar": [
+        "G4-24"
+      ]
+    },
+    {
+      "id": "L4-048",
+      "level": 4,
+      "round": 1,
+      "text": "他把事情一五一十地说了。",
+      "pinyin": "tā bǎ shì qing yì wǔ yì shí dì shuō le。",
+      "grammar": [
+        "G4-24"
+      ]
+    },
+    {
+      "id": "L4-049",
+      "level": 4,
+      "round": 1,
+      "text": "看来他今天不会来，我们先吃。",
+      "pinyin": "kàn lái tā jīn tiān bú huì lái， wǒ men xiān chī。",
+      "grammar": [
+        "G4-25",
+        "G4-61",
+        "G4-60"
+      ]
+    },
+    {
+      "id": "L4-050",
+      "level": 4,
+      "round": 1,
+      "text": "看来这场雨停不了，带伞吧。",
+      "pinyin": "kàn lái zhè chǎng yǔ tíng bù le， dài sǎn ba。",
+      "grammar": [
+        "G4-25",
+        "G4-61",
+        "G4-60"
+      ]
+    },
+    {
+      "id": "L4-051",
+      "level": 4,
+      "round": 1,
+      "text": "现在出发还来得及，快点。",
+      "pinyin": "xiàn zài chū fā hái lái de jí， kuài diǎn。",
+      "grammar": [
+        "G4-26",
+        "G4-73",
+        "G4-71"
+      ]
+    },
+    {
+      "id": "L4-052",
+      "level": 4,
+      "round": 1,
+      "text": "车太快了，我来不及下车。",
+      "pinyin": "chē tài kuài le，wǒ lái bu jí xià chē。",
+      "grammar": [
+        "G4-26"
+      ]
+    },
+    {
+      "id": "L4-053",
+      "level": 4,
+      "round": 1,
+      "text": "说不定他已经在路上，再等等。",
+      "pinyin": "shuō bú dìng tā yǐ jīng zài lù shàng， zài děng děng。",
+      "grammar": [
+        "G4-27",
+        "G4-32",
+        "G4-60"
+      ]
+    },
+    {
+      "id": "L4-054",
+      "level": 4,
+      "round": 1,
+      "text": "说不定明天就下雪，多穿点。",
+      "pinyin": "shuō bú dìng míng tiān jiù xià xuě， duō chuān diǎn。",
+      "grammar": [
+        "G4-27"
+      ]
+    },
+    {
+      "id": "L4-055",
+      "level": 4,
+      "round": 1,
+      "text": "一般来说，这里冬天很冷。",
+      "pinyin": "yì bān lái shuō，zhè lǐ dōng tiān hěn lěng。",
+      "grammar": [
+        "G4-28"
+      ]
+    },
+    {
+      "id": "L4-056",
+      "level": 4,
+      "round": 1,
+      "text": "一般来说，孩子长得快。",
+      "pinyin": "yì bān lái shuō，hái zi zhǎng de kuài。",
+      "grammar": [
+        "G4-28"
+      ]
+    },
+    {
+      "id": "L4-057",
+      "level": 4,
+      "round": 1,
+      "text": "天气一天比一天暖和，春天快来了。",
+      "pinyin": "tiān qì yì tiān bǐ yì tiān nuǎn hé， chūn tiān kuài lái le。",
+      "grammar": [
+        "G4-29",
+        "G4-61",
+        "G4-68"
+      ]
+    },
+    {
+      "id": "L4-058",
+      "level": 4,
+      "round": 1,
+      "text": "他的成绩一次比一次好，老师很高兴。",
+      "pinyin": "tā de chéng jì yí cì bǐ yí cì hǎo， lǎo shī hěn gāo xìng。",
+      "grammar": [
+        "G4-29",
+        "G4-58",
+        "G4-69"
+      ]
+    },
+    {
+      "id": "L4-059",
+      "level": 4,
+      "round": 1,
+      "text": "自开学以来，他很努力。",
+      "pinyin": "zì kāi xué yǐ lái， tā hěn nǔ lì。",
+      "grammar": [
+        "G4-30",
+        "G4-13",
+        "G4-61"
+      ]
+    },
+    {
+      "id": "L4-060",
+      "level": 4,
+      "round": 1,
+      "text": "毕业以来，我们没见过面。",
+      "pinyin": "bì yè yǐ lái，wǒ men méi jiàn guo miàn。",
+      "grammar": [
+        "G4-30"
+      ]
+    },
+    {
+      "id": "L4-061",
+      "level": 4,
+      "round": 1,
+      "text": "这个小组由五人组成，各管一块。",
+      "pinyin": "zhè gè xiǎo zǔ yóu wǔ rén zǔ chéng， gè guǎn yí kuài。",
+      "grammar": [
+        "G4-31",
+        "G4-68",
+        "G4-65"
+      ]
+    },
+    {
+      "id": "L4-062",
+      "level": 4,
+      "round": 1,
+      "text": "中国由很多民族组成，各有风俗。",
+      "pinyin": "zhōng guó yóu hěn duō mín zú zǔ chéng， gè yǒu fēng sú。",
+      "grammar": [
+        "G4-31",
+        "G4-33",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-063",
+      "level": 4,
+      "round": 1,
+      "text": "他在学习方面很努力，成绩上来了。",
+      "pinyin": "tā zài xué xí fāng miàn hěn nǔ lì， chéng jì shàng lái le。",
+      "grammar": [
+        "G4-32",
+        "G4-61",
+        "G4-37"
+      ]
+    },
+    {
+      "id": "L4-064",
+      "level": 4,
+      "round": 1,
+      "text": "在安全方面，我们不能放松。",
+      "pinyin": "zài ān quán fāng miàn，wǒ men bù néng fàng sōng。",
+      "grammar": [
+        "G4-32"
+      ]
+    },
+    {
+      "id": "L4-065",
+      "level": 4,
+      "round": 1,
+      "text": "在老师的帮助下，他进步很快。",
+      "pinyin": "zài lǎo shī de bāng zhù xià，tā jìn bù hěn kuài。",
+      "grammar": [
+        "G4-33"
+      ]
+    },
+    {
+      "id": "L4-066",
+      "level": 4,
+      "round": 1,
+      "text": "在学习中，他找到很多乐趣。",
+      "pinyin": "zài xué xí zhōng，tā zhǎo dào hěn duō lè qù。",
+      "grammar": [
+        "G4-33"
+      ]
+    },
+    {
+      "id": "L4-067",
+      "level": 4,
+      "round": 1,
+      "text": "他不来让大家很失望，大家等了一天。",
+      "pinyin": "tā bù lái ràng dà jiā hěn shī wàng， dà jiā děng le yì tiān。",
+      "grammar": [
+        "G4-75",
+        "G4-61",
+        "G4-60"
+      ]
+    },
+    {
+      "id": "L4-068",
+      "level": 4,
+      "round": 1,
+      "text": "天气变冷影响了比赛，只好改期。",
+      "pinyin": "tiān qì biàn lěng yǐng xiǎng le bǐ sài， zhǐ hǎo gǎi qī。",
+      "grammar": [
+        "G4-58",
+        "G4-69",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-069",
+      "level": 4,
+      "round": 1,
+      "text": "饭已经做好，大家快来吃。",
+      "pinyin": "fàn yǐ jīng zuò hǎo， dà jiā kuài lái chī。",
+      "grammar": [
+        "G4-61",
+        "G4-58",
+        "G4-69"
+      ]
+    },
+    {
+      "id": "L4-070",
+      "level": 4,
+      "round": 1,
+      "text": "那封信已经寄走，你别再找。",
+      "pinyin": "nà fēng xìn yǐ jīng jì zǒu， nǐ bié zài zhǎo。",
+      "grammar": [
+        "G4-34",
+        "G4-35",
+        "G4-36"
+      ]
+    },
+    {
+      "id": "L4-071",
+      "level": 4,
+      "round": 1,
+      "text": "那件红色的新衬衫很好看。",
+      "pinyin": "nà jiàn hóng sè de xīn chèn shān hěn hǎo kàn。",
+      "grammar": [
+        "G4-36"
+      ]
+    },
+    {
+      "id": "L4-072",
+      "level": 4,
+      "round": 1,
+      "text": "他是个有经验的老师，学生都服他。",
+      "pinyin": "tā shì gè yǒu jīng yàn de lǎo shī， xué shēng dōu fú tā。",
+      "grammar": [
+        "G4-53",
+        "G4-54",
+        "G4-66"
+      ]
+    },
+    {
+      "id": "L4-073",
+      "level": 4,
+      "round": 1,
+      "text": "他终于考上大学，全家都高兴。",
+      "pinyin": "tā zhōng yú kǎo shàng dà xué， quán jiā dōu gāo xìng。",
+      "grammar": [
+        "G4-53",
+        "G4-54",
+        "G4-66"
+      ]
+    },
+    {
+      "id": "L4-074",
+      "level": 4,
+      "round": 1,
+      "text": "我想起那件事，心里很不舒服。",
+      "pinyin": "wǒ xiǎng qǐ nà jiàn shì， xīn lǐ hěn bù shū fú。",
+      "grammar": [
+        "G4-60",
+        "G4-37",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-075",
+      "level": 4,
+      "round": 1,
+      "text": "他把窗户关上，屋里安静了。",
+      "pinyin": "tā bǎ chuāng hù guān shàng， wū lǐ ān jìng le。",
+      "grammar": [
+        "G4-38",
+        "G4-37",
+        "G4-33"
+      ]
+    },
+    {
+      "id": "L4-076",
+      "level": 4,
+      "round": 1,
+      "text": "请把这本书交给他，他等着用。",
+      "pinyin": "qǐng bǎ zhè běn shū jiāo gěi tā， tā děng zhe yòng。",
+      "grammar": [
+        "G4-38",
+        "G4-34",
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-077",
+      "level": 4,
+      "round": 1,
+      "text": "我的车被人骑走，只好走路回家。",
+      "pinyin": "wǒ de chē bèi rén qí zǒu， zhǐ hǎo zǒu lù huí jiā。",
+      "grammar": [
+        "G4-39",
+        "G4-01",
+        "G4-58"
+      ]
+    },
+    {
+      "id": "L4-078",
+      "level": 4,
+      "round": 1,
+      "text": "树被大风吹倒，路走不通了。",
+      "pinyin": "shù bèi dà fēng chuī dào， lù zǒu bù tōng le。",
+      "grammar": [
+        "G4-39"
+      ]
+    },
+    {
+      "id": "L4-079",
+      "level": 4,
+      "round": 1,
+      "text": "墙上挂着一张地图，标着路线。",
+      "pinyin": "qiáng shàng guà zhe yì zhāng dì tú， biāo zhe lù xiàn。",
+      "grammar": [
+        "G4-68",
+        "G4-37",
+        "G4-33"
+      ]
+    },
+    {
+      "id": "L4-080",
+      "level": 4,
+      "round": 1,
+      "text": "门口站着两个人，不知找谁。",
+      "pinyin": "mén kǒu zhàn zhe liǎng gè rén， bù zhī zhǎo shuí。",
+      "grammar": [
+        "G4-60",
+        "G4-34",
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-081",
+      "level": 4,
+      "round": 1,
+      "text": "老师让我们明天交作业，别晚。",
+      "pinyin": "lǎo shī ràng wǒ men míng tiān jiāo zuò yè， bié wǎn。",
+      "grammar": [
+        "G4-41"
+      ]
+    },
+    {
+      "id": "L4-082",
+      "level": 4,
+      "round": 1,
+      "text": "这件事使他很难过，好几天没笑。",
+      "pinyin": "zhè jiàn shì shǐ tā hěn nán guo， hǎo jǐ tiān méi xiào。",
+      "grammar": [
+        "G4-58",
+        "G4-69",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-083",
+      "level": 4,
+      "round": 1,
+      "text": "他是坐车来的，路上走了两小时。",
+      "pinyin": "tā shì zuò chē lái de， lù shàng zǒu le liǎng xiǎo shí。",
+      "grammar": [
+        "G4-61",
+        "G4-42",
+        "G4-70"
+      ]
+    },
+    {
+      "id": "L4-084",
+      "level": 4,
+      "round": 1,
+      "text": "这封信是昨天寄的，应该快到了。",
+      "pinyin": "zhè fēng xìn shì zuó tiān jì de， yīng gāi kuài dào le。",
+      "grammar": [
+        "G4-42",
+        "G4-70",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-085",
+      "level": 4,
+      "round": 1,
+      "text": "他不是生气，而是着急。",
+      "pinyin": "tā bú shì shēng qì，ér shì zháo jí。",
+      "grammar": [
+        "G4-43"
+      ]
+    },
+    {
+      "id": "L4-086",
+      "level": 4,
+      "round": 1,
+      "text": "这不是运气，而是努力。",
+      "pinyin": "zhè bú shì yùn qi，ér shì nǔ lì。",
+      "grammar": [
+        "G4-43"
+      ]
+    },
+    {
+      "id": "L4-087",
+      "level": 4,
+      "round": 1,
+      "text": "这间屋子既大又亮，住着舒服。",
+      "pinyin": "zhè jiān wū zi jì dà yòu liàng， zhù zhe shū fú。",
+      "grammar": [
+        "G4-04",
+        "G4-44",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-088",
+      "level": 4,
+      "round": 1,
+      "text": "他既会唱歌，也会跳舞。",
+      "pinyin": "tā jì huì chàng gē，yě huì tiào wǔ。",
+      "grammar": [
+        "G4-44"
+      ]
+    },
+    {
+      "id": "L4-089",
+      "level": 4,
+      "round": 1,
+      "text": "首先要注意安全，其次要守时。",
+      "pinyin": "shǒu xiān yào zhù yì ān quán，qí cì yào shǒu shí。",
+      "grammar": [
+        "G4-45"
+      ]
+    },
+    {
+      "id": "L4-090",
+      "level": 4,
+      "round": 1,
+      "text": "首先我们要定个计划，再分工。",
+      "pinyin": "shǒu xiān wǒ men yào dìng gè jì huà， zài fēn gōng。",
+      "grammar": [
+        "G4-45",
+        "G4-34",
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-091",
+      "level": 4,
+      "round": 1,
+      "text": "下雨了，于是他没出门。",
+      "pinyin": "xià yǔ le，yú shì tā méi chū mén。",
+      "grammar": [
+        "G4-46"
+      ]
+    },
+    {
+      "id": "L4-092",
+      "level": 4,
+      "round": 1,
+      "text": "他想了好久，于是决定回家。",
+      "pinyin": "tā xiǎng le hǎo jiǔ，yú shì jué dìng huí jiā。",
+      "grammar": [
+        "G4-46"
+      ]
+    },
+    {
+      "id": "L4-093",
+      "level": 4,
+      "round": 1,
+      "text": "他每天读书，甚至吃饭时也读。",
+      "pinyin": "tā měi tiān dú shū，shèn zhì chī fàn shí yě dú。",
+      "grammar": [
+        "G4-47"
+      ]
+    },
+    {
+      "id": "L4-094",
+      "level": 4,
+      "round": 1,
+      "text": "这里没人来过，甚至鸟也很少。",
+      "pinyin": "zhè lǐ méi rén lái guò，shèn zhì niǎo yě hěn shǎo。",
+      "grammar": [
+        "G4-47"
+      ]
+    },
+    {
+      "id": "L4-095",
+      "level": 4,
+      "round": 1,
+      "text": "或者你去，或者我去。",
+      "pinyin": "huò zhě nǐ qù，huò zhě wǒ qù。",
+      "grammar": [
+        "G4-48"
+      ]
+    },
+    {
+      "id": "L4-096",
+      "level": 4,
+      "round": 1,
+      "text": "明天或者晴天，或者下雨。",
+      "pinyin": "míng tiān huò zhě qíng tiān，huò zhě xià yǔ。",
+      "grammar": [
+        "G4-48"
+      ]
+    },
+    {
+      "id": "L4-097",
+      "level": 4,
+      "round": 1,
+      "text": "他病了，然而还是来上课。",
+      "pinyin": "tā bìng le，rán ér hái shi lái shàng kè。",
+      "grammar": [
+        "G4-49"
+      ]
+    },
+    {
+      "id": "L4-098",
+      "level": 4,
+      "round": 1,
+      "text": "路很远，然而风景很好。",
+      "pinyin": "lù hěn yuǎn，rán ér fēng jǐng hěn hǎo。",
+      "grammar": [
+        "G4-49"
+      ]
+    },
+    {
+      "id": "L4-099",
+      "level": 4,
+      "round": 1,
+      "text": "快点走，否则会迟到。",
+      "pinyin": "kuài diǎn zǒu，fǒu zé huì chí dào。",
+      "grammar": [
+        "G4-50"
+      ]
+    },
+    {
+      "id": "L4-100",
+      "level": 4,
+      "round": 1,
+      "text": "走快些，否则要迟到。",
+      "pinyin": "zǒu kuài xiē，fǒu zé yào chí dào。",
+      "grammar": [
+        "G4-50"
+      ]
+    },
+    {
+      "id": "L4-101",
+      "level": 4,
+      "round": 1,
+      "text": "假如明天下雨，我们就不去。",
+      "pinyin": "jiǎ rú míng tiān xià yǔ，wǒ men jiù bú qù。",
+      "grammar": [
+        "G4-51"
+      ]
+    },
+    {
+      "id": "L4-102",
+      "level": 4,
+      "round": 1,
+      "text": "假如你有空，就来我家。",
+      "pinyin": "jiǎ rú nǐ yǒu kòng，jiù lái wǒ jiā。",
+      "grammar": [
+        "G4-51"
+      ]
+    },
+    {
+      "id": "L4-103",
+      "level": 4,
+      "round": 1,
+      "text": "万一下雨，就改在室内。",
+      "pinyin": "wàn yī xià yǔ，jiù gǎi zài shì nèi。",
+      "grammar": [
+        "G4-52"
+      ]
+    },
+    {
+      "id": "L4-104",
+      "level": 4,
+      "round": 1,
+      "text": "万一他迟到，我们先开始。",
+      "pinyin": "wàn yī tā chí dào，wǒ men xiān kāi shǐ。",
+      "grammar": [
+        "G4-52"
+      ]
+    },
+    {
+      "id": "L4-105",
+      "level": 4,
+      "round": 1,
+      "text": "不管多难，我都要试一试。",
+      "pinyin": "bù guǎn duō nán，wǒ dōu yào shì yí shì。",
+      "grammar": [
+        "G4-53"
+      ]
+    },
+    {
+      "id": "L4-106",
+      "level": 4,
+      "round": 1,
+      "text": "不管谁来，我都不开门。",
+      "pinyin": "bù guǎn shuí lái，wǒ dōu bù kāi mén。",
+      "grammar": [
+        "G4-53"
+      ]
+    },
+    {
+      "id": "L4-107",
+      "level": 4,
+      "round": 1,
+      "text": "无论多远，他都要去。",
+      "pinyin": "wú lùn duō yuǎn，tā dōu yào qù。",
+      "grammar": [
+        "G4-54"
+      ]
+    },
+    {
+      "id": "L4-108",
+      "level": 4,
+      "round": 1,
+      "text": "无论怎么说，他都不听。",
+      "pinyin": "wú lùn zěn me shuō，tā dōu bù tīng。",
+      "grammar": [
+        "G4-54"
+      ]
+    },
+    {
+      "id": "L4-109",
+      "level": 4,
+      "round": 1,
+      "text": "既然来了，就多坐一会儿。",
+      "pinyin": "jì rán lái le，jiù duō zuò yí huì er。",
+      "grammar": [
+        "G4-55"
+      ]
+    },
+    {
+      "id": "L4-110",
+      "level": 4,
+      "round": 1,
+      "text": "既然你不信，我就带你看。",
+      "pinyin": "jì rán nǐ bú xìn，wǒ jiù dài nǐ kàn。",
+      "grammar": [
+        "G4-55"
+      ]
+    },
+    {
+      "id": "L4-111",
+      "level": 4,
+      "round": 1,
+      "text": "他的衣服湿了，可见雨很大。",
+      "pinyin": "tā de yī fu shī le，kě jiàn yǔ hěn dà。",
+      "grammar": [
+        "G4-56"
+      ]
+    },
+    {
+      "id": "L4-112",
+      "level": 4,
+      "round": 1,
+      "text": "屋里没人，可见他出去了。",
+      "pinyin": "wū lǐ méi rén，kě jiàn tā chū qù le。",
+      "grammar": [
+        "G4-56"
+      ]
+    },
+    {
+      "id": "L4-113",
+      "level": 4,
+      "round": 1,
+      "text": "哪怕再难，我也要去。",
+      "pinyin": "nǎ pà zài nán，wǒ yě yào qù。",
+      "grammar": [
+        "G4-57"
+      ]
+    },
+    {
+      "id": "L4-114",
+      "level": 4,
+      "round": 1,
+      "text": "哪怕下雨，他还是去了。",
+      "pinyin": "nǎ pà xià yǔ，tā hái shi qù le。",
+      "grammar": [
+        "G4-57"
+      ]
+    },
+    {
+      "id": "L4-115",
+      "level": 4,
+      "round": 1,
+      "text": "你留个电话，好联系你。",
+      "pinyin": "nǐ liú gè diàn huà，hǎo lián xì nǐ。",
+      "grammar": [
+        "G4-58"
+      ]
+    },
+    {
+      "id": "L4-116",
+      "level": 4,
+      "round": 1,
+      "text": "早点睡，好明天早起。",
+      "pinyin": "zǎo diǎn shuì，hǎo míng tiān zǎo qǐ。",
+      "grammar": [
+        "G4-58"
+      ]
+    },
+    {
+      "id": "L4-117",
+      "level": 4,
+      "round": 1,
+      "text": "你不去我去。",
+      "pinyin": "nǐ bú qù wǒ qù。",
+      "grammar": [
+        "G4-59"
+      ]
+    },
+    {
+      "id": "L4-118",
+      "level": 4,
+      "round": 1,
+      "text": "想吃就吃。",
+      "pinyin": "xiǎng chī jiù chī。",
+      "grammar": [
+        "G4-59"
+      ]
+    },
+    {
+      "id": "L4-119",
+      "level": 4,
+      "round": 1,
+      "text": "他不说我也知道。",
+      "pinyin": "tā bù shuō wǒ yě zhī dào。",
+      "grammar": [
+        "G4-60"
+      ]
+    },
+    {
+      "id": "L4-120",
+      "level": 4,
+      "round": 1,
+      "text": "你不来我也去。",
+      "pinyin": "nǐ bù lái wǒ yě qù。",
+      "grammar": [
+        "G4-60"
+      ]
+    },
+    {
+      "id": "L4-121",
+      "level": 4,
+      "round": 1,
+      "text": "来了十来个人，屋里坐满了。",
+      "pinyin": "lái le shí lái gè rén， wū lǐ zuò mǎn le。",
+      "grammar": [
+        "G4-61",
+        "G4-34",
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-122",
+      "level": 4,
+      "round": 1,
+      "text": "他走了十来天，还没回来。",
+      "pinyin": "tā zǒu le shí lái tiān， hái méi huí lái。",
+      "grammar": [
+        "G4-73",
+        "G4-12",
+        "G4-57"
+      ]
+    },
+    {
+      "id": "L4-123",
+      "level": 4,
+      "round": 1,
+      "text": "这次成绩提高了百分之十。",
+      "pinyin": "zhè cì chéng jì tí gāo le bǎi fēn zhī shí。",
+      "grammar": [
+        "G4-62"
+      ]
+    },
+    {
+      "id": "L4-124",
+      "level": 4,
+      "round": 1,
+      "text": "他的书是我的三倍，看都看不完。",
+      "pinyin": "tā de shū shì wǒ de sān bèi， kàn dōu kàn bù wán。",
+      "grammar": [
+        "G4-62",
+        "G4-42",
+        "G4-53"
+      ]
+    },
+    {
+      "id": "L4-125",
+      "level": 4,
+      "round": 1,
+      "text": "这么简单的事谁不会？",
+      "pinyin": "zhè me jiǎn dān de shì shuí bú huì？",
+      "grammar": [
+        "G4-63"
+      ]
+    },
+    {
+      "id": "L4-126",
+      "level": 4,
+      "round": 1,
+      "text": "难道你不知道吗？",
+      "pinyin": "nán dào nǐ bù zhī dào ma？",
+      "grammar": [
+        "G4-63"
+      ]
+    },
+    {
+      "id": "L4-127",
+      "level": 4,
+      "round": 1,
+      "text": "我不能不去。",
+      "pinyin": "wǒ bù néng bú qù。",
+      "grammar": [
+        "G4-64"
+      ]
+    },
+    {
+      "id": "L4-128",
+      "level": 4,
+      "round": 1,
+      "text": "没有人不喜欢他。",
+      "pinyin": "méi yǒu rén bù xǐ huan tā。",
+      "grammar": [
+        "G4-64"
+      ]
+    },
+    {
+      "id": "L4-129",
+      "level": 4,
+      "round": 1,
+      "text": "他一句话也没说，转身就走了。",
+      "pinyin": "tā yí jù huà yě méi shuō， zhuǎn shēn jiù zǒu le。",
+      "grammar": [
+        "G4-55",
+        "G4-44",
+        "G4-57"
+      ]
+    },
+    {
+      "id": "L4-130",
+      "level": 4,
+      "round": 1,
+      "text": "我一点儿也不累，还能再干。",
+      "pinyin": "wǒ yì diǎn ér yě bú lèi， hái néng zài gàn。",
+      "grammar": [
+        "G4-73",
+        "G4-44",
+        "G4-12"
+      ]
+    },
+    {
+      "id": "L4-131",
+      "level": 4,
+      "round": 1,
+      "text": "他连饭也没吃就走了。",
+      "pinyin": "tā lián fàn yě méi chī jiù zǒu le。",
+      "grammar": [
+        "G4-66"
+      ]
+    },
+    {
+      "id": "L4-132",
+      "level": 4,
+      "round": 1,
+      "text": "连小孩都知道这个道理，你还不懂？",
+      "pinyin": "lián xiǎo hái dōu zhī dào zhè gè dào lǐ， nǐ hái bù dǒng？",
+      "grammar": [
+        "G4-66"
+      ]
+    },
+    {
+      "id": "L4-133",
+      "level": 4,
+      "round": 1,
+      "text": "免费的东西，不拿白不拿。",
+      "pinyin": "miǎn fèi de dōng xi，bù ná bái bù ná。",
+      "grammar": [
+        "G4-67"
+      ]
+    },
+    {
+      "id": "L4-134",
+      "level": 4,
+      "round": 1,
+      "text": "不吃白不吃。",
+      "pinyin": "bù chī bái bù chī。",
+      "grammar": [
+        "G4-67"
+      ]
+    },
+    {
+      "id": "L4-135",
+      "level": 4,
+      "round": 1,
+      "text": "学一点是一点，总有好处。",
+      "pinyin": "xué yì diǎn shì yì diǎn， zǒng yǒu hǎo chù。",
+      "grammar": [
+        "G4-58",
+        "G4-69",
+        "G4-70"
+      ]
+    },
+    {
+      "id": "L4-136",
+      "level": 4,
+      "round": 1,
+      "text": "省一点是一点，日子能过宽。",
+      "pinyin": "shěng yì diǎn shì yì diǎn， rì zi néng guo kuān。",
+      "grammar": [
+        "G4-70",
+        "G4-68",
+        "G4-65"
+      ]
+    },
+    {
+      "id": "L4-137",
+      "level": 4,
+      "round": 1,
+      "text": "这有什么好看的？走吧。",
+      "pinyin": "zhè yǒu shén me hǎo kàn de？ zǒu ba。",
+      "grammar": [
+        "G4-58",
+        "G4-69",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-138",
+      "level": 4,
+      "round": 1,
+      "text": "没什么好担心的，我在。",
+      "pinyin": "méi shén me hǎo dān xīn de， wǒ zài。",
+      "grammar": [
+        "G4-69"
+      ]
+    },
+    {
+      "id": "L4-139",
+      "level": 4,
+      "round": 1,
+      "text": "你是你，我是我。",
+      "pinyin": "nǐ shì nǐ，wǒ shì wǒ。",
+      "grammar": [
+        "G4-70"
+      ]
+    },
+    {
+      "id": "L4-140",
+      "level": 4,
+      "round": 1,
+      "text": "朋友是朋友，钱是钱。",
+      "pinyin": "péng you shì péng you，qián shì qián。",
+      "grammar": [
+        "G4-70"
+      ]
+    },
+    {
+      "id": "L4-141",
+      "level": 4,
+      "round": 1,
+      "text": "你去也得去，不去也得去。",
+      "pinyin": "nǐ qù yě děi qù，bú qù yě děi qù。",
+      "grammar": [
+        "G4-71"
+      ]
+    },
+    {
+      "id": "L4-142",
+      "level": 4,
+      "round": 1,
+      "text": "这活干也得干，不干也得干。",
+      "pinyin": "zhè huó gàn yě děi gàn，bú gàn yě děi gàn。",
+      "grammar": [
+        "G4-71"
+      ]
+    },
+    {
+      "id": "L4-143",
+      "level": 4,
+      "round": 2,
+      "text": "你早点睡就是了，别太晚。",
+      "pinyin": "nǐ zǎo diǎn shuì jiù shì le， bié tài wǎn。",
+      "grammar": [
+        "G4-72"
+      ]
+    },
+    {
+      "id": "L4-144",
+      "level": 4,
+      "round": 2,
+      "text": "有问题问老师就是了，别乱想。",
+      "pinyin": "yǒu wèn tí wèn lǎo shī jiù shì le， bié luàn xiǎng。",
+      "grammar": [
+        "G4-72"
+      ]
+    },
+    {
+      "id": "L4-145",
+      "level": 4,
+      "round": 2,
+      "text": "还早呢，不用急。",
+      "pinyin": "hái zǎo ne，bú yòng jí。",
+      "grammar": [
+        "G4-73"
+      ]
+    },
+    {
+      "id": "L4-146",
+      "level": 4,
+      "round": 2,
+      "text": "他还小呢，不懂这些。",
+      "pinyin": "tā hái xiǎo ne，bù dǒng zhè xiē。",
+      "grammar": [
+        "G4-73"
+      ]
+    },
+    {
+      "id": "L4-147",
+      "level": 4,
+      "round": 2,
+      "text": "你忙你的吧，我走了。",
+      "pinyin": "nǐ máng nǐ de ba，wǒ zǒu le。",
+      "grammar": [
+        "G4-74"
+      ]
+    },
+    {
+      "id": "L4-148",
+      "level": 4,
+      "round": 2,
+      "text": "你玩你的吧，别管我。",
+      "pinyin": "nǐ wán nǐ de ba，bié guǎn wǒ。",
+      "grammar": [
+        "G4-74"
+      ]
+    },
+    {
+      "id": "L4-149",
+      "level": 4,
+      "round": 2,
+      "text": "让你坐你就坐。",
+      "pinyin": "ràng nǐ zuò nǐ jiù zuò。",
+      "grammar": [
+        "G4-75"
+      ]
+    },
+    {
+      "id": "L4-150",
+      "level": 4,
+      "round": 2,
+      "text": "叫他来他就来。",
+      "pinyin": "jiào tā lái tā jiù lái。",
+      "grammar": [
+        "G4-75"
+      ]
+    },
+    {
+      "id": "L4-151",
+      "level": 4,
+      "round": 2,
+      "text": "说什么我也要去。",
+      "pinyin": "shuō shén me wǒ yě yào qù。",
+      "grammar": [
+        "G4-76"
+      ]
+    },
+    {
+      "id": "L4-152",
+      "level": 4,
+      "round": 2,
+      "text": "怎么着也得吃口饭。",
+      "pinyin": "zěn me zhe yě děi chī kǒu fàn。",
+      "grammar": [
+        "G4-76"
+      ]
+    },
+    {
+      "id": "L4-153",
+      "level": 4,
+      "round": 2,
+      "text": "门口有一袋垃圾，快拿走。",
+      "pinyin": "mén kǒu yǒu yí dài lā jī， kuài ná zǒu。",
+      "grammar": [
+        "G4-40"
+      ]
+    },
+    {
+      "id": "L4-154",
+      "level": 4,
+      "round": 2,
+      "text": "他把桌子擦得很干净，能照出人。",
+      "pinyin": "tā bǎ zhuō zi cā de hěn gàn jìng， néng zhào chū rén。",
+      "grammar": [
+        "G4-38"
+      ]
+    },
+    {
+      "id": "L4-155",
+      "level": 4,
+      "round": 2,
+      "text": "墙上挂着一面镜子，出门先照照。",
+      "pinyin": "qiáng shàng guà zhe yí miàn jìng zi， chū mén xiān zhào zhào。",
+      "grammar": [
+        "G4-68",
+        "G4-37",
+        "G4-33"
+      ]
+    },
+    {
+      "id": "L4-156",
+      "level": 4,
+      "round": 2,
+      "text": "他把毛巾挂在门后，方便拿。",
+      "pinyin": "tā bǎ máo jīn guà zài mén hòu， fāng biàn ná。",
+      "grammar": [
+        "G4-32",
+        "G4-38",
+        "G4-33"
+      ]
+    },
+    {
+      "id": "L4-157",
+      "level": 4,
+      "round": 2,
+      "text": "桌上放着一盘水果，客人随便吃。",
+      "pinyin": "zhuō shàng fàng zhe yì pán shuǐ guǒ， kè rén suí biàn chī。",
+      "grammar": [
+        "G4-68",
+        "G4-37",
+        "G4-33"
+      ]
+    },
+    {
+      "id": "L4-158",
+      "level": 4,
+      "round": 2,
+      "text": "天上挂着几片薄云，看样子要晴。",
+      "pinyin": "tiān shàng guà zhe jǐ piàn báo yún， kàn yàng zi yào qíng。",
+      "grammar": [
+        "G4-37",
+        "G4-33",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-159",
+      "level": 4,
+      "round": 2,
+      "text": "东北的冬天极其寒冷，雪下得很大。",
+      "pinyin": "dōng běi de dōng tiān jí qí hán lěng， xuě xià de hěn dà。",
+      "grammar": [
+        "G4-71",
+        "G4-05",
+        "G4-01"
+      ]
+    },
+    {
+      "id": "L4-160",
+      "level": 4,
+      "round": 2,
+      "text": "外面似乎要下雷雨，快关窗。",
+      "pinyin": "wài miàn sì hū yào xià léi yǔ， kuài guān chuāng。",
+      "grammar": [
+        "G4-11",
+        "G4-37",
+        "G4-33"
+      ]
+    },
+    {
+      "id": "L4-161",
+      "level": 4,
+      "round": 2,
+      "text": "这件衣服格外厚，冬天穿正好。",
+      "pinyin": "zhè jiàn yī fú gé wài hòu， dōng tiān chuān zhèng hǎo。",
+      "grammar": [
+        "G4-05",
+        "G4-58",
+        "G4-69"
+      ]
+    },
+    {
+      "id": "L4-162",
+      "level": 4,
+      "round": 2,
+      "text": "他一口饭也没吃，就出门了。",
+      "pinyin": "tā yì kǒu fàn yě méi chī， jiù chū mén le。",
+      "grammar": [
+        "G4-55",
+        "G4-44",
+        "G4-57"
+      ]
+    },
+    {
+      "id": "L4-163",
+      "level": 4,
+      "round": 2,
+      "text": "我替你把湿衣服晒上，明天就干。",
+      "pinyin": "wǒ tì nǐ bǎ shī yī fú shài shàng， míng tiān jiù gàn。",
+      "grammar": [
+        "G4-16",
+        "G4-55",
+        "G4-75"
+      ]
+    },
+    {
+      "id": "L4-164",
+      "level": 4,
+      "round": 2,
+      "text": "他自小在江边长大，水性很好。",
+      "pinyin": "tā zì xiǎo zài jiāng biān zhǎng dà， shuǐ xìng hěn hǎo。",
+      "grammar": [
+        "G4-13",
+        "G4-32",
+        "G4-58"
+      ]
+    },
+    {
+      "id": "L4-165",
+      "level": 4,
+      "round": 2,
+      "text": "这片森林由很多古树组成。",
+      "pinyin": "zhè piàn sēn lín yóu hěn duō gǔ shù zǔ chéng。",
+      "grammar": [
+        "G4-31"
+      ]
+    },
+    {
+      "id": "L4-166",
+      "level": 4,
+      "round": 2,
+      "text": "我想起童年的趣事，笑了很久。",
+      "pinyin": "wǒ xiǎng qǐ tóng nián de qù shì， xiào le hěn jiǔ。",
+      "grammar": [
+        "G4-37"
+      ]
+    },
+    {
+      "id": "L4-167",
+      "level": 4,
+      "round": 2,
+      "text": "他病了，却依然来上班。",
+      "pinyin": "tā bìng le，què yī rán lái shàng bān。",
+      "grammar": [
+        "G4-09"
+      ]
+    },
+    {
+      "id": "L4-168",
+      "level": 4,
+      "round": 2,
+      "text": "看来他未必同意，还得再谈。",
+      "pinyin": "kàn lái tā wèi bì tóng yì， hái de zài tán。",
+      "grammar": [
+        "G4-10",
+        "G4-25",
+        "G4-73"
+      ]
+    },
+    {
+      "id": "L4-169",
+      "level": 4,
+      "round": 2,
+      "text": "医生一再提醒他按时吃药。",
+      "pinyin": "yī shēng yí zài tí xǐng tā àn shí chī yào。",
+      "grammar": [
+        "G4-08"
+      ]
+    },
+    {
+      "id": "L4-170",
+      "level": 4,
+      "round": 2,
+      "text": "他即将去国外学习，手续已办。",
+      "pinyin": "tā jí jiāng qù guó wài xué xí， shǒu xù yǐ bàn。",
+      "grammar": [
+        "G4-07",
+        "G4-04",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-171",
+      "level": 4,
+      "round": 2,
+      "text": "天渐渐凉了，树叶也黄了。",
+      "pinyin": "tiān jiàn jiàn liáng le，shù yè yě huáng le。",
+      "grammar": [
+        "G4-07"
+      ]
+    },
+    {
+      "id": "L4-172",
+      "level": 4,
+      "round": 2,
+      "text": "请尽快把材料交上来，别晚。",
+      "pinyin": "qǐng jǐn kuài bǎ cái liào jiāo shàng lái， bié wǎn。",
+      "grammar": [
+        "G4-07"
+      ]
+    },
+    {
+      "id": "L4-173",
+      "level": 4,
+      "round": 2,
+      "text": "根据测试结果，机器一切正常。",
+      "pinyin": "gēn jù cè shì jié guǒ，jī qì yí qiè zhèng cháng。",
+      "grammar": [
+        "G4-17"
+      ]
+    },
+    {
+      "id": "L4-174",
+      "level": 4,
+      "round": 2,
+      "text": "根据调查，这里的土很肥。",
+      "pinyin": "gēn jù diào chá，zhè lǐ de tǔ hěn féi。",
+      "grammar": [
+        "G4-17"
+      ]
+    },
+    {
+      "id": "L4-175",
+      "level": 4,
+      "round": 2,
+      "text": "他负责编写教材以及字典。",
+      "pinyin": "tā fù zé biān xiě jiào cái yǐ jí zì diǎn。",
+      "grammar": [
+        "G4-19"
+      ]
+    },
+    {
+      "id": "L4-176",
+      "level": 4,
+      "round": 2,
+      "text": "会上讨论并通过了这项计划。",
+      "pinyin": "huì shàng tǎo lùn bìng tōng guò le zhè xiàng jì huà。",
+      "grammar": [
+        "G4-19"
+      ]
+    },
+    {
+      "id": "L4-177",
+      "level": 4,
+      "round": 2,
+      "text": "他连这字都写错，可见不认真。",
+      "pinyin": "tā lián zhè zì dōu xiě cuò， kě jiàn bú rèn zhēn。",
+      "grammar": [
+        "G4-56",
+        "G4-20",
+        "G4-53"
+      ]
+    },
+    {
+      "id": "L4-178",
+      "level": 4,
+      "round": 2,
+      "text": "总之，我们要重视质量。",
+      "pinyin": "zǒng zhī，wǒ men yào zhòng shì zhì liàng。",
+      "grammar": [
+        "G4-20"
+      ]
+    },
+    {
+      "id": "L4-179",
+      "level": 4,
+      "round": 2,
+      "text": "此外，政府还要加强管理。",
+      "pinyin": "cǐ wài，zhèng fǔ hái yào jiā qiáng guǎn lǐ。",
+      "grammar": [
+        "G4-20"
+      ]
+    },
+    {
+      "id": "L4-180",
+      "level": 4,
+      "round": 2,
+      "text": "对于这个结果，他很失望。",
+      "pinyin": "duì yú zhè gè jié guǒ，tā hěn shī wàng。",
+      "grammar": [
+        "G4-14"
+      ]
+    },
+    {
+      "id": "L4-181",
+      "level": 4,
+      "round": 2,
+      "text": "我替他照顾生病的母亲，已经半年了。",
+      "pinyin": "wǒ tì tā zhào gù shēng bìng de mǔ qīn， yǐ jīng bàn nián le。",
+      "grammar": [
+        "G4-16",
+        "G4-34",
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-182",
+      "level": 4,
+      "round": 2,
+      "text": "全班共有四十人，男生二十人。",
+      "pinyin": "quán bān gòng yǒu sì shí rén，nán shēng èr shí rén。",
+      "grammar": [
+        "G4-06"
+      ]
+    },
+    {
+      "id": "L4-183",
+      "level": 4,
+      "round": 2,
+      "text": "教室里来了二十来个同学。",
+      "pinyin": "jiào shì lǐ lái le èr shí lái gè tóng xué。",
+      "grammar": [
+        "G4-61"
+      ]
+    },
+    {
+      "id": "L4-184",
+      "level": 4,
+      "round": 2,
+      "text": "我们不能不重视安全问题。",
+      "pinyin": "wǒ men bù néng bú zhòng shì ān quán wèn tí。",
+      "grammar": [
+        "G4-64"
+      ]
+    },
+    {
+      "id": "L4-185",
+      "level": 4,
+      "round": 2,
+      "text": "人家请客，不去白不去。",
+      "pinyin": "rén jia qǐng kè，bú qù bái bú qù。",
+      "grammar": [
+        "G4-67"
+      ]
+    },
+    {
+      "id": "L4-186",
+      "level": 4,
+      "round": 2,
+      "text": "能帮一点是一点，总比不帮好。",
+      "pinyin": "néng bāng yì diǎn shì yì diǎn， zǒng bǐ bù bāng hǎo。",
+      "grammar": [
+        "G4-02",
+        "G4-58",
+        "G4-69"
+      ]
+    },
+    {
+      "id": "L4-187",
+      "level": 4,
+      "round": 2,
+      "text": "这有什么好哭的？",
+      "pinyin": "zhè yǒu shén me hǎo kū de？",
+      "grammar": [
+        "G4-69"
+      ]
+    },
+    {
+      "id": "L4-188",
+      "level": 4,
+      "round": 2,
+      "text": "工作是工作，生活是生活。",
+      "pinyin": "gōng zuò shì gōng zuò，shēng huó shì shēng huó。",
+      "grammar": [
+        "G4-70"
+      ]
+    },
+    {
+      "id": "L4-189",
+      "level": 4,
+      "round": 2,
+      "text": "钱你还也得还，不还也得还。",
+      "pinyin": "qián nǐ hái yě děi hái，bù hái yě děi hái。",
+      "grammar": [
+        "G4-71"
+      ]
+    },
+    {
+      "id": "L4-190",
+      "level": 4,
+      "round": 2,
+      "text": "你照他说的办就是了，没错。",
+      "pinyin": "nǐ zhào tā shuō de bàn jiù shì le， méi cuò。",
+      "grammar": [
+        "G4-72",
+        "G4-55",
+        "G4-75"
+      ]
+    },
+    {
+      "id": "L4-191",
+      "level": 4,
+      "round": 2,
+      "text": "他还小呢，什么都不懂。",
+      "pinyin": "tā hái xiǎo ne，shén me dōu bù dǒng。",
+      "grammar": [
+        "G4-73"
+      ]
+    },
+    {
+      "id": "L4-192",
+      "level": 4,
+      "round": 2,
+      "text": "你忙你的吧，不用管我。",
+      "pinyin": "nǐ máng nǐ de ba，bú yòng guǎn wǒ。",
+      "grammar": [
+        "G4-74"
+      ]
+    },
+    {
+      "id": "L4-193",
+      "level": 4,
+      "round": 2,
+      "text": "叫你等你就等。",
+      "pinyin": "jiào nǐ děng nǐ jiù děng。",
+      "grammar": [
+        "G4-75"
+      ]
+    },
+    {
+      "id": "L4-194",
+      "level": 4,
+      "round": 2,
+      "text": "说什么我也得把书还他，不能忘。",
+      "pinyin": "shuō shén me wǒ yě de bǎ shū hái tā， bù néng wàng。",
+      "grammar": [
+        "G4-76"
+      ]
+    },
+    {
+      "id": "L4-195",
+      "level": 4,
+      "round": 2,
+      "text": "家里来了一位阿姨，住了两天。",
+      "pinyin": "jiā lǐ lái le yí wèi ā yí， zhù le liǎng tiān。",
+      "grammar": [
+        "G4-61",
+        "G4-68",
+        "G4-65"
+      ]
+    },
+    {
+      "id": "L4-196",
+      "level": 4,
+      "round": 2,
+      "text": "门口站着叔叔和阿姨，正等开门。",
+      "pinyin": "mén kǒu zhàn zhe shū shū hé ā yí， zhèng děng kāi mén。",
+      "grammar": [
+        "G4-34",
+        "G4-35",
+        "G4-36"
+      ]
+    },
+    {
+      "id": "L4-197",
+      "level": 4,
+      "round": 2,
+      "text": "奶奶家养着一只小猫。",
+      "pinyin": "nǎi nǎi jiā yǎng zhe yì zhǐ xiǎo māo。",
+      "grammar": [
+        "G4-68",
+        "G4-65",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-198",
+      "level": 4,
+      "round": 2,
+      "text": "他的妻子是一位年轻的医生。",
+      "pinyin": "tā de qī zi shì yí wèi nián qīng de yī shēng。",
+      "grammar": [
+        "G4-36"
+      ]
+    },
+    {
+      "id": "L4-199",
+      "level": 4,
+      "round": 2,
+      "text": "那位女人带着两个小孩子。",
+      "pinyin": "nà wèi nǚ rén dài zhe liǎng gè xiǎo hái zi。",
+      "grammar": [
+        "G4-34",
+        "G4-35",
+        "G4-36"
+      ]
+    },
+    {
+      "id": "L4-200",
+      "level": 4,
+      "round": 2,
+      "text": "爱打球的那三个孩子是兄弟。",
+      "pinyin": "ài dǎ qiú de nà sān gè hái zi shì xiōng dì。",
+      "grammar": [
+        "G4-36"
+      ]
+    },
+    {
+      "id": "L4-201",
+      "level": 4,
+      "round": 2,
+      "text": "人家帮了我，我得谢谢他。",
+      "pinyin": "rén jia bāng le wǒ，wǒ dé xiè xie tā。",
+      "grammar": [
+        "G4-02"
+      ]
+    },
+    {
+      "id": "L4-202",
+      "level": 4,
+      "round": 2,
+      "text": "新郎迎接两位远道来的客人。",
+      "pinyin": "xīn láng yíng jiē liǎng wèi yuǎn dào lái de kè rén。",
+      "grammar": [
+        "G4-61",
+        "G4-34",
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-203",
+      "level": 4,
+      "round": 2,
+      "text": "爷爷抱着小孙子笑，一家人也笑。",
+      "pinyin": "yé yé bào zhe xiǎo sūn zi xiào， yì jiā rén yě xiào。",
+      "grammar": [
+        "G4-44",
+        "G4-57",
+        "G4-53"
+      ]
+    },
+    {
+      "id": "L4-204",
+      "level": 4,
+      "round": 2,
+      "text": "他肚子疼，发烧让人担心。",
+      "pinyin": "tā dù zi téng，fā shāo ràng rén dān xīn。",
+      "grammar": [
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-205",
+      "level": 4,
+      "round": 2,
+      "text": "奶奶身体不好让大家担心。",
+      "pinyin": "nǎi nai shēn tǐ bù hǎo ràng dà jiā dān xīn。",
+      "grammar": [
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-206",
+      "level": 4,
+      "round": 2,
+      "text": "他胸口痛，让他很难受。",
+      "pinyin": "tā xiōng kǒu tòng，ràng tā hěn nán shòu。",
+      "grammar": [
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-207",
+      "level": 4,
+      "round": 2,
+      "text": "他腰疼，弯不下腰。",
+      "pinyin": "tā yāo téng，wān bú xià yāo。",
+      "grammar": [
+        "G4-59"
+      ]
+    },
+    {
+      "id": "L4-208",
+      "level": 4,
+      "round": 2,
+      "text": "骨头断了要马上治疗，不能等。",
+      "pinyin": "gǔ tóu duàn le yào mǎ shàng zhì liáo， bù néng děng。",
+      "grammar": [
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-209",
+      "level": 4,
+      "round": 2,
+      "text": "牙疼起来真要命，什么都吃不下。",
+      "pinyin": "yá téng qǐ lái zhēn yào mìng， shén me dōu chī bú xià。",
+      "grammar": [
+        "G4-53",
+        "G4-54",
+        "G4-66"
+      ]
+    },
+    {
+      "id": "L4-210",
+      "level": 4,
+      "round": 2,
+      "text": "他每天按时锻炼，身体好多了。",
+      "pinyin": "tā měi tiān àn shí duàn liàn， shēn tǐ hǎo duō le。",
+      "grammar": [
+        "G4-07",
+        "G4-58",
+        "G4-69"
+      ]
+    },
+    {
+      "id": "L4-211",
+      "level": 4,
+      "round": 2,
+      "text": "他的身体一天比一天弱，家人都担心。",
+      "pinyin": "tā de shēn tǐ yì tiān bǐ yì tiān ruò， jiā rén dōu dān xīn。",
+      "grammar": [
+        "G4-29",
+        "G4-53",
+        "G4-54"
+      ]
+    },
+    {
+      "id": "L4-212",
+      "level": 4,
+      "round": 2,
+      "text": "这个又甜又大的西瓜很便宜。",
+      "pinyin": "zhè gè yòu tián yòu dà de xī guā hěn pián yi。",
+      "grammar": [
+        "G4-36"
+      ]
+    },
+    {
+      "id": "L4-213",
+      "level": 4,
+      "round": 2,
+      "text": "他极爱吃辣，我怕辣。",
+      "pinyin": "tā jí ài chī là，wǒ pà là。",
+      "grammar": [
+        "G4-05"
+      ]
+    },
+    {
+      "id": "L4-214",
+      "level": 4,
+      "round": 2,
+      "text": "把盐放进汤里就行，别多放。",
+      "pinyin": "bǎ yán fàng jìn tāng lǐ jiù xíng， bié duō fàng。",
+      "grammar": [
+        "G4-55",
+        "G4-75",
+        "G4-38"
+      ]
+    },
+    {
+      "id": "L4-215",
+      "level": 4,
+      "round": 2,
+      "text": "豆腐变了味，并有点酸。",
+      "pinyin": "dòu fu biàn le wèi，bìng yǒu diǎn suān。",
+      "grammar": [
+        "G4-19"
+      ]
+    },
+    {
+      "id": "L4-216",
+      "level": 4,
+      "round": 2,
+      "text": "今年的粮食价格高了不少。",
+      "pinyin": "jīn nián de liáng shi jià gé gāo le bù shǎo。",
+      "grammar": [
+        "G4-36"
+      ]
+    },
+    {
+      "id": "L4-217",
+      "level": 4,
+      "round": 2,
+      "text": "他喜欢喝家乡的浓茶，一天三杯。",
+      "pinyin": "tā xǐ huān hē jiā xiāng de nóng chá， yì tiān sān bēi。",
+      "grammar": [
+        "G4-68",
+        "G4-65",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-218",
+      "level": 4,
+      "round": 2,
+      "text": "这菜极咸，得多喝水。",
+      "pinyin": "zhè cài jí xián， de duō hē shuǐ。",
+      "grammar": [
+        "G4-05",
+        "G4-71",
+        "G4-01"
+      ]
+    },
+    {
+      "id": "L4-219",
+      "level": 4,
+      "round": 2,
+      "text": "桌上放着一盘豆腐，还热着。",
+      "pinyin": "zhuō shàng fàng zhe yì pán dòu fǔ， hái rè zhe。",
+      "grammar": [
+        "G4-73",
+        "G4-12",
+        "G4-57"
+      ]
+    },
+    {
+      "id": "L4-220",
+      "level": 4,
+      "round": 2,
+      "text": "屋里又黑又暗，放着两张床。",
+      "pinyin": "wū lǐ yòu hēi yòu àn，fàng zhe liǎng zhāng chuáng。",
+      "grammar": [
+        "G4-40"
+      ]
+    },
+    {
+      "id": "L4-221",
+      "level": 4,
+      "round": 2,
+      "text": "墙边放着两把伞，屋里很潮。",
+      "pinyin": "qiáng biān fàng zhe liǎng bǎ sǎn，wū lǐ hěn cháo。",
+      "grammar": [
+        "G4-40"
+      ]
+    },
+    {
+      "id": "L4-222",
+      "level": 4,
+      "round": 2,
+      "text": "他急忙把衣服拿去晒，怕下雨。",
+      "pinyin": "tā jí máng bǎ yī fú ná qù shài， pà xià yǔ。",
+      "grammar": [
+        "G4-07",
+        "G4-38",
+        "G4-37"
+      ]
+    },
+    {
+      "id": "L4-223",
+      "level": 4,
+      "round": 2,
+      "text": "水里加了几块冰，喝起来凉快。",
+      "pinyin": "shuǐ lǐ jiā le jǐ kuài bīng， hē qǐ lái liáng kuài。",
+      "grammar": [
+        "G4-61",
+        "G4-37",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-224",
+      "level": 4,
+      "round": 2,
+      "text": "天上闪着闪电，快进屋。",
+      "pinyin": "tiān shàng shǎn zhe shǎn diàn， kuài jìn wū。",
+      "grammar": [
+        "G4-37",
+        "G4-33",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-225",
+      "level": 4,
+      "round": 2,
+      "text": "山上有一处泉水，很清。",
+      "pinyin": "shān shàng yǒu yí chù quán shuǐ， hěn qīng。",
+      "grammar": [
+        "G4-68",
+        "G4-37",
+        "G4-33"
+      ]
+    },
+    {
+      "id": "L4-226",
+      "level": 4,
+      "round": 2,
+      "text": "森林里有很多虫鸟，叫声不断。",
+      "pinyin": "sēn lín lǐ yǒu hěn duō chóng niǎo， jiào shēng bú duàn。",
+      "grammar": [
+        "G4-75",
+        "G4-60",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-227",
+      "level": 4,
+      "round": 2,
+      "text": "公司出了点钱的问题，正在查。",
+      "pinyin": "gōng sī chū le diǎn qián de wèn tí， zhèng zài chá。",
+      "grammar": [
+        "G4-32",
+        "G4-37",
+        "G4-33"
+      ]
+    },
+    {
+      "id": "L4-228",
+      "level": 4,
+      "round": 2,
+      "text": "他去超市买水果以及牛奶。",
+      "pinyin": "tā qù chāo shì mǎi shuǐ guǒ yǐ jí niú nǎi。",
+      "grammar": [
+        "G4-19"
+      ]
+    },
+    {
+      "id": "L4-229",
+      "level": 4,
+      "round": 2,
+      "text": "这批东西已经卖完，要等下一批。",
+      "pinyin": "zhè pī dōng xī yǐ jīng mài wán， yào děng xià yì pī。",
+      "grammar": [
+        "G4-03",
+        "G4-68",
+        "G4-37"
+      ]
+    },
+    {
+      "id": "L4-230",
+      "level": 4,
+      "round": 2,
+      "text": "新产品正在推销，效果不错。",
+      "pinyin": "xīn chǎn pǐn zhèng zài tuī xiāo， xiào guǒ bú cuò。",
+      "grammar": [
+        "G4-32",
+        "G4-60",
+        "G4-33"
+      ]
+    },
+    {
+      "id": "L4-231",
+      "level": 4,
+      "round": 2,
+      "text": "一般来说，新企业招人很多。",
+      "pinyin": "yì bān lái shuō，xīn qǐ yè zhāo rén hěn duō。",
+      "grammar": [
+        "G4-28"
+      ]
+    },
+    {
+      "id": "L4-232",
+      "level": 4,
+      "round": 2,
+      "text": "政府的新领导要为人民服务。",
+      "pinyin": "zhèng fǔ de xīn lǐng dǎo yào wèi rén mín fú wù。",
+      "grammar": [
+        "G4-34",
+        "G4-35",
+        "G4-36"
+      ]
+    },
+    {
+      "id": "L4-233",
+      "level": 4,
+      "round": 2,
+      "text": "领导主持了这次重要的会议。",
+      "pinyin": "lǐng dǎo zhǔ chí le zhè cì zhòng yào de huì yì。",
+      "grammar": [
+        "G4-34",
+        "G4-35",
+        "G4-36"
+      ]
+    },
+    {
+      "id": "L4-234",
+      "level": 4,
+      "round": 2,
+      "text": "这个项目做完了，质量很好。",
+      "pinyin": "zhè gè xiàng mù zuò wán le，zhì liàng hěn hǎo。",
+      "grammar": [
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-235",
+      "level": 4,
+      "round": 2,
+      "text": "他把新车测试了一遍，没发现问题。",
+      "pinyin": "tā bǎ xīn chē cè shì le yí biàn， méi fā xiàn wèn tí。",
+      "grammar": [
+        "G4-38",
+        "G4-68",
+        "G4-65"
+      ]
+    },
+    {
+      "id": "L4-236",
+      "level": 4,
+      "round": 2,
+      "text": "这项工作由他承担，别人帮不上。",
+      "pinyin": "zhè xiàng gōng zuò yóu tā chéng dān， bié rén bāng bú shàng。",
+      "grammar": [
+        "G4-31",
+        "G4-02",
+        "G4-60"
+      ]
+    },
+    {
+      "id": "L4-237",
+      "level": 4,
+      "round": 2,
+      "text": "他来了，而别人没来。",
+      "pinyin": "tā lái le，ér bié rén méi lái。",
+      "grammar": [
+        "G4-20"
+      ]
+    },
+    {
+      "id": "L4-238",
+      "level": 4,
+      "round": 2,
+      "text": "公司的规模一年比一年扩大。",
+      "pinyin": "gōng sī de guī mó yì nián bǐ yì nián kuò dà。",
+      "grammar": [
+        "G4-29"
+      ]
+    },
+    {
+      "id": "L4-239",
+      "level": 4,
+      "round": 2,
+      "text": "房子的结构已经改了，住着更舒服。",
+      "pinyin": "fáng zi de jié gòu yǐ jīng gǎi le， zhù zhe gèng shū fú。",
+      "grammar": [
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-240",
+      "level": 4,
+      "round": 2,
+      "text": "农民给城市送菜，并送去水果。",
+      "pinyin": "nóng mín gěi chéng shì sòng cài，bìng sòng qù shuǐ guǒ。",
+      "grammar": [
+        "G4-19"
+      ]
+    },
+    {
+      "id": "L4-241",
+      "level": 4,
+      "round": 2,
+      "text": "他研究中国古代历史，写了几本书。",
+      "pinyin": "tā yán jiū zhōng guó gǔ dài lì shǐ， xiě le jǐ běn shū。",
+      "grammar": [
+        "G4-33",
+        "G4-34",
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-242",
+      "level": 4,
+      "round": 2,
+      "text": "他甚至爱读古诗，能背很多首。",
+      "pinyin": "tā shèn zhì ài dú gǔ shī， néng bèi hěn duō shǒu。",
+      "grammar": [
+        "G4-47",
+        "G4-20",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-243",
+      "level": 4,
+      "round": 2,
+      "text": "看来这部新著作影响很大。",
+      "pinyin": "kàn lái zhè bù xīn zhù zuò yǐng xiǎng hěn dà。",
+      "grammar": [
+        "G4-25"
+      ]
+    },
+    {
+      "id": "L4-244",
+      "level": 4,
+      "round": 2,
+      "text": "他描述了那天事情的经过。",
+      "pinyin": "tā miáo shù le nà tiān shì qing de jīng guò。",
+      "grammar": [
+        "G4-36"
+      ]
+    },
+    {
+      "id": "L4-245",
+      "level": 4,
+      "round": 2,
+      "text": "让你解释你就解释。",
+      "pinyin": "ràng nǐ jiě shì nǐ jiù jiě shì。",
+      "grammar": [
+        "G4-75"
+      ]
+    },
+    {
+      "id": "L4-246",
+      "level": 4,
+      "round": 2,
+      "text": "这本英文书是他翻译的，翻得不错。",
+      "pinyin": "zhè běn yīng wén shū shì tā fān yì de， fān de bú cuò。",
+      "grammar": [
+        "G4-71",
+        "G4-01",
+        "G4-76"
+      ]
+    },
+    {
+      "id": "L4-247",
+      "level": 4,
+      "round": 2,
+      "text": "我按时阅读半小时，从不间断。",
+      "pinyin": "wǒ àn shí yuè dú bàn xiǎo shí， cóng bù jiān duàn。",
+      "grammar": [
+        "G4-07",
+        "G4-60",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-248",
+      "level": 4,
+      "round": 2,
+      "text": "这个方案更好，总之我同意。",
+      "pinyin": "zhè gè fāng àn gèng hǎo，zǒng zhī wǒ tóng yì。",
+      "grammar": [
+        "G4-20"
+      ]
+    },
+    {
+      "id": "L4-249",
+      "level": 4,
+      "round": 2,
+      "text": "新事物的发展有它的规律。",
+      "pinyin": "xīn shì wù de fā zhǎn yǒu tā de guī lǜ。",
+      "grammar": [
+        "G4-36"
+      ]
+    },
+    {
+      "id": "L4-250",
+      "level": 4,
+      "round": 2,
+      "text": "这个意见对不对，我有疑问。",
+      "pinyin": "zhè gè yì jiàn duì bú duì， wǒ yǒu yí wèn。",
+      "grammar": [
+        "G4-60",
+        "G4-34",
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-251",
+      "level": 4,
+      "round": 2,
+      "text": "作为学生，你要考虑清楚再做。",
+      "pinyin": "zuò wéi xué shēng，nǐ yào kǎo lǜ qīng chu zài zuò。",
+      "grammar": [
+        "G4-18"
+      ]
+    },
+    {
+      "id": "L4-252",
+      "level": 4,
+      "round": 2,
+      "text": "知识来自不断的努力学习。",
+      "pinyin": "zhī shí lái zì bú duàn de nǔ lì xué xí。",
+      "grammar": [
+        "G4-13",
+        "G4-61",
+        "G4-60"
+      ]
+    },
+    {
+      "id": "L4-253",
+      "level": 4,
+      "round": 2,
+      "text": "读书使人得到好处，越早越好。",
+      "pinyin": "dú shū shǐ rén de dào hǎo chù， yuè zǎo yuè hǎo。",
+      "grammar": [
+        "G4-71",
+        "G4-01",
+        "G4-76"
+      ]
+    },
+    {
+      "id": "L4-254",
+      "level": 4,
+      "round": 2,
+      "text": "这张新桌子尺寸很小，只能坐两人。",
+      "pinyin": "zhè zhāng xīn zhuō zi chǐ cùn hěn xiǎo， zhǐ néng zuò liǎng rén。",
+      "grammar": [
+        "G4-04",
+        "G4-34",
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-255",
+      "level": 4,
+      "round": 2,
+      "text": "这根比那根长五厘米，粗一倍。",
+      "pinyin": "zhè gēn bǐ nà gēn cháng wǔ lí mǐ，cū yí bèi。",
+      "grammar": [
+        "G4-62"
+      ]
+    },
+    {
+      "id": "L4-256",
+      "level": 4,
+      "round": 2,
+      "text": "及格率是百分之九十五，比去年高。",
+      "pinyin": "jí gé lǜ shì bǎi fēn zhī jiǔ shí wǔ， bǐ qù nián gāo。",
+      "grammar": [
+        "G4-62",
+        "G4-70",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-257",
+      "level": 4,
+      "round": 2,
+      "text": "两人成绩共九十分，平均四十五。",
+      "pinyin": "liǎng rén chéng jì gòng jiǔ shí fēn， píng jūn sì shí wǔ。",
+      "grammar": [
+        "G4-06",
+        "G4-34",
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-258",
+      "level": 4,
+      "round": 2,
+      "text": "这间屋子只有那间的一半大。",
+      "pinyin": "zhè jiān wū zi zhǐ yǒu nà jiān de yí bàn dà。",
+      "grammar": [
+        "G4-62"
+      ]
+    },
+    {
+      "id": "L4-259",
+      "level": 4,
+      "round": 2,
+      "text": "山顶上有一棵树，风吹得响。",
+      "pinyin": "shān dǐng shàng yǒu yì kē shù， fēng chuī de xiǎng。",
+      "grammar": [
+        "G4-03",
+        "G4-71",
+        "G4-76"
+      ]
+    },
+    {
+      "id": "L4-260",
+      "level": 4,
+      "round": 2,
+      "text": "距离是原来的三分之一，近多了。",
+      "pinyin": "jù lí shì yuán lái de sān fēn zhī yí， jìn duō le。",
+      "grammar": [
+        "G4-62",
+        "G4-42",
+        "G4-61"
+      ]
+    },
+    {
+      "id": "L4-261",
+      "level": 4,
+      "round": 2,
+      "text": "这是一项巨大的工程，要几年才能完。",
+      "pinyin": "zhè shì yí xiàng jù dà de gōng chéng， yào jǐ nián cái néng wán。",
+      "grammar": [
+        "G4-42",
+        "G4-70",
+        "G4-68"
+      ]
+    },
+    {
+      "id": "L4-262",
+      "level": 4,
+      "round": 2,
+      "text": "河水变浅，已经被处理了。",
+      "pinyin": "hé shuǐ biàn qiǎn， yǐ jīng bèi chù lǐ le。",
+      "grammar": [
+        "G4-39",
+        "G4-34",
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-263",
+      "level": 4,
+      "round": 2,
+      "text": "生词已经抄完，可以背了。",
+      "pinyin": "shēng cí yǐ jīng chāo wán， kě yǐ bèi le。",
+      "grammar": [
+        "G4-34",
+        "G4-35",
+        "G4-36"
+      ]
+    },
+    {
+      "id": "L4-264",
+      "level": 4,
+      "round": 2,
+      "text": "老师让我们填空。",
+      "pinyin": "lǎo shī ràng wǒ men tián kòng。",
+      "grammar": [
+        "G4-75"
+      ]
+    },
+    {
+      "id": "L4-265",
+      "level": 4,
+      "round": 2,
+      "text": "他把那件蓝衬衫挑走了。",
+      "pinyin": "tā bǎ nà jiàn lán chèn shān tiāo zǒu le。",
+      "grammar": [
+        "G4-38"
+      ]
+    },
+    {
+      "id": "L4-266",
+      "level": 4,
+      "round": 2,
+      "text": "墙上贴着通知，大家围过去看。",
+      "pinyin": "qiáng shàng tiē zhe tōng zhī， dà jiā wéi guo qù kàn。",
+      "grammar": [
+        "G4-37",
+        "G4-33",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-267",
+      "level": 4,
+      "round": 2,
+      "text": "他把外套脱下来挂在门后。",
+      "pinyin": "tā bǎ wài tào tuō xià lái guà zài mén hòu。",
+      "grammar": [
+        "G4-38"
+      ]
+    },
+    {
+      "id": "L4-268",
+      "level": 4,
+      "round": 2,
+      "text": "他桌上放着眼镜和报纸，刚看完。",
+      "pinyin": "tā zhuō shàng fàng zhe yǎn jìng hé bào zhǐ， gāng kàn wán。",
+      "grammar": [
+        "G4-37",
+        "G4-33",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-269",
+      "level": 4,
+      "round": 2,
+      "text": "请把水烧开。",
+      "pinyin": "qǐng bǎ shuǐ shāo kāi。",
+      "grammar": [
+        "G4-38"
+      ]
+    },
+    {
+      "id": "L4-270",
+      "level": 4,
+      "round": 2,
+      "text": "她用手巾把苹果包好，带着路上吃。",
+      "pinyin": "tā yòng shǒu jīn bǎ píng guǒ bāo hǎo， dài zhe lù shàng chī。",
+      "grammar": [
+        "G4-04",
+        "G4-38",
+        "G4-58"
+      ]
+    },
+    {
+      "id": "L4-271",
+      "level": 4,
+      "round": 2,
+      "text": "他把书给了我。",
+      "pinyin": "tā bǎ shū gěi le wǒ。",
+      "grammar": [
+        "G4-38",
+        "G4-34",
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-272",
+      "level": 4,
+      "round": 2,
+      "text": "他替我向窗外挥了挥手。",
+      "pinyin": "tā tì wǒ xiàng chuāng wài huī le huī shǒu。",
+      "grammar": [
+        "G4-16"
+      ]
+    },
+    {
+      "id": "L4-273",
+      "level": 4,
+      "round": 2,
+      "text": "她心里知道，却不同意。",
+      "pinyin": "tā xīn lǐ zhī dào， què bù tóng yì。",
+      "grammar": [
+        "G4-09",
+        "G4-60",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-274",
+      "level": 4,
+      "round": 2,
+      "text": "他挥手叫我过去。",
+      "pinyin": "tā huī shǒu jiào wǒ guo qù。",
+      "grammar": [
+        "G4-04",
+        "G4-75",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-275",
+      "level": 4,
+      "round": 2,
+      "text": "他摸了摸孩子的头，笑了。",
+      "pinyin": "tā mō le mō hái zi de tóu，xiào le。",
+      "grammar": [
+        "G4-59"
+      ]
+    },
+    {
+      "id": "L4-276",
+      "level": 4,
+      "round": 2,
+      "text": "画家描写了江南美丽的春天。",
+      "pinyin": "huà jiā miáo xiě le jiāng nán měi lì de chūn tiān。",
+      "grammar": [
+        "G4-36"
+      ]
+    },
+    {
+      "id": "L4-277",
+      "level": 4,
+      "round": 2,
+      "text": "书被翻开，停在同一页。",
+      "pinyin": "shū bèi fān kāi， tíng zài tóng yī yè。",
+      "grammar": [
+        "G4-39",
+        "G4-32",
+        "G4-68"
+      ]
+    },
+    {
+      "id": "L4-278",
+      "level": 4,
+      "round": 2,
+      "text": "这些苹果一个比一个大，挑大的拿。",
+      "pinyin": "zhè xiē píng guǒ yí gè bǐ yí gè dà， tiāo dà de ná。",
+      "grammar": [
+        "G4-29",
+        "G4-68",
+        "G4-65"
+      ]
+    },
+    {
+      "id": "L4-279",
+      "level": 4,
+      "round": 2,
+      "text": "那条街妈妈逛了一上午。",
+      "pinyin": "nà tiáo jiē mā ma guàng le yí shàng wǔ。",
+      "grammar": [
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-280",
+      "level": 4,
+      "round": 2,
+      "text": "这个诚实的孩子从不说假话。",
+      "pinyin": "zhè gè chéng shí de hái zi cóng bù shuō jiǎ huà。",
+      "grammar": [
+        "G4-36"
+      ]
+    },
+    {
+      "id": "L4-281",
+      "level": 4,
+      "round": 2,
+      "text": "这新意见说不定符合规定。",
+      "pinyin": "zhè xīn yì jiàn shuō bú dìng fú hé guī dìng。",
+      "grammar": [
+        "G4-27",
+        "G4-60",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-282",
+      "level": 4,
+      "round": 2,
+      "text": "第一名被他获得，大家都很服气。",
+      "pinyin": "dì yī míng bèi tā huò de， dà jiā dōu hěn fú qì。",
+      "grammar": [
+        "G4-39",
+        "G4-71",
+        "G4-01"
+      ]
+    },
+    {
+      "id": "L4-283",
+      "level": 4,
+      "round": 2,
+      "text": "他的成绩是努力的结果。",
+      "pinyin": "tā de chéng jì shì nǔ lì de jié guǒ。",
+      "grammar": [
+        "G4-42"
+      ]
+    },
+    {
+      "id": "L4-284",
+      "level": 4,
+      "round": 2,
+      "text": "他的勇气让人吃惊，谁也没想到。",
+      "pinyin": "tā de yǒng qì ràng rén chī jīng， shuí yě méi xiǎng dào。",
+      "grammar": [
+        "G4-44",
+        "G4-75",
+        "G4-57"
+      ]
+    },
+    {
+      "id": "L4-285",
+      "level": 4,
+      "round": 3,
+      "text": "让你自己选，你就选。",
+      "pinyin": "ràng nǐ zì jǐ xuǎn，nǐ jiù xuǎn。",
+      "grammar": [
+        "G4-75"
+      ]
+    },
+    {
+      "id": "L4-286",
+      "level": 4,
+      "round": 3,
+      "text": "做人讲原则很重要。",
+      "pinyin": "zuò rén jiǎng yuán zé hěn zhòng yào。",
+      "grammar": [
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-287",
+      "level": 4,
+      "round": 3,
+      "text": "他是一个勇敢的挑战者。",
+      "pinyin": "tā shì yí gè yǒng gǎn de tiǎo zhàn zhě。",
+      "grammar": [
+        "G4-36"
+      ]
+    },
+    {
+      "id": "L4-288",
+      "level": 4,
+      "round": 3,
+      "text": "刚才下了一阵大雨，路上全湿了。",
+      "pinyin": "gāng cái xià le yí zhèn dà yǔ， lù shàng quán shī le。",
+      "grammar": [
+        "G4-68",
+        "G4-37",
+        "G4-33"
+      ]
+    },
+    {
+      "id": "L4-289",
+      "level": 4,
+      "round": 3,
+      "text": "大家同意了，可见意见不多。",
+      "pinyin": "dà jiā tóng yì le，kě jiàn yì jiàn bù duō。",
+      "grammar": [
+        "G4-56"
+      ]
+    },
+    {
+      "id": "L4-290",
+      "level": 4,
+      "round": 3,
+      "text": "困难多，阻止不了我们。",
+      "pinyin": "kùn nan duō，zǔ zhǐ bù liǎo wǒ men。",
+      "grammar": [
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-291",
+      "level": 4,
+      "round": 3,
+      "text": "他的计划被大家改了，他也同意。",
+      "pinyin": "tā de jì huà bèi dà jiā gǎi le， tā yě tóng yì。",
+      "grammar": [
+        "G4-39",
+        "G4-44",
+        "G4-57"
+      ]
+    },
+    {
+      "id": "L4-292",
+      "level": 4,
+      "round": 3,
+      "text": "人人受教育是基本权利，应该做到。",
+      "pinyin": "rén rén shòu jiào yù shì jī běn quán lì， yīng gāi zuò dào。",
+      "grammar": [
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-293",
+      "level": 4,
+      "round": 3,
+      "text": "咱们快点走，否则来不及。",
+      "pinyin": "zán men kuài diǎn zǒu，fǒu zé lái bu jí。",
+      "grammar": [
+        "G4-50"
+      ]
+    },
+    {
+      "id": "L4-294",
+      "level": 4,
+      "round": 3,
+      "text": "我们记住学校的规则很重要。",
+      "pinyin": "wǒ men jì zhù xué xiào de guī zé hěn zhòng yào。",
+      "grammar": [
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-295",
+      "level": 4,
+      "round": 3,
+      "text": "他大声说话，图书馆禁止。",
+      "pinyin": "tā dà shēng shuō huà，tú shū guǎn jìn zhǐ。",
+      "grammar": [
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-296",
+      "level": 4,
+      "round": 3,
+      "text": "走路走太快容易累，慢点好。",
+      "pinyin": "zǒu lù zǒu tài kuài róng yì lèi， màn diǎn hǎo。",
+      "grammar": [
+        "G4-58",
+        "G4-69",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-297",
+      "level": 4,
+      "round": 3,
+      "text": "看来政府采取了新措施，大家很高兴。",
+      "pinyin": "kàn lái zhèng fǔ cǎi qǔ le xīn cuò shī， dà jiā hěn gāo xìng。",
+      "grammar": [
+        "G4-25",
+        "G4-61",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-298",
+      "level": 4,
+      "round": 3,
+      "text": "这条河已经处理好，水变清了。",
+      "pinyin": "zhè tiáo hé yǐ jīng chù lǐ hǎo， shuǐ biàn qīng le。",
+      "grammar": [
+        "G4-58",
+        "G4-69",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-299",
+      "level": 4,
+      "round": 3,
+      "text": "列车晚点，由大雨导致。",
+      "pinyin": "liè chē wǎn diǎn，yóu dà yǔ dǎo zhì。",
+      "grammar": [
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-300",
+      "level": 4,
+      "round": 3,
+      "text": "请把东西放在原位，别乱放。",
+      "pinyin": "qǐng bǎ dōng xī fàng zài yuán wèi， bié luàn fàng。",
+      "grammar": [
+        "G4-32",
+        "G4-38",
+        "G4-33"
+      ]
+    },
+    {
+      "id": "L4-301",
+      "level": 4,
+      "round": 3,
+      "text": "天渐渐亮了，路上有人了。",
+      "pinyin": "tiān jiàn jiàn liàng le， lù shàng yǒu rén le。",
+      "grammar": [
+        "G4-07",
+        "G4-37",
+        "G4-33"
+      ]
+    },
+    {
+      "id": "L4-302",
+      "level": 4,
+      "round": 3,
+      "text": "大家排队，好快点进去。",
+      "pinyin": "dà jiā pái duì，hǎo kuài diǎn jìn qù。",
+      "grammar": [
+        "G4-58"
+      ]
+    },
+    {
+      "id": "L4-303",
+      "level": 4,
+      "round": 3,
+      "text": "这是厂里新进的机器，还没用过。",
+      "pinyin": "zhè shì chǎng lǐ xīn jìn de jī qì， hái méi yòng guo。",
+      "grammar": [
+        "G4-73",
+        "G4-12",
+        "G4-57"
+      ]
+    },
+    {
+      "id": "L4-304",
+      "level": 4,
+      "round": 3,
+      "text": "他微微一笑，却走了。",
+      "pinyin": "tā wēi wēi yí xiào，què zǒu le。",
+      "grammar": [
+        "G4-09"
+      ]
+    },
+    {
+      "id": "L4-305",
+      "level": 4,
+      "round": 3,
+      "text": "大家保护环境很重要，从小事做起。",
+      "pinyin": "dà jiā bǎo hù huán jìng hěn zhòng yào， cóng xiǎo shì zuò qǐ。",
+      "grammar": [
+        "G4-37",
+        "G4-34",
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-306",
+      "level": 4,
+      "round": 3,
+      "text": "看来他这几天心情很稳定。",
+      "pinyin": "kàn lái tā zhè jǐ tiān xīn qíng hěn wěn dìng。",
+      "grammar": [
+        "G4-25"
+      ]
+    },
+    {
+      "id": "L4-307",
+      "level": 4,
+      "round": 3,
+      "text": "他嘴巴甜，让大家喜欢。",
+      "pinyin": "tā zuǐ ba tián，ràng dà jiā xǐ huan。",
+      "grammar": [
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-308",
+      "level": 4,
+      "round": 3,
+      "text": "他弄坏杯子，让我很生气。",
+      "pinyin": "tā nòng huài bēi zi，ràng wǒ hěn shēng qì。",
+      "grammar": [
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-309",
+      "level": 4,
+      "round": 3,
+      "text": "他闭眼休息，对眼睛很好。",
+      "pinyin": "tā bì yǎn xiū xī， duì yǎn jīng hěn hǎo。",
+      "grammar": [
+        "G4-58",
+        "G4-69",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-310",
+      "level": 4,
+      "round": 3,
+      "text": "他们讨论并解决了这个问题。",
+      "pinyin": "tā men tǎo lùn bìng jiě jué le zhè gè wèn tí。",
+      "grammar": [
+        "G4-19"
+      ]
+    },
+    {
+      "id": "L4-311",
+      "level": 4,
+      "round": 3,
+      "text": "门前站着两个士兵，检查来往的人。",
+      "pinyin": "mén qián zhàn zhe liǎng gè shì bīng， jiǎn chá lái wǎng de rén。",
+      "grammar": [
+        "G4-61",
+        "G4-34",
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-312",
+      "level": 4,
+      "round": 3,
+      "text": "敌人被打败，战斗很快结束。",
+      "pinyin": "dí rén bèi dǎ bài， zhàn dòu hěn kuài jié shù。",
+      "grammar": [
+        "G4-39",
+        "G4-03",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-313",
+      "level": 4,
+      "round": 3,
+      "text": "这是一场激烈的比赛，观众都站起来了。",
+      "pinyin": "zhè shì yì chǎng jī liè de bǐ sài， guān zhòng dōu zhàn qǐ lái le。",
+      "grammar": [
+        "G4-36"
+      ]
+    },
+    {
+      "id": "L4-314",
+      "level": 4,
+      "round": 3,
+      "text": "他独自住在城市的老房子。",
+      "pinyin": "tā dú zì zhù zài chéng shì de lǎo fáng zi。",
+      "grammar": [
+        "G4-13",
+        "G4-32",
+        "G4-33"
+      ]
+    },
+    {
+      "id": "L4-315",
+      "level": 4,
+      "round": 3,
+      "text": "路上堵着一排车，走不动了。",
+      "pinyin": "lù shàng dǔ zhe yì pái chē， zǒu bú dòng le。",
+      "grammar": [
+        "G4-68",
+        "G4-60",
+        "G4-37"
+      ]
+    },
+    {
+      "id": "L4-316",
+      "level": 4,
+      "round": 3,
+      "text": "他感到恶心，让大家很担心。",
+      "pinyin": "tā gǎn dào ě xin，ràng dà jiā hěn dān xīn。",
+      "grammar": [
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-317",
+      "level": 4,
+      "round": 3,
+      "text": "同学们纷纷说，一次比一次好。",
+      "pinyin": "tóng xué men fēn fēn shuō，yí cì bǐ yí cì hǎo。",
+      "grammar": [
+        "G4-29"
+      ]
+    },
+    {
+      "id": "L4-318",
+      "level": 4,
+      "round": 3,
+      "text": "他为心中美好的理想奋斗。",
+      "pinyin": "tā wèi xīn zhōng měi hǎo de lǐ xiǎng fèn dòu。",
+      "grammar": [
+        "G4-36"
+      ]
+    },
+    {
+      "id": "L4-319",
+      "level": 4,
+      "round": 3,
+      "text": "楼上住着一位老人，很少出门。",
+      "pinyin": "lóu shàng zhù zhe yí wèi lǎo rén， hěn shǎo chū mén。",
+      "grammar": [
+        "G4-68",
+        "G4-37",
+        "G4-33"
+      ]
+    },
+    {
+      "id": "L4-320",
+      "level": 4,
+      "round": 3,
+      "text": "他呼喊救命，大家都听见了，赶紧报警。",
+      "pinyin": "tā hū hǎn jiù mìng， dà jiā dōu tīng jiàn le， gǎn jǐn bào jǐng。",
+      "grammar": [
+        "G4-53",
+        "G4-54",
+        "G4-66"
+      ]
+    },
+    {
+      "id": "L4-321",
+      "level": 4,
+      "round": 3,
+      "text": "他走慢了些，等她过来。",
+      "pinyin": "tā zǒu màn le xiē， děng tā guo lái。",
+      "grammar": [
+        "G4-61",
+        "G4-34",
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-322",
+      "level": 4,
+      "round": 3,
+      "text": "门口集合了不少人，等着出发。",
+      "pinyin": "mén kǒu jí hé le bù shǎo rén， děng zhe chū fā。",
+      "grammar": [
+        "G4-60",
+        "G4-37",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-323",
+      "level": 4,
+      "round": 3,
+      "text": "这个消息使他极其激动，一夜没睡。",
+      "pinyin": "zhè gè xiāo xī shǐ tā jí qí jī dòng， yí yè méi shuì。",
+      "grammar": [
+        "G4-05",
+        "G4-68",
+        "G4-65"
+      ]
+    },
+    {
+      "id": "L4-324",
+      "level": 4,
+      "round": 3,
+      "text": "春天是一年最好的季节，到处是花。",
+      "pinyin": "chūn tiān shì yì nián zuì hǎo de jì jié， dào chù shì huā。",
+      "grammar": [
+        "G4-42",
+        "G4-58",
+        "G4-69"
+      ]
+    },
+    {
+      "id": "L4-325",
+      "level": 4,
+      "round": 3,
+      "text": "演讲比赛的一等奖给了他。",
+      "pinyin": "yǎn jiǎng bǐ sài de yì děng jiǎng gěi le tā。",
+      "grammar": [
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-326",
+      "level": 4,
+      "round": 3,
+      "text": "气温即将下降，注意保暖。",
+      "pinyin": "qì wēn jí jiāng xià jiàng， zhù yì bǎo nuǎn。",
+      "grammar": [
+        "G4-07",
+        "G4-37",
+        "G4-33"
+      ]
+    },
+    {
+      "id": "L4-327",
+      "level": 4,
+      "round": 3,
+      "text": "学习要分阶段，不能急。",
+      "pinyin": "xué xí yào fēn jiē duàn，bù néng jí。",
+      "grammar": [
+        "G4-59"
+      ]
+    },
+    {
+      "id": "L4-328",
+      "level": 4,
+      "round": 3,
+      "text": "他干劲足，让老板很满意。",
+      "pinyin": "tā gàn jìn zú， ràng lǎo bǎn hěn mǎn yì。",
+      "grammar": [
+        "G4-75",
+        "G4-34",
+        "G4-35"
+      ]
+    },
+    {
+      "id": "L4-329",
+      "level": 4,
+      "round": 3,
+      "text": "这个消息让人吃惊，谁也没想到。",
+      "pinyin": "zhè gè xiāo xī ràng rén chī jīng， shuí yě méi xiǎng dào。",
+      "grammar": [
+        "G4-44",
+        "G4-53",
+        "G4-54"
+      ]
+    },
+    {
+      "id": "L4-330",
+      "level": 4,
+      "round": 3,
+      "text": "这里住着很多居民，生活很方便。",
+      "pinyin": "zhè lǐ zhù zhe hěn duō jū mín， shēng huó hěn fāng biàn。",
+      "grammar": [
+        "G4-34",
+        "G4-35",
+        "G4-36"
+      ]
+    },
+    {
+      "id": "L4-331",
+      "level": 4,
+      "round": 3,
+      "text": "试卷已经交了，不能再改。",
+      "pinyin": "shì juǎn yǐ jīng jiāo le， bù néng zài gǎi。",
+      "grammar": [
+        "G4-03",
+        "G4-60",
+        "G4-34"
+      ]
+    },
+    {
+      "id": "L4-332",
+      "level": 4,
+      "round": 3,
+      "text": "这是一瓶凉的矿泉水。",
+      "pinyin": "zhè shì yì píng liáng de kuàng quán shuǐ。",
+      "grammar": [
+        "G4-36"
+      ]
+    },
+    {
+      "id": "L4-333",
+      "level": 4,
+      "round": 3,
+      "text": "孩子这学期的学费包括书费。",
+      "pinyin": "hái zi zhè xué qī de xué fèi bāo kuò shū fèi。",
+      "grammar": [
+        "G4-36"
+      ]
+    },
+    {
+      "id": "L4-334",
+      "level": 4,
+      "round": 3,
+      "text": "他把名单列出来，一个个打电话。",
+      "pinyin": "tā bǎ míng dān liè chū lái， yí gè gè dǎ diàn huà。",
+      "grammar": [
+        "G4-03",
+        "G4-38",
+        "G4-61"
+      ]
+    },
+    {
+      "id": "L4-335",
+      "level": 4,
+      "round": 3,
+      "text": "老师急忙改了时间，通知了大家。",
+      "pinyin": "lǎo shī jí máng gǎi le shí jiān， tōng zhī le dà jiā。",
+      "grammar": [
+        "G4-07",
+        "G4-34",
+        "G4-35"
+      ]
+    }
+  ]
+}

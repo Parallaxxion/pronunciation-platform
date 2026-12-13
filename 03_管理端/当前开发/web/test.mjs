@@ -187,7 +187,7 @@ test('固定界面不依赖可用存储或风格下拉，导航只规范当前UR
   };
   assert.equal(applyFixedTheme(browser).path,'/blue/');
   assert.equal(browser.document.body.dataset.theme,'senior');
-  assert.match(browser.document.title,/学院蓝/);
+  assert.equal(browser.document.title,'中文发音智能诊断与评价系统');
   assert.deepEqual(updates,['/blue/#recordings']);
 });
 

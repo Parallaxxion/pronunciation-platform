@@ -1,0 +1,65 @@
+{
+  "ok": true,
+  "checks": [
+    "student_role_has_only_three_student_menus",
+    "real_audio_upload",
+    "actual_model_student_result_complete",
+    "actual_server_model_identity",
+    "success_excludes_completed_question",
+    "student_cannot_read_admin",
+    "anonymous_cannot_read_diagnosis",
+    "management_sync_real_result",
+    "student_management_error_type_position_match",
+    "target_save_response",
+    "target_config_and_gap",
+    "recording_time_device_visible",
+    "automatic_machine_prelabel_task",
+    "workbench_task_eventually_available",
+    "annotation_uses_admin_session",
+    "actual_machine_prelabels_dashed",
+    "annotation_draft",
+    "annotation_confirm",
+    "workbench_gold_mirrors_management",
+    "next_unfinished_task",
+    "gold_history_ui",
+    "gold_json_export",
+    "deleted_recording_hides_annotation_task",
+    "delete_and_ui_undo_restore",
+    "proposition_validate_gate",
+    "proposition_stats_gate",
+    "proposition_publish_gate",
+    "proposition_question_creation",
+    "proposition_question_delete",
+    "proposition_test_question_soft_deleted",
+    "mobile_entry_no_horizontal_overflow",
+    "no_browser_page_errors"
+  ],
+  "model": "whisper:small+weighted-dp-v2;text-proxy;f0-evidence",
+  "input": {
+    "file": "synthetic-substitution.wav",
+    "sha256": "cdaa3094682e1dd86a15c79a67bece056abda9941eb39e511ac1df364b03195f",
+    "scope": "synthetic speech on campus server, not human accuracy evidence"
+  },
+  "tone_report": "strict",
+  "configuration_source": "demo-profile.json written by the launcher; model identity verified in result",
+  "diagnosis": {
+    "status": "completed",
+    "recognized_text": "这是我朋友,他叫小红。",
+    "errors": [
+      {
+        "type": "substitution",
+        "char_index": 8,
+        "actual": "hong2",
+        "expected": "ming2"
+      }
+    ]
+  },
+  "elapsed_until_result_seconds": 1.094,
+  "recording_id": "977367a3-b016-4f88-99f7-c8f4822f22a5",
+  "limitations": [
+    "No real SMTP",
+    "No real microphone capture",
+    "Gold was explicitly constructed for interface testing"
+  ],
+  "errors": []
+}

@@ -1,0 +1,14 @@
+test_changes_feed_and_invalid_audio (__main__.AnnotationTests.test_changes_feed_and_invalid_audio) ... ok
+test_dedup_freeze_and_batch_rollback (__main__.AnnotationTests.test_dedup_freeze_and_batch_rollback) ... ok
+test_draft_next_and_deleted_source (__main__.AnnotationTests.test_draft_next_and_deleted_source) ... ok
+test_eight_types_roundtrip_export_history (__main__.AnnotationTests.test_eight_types_roundtrip_export_history) ... ok
+test_empty_confirmation_and_audio_required (__main__.AnnotationTests.test_empty_confirmation_and_audio_required) ... ok
+test_idempotency_and_concurrent_version (__main__.AnnotationTests.test_idempotency_and_concurrent_version) ... ok
+test_position_and_required_fields (__main__.AnnotationTests.test_position_and_required_fields) ... ok
+test_prelabel_confirm_correct_reject (__main__.AnnotationTests.test_prelabel_confirm_correct_reject) ... ok
+test_privacy_and_permissions (__main__.AnnotationTests.test_privacy_and_permissions) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 3.032s
+
+OK

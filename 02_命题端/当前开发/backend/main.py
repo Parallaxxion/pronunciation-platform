@@ -55,6 +55,12 @@ app.add_middleware(
 )
 
 
+# Annotation storage remains independent of the question bank.
+from backend.annotations import router as annotation_router
+from fastapi.staticfiles import StaticFiles
+app.include_router(annotation_router)
+app.mount("/annotation", StaticFiles(directory=str(ROOT / "frontend" / "annotation"), html=True), name="annotation-workbench")
+
 @app.middleware("http")
 async def no_cache_api(request, call_next):
     """题库会导入/发布更新，API 响应禁止浏览器缓存，避免读到旧题库。"""

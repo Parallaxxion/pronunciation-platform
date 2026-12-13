@@ -62,7 +62,7 @@ def email_environment(enabled, config_file, student_source, inherited=None):
 
 def copy_source(source,target):
     if not source.is_dir():raise SystemExit(f'源码目录不存在：{source}')
-    ignored={'.git','.venv','node_modules','__pycache__','.pytest_cache','.mypy_cache','.ruff_cache','original','wav'}
+    ignored={'.git','.venv','node_modules','__pycache__','.pytest_cache','.mypy_cache','.ruff_cache','original','wav','runtime-data','annotation-data','.annotation-test','wheels'}
     manifest={str(p.relative_to(source)):hashlib.sha256(p.read_bytes()).hexdigest()
               for p in sorted(source.rglob('*')) if p.is_file() and not (set(p.relative_to(source).parts)&ignored)
               and p.suffix not in {'.db','.sqlite3','.pyc'} and p.name!='.env'}
@@ -143,11 +143,15 @@ def main():
     proposition_token=private_token(root/'proposition-token.txt')
     student_token=private_token(root/'student-sync-token.txt')
     student_stats_token=private_token(root/'student-stats-token.txt')
+    account_token=private_token(root/'student-account-token.txt')
     env={**without_mail_settings(os.environ),'ADMIN_TOKEN':token,'ADMIN_ACTOR':'本机演示管理员','ADMIN_DATA_DIR':str(root/'management'),'PORTAL_DEMO':'1','ADMIN_PUBLIC_ORIGIN':f'http://127.0.0.1:{args.port}','STUDENT_BASE_URL':f'http://127.0.0.1:{args.port+1}','PROPOSITION_BASE_URL':f'http://127.0.0.1:{args.port+2}'}
     # A demo must not inherit production identities, SMTP or secure-cookie configuration.
     for key in ['ADMIN_AUTH_FILE','ADMIN_COOKIE_SECURE','PROPOSITION_SERVICE_TOKEN','SMTP_HOST','SMTP_USER','SMTP_PASSWORD','SMTP_FROM']:env.pop(key,None)
     env['PROPOSITION_SERVICE_TOKEN']=proposition_token
+    env['ANNOTATION_INTEGRATION']='1' if (args.proposition_source/'backend/annotations.py').exists() else '0'
+    env['ANNOTATION_DATA_DIR']=str(root/'annotation-data')
     env['STUDENT_STATS_TOKEN']=student_stats_token
+    env['STUDENT_ACCOUNT_TOKEN']=account_token
     env['PORTAL_FIXTURES']='0' if args.without_fixtures else '1'
     os.environ.update({k:env[k] for k in ['ADMIN_TOKEN','ADMIN_ACTOR','ADMIN_DATA_DIR','PORTAL_DEMO','ADMIN_PUBLIC_ORIGIN','STUDENT_BASE_URL','PROPOSITION_BASE_URL']})
     os.environ.pop('ADMIN_AUTH_FILE',None)
@@ -164,7 +168,7 @@ def main():
     student_env.update(mail_env)
     run(['-m','app.init_db'],student/'backend',student_env,log)
     prop_env={**env,'BANK_DB':str(root/'question-bank.db')}
-    for key in ['ADMIN_TOKEN','ADMIN_ACTOR','ADMIN_DATA_DIR','STUDENT_SERVICE_TOKEN','STUDENT_STATS_TOKEN']:
+    for key in ['ADMIN_TOKEN','ADMIN_ACTOR','ADMIN_DATA_DIR','STUDENT_SERVICE_TOKEN','STUDENT_STATS_TOKEN','STUDENT_ACCOUNT_TOKEN']:
         prop_env.pop(key,None)
     if (prop/'scripts/bootstrap_db.py').exists():
         run(['scripts/bootstrap_db.py','--db',prop_env['BANK_DB']],prop,prop_env,log)
@@ -190,7 +194,7 @@ def main():
             except httpx.HTTPError:
                 if time.monotonic()>deadline:raise SystemExit('服务启动超时，请检查 services.log')
                 time.sleep(.2)
-        print(f'学院蓝: http://127.0.0.1:{args.port}/blue/',flush=True)
+        print(f'系统入口: http://127.0.0.1:{args.port}/blue/',flush=True)
         with httpx.Client(base_url=f'http://127.0.0.1:{args.port+2}',timeout=90,trust_env=False,
                           headers={'Authorization':'Bearer '+proposition_token}) as client:
             results=[]
@@ -202,6 +206,7 @@ def main():
             failed=[r['level'] for r in results if r['http_status']>=400]
             print('题库发布门禁：'+('全部等级通过' if not failed else '未通过等级 '+str(failed)+'；保留真实缺口，请在命题工作区处理'),flush=True)
         worker_env={**env,'STUDENT_SERVICE_TOKEN':student_token}
+        worker_env.pop('STUDENT_ACCOUNT_TOKEN',None)
         processes.append(subprocess.Popen([sys.executable,str(HERE/'demo_sync.py'),
             '--admin',f'http://127.0.0.1:{args.port}',
             '--student',f'http://127.0.0.1:{args.port+1}',

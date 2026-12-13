@@ -1,0 +1,49 @@
+{
+  "checks": [
+    {
+      "path": "/healthz",
+      "authenticated": false,
+      "status": 200
+    },
+    {
+      "path": "/annotation/",
+      "authenticated": false,
+      "status": 200
+    },
+    {
+      "path": "/annotation/app.mjs",
+      "authenticated": false,
+      "status": 200
+    },
+    {
+      "path": "/docs",
+      "authenticated": false,
+      "status": 200
+    },
+    {
+      "path": "/api/annotations/tasks",
+      "authenticated": false,
+      "status": 401
+    },
+    {
+      "path": "/api/annotations/tasks",
+      "authenticated": true,
+      "status": 200
+    },
+    {
+      "path": "/api/annotations/export",
+      "authenticated": true,
+      "status": 200
+    },
+    {
+      "path": "/api/questions?level=7&status=published",
+      "authenticated": false,
+      "status": 200
+    }
+  ],
+  "passed": 8,
+  "initialization": "7701 questions / 7 levels published",
+  "python": "3.13.12",
+  "dependencies": "18 wheels; clean virtualenv offline install",
+  "http_test": "host interpreter using clean environment site-packages due sandbox networking restriction"
+}

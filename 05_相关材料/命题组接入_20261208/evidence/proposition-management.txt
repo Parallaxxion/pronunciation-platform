@@ -1,0 +1,65 @@
+=== 1. 服务信息与权限边界 ===
+  PASS 服务信息返回 200
+  PASS 认证已启用
+  PASS 一级题库已导入
+  PASS 读取题库不要求令牌
+  PASS 未授权写入 → 401
+  PASS 只读令牌写入 → 403
+  PASS 只读令牌可读
+=== 2. 新增、幂等与重复键 ===
+  PASS 缺少 Idempotency-Key → 422
+  PASS 新增题目 → 201
+  PASS 同键同请求重放 → 201 且同一题
+  PASS 同键不同请求 → 409
+  PASS 重复编号 → 409
+=== 3. 版本冲突、编辑与历史 ===
+  PASS 新增后版本为 1
+  PASS 旧版本编辑 → 409
+  PASS 正确版本编辑 → 200 且版本 2
+  PASS 题目内容版本递增
+  PASS 历史包含两个版本
+  PASS 历史保留旧题文
+  PASS 旧版本快照可读取
+  PASS 当前快照为新题文
+=== 4. 软删除与恢复 ===
+  PASS 错误版本删除 → 409
+  PASS 软删除 → 200 且 deleted
+  PASS 默认列表不含已删除题
+  PASS deleted=true 可查看已删除题
+  PASS 按版本恢复 → 200
+=== 5. 输入校验与批量导入 ===
+  PASS 拼音数量不一致 → 422
+  PASS 导入 dry_run → 200 且 2 条有效
+  PASS dry_run 不写入
+  PASS 批量导入 → 创建 2 条
+  PASS 导入同键重放不重复
+  PASS 重放后总数不增加
+=== 6. 覆盖写回、冲突与统计 ===
+  PASS 覆盖快照首次应用 → applied=true
+  PASS rec_count 写回为 3
+  PASS 同版本重放 → applied=false
+  PASS 同版本不同内容 → 409
+  PASS 旧版本覆盖 → 409
+  PASS 未知题号 → 422
+  PASS 统计返回 200
+  PASS 统计覆盖数 >= 2
+  PASS 统计保留目标与缺口
+  PASS 空等级统计返回 0 而非 404
+=== 7. 导出与校验 ===
+  PASS 未授权导出 → 401
+  PASS 导出 ZIP → 200
+  PASS 导出包校验通过
+  PASS 导出题数为当前题库+3
+  PASS 导出包包含四类文件
+=== 8. 审计与撤销 ===
+  PASS 创建撤销测试题
+  PASS 更新撤销测试题 → 版本 2
+  PASS 操作记录可查
+  PASS 更新操作可撤销
+  PASS 撤销更新 → 200
+  PASS 撤销后题文恢复
+  PASS 撤销产生新版本
+  PASS 重复撤销 → 409
+
+=== 结果：54 通过 / 0 失败（共 54 项）===
+测试记录已写入：reports/level1/api_management_test_20261208_195121.txt

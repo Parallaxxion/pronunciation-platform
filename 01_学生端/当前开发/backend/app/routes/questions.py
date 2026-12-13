@@ -113,6 +113,8 @@ def public_question(snapshot):
 
 def create_practice(db, snapshot, user):
     snapshot = {k:v for k,v in snapshot.items() if not k.startswith('_')}
+    from ..services.account_control import require_active
+    require_active(db, user.id)
     # Caller holds BEGIN IMMEDIATE, serialized with the successful upload commit.
     require_unread_question(db, user.id, snapshot['question_id'])
     question = db.get(Question, snapshot['question_id'])

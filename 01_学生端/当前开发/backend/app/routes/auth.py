@@ -24,14 +24,15 @@ from fastapi import (
 )
 
 from fastapi.responses import JSONResponse
-from sqlalchemy import select, update
+from sqlalchemy import select, update, text
 
 from ..database import SessionLocal
+from ..services.account_control import require_active, invitation_for_token
 from ..services.mail_config import smtp_settings, verification_path, require_mail_origin
 from ..models import (
     User,
     EmailVerificationToken,
-    LoginSession
+    LoginSession, AccountInvitation
 )
 
 
@@ -155,6 +156,7 @@ def send_verification_email(email, link):
 
 
 def issue_verification(db, user, request, message):
+    require_active(db, user.id)
     try:
         validate_email_verification()
         path = verification_path(os.getenv('EMAIL_VERIFICATION_PATH', '/static/auth.html'))
@@ -220,6 +222,7 @@ class RegisterData(BaseModel):
     )
 
     consent: bool
+    invitation_token: str | None = Field(default=None, min_length=20, max_length=256)
 
 
 class LoginData(BaseModel):
@@ -270,7 +273,13 @@ def register(data: RegisterData, request: Request):
     email = str(data.email).strip().lower()
 
     with SessionLocal() as db:
-
+        db.execute(text('BEGIN IMMEDIATE'))
+        invitation = invitation_for_token(db, data.invitation_token) if data.invitation_token else None
+        if invitation and invitation.email != email:
+            raise HTTPException(400, '邀请邮箱不匹配')
+        reserved = db.scalar(select(AccountInvitation).where(AccountInvitation.email == email))
+        if reserved and reserved.status != 'consumed' and not invitation:
+            raise HTTPException(409, '此邮箱已有注册邀请，请使用最新邀请链接或联系管理员')
         existing = db.scalar(
             select(User).where(User.email == email)
         )
@@ -282,7 +291,7 @@ def register(data: RegisterData, request: Request):
             )
 
         # 为学生生成匿名编号
-        anonymous_id = "S-" + uuid.uuid4().hex.upper()
+        anonymous_id = invitation.anonymous_id if invitation else "S-" + uuid.uuid4().hex.upper()
 
         # 对密码进行哈希处理
         hashed_password = password_hasher.hash(
@@ -304,7 +313,12 @@ def register(data: RegisterData, request: Request):
 
         db.add(user)
         db.flush()
-
+        if invitation:
+            from .accounts import audit, current
+            before = {'kind':'invitation','version':invitation.version,'status':invitation.status}
+            invitation.status = 'consumed'; invitation.version += 1
+            audit(db, user.anonymous_id, 'student-self-registration', 'activate', '本人注册并同意用途，邮箱待验证',
+                  before, current(db,user.anonymous_id)[1])
         return issue_verification(
             db, user, request, "注册成功，请完成邮箱验证"
         )
@@ -387,6 +401,7 @@ def verify_email(data: VerifyData, request: Request):
                 detail="账号不存在"
             )
 
+        require_active(db, user.id)
         now = utc_now()
         consumed = db.execute(
             update(EmailVerificationToken)
@@ -424,6 +439,7 @@ def login(
     email = str(data.email).strip().lower()
 
     with SessionLocal() as db:
+        db.execute(text('BEGIN IMMEDIATE'))
 
         user = db.scalar(
             select(User).where(User.email == email)
@@ -441,6 +457,8 @@ def login(
                 status_code=401,
                 detail="邮箱或密码错误"
             )
+
+        require_active(db, user.id)
 
         # 未完成邮箱验证，禁止登录
         if not user.email_verified:
@@ -519,6 +537,7 @@ def get_current_user(request: Request):
                 detail="无效的学生账号"
             )
 
+        require_active(db, user.id)
         return user
 
 
@@ -569,3 +588,11 @@ def logout(request: Request, response: Response):
     return {
         "message": "已退出登录"
     }
+
+
+@router.post('/invitation')
+def read_invitation(data: VerifyData, request: Request):
+    check_origin(request)
+    with SessionLocal() as db:
+        invitation = invitation_for_token(db, data.token)
+        return {'email':invitation.email, **invitation.profile, 'expires_at':invitation.expires_at.isoformat()}

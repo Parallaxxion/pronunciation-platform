@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>人工标注工作台 · 中文发音智能诊断与评价系统</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div><p class="eyebrow">中文发音智能诊断与评价系统</p><h1>人工标注工作台</h1>
+  <p>回听真实录音，复核机器预标，保存可追溯的人工金标。</p></div>
+  <nav><a href="../manage.html">题目管理</a><a href="?view=records">金标记录</a><button id="export-all">导出全部金标 JSON</button></nav></header>
+<section class="connection">
+  <label id="token-label">服务令牌 <input id="token" type="password" autocomplete="off" placeholder="仅在当前标签页保存"></label>
+  <button id="connect">连接 / 刷新</button>
+  <label>标注人员 <input id="annotator" maxlength="100" placeholder="填写姓名或工作编号"></label>
+  <span id="mode"></span>
+</section>
+<p id="message" role="status" aria-live="polite">正在连接标注服务…</p>
+<main>
+  <aside class="panel tasks"><h2>录音任务 <span id="total"></span></h2>
+    <label>任务范围 <select id="filter"><option value="unfinished">未完成</option><option value="">全部</option><option value="confirmed">已确认金标</option><option value="draft">草稿</option></select></label>
+    <label>录音编号 <input id="search" type="search" placeholder="完整录音编号"></label><button id="find">查询</button>
+    <div id="task-list"></div><div class="pager"><button id="prev-page">上一页</button><span id="page"></span><button id="next-page">下一页</button></div>
+  </aside>
+  <section class="panel workspace">
+    <div class="section-title"><h2 id="recording-title">请选择录音</h2><span id="task-status"></span></div>
+    <p id="metadata" class="muted"></p><p id="snapshot" class="muted"></p>
+    <audio id="audio" controls preload="metadata"></audio><p id="audio-status" class="muted"></p>
+    <p class="legend"><span class="machine-key">虚线：机器预标</span> <span class="gold-key">实线：人工标注</span></p>
+    <p id="full-text"></p><div id="sentence" aria-label="可选择的汉字和字间位置"></div>
+    <p class="muted">点汉字标注字符偏误，点竖线标注字间偏误；句首、句尾也可选。</p>
+    <h3>机器预标 <span id="machine-status"></span></h3><div id="prelabels"></div>
+    <h3>人工标注</h3><div id="annotations"></div>
+    <label class="checkbox"><input type="checkbox" id="no-errors">已回听，确认该录音无偏误</label>
+    <label>整条录音备注 <textarea id="gold-note" rows="2" maxlength="4000"></textarea></label>
+    <footer><button id="save-draft">保存草稿</button><button id="confirm" class="primary">确认并保存金标</button>
+      <button id="next-task">下一条未标注</button><button id="export-one">导出本条 JSON</button></footer>
+    <p id="dirty" class="muted"></p>
+  </section>
+  <aside class="panel editor"><h2 id="edit-title">添加偏误</h2>
+    <form id="annotation-form">
+      <label>偏误类型 <select id="type"></select></label>
+      <label>位置 <select id="position"></select></label>
+      <label id="actual-label">实际读音 / 填充音 <input id="actual" maxlength="500" placeholder="例如 ni2、呃"></label>
+      <label id="count-label" hidden>总出现次数 <input id="count" type="number" min="2" max="1000" value="2"></label>
+      <label id="duration-label" hidden>不当停顿时长（毫秒）<input id="duration" type="number" min="1" max="3600000" placeholder="例如 1200"></label>
+      <label>问题说明 <textarea id="note" rows="4" maxlength="2000" placeholder="语调偏误必须填写，例如陈述句句末上扬"></textarea></label>
+      <button class="primary" type="submit">应用到本条标注</button><button id="cancel-edit" type="button">取消编辑</button>
+    </form>
+    <p class="muted">“重复次数”指该字总共出现的次数，正确读一次、重复一次记为 2。应用后还需保存草稿或确认金标。</p>
+    <details><summary>接入录音（维护人员）</summary><p>通常由管理端自动同步。独立运行时，可导入符合接入契约的任务 JSON，并为选中任务上传对应标准 WAV。</p>
+      <label>任务清单 JSON <input id="import-file" type="file" accept="application/json,.json"></label>
+      <label>当前录音 WAV <input id="audio-file" type="file" accept="audio/wav,.wav"></label>
+    </details>
+  </aside>
+</main>
+<script type="module" src="app.mjs"></script>
+</body></html>

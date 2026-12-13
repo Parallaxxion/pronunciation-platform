@@ -1,0 +1,9 @@
+{
+  "p0_open": 0,
+  "p1_open": 0,
+  "issues": 9,
+  "all_issues_resolved": true,
+  "manual_review_gate": "pass",
+  "bank_sha256": "5123e88761c1105e98dfe2c9f017c8a4d91321fcf1e96767c99fd09ec5c40108",
+  "seven_banks_manifest_match": true
+}

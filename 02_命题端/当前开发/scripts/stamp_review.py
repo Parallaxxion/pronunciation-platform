@@ -7,7 +7,8 @@
     python scripts/stamp_review.py --level 1 --dry-run
 
 说明：
-- 只添加/更新 bank_sha256、bank_path、stamped_at，不改动 issues 和 status。
+- 更新 bank_sha256、bank_path、stamped_at，并重算已有的 p0_open/p1_open/p2_open 汇总。
+- 不改动 issues 和 status，不代替人工复核或关闭问题。
 - 发布门禁读取到 bank_sha256 时会与 banks/levelN/final.json 的实际哈希比较；
   不一致则拒绝发布，提示重新复核。
 - 复核文件不存在时会创建最小骨架，仍需人工填写 issues。
@@ -53,6 +54,11 @@ def main():
         sys.exit(1)
     data.setdefault("level", args.level)
     data.setdefault("issues", [])
+    for severity in ("P0", "P1", "P2"):
+        field = severity.lower() + "_open"
+        if field in data:
+            data[field] = sum(1 for issue in data["issues"]
+                              if issue.get("severity") == severity and issue.get("status") != "resolved")
     data["bank_sha256"] = digest
     data["bank_path"] = str(bank.relative_to(ROOT)) if bank.is_relative_to(ROOT) else str(bank)
     data["stamped_at"] = datetime.now(CN).isoformat(timespec="seconds")

@@ -125,7 +125,7 @@ def create_app(data_dir=None, accounts=None):
 
     @app.get('/api/health')
     def health():
-        return {'status': 'ok', 'service': 'management', 'version': '0.4.0'}
+        return {'status': 'ok', 'service': 'management', 'version': '0.4.0', 'annotation_workbench': os.environ.get('ANNOTATION_INTEGRATION') == '1'}
 
     @app.post('/api/session')
     def login(request: Request, response: Response, authorization: HTTPAuthorizationCredentials | None = Depends(bearer)):
@@ -327,6 +327,12 @@ def create_app(data_dir=None, accounts=None):
                       request: Request, account=Depends(writer)):
         return await mutate(request, account, lambda db: store.set_deleted(db, kind, entity_id, body.expected_version, False, account['actor']))
 
+    if os.environ.get('ANNOTATION_INTEGRATION') == '1':
+        from admin_annotation_extension import install as install_workbench
+        install_workbench(app, store, current, writer)
+
+    from student_accounts import install as install_student_accounts
+    install_student_accounts(app, writer)
     from portal import install
     install(app, current, writer)
 

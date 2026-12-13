@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "date": "2026-12-09",
+  "release": "20261209-accounts",
+  "student_counts_preserved": {
+    "users": 10,
+    "recordings": 8,
+    "practice_sessions": 8
+  },
+  "audio_files_preserved": 16,
+  "management_account_gateway": true,
+  "old_users_default_active": true,
+  "unauthenticated_and_sync_credentials_denied": true,
+  "private_credentials_printed": false,
+  "public_link_owner": "senior",
+  "human_recording_acceptance": "user_pending"
+}

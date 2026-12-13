@@ -55,6 +55,8 @@ def receipt(recording, duplicate=False):
 
 
 def check_practice(db, practice_id, client_id, user_id):
+    from ..services.account_control import require_active
+    require_active(db, user_id)
     practice = db.get(PracticeSession, practice_id)
     if practice is None or practice.user_id != user_id:
         raise HTTPException(404, '练习记录不存在')

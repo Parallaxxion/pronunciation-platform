@@ -88,3 +88,7 @@ jobs:
       - run: python backend/test_management.py
       - run: python backend/test_integration_hardening.py
       - run: python backend/test_statistics.py
+      - run: python backend/test_annotations.py
+      - run: python scripts/test_stamp_review.py
+      - run: node --test frontend/annotation/core.test.mjs
+      - run: python backend/test_annotation_integration.py --admin-source "../../03_管理端/当前开发/backend" --adapter "../../04_接口说明/联调工具/integration/adapters.py"

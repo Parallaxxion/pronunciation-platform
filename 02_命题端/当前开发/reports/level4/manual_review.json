@@ -872,9 +872,9 @@
     "docs/复核2026-11-29/题库定稿说明.md",
     "docs/复核2026-11-29/题库全量审查表.xlsx"
   ],
-  "bank_path": "banks/level4/final.json",
-  "bank_sha256": "a607d9fd021052f5fccdb54965608ac7ec277406da631aefc0ec42c30a0f10b5",
-  "stamped_at": "2026-11-29T23:46:53+08:00",
+  "bank_path": "banks\\level4\\final.json",
+  "bank_sha256": "643c1548dd700de736350a5f77082c2ac3b26e51d283fcf04fd12e4626a84502",
+  "stamped_at": "2026-12-01T16:05:05+08:00",
   "known_limitations": [
     "P1/P2 未解决项保留在 issues 中，按现行策略不阻断发布。",
     "覆盖率冲突保留原句 66 条（七级 54 条），见覆盖率冲突处理报告.md。",

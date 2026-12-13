@@ -1,0 +1,1678 @@
+{
+  "started_at": "2026-12-09T05:41:14.491872+00:00",
+  "machine": {
+    "os": "Linux-5.15.0-60-generic-x86_64-with-glibc2.36",
+    "python": "3.11.18",
+    "cpu_logical": 128,
+    "cpu_physical": 64,
+    "memory_gib": 2015.53
+  },
+  "scope": "fresh_loopback_http_synthetic_accounts_and_audio_no_asr_no_smtp",
+  "configuration": {
+    "tiers": [
+      1,
+      5,
+      10,
+      20,
+      40
+    ],
+    "rounds": 2,
+    "request_timeout_s": 15,
+    "stage_timeout_s": 90,
+    "audio_seconds": 2,
+    "audio_bytes": 64044,
+    "slo": {
+      "login_p95_ms": 2000,
+      "question_p95_ms": 2000,
+      "upload_p95_ms": 5000,
+      "unexpected_error_rate": 0
+    },
+    "stop": "stop after first SLO breach, unexpected error, stage timeout or resource guard"
+  },
+  "stages": [
+    {
+      "concurrent_users": 1,
+      "rounds": 2,
+      "elapsed_s": 1.281,
+      "requests": 12,
+      "request_throughput_per_s": 9.371,
+      "unexpected_http_error_rate": 0.0,
+      "flow_errors": [],
+      "metrics": {
+        "login": {
+          "n": 2,
+          "p50_ms": 91.98,
+          "p95_ms": 119.63,
+          "max_ms": 119.63,
+          "requests": 2,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 2
+          }
+        },
+        "published_questions": {
+          "n": 2,
+          "p50_ms": 260.46,
+          "p95_ms": 299.07,
+          "max_ms": 299.07,
+          "requests": 2,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 2
+          }
+        },
+        "select_question": {
+          "n": 2,
+          "p50_ms": 72.88,
+          "p95_ms": 80.67,
+          "max_ms": 80.67,
+          "requests": 2,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 2
+          }
+        },
+        "upload": {
+          "n": 2,
+          "p50_ms": 103.39,
+          "p95_ms": 120.98,
+          "max_ms": 120.98,
+          "requests": 2,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "201": 2
+          }
+        },
+        "duplicate_upload": {
+          "n": 2,
+          "p50_ms": 22.81,
+          "p95_ms": 45.03,
+          "max_ms": 45.03,
+          "requests": 2,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "201": 2
+          }
+        },
+        "own_history": {
+          "n": 2,
+          "p50_ms": 20.97,
+          "p95_ms": 40.64,
+          "max_ms": 40.64,
+          "requests": 2,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 2
+          }
+        }
+      },
+      "resources": {
+        "samples": 5,
+        "process_rss_peak_gib": 0.364,
+        "process_cpu_peak_percent": 208.5,
+        "process_cpu_mean_percent": 134.0,
+        "available_memory_min_gib": 1938.698,
+        "limit_reason": null
+      },
+      "slo_passed": true
+    },
+    {
+      "concurrent_users": 5,
+      "rounds": 2,
+      "elapsed_s": 2.698,
+      "requests": 60,
+      "request_throughput_per_s": 22.238,
+      "unexpected_http_error_rate": 0.0,
+      "flow_errors": [],
+      "metrics": {
+        "login": {
+          "n": 10,
+          "p50_ms": 174.04,
+          "p95_ms": 214.21,
+          "max_ms": 214.21,
+          "requests": 10,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 10
+          }
+        },
+        "published_questions": {
+          "n": 10,
+          "p50_ms": 618.46,
+          "p95_ms": 1110.89,
+          "max_ms": 1110.89,
+          "requests": 10,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 10
+          }
+        },
+        "select_question": {
+          "n": 10,
+          "p50_ms": 146.64,
+          "p95_ms": 313.25,
+          "max_ms": 313.25,
+          "requests": 10,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 10
+          }
+        },
+        "upload": {
+          "n": 10,
+          "p50_ms": 92.2,
+          "p95_ms": 211.56,
+          "max_ms": 211.56,
+          "requests": 10,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "201": 10
+          }
+        },
+        "duplicate_upload": {
+          "n": 10,
+          "p50_ms": 45.79,
+          "p95_ms": 89.27,
+          "max_ms": 89.27,
+          "requests": 10,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "201": 10
+          }
+        },
+        "own_history": {
+          "n": 10,
+          "p50_ms": 32.29,
+          "p95_ms": 72.21,
+          "max_ms": 72.21,
+          "requests": 10,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 10
+          }
+        }
+      },
+      "resources": {
+        "samples": 11,
+        "process_rss_peak_gib": 0.412,
+        "process_cpu_peak_percent": 586.4,
+        "process_cpu_mean_percent": 236.9,
+        "available_memory_min_gib": 1938.684,
+        "limit_reason": null
+      },
+      "slo_passed": true
+    },
+    {
+      "concurrent_users": 10,
+      "rounds": 2,
+      "elapsed_s": 5.712,
+      "requests": 120,
+      "request_throughput_per_s": 21.009,
+      "unexpected_http_error_rate": 0.0,
+      "flow_errors": [],
+      "metrics": {
+        "login": {
+          "n": 20,
+          "p50_ms": 288.7,
+          "p95_ms": 353.41,
+          "max_ms": 361.88,
+          "requests": 20,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 20
+          }
+        },
+        "published_questions": {
+          "n": 20,
+          "p50_ms": 1631.26,
+          "p95_ms": 2200.39,
+          "max_ms": 2284.29,
+          "requests": 20,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 20
+          }
+        },
+        "select_question": {
+          "n": 20,
+          "p50_ms": 242.16,
+          "p95_ms": 493.93,
+          "max_ms": 668.7,
+          "requests": 20,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 20
+          }
+        },
+        "upload": {
+          "n": 20,
+          "p50_ms": 143.68,
+          "p95_ms": 236.43,
+          "max_ms": 237.75,
+          "requests": 20,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "201": 20
+          }
+        },
+        "duplicate_upload": {
+          "n": 20,
+          "p50_ms": 80.16,
+          "p95_ms": 247.77,
+          "max_ms": 265.73,
+          "requests": 20,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "201": 20
+          }
+        },
+        "own_history": {
+          "n": 20,
+          "p50_ms": 39.9,
+          "p95_ms": 124.03,
+          "max_ms": 132.67,
+          "requests": 20,
+          "unexpected_errors": 0,
+          "http_statuses": {
+            "200": 20
+          }
+        }
+      },
+      "resources": {
+        "samples": 22,
+        "process_rss_peak_gib": 0.922,
+        "process_cpu_peak_percent": 1008.2,
+        "process_cpu_mean_percent": 318.2,
+        "available_memory_min_gib": 1938.515,
+        "limit_reason": null
+      },
+      "slo_passed": false
+    }
+  ],
+  "excluded": [
+    "browser rendering",
+    "microphone",
+    "WAN latency",
+    "SMTP",
+    "real ASR",
+    "long soak"
+  ],
+  "credentials_written": false,
+  "preflight": {
+    "empty_users": true,
+    "empty_recordings": true,
+    "fixtures": false,
+    "smtp": false,
+    "asr": false
+  },
+  "setup_accounts": 40,
+  "stop_reason": "slo_or_error_or_resource_guard",
+  "consistency": {
+    "idempotency_checked": 32,
+    "own_history_checked": 32,
+    "cross_account_denied": 10,
+    "accepted_unique_recordings": 32,
+    "management_recordings": 32,
+    "proposition_recording_count": 32,
+    "management_diagnosis": {
+      "failed": 32
+    },
+    "all_counts_equal": true,
+    "diagnosis_disabled": true
+  },
+  "resources": {
+    "samples": 67,
+    "process_rss_peak_gib": 0.922,
+    "process_cpu_peak_percent": 1008.2,
+    "process_cpu_mean_percent": 224.8,
+    "available_memory_min_gib": 1938.475,
+    "limit_reason": null
+  },
+  "request_samples": [
+    {
+      "stage": 1,
+      "operation": "login",
+      "elapsed_s": 0.11963382177054882,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 1,
+      "operation": "published_questions",
+      "elapsed_s": 0.29907090216875076,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 1,
+      "operation": "select_question",
+      "elapsed_s": 0.08066745288670063,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 1,
+      "operation": "upload",
+      "elapsed_s": 0.12097868602722883,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 1,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.02280916180461645,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 1,
+      "operation": "own_history",
+      "elapsed_s": 0.02097068727016449,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 1,
+      "operation": "login",
+      "elapsed_s": 0.09198389481753111,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 1,
+      "operation": "published_questions",
+      "elapsed_s": 0.26045659743249416,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 1,
+      "operation": "select_question",
+      "elapsed_s": 0.07288450561463833,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 1,
+      "operation": "upload",
+      "elapsed_s": 0.10339179821312428,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 1,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.045033534057438374,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 1,
+      "operation": "own_history",
+      "elapsed_s": 0.040644483640789986,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "login",
+      "elapsed_s": 0.16733042057603598,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "login",
+      "elapsed_s": 0.18596708960831165,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "login",
+      "elapsed_s": 0.20160793140530586,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "login",
+      "elapsed_s": 0.20441672205924988,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "login",
+      "elapsed_s": 0.2142086299136281,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "published_questions",
+      "elapsed_s": 0.10197761561721563,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "select_question",
+      "elapsed_s": 0.03308357484638691,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "upload",
+      "elapsed_s": 0.04622707515954971,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.017853664234280586,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "own_history",
+      "elapsed_s": 0.011846601963043213,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "published_questions",
+      "elapsed_s": 0.35979483649134636,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "published_questions",
+      "elapsed_s": 0.5683500254526734,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "published_questions",
+      "elapsed_s": 0.6184640089049935,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "published_questions",
+      "elapsed_s": 0.6628976063802838,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "select_question",
+      "elapsed_s": 0.3132495330646634,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "select_question",
+      "elapsed_s": 0.1699443580582738,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "select_question",
+      "elapsed_s": 0.1503443904221058,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "upload",
+      "elapsed_s": 0.09368383605033159,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "upload",
+      "elapsed_s": 0.09517017565667629,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "select_question",
+      "elapsed_s": 0.14664375223219395,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.08927228953689337,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "upload",
+      "elapsed_s": 0.09401149302721024,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.05354669038206339,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "upload",
+      "elapsed_s": 0.08333544339984655,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "own_history",
+      "elapsed_s": 0.066206862218678,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "own_history",
+      "elapsed_s": 0.05965646915137768,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.06511636730283499,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.02925310842692852,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "own_history",
+      "elapsed_s": 0.027141373604536057,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "own_history",
+      "elapsed_s": 0.03229392133653164,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "login",
+      "elapsed_s": 0.1738188611343503,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "login",
+      "elapsed_s": 0.17403892427682877,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "login",
+      "elapsed_s": 0.17380840238183737,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "login",
+      "elapsed_s": 0.17381868790835142,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "login",
+      "elapsed_s": 0.1826214510947466,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "published_questions",
+      "elapsed_s": 0.29362096078693867,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "select_question",
+      "elapsed_s": 0.14468898065388203,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "upload",
+      "elapsed_s": 0.09220113977789879,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.04579017497599125,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "own_history",
+      "elapsed_s": 0.03604479320347309,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "published_questions",
+      "elapsed_s": 0.6214205315336585,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "select_question",
+      "elapsed_s": 0.26181537099182606,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "published_questions",
+      "elapsed_s": 0.8967765718698502,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "upload",
+      "elapsed_s": 0.21156024280935526,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "published_questions",
+      "elapsed_s": 1.1108879623934627,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "published_questions",
+      "elapsed_s": 1.1101937890052795,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "select_question",
+      "elapsed_s": 0.21283964067697525,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.04688870161771774,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "select_question",
+      "elapsed_s": 0.07767119351774454,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "select_question",
+      "elapsed_s": 0.07954739220440388,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "upload",
+      "elapsed_s": 0.08103437349200249,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "own_history",
+      "elapsed_s": 0.04349860083311796,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.04750247020274401,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "upload",
+      "elapsed_s": 0.08236824907362461,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "upload",
+      "elapsed_s": 0.10752685274928808,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.035979317501187325,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "own_history",
+      "elapsed_s": 0.07220835331827402,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "own_history",
+      "elapsed_s": 0.030508670024573803,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.03926936350762844,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 5,
+      "operation": "own_history",
+      "elapsed_s": 0.0156380170956254,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "login",
+      "elapsed_s": 0.2248892430216074,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "login",
+      "elapsed_s": 0.23013511020690203,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "login",
+      "elapsed_s": 0.2557217013090849,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "login",
+      "elapsed_s": 0.26280367374420166,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "login",
+      "elapsed_s": 0.28121765796095133,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "login",
+      "elapsed_s": 0.286574887111783,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "login",
+      "elapsed_s": 0.28869757894426584,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "login",
+      "elapsed_s": 0.3358170036226511,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "login",
+      "elapsed_s": 0.33721722662448883,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "login",
+      "elapsed_s": 0.3476412082090974,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "published_questions",
+      "elapsed_s": 0.2402981361374259,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "select_question",
+      "elapsed_s": 0.062339664436876774,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "upload",
+      "elapsed_s": 0.08225615601986647,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.02901217434555292,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "own_history",
+      "elapsed_s": 0.024735717102885246,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "published_questions",
+      "elapsed_s": 0.8420098796486855,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "published_questions",
+      "elapsed_s": 0.9661386786028743,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "select_question",
+      "elapsed_s": 0.14776897616684437,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "upload",
+      "elapsed_s": 0.06785842310637236,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.017578921280801296,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "own_history",
+      "elapsed_s": 0.01770944520831108,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "select_question",
+      "elapsed_s": 0.2144188517704606,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "published_questions",
+      "elapsed_s": 1.240491859614849,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "upload",
+      "elapsed_s": 0.08275209181010723,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.018385369330644608,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "own_history",
+      "elapsed_s": 0.014699891209602356,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "published_questions",
+      "elapsed_s": 1.4236707277595997,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "published_questions",
+      "elapsed_s": 1.4999555870890617,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "select_question",
+      "elapsed_s": 0.3214924056082964,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "published_questions",
+      "elapsed_s": 1.6312555046752095,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "upload",
+      "elapsed_s": 0.12410251516848803,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "select_question",
+      "elapsed_s": 0.2685037450864911,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "published_questions",
+      "elapsed_s": 1.7266579000279307,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "published_questions",
+      "elapsed_s": 1.8028332190588117,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "upload",
+      "elapsed_s": 0.2364267110824585,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.24776786472648382,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "select_question",
+      "elapsed_s": 0.37859457917511463,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "published_questions",
+      "elapsed_s": 2.0078188916668296,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "select_question",
+      "elapsed_s": 0.2530551813542843,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "select_question",
+      "elapsed_s": 0.34659062419086695,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "own_history",
+      "elapsed_s": 0.036214559338986874,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "select_question",
+      "elapsed_s": 0.191424073651433,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "select_question",
+      "elapsed_s": 0.08235222473740578,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "upload",
+      "elapsed_s": 0.14355227909982204,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "upload",
+      "elapsed_s": 0.17438194155693054,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "upload",
+      "elapsed_s": 0.20917010214179754,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "upload",
+      "elapsed_s": 0.18963969498872757,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.26572993863373995,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.06330837681889534,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "upload",
+      "elapsed_s": 0.23774632532149553,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.14805627521127462,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.19529282301664352,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "own_history",
+      "elapsed_s": 0.09444820322096348,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.11034198012202978,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "own_history",
+      "elapsed_s": 0.08872375544160604,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "own_history",
+      "elapsed_s": 0.039897724986076355,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.05644206702709198,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "own_history",
+      "elapsed_s": 0.055836714804172516,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "own_history",
+      "elapsed_s": 0.0361190028488636,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "own_history",
+      "elapsed_s": 0.026270730420947075,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "login",
+      "elapsed_s": 0.24599988851696253,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "login",
+      "elapsed_s": 0.2614324912428856,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "login",
+      "elapsed_s": 0.2746833795681596,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "login",
+      "elapsed_s": 0.28914031852036715,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "login",
+      "elapsed_s": 0.3001880766823888,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "login",
+      "elapsed_s": 0.31736242305487394,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "login",
+      "elapsed_s": 0.3246747460216284,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "login",
+      "elapsed_s": 0.3471284620463848,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "login",
+      "elapsed_s": 0.35341283865273,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "login",
+      "elapsed_s": 0.3618808388710022,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "published_questions",
+      "elapsed_s": 0.22841212339699268,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "select_question",
+      "elapsed_s": 0.10282296035438776,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "upload",
+      "elapsed_s": 0.0789416329935193,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.03485764563083649,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "own_history",
+      "elapsed_s": 0.03421191684901714,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "published_questions",
+      "elapsed_s": 1.2796758525073528,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "published_questions",
+      "elapsed_s": 1.3900295561179519,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "select_question",
+      "elapsed_s": 0.1634649345651269,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "upload",
+      "elapsed_s": 0.09708243981003761,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "select_question",
+      "elapsed_s": 0.1422045584768057,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "upload",
+      "elapsed_s": 0.14368074107915163,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.15039730072021484,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "published_questions",
+      "elapsed_s": 1.6409795442596078,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.06952637061476707,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "own_history",
+      "elapsed_s": 0.08816507551819086,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "published_questions",
+      "elapsed_s": 1.7781076170504093,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "own_history",
+      "elapsed_s": 0.058650837279856205,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "published_questions",
+      "elapsed_s": 1.7556775528937578,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "published_questions",
+      "elapsed_s": 2.023592730052769,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "published_questions",
+      "elapsed_s": 2.1843627858906984,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "select_question",
+      "elapsed_s": 0.47679987736046314,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "published_questions",
+      "elapsed_s": 2.200394446030259,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "published_questions",
+      "elapsed_s": 2.2842887211591005,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "select_question",
+      "elapsed_s": 0.6687012789770961,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "select_question",
+      "elapsed_s": 0.4939349479973316,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "select_question",
+      "elapsed_s": 0.3106292271986604,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "upload",
+      "elapsed_s": 0.14518412295728922,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "select_question",
+      "elapsed_s": 0.18046338483691216,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "upload",
+      "elapsed_s": 0.13031538762152195,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "select_question",
+      "elapsed_s": 0.24216381832957268,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "upload",
+      "elapsed_s": 0.1731655765324831,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "upload",
+      "elapsed_s": 0.1818939009681344,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.12443417310714722,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "upload",
+      "elapsed_s": 0.20511836279183626,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.21602453477680683,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "select_question",
+      "elapsed_s": 0.2923223376274109,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "upload",
+      "elapsed_s": 0.1584013532847166,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.08710881508886814,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.1651308899745345,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.06601507123559713,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "own_history",
+      "elapsed_s": 0.13266736268997192,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "upload",
+      "elapsed_s": 0.09809826221317053,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "own_history",
+      "elapsed_s": 0.05444114934653044,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "own_history",
+      "elapsed_s": 0.0629124827682972,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "own_history",
+      "elapsed_s": 0.12402755860239267,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.08015951421111822,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "own_history",
+      "elapsed_s": 0.07464879471808672,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "duplicate_upload",
+      "elapsed_s": 0.030246486887335777,
+      "status": 201,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "own_history",
+      "elapsed_s": 0.02915230020880699,
+      "status": 200,
+      "error": null
+    },
+    {
+      "stage": 10,
+      "operation": "own_history",
+      "elapsed_s": 0.03783880081027746,
+      "status": 200,
+      "error": null
+    }
+  ],
+  "completed_at": "2026-12-09T05:41:31.568622+00:00"
+}

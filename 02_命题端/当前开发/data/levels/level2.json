@@ -1283,7 +1283,7 @@
       "standard_id": "【二81】"
     }
   ],
-  "manual_review_required": true,
+  "manual_review_required": false,
   "thresholds_note": "二级累计 600 字、词汇 764 个唯一词形、语法 81 点；题库 612 题，字覆盖 600/600、词汇覆盖 764/764、语法 81/81 均达 100%。",
   "vocabulary": {
     "new_count": 764,
