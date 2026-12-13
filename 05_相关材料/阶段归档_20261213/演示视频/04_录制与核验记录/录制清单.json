@@ -1,0 +1,327 @@
+{
+  "recorded_date": "2026-12-10",
+  "source_commit": "bcb353e78b49c410a566079b28f1e2c35bcb9278",
+  "environment": "本机隔离三服务副本，不是实验室服务器录屏",
+  "model": "openai_whisper:small+weighted-dp-v2;text-proxy;f0-evidence",
+  "diagnosis": {
+    "recording_id": "a4a6033c-34bc-4f86-a11f-5583489d9ae0",
+    "status": "completed",
+    "errors": [
+      {
+        "type": "substitution",
+        "char_index": 8,
+        "actual": "hong2",
+        "expected": "ming2"
+      }
+    ],
+    "error_message": null,
+    "recognized_text": "这是我朋友,他叫小红。",
+    "model_version": "openai_whisper:small+weighted-dp-v2;text-proxy;f0-evidence",
+    "evidence_kind": "asr_text_proxy",
+    "limitations": [
+      "Text proxy can be masked by ASR correction or homophones",
+      "F0 tone evidence is experimental (2/15 measurable on the 25-sample dev set); tone errors are not reported unless TONE_REPORT=strict",
+      "Repeated syllables may have ambiguous alignment"
+    ]
+  },
+  "data": "测试账号、合成语音；八类人工标注为功能演练构造，不是专家金标",
+  "edits": "仅添加底部录制说明与鼠标定位圆环；未改写业务界面、数据或算法返回。MP4转码未加速；11号去除保存成功后的重复静止尾段。",
+  "clips": [
+    {
+      "id": "01",
+      "title": "登录入口与学生工作区",
+      "events": [],
+      "scope": "本机隔离演示；测试账号；合成语音；真实模型输出；无现场话筒输入",
+      "file": "01_登录入口与学生工作区.mp4",
+      "duration_seconds": 17.84,
+      "resolution": "1600x900",
+      "fps": "25/1",
+      "codec": "h264",
+      "audio": "无现场声音；试听原始WAV另附",
+      "bytes": 678416,
+      "sha256": "98be3dadf07656549c4593beaaae469bfc4565a8894ec85c7fc7a39e4c644150",
+      "page_errors": []
+    },
+    {
+      "id": "02",
+      "title": "选题上传与实际诊断请求",
+      "events": [
+        {
+          "seconds": 11.4,
+          "action": "合成语音试听开始；原声另附，可在剪辑时按此点加入"
+        },
+        {
+          "seconds": 17.03,
+          "action": "上传成功"
+        }
+      ],
+      "scope": "本机隔离演示；测试账号；合成语音；真实模型输出；无现场话筒输入",
+      "file": "02_选题上传与实际诊断请求.mp4",
+      "duration_seconds": 25.64,
+      "resolution": "1600x900",
+      "fps": "25/1",
+      "codec": "h264",
+      "audio": "无现场声音；试听原始WAV另附",
+      "bytes": 1495009,
+      "sha256": "95df4bee29feb648171e34d800b9c884e1c7108900722135bf46e54183f18e23",
+      "page_errors": []
+    },
+    {
+      "id": "03",
+      "title": "诊断结果与已完成题目排除",
+      "events": [],
+      "scope": "本机隔离演示；测试账号；合成语音；真实模型输出；无现场话筒输入",
+      "file": "03_诊断结果与已完成题目排除.mp4",
+      "duration_seconds": 27.72,
+      "resolution": "1600x900",
+      "fps": "25/1",
+      "codec": "h264",
+      "audio": "无现场声音；试听原始WAV另附",
+      "bytes": 1413714,
+      "sha256": "fc2dba4d17c8efee4e1d0c46e059a95cd28cd47fce3141b0bef764cd5cb09f87",
+      "page_errors": []
+    },
+    {
+      "id": "04",
+      "title": "管理登录与采集目标缺口",
+      "events": [],
+      "scope": "本机隔离演示；测试账号；合成语音；真实模型输出；无现场话筒输入",
+      "file": "04_管理登录与采集目标缺口.mp4",
+      "duration_seconds": 37.2,
+      "resolution": "1600x900",
+      "fps": "25/1",
+      "codec": "h264",
+      "audio": "无现场声音；试听原始WAV另附",
+      "bytes": 1151351,
+      "sha256": "c2ca048136625f3be0aa42f1c4c17793985b78d455490a96a6b81aa05ba8a6ab",
+      "page_errors": []
+    },
+    {
+      "id": "05",
+      "title": "按学生核查录音与设备时间",
+      "events": [
+        {
+          "seconds": 13.34,
+          "action": "管理端回放原始合成语音，配套 WAV 可在此同步"
+        }
+      ],
+      "scope": "本机隔离演示；测试账号；合成语音；真实模型输出；无现场话筒输入",
+      "file": "05_按学生核查录音与设备时间.mp4",
+      "duration_seconds": 22.4,
+      "resolution": "1600x900",
+      "fps": "25/1",
+      "codec": "h264",
+      "audio": "无现场声音；试听原始WAV另附",
+      "bytes": 1257511,
+      "sha256": "6a71e67ad0f76356cd6c8a785d8417a9047584d7a806ad8af9aa9d4eec361aed",
+      "page_errors": []
+    },
+    {
+      "id": "06",
+      "title": "录音备注历史与删除撤销",
+      "events": [
+        {
+          "seconds": 20.528,
+          "action": "系统原生确认对话框：确认删除这条记录？删除后可恢复，关联关系不允许时会拒绝操作。"
+        }
+      ],
+      "scope": "本机隔离演示；测试账号；合成语音；真实模型输出；无现场话筒输入",
+      "file": "06_录音备注历史与删除撤销.mp4",
+      "duration_seconds": 43.2,
+      "resolution": "1600x900",
+      "fps": "25/1",
+      "codec": "h264",
+      "audio": "无现场声音；试听原始WAV另附",
+      "bytes": 2485244,
+      "sha256": "60c7e37c6b42efb41d050f286c2e532425070ecf34b4794ab3b250ed60d79485",
+      "page_errors": []
+    },
+    {
+      "id": "07",
+      "title": "管理数据完整导出",
+      "events": [],
+      "scope": "本机隔离演示；测试账号；合成语音；真实模型输出；无现场话筒输入",
+      "file": "07_管理数据完整导出.mp4",
+      "duration_seconds": 13.32,
+      "resolution": "1600x900",
+      "fps": "25/1",
+      "codec": "h264",
+      "audio": "无现场声音；试听原始WAV另附",
+      "bytes": 846214,
+      "sha256": "31be56be3c4cedeaf08b3cf18d101d83483f64fa37fad0a57fea032679bf1c08",
+      "page_errors": []
+    },
+    {
+      "id": "08",
+      "title": "命题新增编辑与版本留痕",
+      "events": [
+        {
+          "seconds": 26.693,
+          "action": "系统原生确认对话框：确认删除该题目？会保留历史，可在“已删除题目”中恢复。"
+        }
+      ],
+      "scope": "本机隔离演示；测试账号；合成语音；真实模型输出；无现场话筒输入",
+      "file": "08_命题新增编辑与版本留痕.mp4",
+      "duration_seconds": 36.68,
+      "resolution": "1600x900",
+      "fps": "25/1",
+      "codec": "h264",
+      "audio": "无现场声音；试听原始WAV另附",
+      "bytes": 2183111,
+      "sha256": "1500fa9b6bb494f3ad96bc0efb4d2ff8309b8afe87eea6176e074fb6bbd053ad",
+      "page_errors": []
+    },
+    {
+      "id": "09",
+      "title": "正式题库校验覆盖统计与发布",
+      "events": [
+        {
+          "seconds": 9.38,
+          "action": "命题操作 validate 完成，保留真实返回结果"
+        },
+        {
+          "seconds": 16.37,
+          "action": "命题操作 stats 完成，保留真实返回结果"
+        },
+        {
+          "seconds": 17.176,
+          "action": "系统原生确认对话框：确认发布当前等级题库？系统将先执行上游质量门禁。"
+        },
+        {
+          "seconds": 24.28,
+          "action": "命题操作 publish 完成，保留真实返回结果"
+        }
+      ],
+      "scope": "本机隔离演示；测试账号；合成语音；真实模型输出；无现场话筒输入",
+      "file": "09_正式题库校验覆盖统计与发布.mp4",
+      "duration_seconds": 33.6,
+      "resolution": "1600x900",
+      "fps": "25/1",
+      "codec": "h264",
+      "audio": "无现场声音；试听原始WAV另附",
+      "bytes": 1624655,
+      "sha256": "7153dfe52949a7afe2325aca6090f81a094d75c25cfc63c6dfc59f265db216b1",
+      "page_errors": []
+    },
+    {
+      "id": "10",
+      "title": "机器预标试听确认修正与驳回",
+      "events": [
+        {
+          "seconds": 7.948,
+          "action": "系统原生确认对话框：当前录音有未保存或未应用的编辑。确定放弃并切换吗？"
+        },
+        {
+          "seconds": 11.97,
+          "action": "人工标注工作台回放合成测试语音"
+        }
+      ],
+      "scope": "本机隔离演示；测试账号；合成语音；真实模型输出；无现场话筒输入",
+      "file": "10_机器预标试听确认修正与驳回.mp4",
+      "duration_seconds": 45.52,
+      "resolution": "1600x900",
+      "fps": "25/1",
+      "codec": "h264",
+      "audio": "无现场声音；试听原始WAV另附",
+      "bytes": 2425099,
+      "sha256": "9370b043092dc8b5650a125f658a1515f3a4548ae1c007419ca92b14055be0c2",
+      "page_errors": []
+    },
+    {
+      "id": "11",
+      "title": "八类人工标注与金标保存",
+      "events": [],
+      "scope": "本机隔离演示；合成语音；八类标注为功能练习，非专家金标",
+      "postprocess": "去除保存成功后的重复静止尾帧；导出和下一条任务另见16号片段",
+      "file": "11_八类人工标注与金标保存.mp4",
+      "duration_seconds": 64.92,
+      "resolution": "1600x900",
+      "fps": "25/1",
+      "codec": "h264",
+      "audio": "无现场声音；试听原始WAV另附",
+      "bytes": 3146842,
+      "sha256": "95ed2c8f0de20421256f31de1ed8a8db00665bef081d121d6980e7e340310e5f",
+      "page_errors": []
+    },
+    {
+      "id": "12",
+      "title": "管理端金标回流历史与导出",
+      "events": [],
+      "scope": "本机隔离演示；测试账号；合成语音；真实模型输出；无现场话筒输入",
+      "file": "12_管理端金标回流历史与导出.mp4",
+      "duration_seconds": 26.76,
+      "resolution": "1600x900",
+      "fps": "25/1",
+      "codec": "h264",
+      "audio": "无现场声音；试听原始WAV另附",
+      "bytes": 1540529,
+      "sha256": "3f95fdc1160de9caf31c168807867057896b5372f2c9d7fe3b708ce175bd6acf",
+      "page_errors": []
+    },
+    {
+      "id": "13",
+      "title": "学生账号资料停用恢复与审计",
+      "events": [],
+      "scope": "本机隔离演示；测试账号；合成语音；真实模型输出；无现场话筒输入",
+      "file": "13_学生账号资料停用恢复与审计.mp4",
+      "duration_seconds": 47.72,
+      "resolution": "1600x900",
+      "fps": "25/1",
+      "codec": "h264",
+      "audio": "无现场声音；试听原始WAV另附",
+      "bytes": 2477437,
+      "sha256": "f4279423f8c2222aa605f7cb42e2352aff57da18ff5464d750d3206983a50528",
+      "page_errors": []
+    },
+    {
+      "id": "14",
+      "title": "题目与说话人管理历史",
+      "events": [],
+      "scope": "本机隔离演示；测试账号；合成语音；真实模型输出；无现场话筒输入",
+      "file": "14_题目与说话人管理历史.mp4",
+      "duration_seconds": 30.08,
+      "resolution": "1600x900",
+      "fps": "25/1",
+      "codec": "h264",
+      "audio": "无现场声音；试听原始WAV另附",
+      "bytes": 1798241,
+      "sha256": "70c7ff7aa693f41d3256426afe0c277a5e3a115e4c6a6205d7b6e8ad988b6a68",
+      "page_errors": []
+    },
+    {
+      "id": "15",
+      "title": "已复核原题状态流转与成功发布",
+      "events": [
+        {
+          "seconds": 40.409,
+          "action": "系统原生确认对话框：确认发布当前等级题库？系统将先执行上游质量门禁。"
+        }
+      ],
+      "scope": "本机隔离演示；测试账号；合成语音；真实模型输出；无现场话筒输入",
+      "file": "15_已复核原题状态流转与成功发布.mp4",
+      "duration_seconds": 55.84,
+      "resolution": "1600x900",
+      "fps": "25/1",
+      "codec": "h264",
+      "audio": "无现场声音；试听原始WAV另附",
+      "bytes": 3587902,
+      "sha256": "cf564fbbcd2c4f1235ba1ef9125aed3048c222f9d2889ace7fc3a37516720677",
+      "page_errors": []
+    },
+    {
+      "id": "16",
+      "title": "已保存金标导出与下一条任务",
+      "events": [],
+      "scope": "本机隔离演示；测试账号；合成语音；真实模型输出；无现场话筒输入",
+      "file": "16_已保存金标导出与下一条任务.mp4",
+      "duration_seconds": 27.84,
+      "resolution": "1600x900",
+      "fps": "25/1",
+      "codec": "h264",
+      "audio": "无现场声音；试听原始WAV另附",
+      "bytes": 1709750,
+      "sha256": "58a03baa83b15b7e3d034f553addb7db07f705c576edb86577b27ec9723a2d73",
+      "page_errors": []
+    }
+  ]
+}
